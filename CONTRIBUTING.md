@@ -146,6 +146,16 @@ Before publication, the maintainer should check that the draft targets the inten
 
 **Only a maintainer publishes the draft manually.** The workflow never pushes a tag or publishes a release. It refuses to adopt unrelated drafts or existing tags. Once the version is published it leaves that release alone. Choose the next milestone by updating `CITATION.cff` in a later change.
 
+## Literature monitor
+
+The [weekly workflow](https://github.com/storozhukkk/khipu-research/actions/workflows/literature.yml) runs on upstream `main` on Mondays at 08:41 UTC. It checks Crossref, arXiv and OpenAlex for the last 30 calendar days, starting no earlier than 1 December 2026. Overlapping searches give the indexes time to add records. Each run opens up to six [literature issues](https://github.com/storozhukkk/khipu-research/issues?q=is%3Aissue+label%3Aliterature), oldest first.
+
+The title must include *khipu*, *khipus*, *quipu* or *quipus* and a clue such as an Andean place, a cord or an accounting term. The run summary also lists up to ten ambiguous titles for manual review. Coverage is incomplete. The search can miss late or undated records, papers that mention khipus only in the abstract and titles outside this vocabulary. A failed index produces a warning. If all three fail, the workflow stops.
+
+For each issue, check the original publication, version and evidence. Follow the checklist and link a PR with your assessment, or explain why you closed the issue. Leave the hidden identifier in the description when editing. The monitor compares identifiers and normalized titles across indexes, the catalogue, project references and open or closed issues. It never changes the catalogue or treats a preprint as a verified finding.
+
+To preview locally, run `python -m scripts.ci.literature` with curl and an authenticated GitHub CLI. On GitHub select **Actions → Literature monitor → Run workflow** on `main`. Leave **Open GitHub issues for new publications** unchecked to review the summary. Checking it runs a fresh search and allows the separate write job to create issues after a second check of the issue history.
+
 ## Evaluating a claim
 
 A reviewer should be able to reproduce the calculation and follow each citation to its source. Replication on new data requires different physical objects and a defensible account of independence. A proposed meaning needs external evidence. Recounts of the same material improve confidence in the computation only. Document each decision in the [review history](DISCOVERY_REVIEWS.md). The maintainer decides when to publish or merge.

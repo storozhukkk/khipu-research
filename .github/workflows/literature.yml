@@ -1,0 +1,59 @@
+name: Literature monitor
+
+on:
+  schedule:
+    - cron: '41 8 * * 1'
+  workflow_dispatch:
+    inputs:
+      create_issues:
+        description: Open GitHub issues for new publications
+        type: boolean
+        required: true
+        default: false
+
+permissions:
+  contents: read
+  issues: read
+
+concurrency:
+  group: literature-monitor
+  cancel-in-progress: false
+
+jobs:
+  scan:
+    name: Check scholarly indexes
+    if: github.repository == 'storozhukkk/khipu-research' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 9
+    outputs:
+      candidates: ${{ steps.search.outputs.candidates }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Compare recent publications with the catalogue and issues
+        id: search
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 -m scripts.ci.literature
+
+  review:
+    name: Open literature review issues
+    needs: scan
+    if: >-
+      needs.scan.outputs.candidates != '[]' &&
+      (github.event_name == 'schedule' || inputs.create_issues)
+    runs-on: ubuntu-24.04
+    timeout-minutes: 4
+    permissions:
+      contents: read
+      issues: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Recheck issue history and open new reviews
+        env:
+          GH_TOKEN: ${{ github.token }}
+          CANDIDATES: ${{ needs.scan.outputs.candidates }}
+        run: python3 -m scripts.ci.literature --open-reviews

@@ -128,6 +128,8 @@ The first command works immediately after cloning. The other two search the loca
 
 ## How to help
 
+Review [new publications](https://github.com/storozhukkk/khipu-research/issues?q=is%3Aissue+is%3Aopen+label%3Aliterature). Every Monday the [literature monitor](CONTRIBUTING.md#literature-monitor) checks Crossref, arXiv and OpenAlex. Pick an issue, read the original work and compare its evidence with the catalogue. A match in a title is only a lead.
+
 We are looking for **independent re-examinations of cords**, including cases where the original value was confirmed. If you know of a suitable collection, [open an issue](https://github.com/storozhukkk/khipu-research/issues) describing its origin and size. Please keep the individual answers hidden until predictions are recorded.
 
 Before running an experiment, write a [short plan](experiments/PLAN.md). Name the strongest alternative explanation and a result that would make you reject your hypothesis. We welcome negative findings and corrections. Our workflow draws on [whales2human](https://github.com/DenisSergeevitch/whales2human).
