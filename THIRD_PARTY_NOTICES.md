@@ -4,6 +4,8 @@
 
 [Experiment E01](experiments/E01.md) and its [comparison table](reports/puruchuco.csv) use values from S01–S03. See the [source ledger](SOURCES.md) for full citations, contributor credits and terms for the other inputs. The following notices apply to those third-party materials. The project has yet to select a license for its original work.
 
+[Experiment E03](experiments/E03.md) and its [aggregate audit](reports/missing_cords.json) use the S01 database. The original records remain with the Open Khipu Repository.
+
 ## MIT License
 
 - S01 · Open Khipu Repository — Copyright (c) 2022 Open Khipu Repository Team

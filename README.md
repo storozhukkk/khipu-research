@@ -106,6 +106,8 @@ The first download is about 119 MB. The loader checks each file against the SHA-
 
 [Database schema and sample SQL](data/README.md) · [Inventory](reports/inventory.json) · [What to do if a checksum changes](SOURCES.md)
 
+**Can unmatched colors help recover missing knot links?** In [E03](experiments/E03.md), the 330 missing cord IDs in color records shared no ID with the 124 in knot records. The two sets occupy different gaps in this edition. The cause remains unknown.
+
 ### Find an object or an earlier attempt
 
 ```sh

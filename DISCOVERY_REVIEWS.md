@@ -10,6 +10,12 @@ The direct S01 calculation agreed. Hiding all later target color rows preserved 
 
 **Reproduction of a published example.** We have no independent confirmation or new decipherment to report. Our initial description treated the direction of information flow at Puruchuco as established. The [comparison](experiments/E01.md) is compatible with either combining local accounts or distributing quotas. The revised reading of p13 was previously published and incorporated into KFG. The broken p28 cannot be treated as an observed zero. See [F01](theories/failed/README.md).
 
+## 2026-12-22 · D00, E03
+
+[E03](experiments/E03.md) tested whether the unresolved color and knot rows in D00 identify the same missing cords by key. The [frozen predictions](experiments/E03-forecast.sha256) scored 0/324. Including the six abstentions in the inventory still left zero shared IDs. Separate SQL and bit-mask calculations agreed. The sets occupied different gaps, so the comparison cannot establish how the errors arose.
+
+Five same-object primary-cord matches and two knot-cluster count discrepancies deserve source checks. We made no reassignment. E03 adds a constraint on joining this edition. It supplies no new objects for the blind-test milestone.
+
 ## When evidence changes
 
 Record four distinct events separately. First, a pattern is observed. Next, a rule specified in advance succeeds on hidden answers. It then transfers to independent families. Finally, external evidence rules out the leading alternative. A second calculation on the same transcription verifies the computation.

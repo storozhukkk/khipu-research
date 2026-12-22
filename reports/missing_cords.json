@@ -1,0 +1,142 @@
+{
+  "counts": {
+    "abstentions": 6,
+    "color_rows": 55745,
+    "cords_outside_import": 0,
+    "empty_missing_color_rows": 0,
+    "hits": 0,
+    "invalid_color_keys": 0,
+    "invalid_knot_keys": 0,
+    "issued": 324,
+    "issued_color_rows": 410,
+    "issued_creators": 6,
+    "issued_object_keys": 8,
+    "knot_rows": 110677,
+    "missing_color_ids": 330,
+    "missing_color_rows": 416,
+    "missing_knot_ids": 124,
+    "missing_knot_rows": 526,
+    "multiple_objects": 0,
+    "other_object_color_rows": 0,
+    "primary_color_collisions": 5,
+    "primary_knot_collisions": 0,
+    "shared_color_rows": 0,
+    "shared_ids": 0,
+    "shared_knot_rows": 0,
+    "unknown_missing_knot_rows": 0,
+    "unlinked_issued_ids": 16,
+    "unlinked_issued_object_keys": 1,
+    "unlinked_object_color_rows": 17,
+    "zero_missing_knot_rows": 1
+  },
+  "forecast_sha256": "ef09bc70eb955c8e492028cbcf193c33fb096246e8b7ceaf20e66f84e82904ad",
+  "largest_missed_knot": {
+    "cord_id": 3050417,
+    "rows": 17
+  },
+  "omissions": {
+    "archive": [
+      {
+        "archive": 0,
+        "expected_hits": "0",
+        "gain": "0",
+        "hits": 0,
+        "issued": 16,
+        "removed": 308
+      },
+      {
+        "archive": 100.0,
+        "expected_hits": "0",
+        "gain": "0",
+        "hits": 0,
+        "issued": 311,
+        "removed": 13
+      },
+      {
+        "archive": 201.0,
+        "expected_hits": "0",
+        "gain": "0",
+        "hits": 0,
+        "issued": 321,
+        "removed": 3
+      }
+    ],
+    "creator": [
+      {
+        "expected_hits": "0",
+        "gain": "0",
+        "hits": 0,
+        "issued": 55,
+        "removed": 269
+      }
+    ],
+    "gap": [
+      {
+        "expected_hits": "0",
+        "gain": "0",
+        "hits": 0,
+        "issued": 287,
+        "removed": 37
+      }
+    ],
+    "object": [
+      {
+        "expected_hits": "0",
+        "gain": "0",
+        "hits": 0,
+        "issued": 41,
+        "removed": 283
+      }
+    ]
+  },
+  "post_score": {
+    "bounded_knot_ids": 124,
+    "closest_id_distance": 3846,
+    "cluster_cord_ids": 124,
+    "cluster_count_mismatches": [
+      {
+        "cluster": 1054184,
+        "declared": 2,
+        "observed": 1
+      },
+      {
+        "cluster": 1054193,
+        "declared": 8,
+        "observed": 1
+      }
+    ],
+    "clusters_missing_cord": 248,
+    "color_ids_with_cluster_key": 0,
+    "colors_below_range": 6,
+    "knot_gaps": 12,
+    "knot_ids_with_cluster_key": 124,
+    "knot_rows_with_matching_cluster": 526,
+    "primary_same_object": 5
+  },
+  "primary": {
+    "common_gaps": 0,
+    "expected_hits": "0",
+    "gain": "0",
+    "gaps": 58,
+    "hits": 0,
+    "identifiable": false,
+    "issued": 324,
+    "minus_one_hits": 0,
+    "null_95_hits": [
+      0,
+      0
+    ],
+    "passes": false,
+    "plus_one_hits": 0,
+    "upper_tail": "1",
+    "weights": {
+      "0": 345442990222739875207053312000000000000
+    },
+    "worst_gap": {
+      "first": 3022753,
+      "issued": 37,
+      "last": 3022791,
+      "misses": 37
+    }
+  }
+}
