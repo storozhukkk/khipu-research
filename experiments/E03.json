@@ -1,0 +1,27 @@
+{
+  "id": "E03",
+  "title": "Missing cord IDs in color and knot records",
+  "outcome": "negative",
+  "sources": [
+    "S01"
+  ],
+  "baseline": "Rotate the color mask within gaps in cord IDs, keeping knot locations fixed.",
+  "limitation": "The gaps are disjoint. These controls cannot distinguish causes of missing references.",
+  "plan": "experiments/E03-plan.md",
+  "forecast": "experiments/E03-forecast.sha256",
+  "implementation": "scripts/missing_cords.py",
+  "mode": "freeze-score",
+  "verification": "experiments/check_missing_cords.py",
+  "reports": [
+    "reports/missing_cords.json"
+  ],
+  "metrics": {
+    "Missing color IDs": "counts.missing_color_ids",
+    "Missing knot IDs": "counts.missing_knot_ids",
+    "Shared IDs": "counts.shared_ids",
+    "Scored predictions": "primary.issued",
+    "Hits": "primary.hits",
+    "Expected hits": "primary.expected_hits",
+    "Specificity identifiable": "primary.identifiable"
+  }
+}

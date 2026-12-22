@@ -6,7 +6,7 @@ The build creates `data/derived/corpus.sqlite` locally. Git ignores both `raw` a
 | --- | --- |
 | `objects` | 619 Open Khipu Repository (OKR) records. The KH identifier is in `kh` and the investigator’s code is in `alias`. Of these records, 612 have cord rows. |
 | `cords` | 54,403 rows, keyed by `cord_id`. Level 1 accounts for 38,854 rows. At other levels, `pos` can repeat across different parents. The table retains group, attachment, fiber and twist information along with cord notes. |
-| `knots` | All 110,677 rows. The `value` field holds the numerical contribution recorded in `knot_value_type`. It is zero in 212 rows. The `unmatched_knots` view isolates 526 rows with no corresponding `cord_id` in `cords`. The cause is still under investigation. |
+| `knots` | All 110,677 rows. The `value` field holds the numerical contribution recorded in `knot_value_type`. It is zero in 212 rows. The `unmatched_knots` view isolates 526 rows pointing to 124 missing cord IDs. [E03](../experiments/E03.md) found none of those IDs among unmatched colors. The cause remains open. |
 | `colors` | Cord color records with `PCORD_FLAG=0`. Join on both `khipu_id` and `cord_id`. One cord may have several color rows. Aggregate colors and knots separately before joining them to avoid inflating sums. For 416 color rows, the two keys together have no match in `cords`. |
 | `summary` | The 2024 Khipu Field Guide (KFG) summary, keyed by `book`. Its 650 records contain 647 distinct `kh` values. KH0227, KH0267 and KH0350 each appear twice. We explicitly exclude the extra workbook `UR044.xlsx` because the summary omits it. |
 | `kfg` | 57,752 rows from the 650 S02 workbooks and 143 rows from the three S03 workbooks. The key combines `edition`, `book` and `sheet_row`. Cord names can repeat. We retain columns A–I of the `Cords` sheet. Consult the original workbook for alternative readings, notes and geometry. |
@@ -15,6 +15,10 @@ The build creates `data/derived/corpus.sqlite` locally. Git ignores both `raw` a
 | `prior` | Local index of the external S05 research log. The parser extracts 801 passages with 800 distinct numbers. G774 occurs twice. The unique key is `line`. The parser recognizes bold headings with a numbered Cyrillic prefix and renders the prefix as `G`. It can miss other formats or include adjacent notes. |
 
 To look up a log entry from the project root, run `python scripts/find.py G750 --in prior`. Add `--original` to include excerpts in the original Russian. The search accepts both the original prefix and the Latin letter G.
+
+## Missing references in S01
+
+The 416 unmatched non-primary color rows refer to 330 distinct IDs absent even from the raw `cord` table. Joining them to the unmatched knots by ID yields zero links. [E03](../experiments/E03.md) also found five matches to primary cords on the same object. Preserve the original flags until a source check resolves their meaning. The [aggregate report](../reports/missing_cords.json) includes cluster checks and omissions by archive.
 
 ## Three cases to distinguish when reading zeros
 

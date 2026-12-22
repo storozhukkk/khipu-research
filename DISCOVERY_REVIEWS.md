@@ -4,9 +4,21 @@
 
 [E04](experiments/E04.md) tested whether the published one-cord difference could be localized using strict adjacency. The rule missed its 24/24 threshold because p68 carries no children. A later skip to p69 yields 729 and isolates the difference at p179, where the records show nine children and Urton's 2005 diagram shows ten. Retain the failed test alongside this conditional result. A second implementation verified the strict computation. The study reuses one object and previously published counts. No blind test, transfer or physical confirmation has occurred.
 
+## 2026-12-22 · E02, T02, F03
+
+[E02](experiments/E02.md) extends S05 G74/G640 and S09. The [plan](experiments/E02-plan.md) and [forecast digest](reports/color_forecast.sha256) preceded scoring. Among later groups the dictionary scored 68/129 and group position scored 88/129. The dictionary lost under every single-family omission. Its advantage over shuffled source codes can also arise from repeated layouts. This challenges the specified predictive advantage while leaving the earlier in-sample observations intact.
+
+The direct S01 calculation agreed. Hiding all later target color rows preserved the digest. Prior exposure to published substitutions and the use of catalogue group boundaries limit the claim. No new archive, physical inspection or interpretation of meaning is established. The independent blind test remains in preparation.
+
 ## 2026-12-22 · R00, D00, E01
 
 **Reproduction of a published example.** We have no independent confirmation or new decipherment to report. Our initial description treated the direction of information flow at Puruchuco as established. The [comparison](experiments/E01.md) is compatible with either combining local accounts or distributing quotas. The revised reading of p13 was previously published and incorporated into KFG. The broken p28 cannot be treated as an observed zero. See [F01](theories/failed/README.md).
+
+## 2026-12-22 · D00, E03
+
+[E03](experiments/E03.md) tested whether the unresolved color and knot rows in D00 identify the same missing cords by key. The [frozen predictions](experiments/E03-forecast.sha256) scored 0/324. Including the six abstentions in the inventory still left zero shared IDs. Separate SQL and bit-mask calculations agreed. The sets occupied different gaps, so the comparison cannot establish how the errors arose.
+
+Five same-object primary-cord matches and two knot-cluster count discrepancies deserve source checks. We made no reassignment. E03 adds a constraint on joining this edition. It supplies no new objects for the blind-test milestone.
 
 ## When evidence changes
 

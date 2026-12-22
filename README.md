@@ -68,7 +68,7 @@ One excluded position matched and one did not. The two remaining discrepancies a
 ## What we want to learn
 
 - **T01 · Predict a correction.** Given the same number of museum inspections, does evidence from related khipus improve on arithmetic within a single object? Both methods must name the cord and predict its value in advance.
-- **T02 · Test color correspondences.** Learn how colors correspond in one part of a pair. Predict the colors in a hidden block and compare against simple repetition.
+- **T02 · Test color correspondences.** In [E02](experiments/E02.md), a color mapping predicted 68 of 129 later codes correctly. Position within the target group predicted 88. These four families had been studied before. Transfer to new families remains open.
 - **T03 · Revisit a calendar claim.** Check whether the proposed period on UR006 survives alternative ways of classifying loops and pendant cords.
 
 In [our UR006 recount](experiments/E04.md), 23 of 24 pairs matched the forecast. The rule abstained at a marker. Skipping it after scoring gave 729 pendants. The eighth loop needs a physical check.
@@ -107,6 +107,8 @@ python experiments/check_puruchuco.py --compare
 The first download is about 119 MB. The loader checks each file against the SHA-256 hashes in the [manifest](data/manifest.json). The build creates `data/derived/corpus.sqlite`. The final command reads the original files directly and should print `Verified 60 rows x 5 fields.`
 
 [Database schema and sample SQL](data/README.md) · [Inventory](reports/inventory.json) · [What to do if a checksum changes](SOURCES.md)
+
+**Can unmatched colors help recover missing knot links?** In [E03](experiments/E03.md), the 330 missing cord IDs in color records shared no ID with the 124 in knot records. The two sets occupy different gaps in this edition. The cause remains unknown.
 
 ### Find an object or an earlier attempt
 

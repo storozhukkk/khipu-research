@@ -12,6 +12,7 @@ Snapshot dated 22 December 2026. The [manifest](data/manifest.json) lists the di
 | S06 | Urton and Brezine, [Science, 2005](https://doi.org/10.1126/science.1113426), [Puruchuco chapter, figures 7 and 9](https://www.academia.edu/12559815/Information_Control_in_the_Palace_of_Puruchuco_An_Accounting_Hierarchy_in_a_Khipu_Archive_from_Coastal_Peru), [Brezine and Villacorta](https://mali.pe/wp-content/uploads/2020/11/Coleccion-de-khipus-del-museo-de-Puruchuco.pdf) | The original comparison and competing interpretations of the direction of information flow. We provide links and analysis only. |
 | S07 | Ashok Khosla, [Replicating Puruchuco, §3.3](https://www.khipufieldguide.com/notebook/appendix/notebooks/12%20-%20Replicating%20Purucucho.html), Salvador Farfán and Ezequiel Koile, [comparison of six pairs](https://github.com/JokerSF5/khipu-repeated-runs) | These works supply the research question, block boundaries and reference reading for p13. The observations overlap with S01–S03. |
 | S08 | Denis Shiryaev and the [whales2human](https://github.com/DenisSergeevitch/whales2human) contributors, local revision `a751ee4ba9a4f6e01d175b1af58c34693fa6f0f3`, MIT | We adapted ideas for organizing the project, recording plans before analysis and tracking reviews. We wrote the rules and code for khipus. The whale data and any permissions to publish elsewhere remain with the original project. |
+| S09 | wil-pe, [Step 15 protocol, §2](https://github.com/wil-pe/khipu-okr-matching/blob/a3abebdedbd9f0199364fa1d369b771b6e628c59/prereg/step15_copies.md), [A18 snapshot](https://github.com/wil-pe/khipu-okr-matching/tree/a3abebdedbd9f0199364fa1d369b771b6e628c59), 28 November 2026 | Candidate identities, directions, UR1175 spans, grouping and campaign context for E02. [No repository license selected](https://github.com/wil-pe/khipu-okr-matching/blob/a3abebdedbd9f0199364fa1d369b771b6e628c59/README.md#licence). We cite the method and identify the objects by OKR ID. All alignments and counts are computed afresh from S01. No third-party scripts, prose or datasets are bundled. |
 
 ### S10 · UR006 counts
 
@@ -19,11 +20,18 @@ Gary Urton describes the paired groups in [2001, pp. 135–140](https://doi.org/
 
 ## Use log
 
+- 2026-12-22 · [E02](experiments/E02.md) uses the MIT-licensed S01 snapshot for all observations. Credit the Open Khipu Repository Team and its [contributors](https://github.com/khipulab/open-khipu-repository/blob/4039ca51f4de661d80d0160596309c983a62a9c7/contributors), including Marcia and Robert Ascher, Hugo Pereyra, Gary Urton and collaborators. S05 G74, G108, G334 and G640 motivated the comparison. S07 was considered at design time. S09 supplied the candidate pairs. Data-entry accounts alone do not identify field recorders.
+
 - 2026-12-22 · The database and search index use S01–S05. KFG and the Open Khipu Repository (OKR) share some underlying records. Adding their sample sizes would double-count objects.
 - 2026-12-22 · [E01](experiments/E01.md) uses S01–S03 and S06–S07. We had seen the inputs before choosing the filters.
 - 2026-12-22 · T01 draws on entries G5, G712 and G750 in S05 and on catalogue entries A10, A17–A20 and A35. The research workflow draws on S08.
 - 2026-12-22 · [E04](experiments/E04.md) uses [S01 and S02 under MIT](THIRD_PARTY_NOTICES.md) for one object recorded by Urton, with credit to the Open Khipu Repository Team, Medrano and Khosla. S05 G866, G867, G872 and G877 informed the forecast from S10. Only derived counts, positions and analyses accompany the code.
 - The [catalogue](catalog/README.md) lists further sources and the strength of the evidence for each entry. Links point to the publications themselves. We do not store local copies of the papers.
+
+### E03 prior work
+
+- 2026-12-22 · [E03](experiments/E03.md) uses only S01 observations, including the raw primary cord and knot cluster tables. Credit the Open Khipu Repository Team and its [contributors](https://github.com/khipulab/open-khipu-repository/blob/4039ca51f4de661d80d0160596309c983a62a9c7/contributors) under the [MIT notice](THIRD_PARTY_NOTICES.md). We did not infer field attribution from entry accounts.
+- Maria Contreras, Disentangle Lab, A12 [technical draft §3 at `7e87ebc`](https://github.com/Disentangle-Lab/khipu-structural-graphs/blob/7e87ebcac230f0bd8a6e585f0bf63d761710d1fb/docs/OKR_DATA_QUALITY_ISSUE.md#L38-L46), and u00dxk2, [OKR issue #7 §4](https://github.com/khipulab/open-khipu-repository/issues/7), 19 December 2026, report earlier counts. We tested the overlap using the pinned S01 file. Ashok Khosla's [KDB import §5](https://khipufieldguide.com/databook/DatabaseSQLBuild.html) describes orphan filtering in another workflow. S05 G556 discusses primary colors. We consulted these sources for context and borrowed no code or records from them.
 
 ## When a source changes
 
