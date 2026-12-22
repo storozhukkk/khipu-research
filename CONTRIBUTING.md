@@ -128,6 +128,24 @@ Open [the local preview](http://127.0.0.1:8000/). Rebuild and refresh after edit
 
 Each PR builds the dashboard for validation. On a push to `main`, including a merge, the workflow publishes the artifact to GitHub Pages only after Research CI passes and the commit is still current. A failed run leaves the previous site online. To rebuild the current revision, run **Research checks** manually on `main`. Scheduled audits do not deploy. The dashboard links to the source commit and its Actions run.
 
+### Research releases
+
+The `version` in [CITATION.cff](CITATION.cff) selects the next research milestone. Use `MAJOR.MINOR.PATCH` without a leading `v`. Keep the file in the JSON subset of YAML. Its presence on `main` does not indicate publication.
+
+After Research CI passes for a push to `main`, the [workflow](.github/workflows/ci.yml) builds an archive from the verified commit and refreshes one GitHub **draft**. A manual **Research checks** run on `main` can retry it. Full PR replays check packaging locally. Pull requests, forks and scheduled audits cannot update the upstream draft. Only the draft job receives release write permissions.
+
+The generated notes include the latest studies, limitations and recent changes since the preceding stable release. Add editorial comments outside the generated HTML markers. The workflow preserves those comments and the draft title. It manages the three filenames below and reserves the `ci-pending-` prefix for replacement uploads.
+
+| Asset | Contents |
+| --- | --- |
+| `khipu-research-vX.Y.Z.zip` | Code, catalogue, public studies, derived reports, dashboard, input manifest, citation, credits, release notes and internal checksums |
+| `REPRODUCIBILITY.md` | Source commit, CI run, verified input and test counts, submitted and reproduced metrics, replay commands |
+| `SHA256SUMS` | SHA-256 digests of the research ZIP and reproduction report |
+
+Before publication, the maintainer should check that the draft targets the intended commit, that the draft job passed and that no pending files remain. Download the three assets together and run `sha256sum -c SHA256SUMS`. Extract the ZIP and repeat the command inside its root. Review sharing terms in [SOURCES.md](SOURCES.md) and [third-party notices](THIRD_PARTY_NOTICES.md). Follow the reproduction report for the local dashboard and full replay.
+
+**Only a maintainer publishes the draft manually.** The workflow never pushes a tag or publishes a release. It refuses to adopt unrelated drafts or existing tags. Once the version is published it leaves that release alone. Choose the next milestone by updating `CITATION.cff` in a later change.
+
 ## Evaluating a claim
 
 A reviewer should be able to reproduce the calculation and follow each citation to its source. Replication on new data requires different physical objects and a defensible account of independence. A proposed meaning needs external evidence. Recounts of the same material improve confidence in the computation only. Document each decision in the [review history](DISCOVERY_REVIEWS.md). The maintainer decides when to publish or merge.

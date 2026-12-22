@@ -1,0 +1,14 @@
+{
+  "cff-version": "1.2.0",
+  "message": "Please cite the specific version and commit you used. Credit the original data providers listed in SOURCES.md separately.",
+  "title": "Khipu Research",
+  "type": "software",
+  "authors": [
+    {"name": "Khipu Research contributors"}
+  ],
+  "version": "0.2.0",
+  "repository-code": "https://github.com/storozhukkk/khipu-research",
+  "url": "https://storozhukkk.github.io/khipu-research/",
+  "abstract": "Reproducible experiments on numerical relationships, preservation and catalogue discrepancies in Andean khipus, with an evidence catalogue and interactive dashboard.",
+  "keywords": ["khipu", "quipu", "Andes", "archaeology", "reproducible research"]
+}

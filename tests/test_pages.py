@@ -99,7 +99,8 @@ class Pages(unittest.TestCase):
         output.parent.mkdir()
         archive = output.parent / "private.zip"
         archive.write_bytes(b"unpublished-sentinel")
-        with patch.object(pages, "ROOT", root), patch.dict("os.environ", clear=True):
+        # Clearing the process environment can drop empty Git settings on Windows.
+        with patch.object(pages, "ROOT", root), patch.object(pages.os, "environ", {}):
             pages.main()
         self.assertEqual(json.loads((output / "data.json").read_bytes())["revision"], "local")
         for name in ("site/notes", "data/raw/file", "data/derived/corpus.db", "private/secrets"):
@@ -108,7 +109,7 @@ class Pages(unittest.TestCase):
             path.write_bytes(b"unpublished-sentinel")
         sha = "a" * 40
         with (patch.object(pages, "ROOT", root),
-              patch.dict("os.environ", GITHUB_SHA=sha, GITHUB_RUN_ID="123"),
+              patch.object(pages.os, "environ", {"GITHUB_SHA": sha, "GITHUB_RUN_ID": "123"}),
               patch("subprocess.check_output", return_value=f"{sha} 1767225600\n") as git):
             pages.main()
             self.assertIn(sha, git.call_args.args[0])

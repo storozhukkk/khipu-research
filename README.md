@@ -134,6 +134,12 @@ Before running an experiment, write a [short plan](experiments/PLAN.md). Name th
 
 [Contributing and updating milestones](CONTRIBUTING.md) · [Agent instructions](AGENTS.md) · [Where to share results](docs/submission.md)
 
+## Releases and citation
+
+Each reviewed [release](https://github.com/storozhukkk/khipu-research/releases) packages the research code, catalogue, derived reports and a local dashboard. Use the named research ZIP and its `SHA256SUMS` file. The separate `REPRODUCIBILITY.md` report links the exact commit to its CI run. Raw inputs must be fetched separately.
+
+When citing a result, include the study ID, the version or commit you examined and the original sources. See [citation metadata](CITATION.cff) and the [release process](CONTRIBUTING.md#research-releases). A successful replay checks the calculations on the same records. Independent evidence requires new observations.
+
 ## Data and credits
 
 We use the [Open Khipu Repository](https://github.com/khipulab/open-khipu-repository), the [Khipu Field Guide](https://www.khipufieldguide.com/) and [KBCR](https://doi.org/10.26188/25661322.v6). These collections overlap. Different transcriptions of a single object count as one physical observation. Source datasets download separately. See the [source ledger](SOURCES.md) and [third-party notices](THIRD_PARTY_NOTICES.md) for credits and terms.

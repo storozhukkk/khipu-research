@@ -108,6 +108,8 @@ jobs:
     if: needs.repository.outputs.full == 'true'
     runs-on: ubuntu-24.04
     timeout-minutes: 25
+    outputs:
+      summary: ${{ steps.replay.outputs.summary }}
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
@@ -118,7 +120,14 @@ jobs:
       - name: Fetch and verify pinned sources without a cache
         run: python scripts/inputs.py --fetch
       - name: Rebuild, compare reports, verify independently and summarize
-        run: python -m scripts.ci.reproduce
+        id: replay
+        run: |
+          python -m scripts.ci.reproduce
+          if [[ "$GITHUB_EVENT_NAME" == pull_request ]]; then
+            python -m scripts.ci.draft
+          else
+            echo "summary=$(base64 -w 0 "$GITHUB_STEP_SUMMARY")" >> "$GITHUB_OUTPUT"
+          fi
       - name: Check for changed or untracked reports
         run: |
           git diff --exit-code HEAD -- reports
@@ -193,3 +202,31 @@ jobs:
         uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1
         with:
           artifact_name: ${{ needs.repository.outputs.pages_artifact }}
+
+  draft:
+    name: Prepare research release draft
+    needs: [reproduce, gate]
+    if: >-
+      needs.gate.result == 'success' && needs.reproduce.result == 'success' && !cancelled() &&
+      github.repository == 'storozhukkk/khipu-research' && github.ref == 'refs/heads/main' &&
+      (github.event_name == 'push' || github.event_name == 'workflow_dispatch')
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    permissions:
+      contents: write
+    concurrency:
+      group: research-release-draft
+      queue: max
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.11'
+      - name: Refresh the draft and verify uploaded files
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPLAY_SUMMARY: ${{ needs.reproduce.outputs.summary }}
+        run: python -m scripts.ci.draft --update-draft
