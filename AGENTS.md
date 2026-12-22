@@ -10,7 +10,7 @@ We ask which features of one khipu can predict independently verifiable informat
 
 ## Before opening the answers
 
-4. Preserve a [plan](experiments/PLAN.md) in a separate first commit or a dated local record with a checksum. List objects already inspected and answers already read. Recounting them remains exploratory. Keep the original plan intact and record deviations separately.
+4. Preserve a [plan](experiments/PLAN.md) in a separate first commit or a dated local record with a checksum. For a research PR, [register the experiment](CONTRIBUTING.md#registering-an-experiment) and commit the plan and frozen forecast before the results. List objects already inspected and answers already read. Recounting them remains exploratory. Keep the original plan intact and record deviations separately.
 5. Define the unit of analysis. Knots belong to cords, cords to groups, and groups to physical objects. Objects may belong to a related family or archive. Keep editions, drawings, alternate descriptions, fragments and suspected duplicates together within one split. Prevent leakage from filenames, notes and later editions. Withhold entire families or archives when testing transfer. State when independent observations are unavailable.
 
 ## Evidence and limitations

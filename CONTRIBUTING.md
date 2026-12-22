@@ -6,7 +6,7 @@ You can contribute a new test, an independent reproduction, a correction or a be
 
 1. Read the [research rules](AGENTS.md). Check the [log](LOG.md) and [open PRs](https://github.com/storozhukkk/khipu-research/pulls) for related work. Link the earlier study and explain what your test adds.
 2. [Fork the repository](https://github.com/storozhukkk/khipu-research/fork) or reuse your fork. Start a branch such as `research/t01-corrections` from the latest upstream `main`. Keep one question per branch and PR.
-3. For an experiment, commit the [plan](experiments/PLAN.md) before scoring. Keep that commit available for review. Record any answers you already knew and explain later changes separately.
+3. For an experiment, commit the [plan](experiments/PLAN.md) and freeze your predictions before scoring. Keep those commits available for review and [register the experiment](#registering-an-experiment). Record any answers you already knew and explain later changes separately.
 4. Push the branch to your fork. Open a PR with **base** `storozhukkk/khipu-research:main` and **head** `your-handle:your-branch`. Contributors must use a PR. Only the repository owner can push directly to `main`.
 5. Use a draft while evidence is missing. Once you have a result, complete the [checks](#checks), update the same PR and mark it ready for review.
 6. Wait for approval from [@storozhukkk](https://github.com/storozhukkk), the [code owner for every file](.github/CODEOWNERS). If new commits change the diff, GitHub dismisses the previous approval and you need a fresh review. Leave merging to the maintainer.
@@ -33,6 +33,23 @@ Reuse existing IDs. Record new tracks in the [log](LOG.md), new experiments in t
 2. Edit [assets/progress.json](assets/progress.json). Set `updated` to the date in YYYY-MM-DD format. Each stage has a title, a status (`planned`, `preparing` or `done`), a short note and a source path pointing to a plan or report. Use `done` only for verifiable results. Restore the previous status if a result is withdrawn.
 3. Run `python scripts/progress.py`. Review and include the generated README table and `assets/progress.svg` in the same PR. The generator replaces only the section between the progress markers in the README.
 
+## Registering an experiment
+
+1. Pick an unused ID such as `E05`. Commit `experiments/E05-plan.md` before opening the answers. Commit your forecast in the same commit or a later one. Use a shareable CSV or a SHA-256 digest of the local predictions. Preserve both the plan and the forecast unchanged. Record deviations in the study.
+2. In a later commit add `experiments/E05.md`, your calculation, a separate verifier and the generated reports. Mention the ID in `experiments/README.md`, `LOG.md`, `SOURCES.md` and `DISCOVERY_REVIEWS.md`. Keep raw data, private predictions and the local database out of Git.
+3. Add `experiments/E05.json`. Copy the [E01 record](experiments/E01.json), replace the values and include the two additional fields below. E01 predates registration and is the only study exempt from the plan and forecast requirements.
+
+```json
+{
+  "plan": "experiments/E05-plan.md",
+  "forecast": "experiments/E05-forecast.sha256"
+}
+```
+
+- Use source IDs from the [input manifest](data/manifest.json). Describe the baseline and one limitation. Set `outcome` to `positive`, `negative`, `inconclusive` or `reproduction`. Any of these can pass CI.
+- Set `mode` to `run` for a single calculation or `freeze-score` to run the implementation with `freeze` and then `score`. Verify the frozen predictions before scoring. For a digest file, include the matching `forecast_sha256` in the primary report.
+- List every generated JSON and CSV under `reports/`, primary JSON first. Map metric labels to scalar values using dotted keys and zero-based array indices, for example `okr.067.all.0`. The verifier must fail on disagreement with the source recount.
+
 ## Checks
 
 From the project root, using Python 3.11 or later, run
@@ -44,6 +61,22 @@ python -m unittest discover -s tests -v
 ```
 
 After a catalogue CSV change, regenerate the offline page with `python scripts/catalog_page.py` first. Integration tests require the local database and will be skipped if it is absent. For changes to the analysis, follow the [full reproduction instructions](README.md#reproduce) and compare the reports.
+
+### Research CI
+
+The [workflow](.github/workflows/ci.yml) checks tracked files, CSV and JSON structure, local links, generated pages, Python with Ruff, secrets with Gitleaks, experiment records and PR commit order. Keep individual files below 5 MiB. Use a full Git checkout for history checks. After staging your intended files, run the following from the repository root. Replace `origin/main` with your upstream main reference if you use a fork.
+
+```sh
+python scripts/ci/check_files.py
+python scripts/ci/validate.py
+python scripts/ci/history.py --base origin/main --head HEAD
+python scripts/inputs.py --fetch
+python -m scripts.ci.reproduce
+```
+
+Commit the study before running the history check. It checks ancestry and cannot establish when anyone first saw the answers. Preserve the original research commits when merging.
+
+Only PRs changing Markdown exclusively outside `experiments/` skip the full replay. All other PRs, pushes to `main`, manual runs and the Monday 05:27 UTC source audit rebuild from verified inputs. The runner starts without published results, compares every regenerated file byte for byte, runs each verifier and rejects skipped tests. Open the Actions run summary to compare submitted and reproduced metrics. If a source changes, follow the [source review procedure](SOURCES.md#when-a-source-changes). A successful run checks reproducibility on the same data. Scientific interpretation still requires review.
 
 Inspect `git status --short --untracked-files=all`, `git diff --check`, `git diff --cached --check` and the files selected for publication. Keep the local SQLite database, third-party bibliographic records and private materials out of the PR. You can also use the [PR template](.github/pull_request_template.md) for a local report.
 
