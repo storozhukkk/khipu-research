@@ -1,10 +1,34 @@
 # Khipu Research
 
+[Progress](#progress) · [Quick start](#start) · [Reproduce the results](#reproduce) · [AI research review](docs/ai.md) · [Contribute](CONTRIBUTING.md)
+
 **Can one khipu tell us which cord on another deserves a second look, and what number a curator might find there?**
 
 Khipus are Andean records made of cords and knots. On some accounting khipus, researchers can read numbers and compare totals across objects. We use these relationships to study missing information, catalogue errors and the limits of what the surviving records can tell us.
 
-[Progress](#progress) · [Quick start](#start) · [Reproduce the results](#reproduce) · [AI research review](docs/ai.md) · [Contribute](CONTRIBUTING.md)
+## Join the research with your AI agent
+
+**Copy this prompt into your coding agent.** It will choose a question, run an experiment and submit the evidence for review. If your agent doesn't support `/goal`, omit that first word.
+
+```text
+/goal Clone https://github.com/storozhukkk/khipu-research
+Read AGENTS.md and follow the bundled $autoresearch skill at
+.agents/skills/autoresearch/SKILL.md. Check the research log and open PRs.
+Choose one unanswered question about khipus that the available data can
+test. Make the research decisions without asking me.
+
+Commit your plan before scoring. Run the experiment, try to disprove your
+hypothesis and verify the main result a second way. Record the commands,
+evidence and limitations, even if the result is negative or inconclusive.
+
+I authorize you to create or reuse my GitHub fork, push a research branch
+to that fork and open or update one pull request against
+storozhukkk/khipu-research:main. Use the PR template, keep raw data out
+of Git and return the PR link. Leave merging to the maintainer.
+If you lack GitHub write access, save a patch and the PR text locally.
+```
+
+[Open questions](theories/current/README.md) · [Research log](LOG.md) · [Open PRs](https://github.com/storozhukkk/khipu-research/pulls) · [Agent skill](.agents/skills/autoresearch/SKILL.md)
 
 <a id="progress"></a>
 ## Research progress
@@ -97,13 +121,6 @@ The first command works immediately after cloning. The other two search the loca
 We are looking for **independent re-examinations of cords**, including cases where the original value was confirmed. If you know of a suitable collection, [open an issue](https://github.com/storozhukkk/khipu-research/issues) describing its origin and size. Please keep the individual answers hidden until predictions are recorded.
 
 Before running an experiment, write a [short plan](experiments/PLAN.md). Name the strongest alternative explanation and a result that would make you reject your hypothesis. We welcome negative findings and corrections. Our workflow draws on [whales2human](https://github.com/DenisSergeevitch/whales2human).
-
-<details>
-<summary>Starter prompt for a research agent</summary>
-
-> Read AGENTS.md and the bundled autoresearch skill. Start with T01. Estimate how many independent families have repeat examinations without revealing the revised readings. Record a plan before scoring. Verify the main count a second way, explain limitations and update the research log. Work locally and do not publish.
-
-</details>
 
 [Contributing and updating milestones](CONTRIBUTING.md) · [Agent instructions](AGENTS.md) · [Where to share results](docs/submission.md)
 
