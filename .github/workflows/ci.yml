@@ -1,0 +1,138 @@
+name: Research checks
+
+on:
+  pull_request:
+    branches: [main]
+    types: [opened, synchronize, reopened, ready_for_review]
+  push:
+    branches: [main]
+  schedule:
+    - cron: '27 5 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: research-${{ github.event_name }}-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+
+env:
+  PYTHONUTF8: '1'
+  PYTHONDONTWRITEBYTECODE: '1'
+
+jobs:
+  repository:
+    name: Repository and research records
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    outputs:
+      full: ${{ steps.scope.outputs.full }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.11'
+      - name: Check tracked files and generated pages
+        run: |
+          python scripts/ci/check_files.py
+          python scripts/progress.py --check
+          python scripts/catalog_page.py --check
+      - name: Validate studies and commit order
+        id: scope
+        env:
+          BASE: ${{ github.event.pull_request.base.sha }}
+          HEAD: ${{ github.event.pull_request.head.sha }}
+        run: |
+          if [[ "$GITHUB_EVENT_NAME" == pull_request ]]; then
+            git diff --check "$BASE...$HEAD"
+            python scripts/ci/history.py --base "$BASE" --head "$HEAD"
+            python scripts/ci/validate.py --base "$BASE" --head "$HEAD"
+          else
+            python scripts/ci/validate.py
+          fi
+      - name: Lint Python with Ruff
+        working-directory: ${{ runner.temp }}
+        run: |
+          curl -qfsSL --proto '=https' --retry 3 -o ruff.tar.gz https://github.com/astral-sh/ruff/releases/download/0.17.8/ruff-x86_64-unknown-linux-gnu.tar.gz
+          echo 'eb8f0373b712c82e328f85665d1db98ca3442c7e3a7bf6ba64bc9cbaaf94d5d5  ruff.tar.gz' | sha256sum --check
+          tar -xzf ruff.tar.gz --strip-components=1 ruff-x86_64-unknown-linux-gnu/ruff
+          cd "$GITHUB_WORKSPACE"
+          "$RUNNER_TEMP/ruff" check --isolated --no-cache --target-version py311 --select E4,E7,E9,F --ignore E402 .
+      - name: Run offline tests
+        run: python -m unittest discover -s tests -v
+
+  security:
+    name: Secret scan
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: Scan reachable history with Gitleaks
+        working-directory: ${{ runner.temp }}
+        run: |
+          curl -qfsSL --proto '=https' --retry 3 -o gitleaks.tar.gz https://github.com/gitleaks/gitleaks/releases/download/v8.30.1/gitleaks_8.30.1_linux_x64.tar.gz
+          echo '551f6fc83ea457d62a0d98237cbad105af8d557003051f41f3e7ca7b3f2470eb  gitleaks.tar.gz' | sha256sum --check
+          tar -xzf gitleaks.tar.gz gitleaks
+          ./gitleaks git --redact --no-banner --log-opts=HEAD "$GITHUB_WORKSPACE"
+          ./gitleaks dir --redact --no-banner "$GITHUB_WORKSPACE"
+
+  reproduce:
+    name: Reproduce experiments
+    needs: [repository, security]
+    if: needs.repository.outputs.full == 'true'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.11'
+      - name: Fetch and verify pinned sources without a cache
+        run: python scripts/inputs.py --fetch
+      - name: Rebuild, compare reports, verify independently and summarize
+        run: python -m scripts.ci.reproduce
+      - name: Check for changed or untracked reports
+        run: |
+          git diff --exit-code HEAD -- reports
+          test -z "$(git ls-files --others -- reports)"
+      - name: Report failure
+        if: failure()
+        run: echo '### Reproduction failed. See the failing step for the source, report or test involved.' >> "$GITHUB_STEP_SUMMARY"
+
+  gate:
+    name: Research CI
+    if: always()
+    needs: [repository, security, reproduce]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 2
+    permissions: {}
+    steps:
+      - name: Enforce all applicable checks
+        env:
+          REPOSITORY: ${{ needs.repository.result }}
+          SECURITY: ${{ needs.security.result }}
+          FULL: ${{ needs.repository.outputs.full }}
+          REPRODUCE: ${{ needs.reproduce.result }}
+        run: |
+          {
+            echo '### Merge checks'
+            echo "- Repository and research records — $REPOSITORY"
+            echo "- Secret scan — $SECURITY"
+            echo "- Reproduction — $REPRODUCE"
+          } >> "$GITHUB_STEP_SUMMARY"
+          [[ "$REPOSITORY" == success && "$SECURITY" == success ]]
+          if [[ "$FULL" == true ]]; then
+            [[ "$REPRODUCE" == success ]]
+          else
+            [[ "$GITHUB_EVENT_NAME" == pull_request && "$FULL" == false && "$REPRODUCE" == skipped ]]
+            echo 'Only documentation outside experiments changed. No corpus was built.' >> "$GITHUB_STEP_SUMMARY"
+          fi
