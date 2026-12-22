@@ -1,0 +1,44 @@
+{
+  "id": "E06",
+  "title": "Does pendant order distinguish the Ica sum?",
+  "outcome": "reproduction",
+  "sources": ["S01", "S02", "S05"],
+  "baseline": "Compare equal totals, independent sorting by magnitude and the recorded order.",
+  "limitation": "One known pair. Both editions reuse the same observations. Sorting also recovers the sole hit.",
+  "plan": "experiments/E06-plan.md",
+  "forecast": "experiments/E06-forecast.csv",
+  "implementation": "scripts/ica_sum.py",
+  "mode": "run",
+  "verification": "experiments/check_ica_sum.py",
+  "reports": ["reports/ica_sum.json"],
+  "metrics": {
+    "Candidate equations": "primary.comparisons",
+    "Equal totals": "primary.total_hits",
+    "Sorted matches": "primary.sorted",
+    "Ordered matches": "primary.ordered",
+    "Matching positions": "named.s01.exact_positions",
+    "Combined pendant value": "named.s01.combined_total",
+    "Ordered matches outside this pair": "excluding_pair.ordered"
+  },
+  "charts": [
+    {
+      "title": "Equations retained among 74,501 candidates",
+      "scale": "count",
+      "values": {
+        "Equal totals": "primary.total_hits",
+        "Exact after sorting": "primary.sorted",
+        "Exact in recorded order": "primary.ordered"
+      },
+      "note": "Of the 34 equations with matching totals, only AS143 and AS149 match at every position. Sorting each group separately finds the same case."
+    },
+    {
+      "title": "AS143 group 4 and the two AS149 addends",
+      "scale": "number",
+      "values": {
+        "AS143 total": "named.s01.total",
+        "AS149 combined total": "named.s01.combined_total"
+      },
+      "note": "All five positions match. The KFG and OKR transcriptions agree on the same 15 readings."
+    }
+  ]
+}

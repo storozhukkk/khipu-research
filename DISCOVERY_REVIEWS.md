@@ -24,6 +24,10 @@ The direct S01 calculation agreed. Hiding all later target color rows preserved 
 
 Five same-object primary-cord matches and two knot-cluster count discrepancies deserve source checks. We made no reassignment. E03 adds a constraint on joining this edition. It supplies no new objects for the blind-test milestone.
 
+## 2026-12-22 · E06, A17
+
+[E06](experiments/E06.md) reproduces the AS143 and AS149 equality in the A17 log and Bonilla's [working paper](https://doi.org/10.5281/zenodo.25274105). Treat them as one previously inspected pair. The same 15 values occur in S01 and S02. Across 74,501 candidate equations, order and sorting each retain the same single match. No other equation survives when both records are removed. The physical grouping and the A/C suffix on AS149 need a museum check. Retain the arithmetic as an observation and keep the historical interpretation and transfer open.
+
 ## When evidence changes
 
 Record four distinct events separately. First, a pattern is observed. Next, a rule specified in advance succeeds on hidden answers. It then transfers to independent families. Finally, external evidence rules out the leading alternative. A second calculation on the same transcription verifies the computation.

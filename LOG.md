@@ -12,6 +12,7 @@
 | E02 | [Negative result](experiments/E02.md) | Dictionary 68/129, position 88/129. The dictionary trailed by 11.63 percentage points with equal weight per family. |
 | T03 | [Open](theories/current/README.md) | Check the UR006 loop at p179 and the roles of p23–24 and p68–69 against field drawings. |
 | E04 | [Exploratory recount](experiments/E04.md) | 2026-12-22 · Extending G866, the forecast matched 23/24 pairs, with one abstention. Skipping a marker after scoring gave 729. A second implementation verified the strict result. |
+| E06 | [Exploratory reproduction](experiments/E06.md) | The same AS143 and AS149 groups match in recorded and sorted order. Resolve AS149's museum number and seek a blind rereading. |
 
 ## Updates
 
@@ -20,6 +21,8 @@
 **2026-12-22** · [E02](experiments/E02.md) tested a first-block color mapping on later groups. Six of eight pairs supplied scorable positions across four families. A separate S01 calculation agreed. These reused records leave the blind-test milestone unchanged.
 
 **2026-12-22** · Initial release with a [milestone table](README.md#progress), offline catalogue and reproducible E01 example. The next question is whether independent observations are available for T01. [How to update progress](CONTRIBUTING.md).
+
+**2026-12-22** · [E06](experiments/E06.md) compared the Ica sum in [issue #7](https://github.com/storozhukkk/khipu-research/issues/7) with A17. Of 74,501 group equations, 34 balanced in total and one matched all five positions. A separate calculation confirmed the counts. This adds no new objects to the blind test.
 
 **2026-12-22** · [E03](experiments/E03.md) extended A12 and OKR issue #7. The 330 absent color IDs and 124 absent knot IDs were disjoint. All rotations scored zero. An independent SQL recount agreed. We left the records and milestones unchanged.
 

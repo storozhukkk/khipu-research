@@ -1,0 +1,212 @@
+{
+  "excluding_bc": {
+    "alignment_histogram": {
+      "0": 119,
+      "1": 1
+    },
+    "alignments": 120,
+    "at_least_observed": 1,
+    "closest_other": {
+      "exact_positions": 0,
+      "key": [
+        "KH0021",
+        2,
+        "KH0349",
+        12,
+        16
+      ],
+      "total_gap": 0
+    },
+    "comparisons": 36251,
+    "directed_pairs": 1003,
+    "forward": 30,
+    "groups": 179,
+    "ordered": 1,
+    "ordered_keys": [
+      [
+        "KH0159",
+        4,
+        "KH0165",
+        1,
+        2
+      ]
+    ],
+    "records": 76,
+    "reverse": 6,
+    "sorted": 1,
+    "sorted_keys": [
+      [
+        "KH0159",
+        4,
+        "KH0165",
+        1,
+        2
+      ]
+    ],
+    "target_records": 33,
+    "targets": 87,
+    "total_hits": 22
+  },
+  "excluding_pair": {
+    "alignment_histogram": {
+      "0": 120
+    },
+    "alignments": 120,
+    "at_least_observed": 120,
+    "closest_other": {
+      "exact_positions": 1,
+      "key": [
+        "KH0449",
+        17,
+        "KH0232",
+        5,
+        10
+      ],
+      "total_gap": 0
+    },
+    "comparisons": 63496,
+    "directed_pairs": 1952,
+    "forward": 0,
+    "groups": 230,
+    "ordered": 0,
+    "ordered_keys": [],
+    "records": 92,
+    "reverse": 0,
+    "sorted": 0,
+    "sorted_keys": [],
+    "target_records": 46,
+    "targets": 113,
+    "total_hits": 30
+  },
+  "forecast_matches": {
+    "combined_total": true,
+    "exact_positions": true,
+    "sorted_also_recovers": true,
+    "unique_ordered_hit": true,
+    "width": true
+  },
+  "inventory": {
+    "buckets": 6561,
+    "missing_sum": 375,
+    "nonconsecutive": 0,
+    "nonpositive": 1,
+    "other_width": 5932,
+    "pendants_with_zero_knot": 6,
+    "pendants_without_knots": 887,
+    "unknown_cluster": 12
+  },
+  "named": {
+    "groups": {
+      "KH0159.4": {
+        "s01": [
+          17436,
+          8220,
+          41883,
+          1350,
+          9528
+        ],
+        "s02": [
+          17436,
+          8220,
+          41883,
+          1350,
+          9528
+        ],
+        "start": 14
+      },
+      "KH0165.1": {
+        "s01": [
+          8653,
+          4049,
+          20640,
+          660,
+          4741
+        ],
+        "s02": [
+          8653,
+          4049,
+          20640,
+          660,
+          4741
+        ],
+        "start": 1
+      },
+      "KH0165.2": {
+        "s01": [
+          8783,
+          4171,
+          21243,
+          690,
+          4787
+        ],
+        "s02": [
+          8783,
+          4171,
+          21243,
+          690,
+          4787
+        ],
+        "start": 6
+      }
+    },
+    "s01": {
+      "combined_total": 78417,
+      "exact_positions": 5,
+      "total": 78417
+    },
+    "s02": {
+      "combined_total": 78417,
+      "exact_positions": 5,
+      "total": 78417
+    },
+    "same_values": 15
+  },
+  "primary": {
+    "alignment_histogram": {
+      "0": 119,
+      "1": 1
+    },
+    "alignments": 120,
+    "at_least_observed": 1,
+    "closest_other": {
+      "exact_positions": 1,
+      "key": [
+        "KH0449",
+        17,
+        "KH0232",
+        5,
+        10
+      ],
+      "total_gap": 0
+    },
+    "comparisons": 74501,
+    "directed_pairs": 2132,
+    "forward": 72,
+    "groups": 241,
+    "ordered": 1,
+    "ordered_keys": [
+      [
+        "KH0159",
+        4,
+        "KH0165",
+        1,
+        2
+      ]
+    ],
+    "records": 94,
+    "reverse": 9,
+    "sorted": 1,
+    "sorted_keys": [
+      [
+        "KH0159",
+        4,
+        "KH0165",
+        1,
+        2
+      ]
+    ],
+    "target_records": 48,
+    "targets": 124,
+    "total_hits": 34
+  }
+}
