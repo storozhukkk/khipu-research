@@ -20,6 +20,11 @@ Snapshot dated 22 December 2026. The [manifest](data/manifest.json) lists the di
 - 2026-12-22 · T01 draws on entries G5, G712 and G750 in S05 and on catalogue entries A10, A17–A20 and A35. The research workflow draws on S08.
 - The [catalogue](catalog/README.md) lists further sources and the strength of the evidence for each entry. Links point to the publications themselves. We do not store local copies of the papers.
 
+### E03 prior work
+
+- 2026-12-22 · [E03](experiments/E03.md) uses only S01 observations, including the raw primary cord and knot cluster tables. Credit the Open Khipu Repository Team and its [contributors](https://github.com/khipulab/open-khipu-repository/blob/4039ca51f4de661d80d0160596309c983a62a9c7/contributors) under the [MIT notice](THIRD_PARTY_NOTICES.md). We did not infer field attribution from entry accounts.
+- Maria Contreras, Disentangle Lab, A12 [technical draft §3 at `7e87ebc`](https://github.com/Disentangle-Lab/khipu-structural-graphs/blob/7e87ebcac230f0bd8a6e585f0bf63d761710d1fb/docs/OKR_DATA_QUALITY_ISSUE.md#L38-L46), and u00dxk2, [OKR issue #7 §4](https://github.com/khipulab/open-khipu-repository/issues/7), 19 December 2026, report earlier counts. We tested the overlap using the pinned S01 file. Ashok Khosla's [KDB import §5](https://khipufieldguide.com/databook/DatabaseSQLBuild.html) describes orphan filtering in another workflow. S05 G556 discusses primary colors. We consulted these sources for context and borrowed no code or records from them.
+
 ## When a source changes
 
 The downloader leaves files with a different checksum untouched. Even a GitHub ZIP can change if the service repackages it. Preserve the old version and review the new contents, change log, terms and checksums separately. Give the new snapshot its own version in the manifest, document the differences and rerun the tests. If the original bytes are unavailable, mark the earlier result as awaiting reproduction.
