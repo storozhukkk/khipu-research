@@ -2,6 +2,7 @@
 
 | ID | Status on 2026-12-22 | Evidence and next step |
 | --- | --- | --- |
+| E05 | [Negative result](experiments/E05.md) | In 79 records, neighboring colors matched 1,594/3,159 times. No site cleared both five-point margins. Check group boundaries without using color. |
 | R00 | Literature review | [35 computational entries](docs/ai.md), [50 numerical claims](docs/numbers.md) and [43 claims about meaning and use](docs/meaning.md). Add primary sources and counterexamples. |
 | D00 | Database built | [S01–S05](SOURCES.md), nine files. [E03](experiments/E03.md) checked the 526 unmatched knot rows and 416 unmatched color rows. Their origins remain unresolved. |
 | E01 | [Exploratory reproduction](experiments/E01.md) | A known relationship is sensitive to transcription and damage. Exclude Puruchuco from independent testing. |
@@ -14,10 +15,12 @@
 
 ## Updates
 
+**2026-12-22** · [E05](experiments/E05.md) reproduced Clay's 9,624/19,233 self-transitions. On repeated pendant groups, exact match rates averaged 50.72% against a 49.31% group-palette expectation, balancing sites and records. A second Codex agent checked the main counts and gains separately. The observations are shared with prior work.
+
 **2026-12-22** · [E02](experiments/E02.md) tested a first-block color mapping on later groups. Six of eight pairs supplied scorable positions across four families. A separate S01 calculation agreed. These reused records leave the blind-test milestone unchanged.
 
 **2026-12-22** · Initial release with a [milestone table](README.md#progress), offline catalogue and reproducible E01 example. The next question is whether independent observations are available for T01. [How to update progress](CONTRIBUTING.md).
 
 **2026-12-22** · [E03](experiments/E03.md) extended A12 and OKR issue #7. The 330 absent color IDs and 124 absent knot IDs were disjoint. All rotations scored zero. An independent SQL recount agreed. We left the records and milestones unchanged.
 
-Codex assisted with the review, software and checks. For each experiment, a separate agent wrote a verification script using the same source material. The project has yet to receive external review.
+Codex assisted with the review, software and checks. Each experiment has a separate verification script using the same source material. The project has yet to receive external review.

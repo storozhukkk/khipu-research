@@ -1,5 +1,9 @@
 # Review history
 
+## 2026-12-22 · E05, T02
+
+[E05](experiments/E05.md) confirmed Clay's published count of adjacent identical codes. Among 79 records with repeated group sizes, controlling for each group's palette left +1.41 percentage points on average, weighting sites and records equally at their respective levels. All four sites fell short of the [five-point forecast](experiments/E05-forecast.csv). Omitting KH0237 from both coding variants showed that the sign of the small residual depends on coding. SQL enumeration agreed. Retain the failed threshold and keep T02 open. These shared observations do not test transfer or decide Clay's mutual-information result.
+
 ## 2026-12-22 · T03, E04
 
 [E04](experiments/E04.md) tested whether the published one-cord difference could be localized using strict adjacency. The rule missed its 24/24 threshold because p68 carries no children. A later skip to p69 yields 729 and isolates the difference at p179, where the records show nine children and Urton's 2005 diagram shows ten. Retain the failed test alongside this conditional result. A second implementation verified the strict computation. The study reuses one object and previously published counts. No blind test, transfer or physical confirmation has occurred.

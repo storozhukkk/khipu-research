@@ -1,0 +1,347 @@
+{
+  "abstentions": 0,
+  "counterexample": {
+    "group": 0.45454545,
+    "groups": 3,
+    "kh": "KH0117",
+    "observed": 0.0,
+    "over_group_pp": -45.45454545,
+    "over_position_pp": 0.0,
+    "pairs": 33,
+    "position": 0.0,
+    "same": 0,
+    "site": "Ica"
+  },
+  "coverage": {
+    "excluded_groups": {
+      "blank_or_unknown": 3,
+      "broken_or_cut": 926,
+      "irregular_slots": 5,
+      "missing_or_multiple": 63,
+      "short_or_no_cluster": 602,
+      "size_seen_once": 184
+    },
+    "groups": 2445,
+    "missing_first_codes": {
+      "KH0237": 1
+    },
+    "records": 213,
+    "ur_with_as_alias": {
+      "Ica": 9,
+      "Pachacamac": 10
+    }
+  },
+  "first": {
+    "balanced": {
+      "group": 0.54720257,
+      "observed": 0.54208335,
+      "over_group_pp": -0.51192184,
+      "over_position_pp": 11.37775982,
+      "position": 0.42830575
+    },
+    "groups": 655,
+    "pairs": 3057,
+    "records": 78,
+    "same": 1734,
+    "sites": {
+      "Ica": {
+        "group": 0.69585685,
+        "groups": 153,
+        "observed": 0.71808136,
+        "over_group_pp": 2.22245144,
+        "over_position_pp": 30.890172,
+        "pairs": 798,
+        "passes": false,
+        "position": 0.40917964,
+        "records": 18,
+        "same": 587
+      },
+      "Incahuasi": {
+        "group": 0.54194798,
+        "groups": 144,
+        "observed": 0.55706476,
+        "over_group_pp": 1.51167791,
+        "over_position_pp": 5.89880537,
+        "pairs": 482,
+        "passes": false,
+        "position": 0.4980767,
+        "records": 19,
+        "same": 319
+      },
+      "Leymebamba": {
+        "group": 0.42193349,
+        "groups": 109,
+        "observed": 0.39665773,
+        "over_group_pp": -2.52757539,
+        "over_position_pp": -0.54128954,
+        "pairs": 881,
+        "passes": false,
+        "position": 0.40207063,
+        "records": 11,
+        "same": 439
+      },
+      "Pachacamac": {
+        "group": 0.52907196,
+        "groups": 249,
+        "observed": 0.49652955,
+        "over_group_pp": -3.25424132,
+        "over_position_pp": 9.26335145,
+        "pairs": 896,
+        "passes": false,
+        "position": 0.40389604,
+        "records": 30,
+        "same": 389
+      }
+    }
+  },
+  "full": {
+    "balanced": {
+      "group": 0.49313595,
+      "observed": 0.50721526,
+      "over_group_pp": 1.40793044,
+      "over_position_pp": 12.9038001,
+      "position": 0.37817726
+    },
+    "groups": 662,
+    "pairs": 3159,
+    "records": 79,
+    "same": 1594,
+    "sites": {
+      "Ica": {
+        "group": 0.63489609,
+        "groups": 153,
+        "observed": 0.66176978,
+        "over_group_pp": 2.68736893,
+        "over_position_pp": 32.08655678,
+        "pairs": 798,
+        "passes": false,
+        "position": 0.34090421,
+        "records": 18,
+        "same": 474
+      },
+      "Incahuasi": {
+        "group": 0.48899227,
+        "groups": 144,
+        "observed": 0.51951795,
+        "over_group_pp": 3.05256823,
+        "over_position_pp": 6.36870916,
+        "pairs": 482,
+        "passes": false,
+        "position": 0.45583086,
+        "records": 19,
+        "same": 303
+      },
+      "Leymebamba": {
+        "group": 0.36234726,
+        "groups": 116,
+        "observed": 0.39414309,
+        "over_group_pp": 3.17958342,
+        "over_position_pp": 3.25668203,
+        "pairs": 983,
+        "passes": false,
+        "position": 0.36157627,
+        "records": 12,
+        "same": 470
+      },
+      "Pachacamac": {
+        "group": 0.48630819,
+        "groups": 249,
+        "observed": 0.4534302,
+        "over_group_pp": -3.28779881,
+        "over_position_pp": 9.90325241,
+        "pairs": 896,
+        "passes": false,
+        "position": 0.35439768,
+        "records": 30,
+        "same": 347
+      }
+    }
+  },
+  "matched_full": {
+    "balanced": {
+      "group": 0.49305821,
+      "observed": 0.49745648,
+      "over_group_pp": 0.4398268,
+      "over_position_pp": 12.01970508,
+      "position": 0.37725943
+    },
+    "groups": 655,
+    "pairs": 3057,
+    "records": 78,
+    "same": 1510,
+    "sites": {
+      "Ica": {
+        "group": 0.63489609,
+        "groups": 153,
+        "observed": 0.66176978,
+        "over_group_pp": 2.68736893,
+        "over_position_pp": 32.08655678,
+        "pairs": 798,
+        "passes": false,
+        "position": 0.34090421,
+        "records": 18,
+        "same": 474
+      },
+      "Incahuasi": {
+        "group": 0.48899227,
+        "groups": 144,
+        "observed": 0.51951795,
+        "over_group_pp": 3.05256823,
+        "over_position_pp": 6.36870916,
+        "pairs": 482,
+        "passes": false,
+        "position": 0.45583086,
+        "records": 19,
+        "same": 303
+      },
+      "Leymebamba": {
+        "group": 0.36203628,
+        "groups": 109,
+        "observed": 0.35510797,
+        "over_group_pp": -0.69283116,
+        "over_position_pp": -0.27969803,
+        "pairs": 881,
+        "passes": false,
+        "position": 0.35790495,
+        "records": 11,
+        "same": 386
+      },
+      "Pachacamac": {
+        "group": 0.48630819,
+        "groups": 249,
+        "observed": 0.4534302,
+        "over_group_pp": -3.28779881,
+        "over_position_pp": 9.90325241,
+        "pairs": 896,
+        "passes": false,
+        "position": 0.35439768,
+        "records": 30,
+        "same": 347
+      }
+    }
+  },
+  "omit": {
+    "Ica": {
+      "group": 0.44588257,
+      "observed": 0.45569708,
+      "over_group_pp": 0.98145095,
+      "over_position_pp": 6.50954787,
+      "position": 0.3906016
+    },
+    "Incahuasi": {
+      "group": 0.49451718,
+      "observed": 0.50311436,
+      "over_group_pp": 0.85971785,
+      "over_position_pp": 15.08216374,
+      "position": 0.35229272
+    },
+    "Leymebamba": {
+      "group": 0.53673218,
+      "observed": 0.54490598,
+      "over_group_pp": 0.81737945,
+      "over_position_pp": 16.11950612,
+      "position": 0.38371092
+    },
+    "Pachacamac": {
+      "group": 0.49541187,
+      "observed": 0.52514361,
+      "over_group_pp": 2.97317353,
+      "over_position_pp": 13.90398266,
+      "position": 0.38610378
+    }
+  },
+  "passes": 0,
+  "published": {
+    "no_transition": [
+      "KH0205"
+    ],
+    "pairs": 19233,
+    "records": 212,
+    "same": 9624,
+    "sites": {
+      "Ica": {
+        "pairs": 2828,
+        "records": 49,
+        "same": 1645
+      },
+      "Incahuasi": {
+        "pairs": 5621,
+        "records": 52,
+        "same": 2752
+      },
+      "Leymebamba": {
+        "pairs": 5006,
+        "records": 22,
+        "same": 2550
+      },
+      "Pachacamac": {
+        "pairs": 5778,
+        "records": 89,
+        "same": 2677
+      }
+    }
+  },
+  "ur": {
+    "balanced": {
+      "group": 0.5002526,
+      "observed": 0.50779254,
+      "over_group_pp": 0.75399416,
+      "over_position_pp": 13.84825521,
+      "position": 0.36930999
+    },
+    "groups": 584,
+    "pairs": 2872,
+    "records": 60,
+    "same": 1458,
+    "sites": {
+      "Ica": {
+        "group": 0.62241742,
+        "groups": 132,
+        "observed": 0.65154714,
+        "over_group_pp": 2.91297174,
+        "over_position_pp": 33.16007347,
+        "pairs": 727,
+        "passes": false,
+        "position": 0.31994641,
+        "records": 14,
+        "same": 421
+      },
+      "Incahuasi": {
+        "group": 0.48769724,
+        "groups": 135,
+        "observed": 0.52181418,
+        "over_group_pp": 3.41169391,
+        "over_position_pp": 4.17679259,
+        "pairs": 451,
+        "passes": false,
+        "position": 0.48004626,
+        "records": 17,
+        "same": 297
+      },
+      "Leymebamba": {
+        "group": 0.36234726,
+        "groups": 116,
+        "observed": 0.39414309,
+        "over_group_pp": 3.17958342,
+        "over_position_pp": 3.25668203,
+        "pairs": 983,
+        "passes": false,
+        "position": 0.36157627,
+        "records": 12,
+        "same": 470
+      },
+      "Pachacamac": {
+        "group": 0.52854848,
+        "groups": 201,
+        "observed": 0.46366576,
+        "over_group_pp": -6.48827241,
+        "over_position_pp": 14.79947273,
+        "pairs": 711,
+        "passes": false,
+        "position": 0.31567103,
+        "records": 17,
+        "same": 270
+      }
+    }
+  }
+}
