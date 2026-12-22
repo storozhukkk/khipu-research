@@ -39,8 +39,8 @@ class GitHub:
         if not self.release["draft"]:
             raise AssertionError("Published releases must never be edited")
         if (method, path) == ("PATCH", "releases/1"):
-            if data.get("draft") is not True:
-                raise AssertionError("Must keep the draft unpublished")
+            if data.get("draft") is not True or "tag_name" in data:
+                raise AssertionError("Refresh must keep the draft unpublished and leave tags alone")
             self.release.update(data)
             return deepcopy(self.release)
         assets = self.release["assets"]
@@ -93,6 +93,30 @@ class Draft(unittest.TestCase):
         self.assertEqual(updated["body"], f"Introduction\n{draft.START}\nNew evidence\n{draft.END}\nCredits")
         self.assertEqual({a["name"] for a in updated["assets"]}, {*self.files, "extra.pdf"})
         self.assertTrue(updated["draft"])
+
+    def test_github_untagged_draft_is_verified_and_reused_on_the_next_run(self):
+        # GitHub can replace the tag field with its internal draft handle
+        # when the target commit is updated. Preserve the user's title.
+        archive = f"khipu-research-{TAG}.zip"
+        self.files = {archive: b"research"}
+        notes = f"Khipu Research {TAG} brings together **4 experiments**.\n\nunzip {archive}"
+        original = self.refresh(notes)
+        self.api.release.update(name="Custom title", tag_name="untagged-44bddfd12b249743202a")
+        self.api.main = "b" * 40
+        self.api.writes.clear()
+        result = self.refresh(notes + "\nSee the new calculations.")
+        self.assertEqual(result["id"], original["id"])
+        self.assertEqual(result["name"], "Custom title")
+        self.assertEqual(result["target_commitish"], self.api.main)
+        self.assertTrue(result["draft"])
+        self.assertEqual(self.api.writes, [("PATCH", "releases/1")])
+        self.assertEqual(draft.discover(self.api, TAG), (None, result))
+        self.assertEqual(draft.discover(self.api, "v0.3.0"), (None, None))
+        for change in ({"author": {"login": "owner"}}, {"draft": False},
+                       {"body": result["body"].replace("unzip", "manual")},
+                       {"body": result["body"].replace(TAG, "v0.3.0", 1)}):
+            with self.assertRaises(ValueError):
+                draft.managed(result | change, TAG)
 
     def test_stale_sha_existing_tag_or_published_release_prevents_writes(self):
         with self.assertRaisesRegex(ValueError, "main changed"):

@@ -63,13 +63,28 @@ def require_unpublished(api, tag, sha):
         raise ValueError(f"Refusing to use an existing Git tag {tag}")
 
 
+def identifies(release, tag):
+    if release["tag_name"] == tag:
+        return True
+    # On retargeting a draft GitHub can return its untagged handle instead
+    # of the version. The editable title is not a reliable identifier.
+    if not (release.get("draft") is True and re.fullmatch(r"untagged-[0-9a-f]+", release["tag_name"])):
+        return False
+    section = (release.get("body") or "").partition(START)[2].partition(END)[0]
+    return section.lstrip().startswith(f"Khipu Research {tag} ")
+
+
 def managed(release, tag):
-    if (release["tag_name"] != tag or release.get("draft") is not True or release.get("published_at")
+    if (not identifies(release, tag) or release.get("draft") is not True or release.get("published_at")
             or release["author"]["login"] != "github-actions[bot]"):
         raise ValueError(f"Refusing to change a published or unrelated release for {tag}")
     body = release.get("body") or ""
     if body.count(START) != 1 or body.count(END) != 1 or body.index(START) > body.index(END):
         raise ValueError(f"Missing or ambiguous managed section in {tag}")
+    if release["tag_name"] != tag:
+        section = body.partition(START)[2].partition(END)[0]
+        if f"unzip khipu-research-{tag}.zip" not in section.splitlines():
+            raise ValueError(f"Missing archive identity in untagged draft for {tag}")
     return release
 
 
@@ -82,7 +97,7 @@ def discover(api, tag):
         releases = api("GET", f"releases?per_page=100&page={page}")
         for release in releases:
             name = release["tag_name"]
-            if name == tag:
+            if identifies(release, tag):
                 if release.get("draft") is False:
                     print(f"{tag} is already published. Set the next version in CITATION.cff when ready.")
                     return None
