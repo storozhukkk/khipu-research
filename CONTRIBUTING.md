@@ -8,7 +8,8 @@ You can contribute a new test, an independent reproduction, a correction or a be
 2. [Fork the repository](https://github.com/storozhukkk/khipu-research/fork) or reuse your fork. Start a branch such as `research/t01-corrections` from the latest upstream `main`. Keep one question per branch and PR.
 3. For an experiment, commit the [plan](experiments/PLAN.md) before scoring. Keep that commit available for review. Record any answers you already knew and explain later changes separately.
 4. Push the branch to your fork. Open a PR with **base** `storozhukkk/khipu-research:main` and **head** `your-handle:your-branch`. Contributors must use a PR. Only the repository owner can push directly to `main`.
-5. Use a draft while evidence is missing. Once you have a result, complete the [checks](#checks), update the same PR and mark it ready for review. Leave merging to the maintainer.
+5. Use a draft while evidence is missing. Once you have a result, complete the [checks](#checks), update the same PR and mark it ready for review.
+6. Wait for approval from [@storozhukkk](https://github.com/storozhukkk), the [code owner for every file](.github/CODEOWNERS). If new commits change the diff, GitHub dismisses the previous approval and you need a fresh review. Leave merging to the maintainer.
 
 ## Title and description
 
