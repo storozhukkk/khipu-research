@@ -9,7 +9,8 @@
 | T01 | [Design](theories/current/README.md) | Count independent families with confirmed changes and confirmed unchanged readings. Separate the people preparing answers from those making predictions. |
 | T02 | [Exploratory test](experiments/E02.md) | Test whether a mapping adds information beyond position in new families with independently documented groups. |
 | E02 | [Negative result](experiments/E02.md) | Dictionary 68/129, position 88/129. The dictionary trailed by 11.63 percentage points with equal weight per family. |
-| T03 | Planned | Test the effect of alternative pendant classifications on UR006. |
+| T03 | [Open](theories/current/README.md) | Check the UR006 loop at p179 and the roles of p23–24 and p68–69 against field drawings. |
+| E04 | [Exploratory recount](experiments/E04.md) | 2026-12-22 · Extending G866, the forecast matched 23/24 pairs, with one abstention. Skipping a marker after scoring gave 729. A second implementation verified the strict result. |
 
 ## Updates
 

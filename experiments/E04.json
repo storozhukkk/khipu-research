@@ -1,0 +1,27 @@
+{
+  "id": "E04",
+  "title": "UR006 and the one-cord discrepancy",
+  "outcome": "negative",
+  "sources": [
+    "S01",
+    "S02"
+  ],
+  "baseline": "Compare the frozen counts with Figure 8 and a constant nine per loop.",
+  "limitation": "One object. The fixed rule fell short of 24 matches. Skipping p68 was a post-score diagnostic.",
+  "plan": "experiments/E04-plan.md",
+  "forecast": "experiments/E04-forecast.csv",
+  "implementation": "scripts/ur006.py",
+  "mode": "run",
+  "verification": "experiments/check_ur006.py",
+  "reports": [
+    "reports/ur006.json",
+    "reports/ur006.csv"
+  ],
+  "metrics": {
+    "Strict forecast matches": "strict.rotation_hits.forecast.0",
+    "Figure 8 matches": "strict.rotation_hits.figure.0",
+    "Constant-nine matches": "strict.rotation_hits.nine.0",
+    "Strict subtotal for covered pairs": "strict.covered_subtotal",
+    "Post-score subtotal after skipping marker": "post_skip.covered_subtotal"
+  }
+}

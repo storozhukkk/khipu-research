@@ -1,0 +1,135 @@
+{
+  "strict": {
+    "covered": 23,
+    "covered_subtotal": 699,
+    "direct": 516,
+    "children": 204,
+    "observed_block_subtotals": [170, 182, 185, 183],
+    "block_hits": {
+      "forecast": [5, 6, 6, 6],
+      "figure": [5, 5, 6, 6],
+      "nine": [5, 5, 6, 4]
+    },
+    "hits_omitting_each_block": {
+      "forecast": [18, 17, 17, 17],
+      "figure": [17, 17, 16, 16],
+      "nine": [15, 15, 14, 16]
+    },
+    "rotation_hits": {
+      "forecast": [23, 17, 19, 17, 18, 17, 18, 17, 17, 17, 17, 21, 17, 21, 17, 17, 17, 18, 17, 17, 17, 17, 19, 17],
+      "figure": [22, 16, 19, 16, 17, 16, 17, 16, 16, 16, 16, 20, 16, 21, 16, 17, 16, 17, 16, 17, 16, 16, 18, 16],
+      "nine": [20, 20, 20, 20, 20, 20, 20, 20, 20, 20, 20, 20, 20, 20, 20, 20, 20, 20, 20, 20, 20, 20, 20, 20]
+    },
+    "offsets_at_least_identity": {
+      "forecast": 1,
+      "figure": 1,
+      "nine": 24
+    },
+    "rules": {
+      "direct": {
+        "recorded": 516,
+        "figure_hits": 0
+      },
+      "level_one": {
+        "recorded": 540,
+        "figure_hits": 0
+      },
+      "immediate": {
+        "recorded": 720,
+        "figure_hits": 22
+      },
+      "all_descendants": {
+        "recorded": 737,
+        "figure_hits": 7
+      },
+      "without_bc": {
+        "recorded": 719,
+        "figure_hits": 21
+      }
+    }
+  },
+  "post_skip": {
+    "covered": 24,
+    "covered_subtotal": 729,
+    "direct": 516,
+    "children": 213,
+    "observed_block_subtotals": [179, 182, 185, 183],
+    "block_hits": {
+      "forecast": [6, 6, 6, 6],
+      "figure": [6, 5, 6, 6],
+      "nine": [6, 5, 6, 4]
+    },
+    "hits_omitting_each_block": {
+      "forecast": [18, 18, 18, 18],
+      "figure": [17, 18, 17, 17],
+      "nine": [15, 16, 15, 17]
+    },
+    "rotation_hits": {
+      "forecast": [24, 18, 20, 18, 18, 18, 18, 18, 18, 18, 18, 22, 18, 22, 18, 18, 18, 18, 18, 18, 18, 18, 20, 18],
+      "figure": [23, 17, 20, 17, 17, 17, 17, 17, 17, 17, 17, 21, 17, 22, 17, 18, 17, 17, 17, 17, 17, 17, 19, 17],
+      "nine": [21, 21, 21, 21, 21, 21, 21, 21, 21, 21, 21, 21, 21, 21, 21, 21, 21, 21, 21, 21, 21, 21, 21, 21]
+    },
+    "offsets_at_least_identity": {
+      "forecast": 1,
+      "figure": 1,
+      "nine": 24
+    },
+    "rules": {
+      "direct": {
+        "recorded": 516,
+        "figure_hits": 0
+      },
+      "level_one": {
+        "recorded": 540,
+        "figure_hits": 0
+      },
+      "immediate": {
+        "recorded": 729,
+        "figure_hits": 23
+      },
+      "all_descendants": {
+        "recorded": 746,
+        "figure_hits": 8
+      },
+      "without_bc": {
+        "recorded": 728,
+        "figure_hits": 22
+      }
+    }
+  },
+  "outside_strict_pairs": {
+    "1": [1, 1, 0],
+    "2": [2, 2, 0],
+    "5": [24, 24, 9],
+    "9": [68, 68, 0],
+    "10": [69, 69, 9],
+    "35": [339, 342, 2],
+    "36": [343, 343, 0],
+    "43": [413, 413, 0],
+    "50": [483, 483, 0],
+    "53": [507, 507, 0],
+    "56": [531, 531, 0],
+    "59": [554, 557, 0],
+    "60": [558, 559, 0],
+    "61": [560, 564, 0],
+    "62": [565, 566, 0],
+    "63": [567, 571, 0]
+  },
+  "inventory": {
+    "post_roots_by_depth": {
+      "direct": [516, 61, 1],
+      "carrier": [24, 213, 17],
+      "other": [31, 11, 0]
+    },
+    "terminations": {
+      "": 27,
+      "B": 1,
+      "D": 2,
+      "K": 821,
+      "U": 23
+    },
+    "no_knot_rows": 323,
+    "cords_with_zero_knot": 2,
+    "missing_sum_with_knots": 0
+  }
+}

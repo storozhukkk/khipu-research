@@ -27,3 +27,5 @@ The [cross-catalog audit](https://github.com/Disentangle-Lab/khipu-okr-kfg-conco
 ## T03 · Why do counts of pendants on UR006 differ?
 
 The [catalog entry for KH0242](https://www.khipufieldguide.com/catalog/KH0242.html) and the literature differ in how they classify pendants and subsidiary cords. Compare the loops and knot hierarchy with published diagrams. Specify physically plausible counting rules before testing the proposed calendar period. Publish a map of corresponding positions and mark uncertain cases. If the calendar pattern appears only under a classification chosen after seeing the results, treat it as unstable.
+
+**2026-12-22 · [E04](../../experiments/E04.md).** The adjacent-singleton rule abstained at pair 3 and matched its forecast at the other 23. Only a post-score skip from p68 to p69 recovered G866's 729. Under that rule the [map](../../reports/ur006.csv) differs from Figure 8 at p179 alone. Review p23–24, p68–69 and the eighth loop with a curator. The excluded positions and proposed calendar remain unresolved.

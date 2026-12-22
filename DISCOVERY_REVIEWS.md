@@ -1,5 +1,9 @@
 # Review history
 
+## 2026-12-22 · T03, E04
+
+[E04](experiments/E04.md) tested whether the published one-cord difference could be localized using strict adjacency. The rule missed its 24/24 threshold because p68 carries no children. A later skip to p69 yields 729 and isolates the difference at p179, where the records show nine children and Urton's 2005 diagram shows ten. Retain the failed test alongside this conditional result. A second implementation verified the strict computation. The study reuses one object and previously published counts. No blind test, transfer or physical confirmation has occurred.
+
 ## 2026-12-22 · E02, T02, F03
 
 [E02](experiments/E02.md) extends S05 G74/G640 and S09. The [plan](experiments/E02-plan.md) and [forecast digest](reports/color_forecast.sha256) preceded scoring. Among later groups the dictionary scored 68/129 and group position scored 88/129. The dictionary lost under every single-family omission. Its advantage over shuffled source codes can also arise from repeated layouts. This challenges the specified predictive advantage while leaving the earlier in-sample observations intact.
