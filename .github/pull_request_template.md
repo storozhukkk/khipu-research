@@ -15,6 +15,7 @@
 
 ## Research evidence
 
+- Experiment ID and link to the registered JSON record, if applicable
 - Link to the plan commit, answers already seen, deviations and failed attempts
 - Source IDs, versions, terms and credits
 - Objects, related families, damage, exclusions, abstentions and leakage controls
