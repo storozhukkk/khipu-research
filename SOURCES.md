@@ -20,6 +20,8 @@ Gary Urton describes the paired groups in [2001, pp. 135–140](https://doi.org/
 
 ## Use log
 
+- 2026-12-22 · [E05](experiments/E05.md) checks Kevin Clay (2026), [Colour Organisation in the Inka Khipu Corpus](https://doi.org/10.5334/jcaa.296), *Journal of Computer Applications in Archaeology* 9(1), 436–455, and the [S6 notebook](https://doi.org/10.5281/zenodo.23168603), both [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). We inspected the notebook's extraction rules and wrote our own count and conditional comparisons. No paper or notebook files are redistributed. All observations come from S01 (MIT). Credit the Open Khipu Repository Team, Marcia and Robert Ascher, Gary Urton, Hugo Pereyra, Jon Clindaniel and the other contributors. The [A11 study](https://doi.org/10.5281/zenodo.24619730) gives related context on position.
+
 - 2026-12-22 · [E02](experiments/E02.md) uses the MIT-licensed S01 snapshot for all observations. Credit the Open Khipu Repository Team and its [contributors](https://github.com/khipulab/open-khipu-repository/blob/4039ca51f4de661d80d0160596309c983a62a9c7/contributors), including Marcia and Robert Ascher, Hugo Pereyra, Gary Urton and collaborators. S05 G74, G108, G334 and G640 motivated the comparison. S07 was considered at design time. S09 supplied the candidate pairs. Data-entry accounts alone do not identify field recorders.
 
 - 2026-12-22 · The database and search index use S01–S05. KFG and the Open Khipu Repository (OKR) share some underlying records. Adding their sample sizes would double-count objects.
