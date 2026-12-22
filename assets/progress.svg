@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="216" viewBox="0 0 1000 216">
+<title>Research milestones · 2026-12-22</title>
+<rect width="100%" height="216" rx="16" fill="#142b30"/>
+<path d="M36 42H964" fill="none" stroke="#c39962" stroke-width="8" stroke-linecap="round"/>
+<path d="M36 42H964" stroke="#f6dbac" stroke-width="6" stroke-dasharray="3 5"/>
+<g transform="translate(100,0)" stroke="#80dac1" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<path d="M-6 53V42Q-6 30 0 30T6 42V51Q6 55 0 56V117" stroke-width="5"/>
+<path d="M0 64C-32 78 32 87 0 101C-32 87 32 78 0 64Z" stroke-width="7"/>
+<path d="M0 112L-4 121M0 112L4 121" stroke-width="3"/>
+<g font-family="DejaVu Sans, sans-serif" text-anchor="middle" stroke="none">
+<text y="155" fill="#ffffff" font-weight="bold" font-size="21">Corpus</text>
+<text y="185" fill="#80dac1" font-size="17">Complete</text>
+</g></g>
+<g transform="translate(300,0)" stroke="#80dac1" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<path d="M-6 53V42Q-6 30 0 30T6 42V51Q6 55 0 56V117" stroke-width="5"/>
+<path d="M0 64C-32 78 32 87 0 101C-32 87 32 78 0 64Z" stroke-width="7"/>
+<path d="M0 112L-4 121M0 112L4 121" stroke-width="3"/>
+<g font-family="DejaVu Sans, sans-serif" text-anchor="middle" stroke="none">
+<text y="155" fill="#ffffff" font-weight="bold" font-size="21">Reproduction</text>
+<text y="185" fill="#80dac1" font-size="17">Complete</text>
+</g></g>
+<g transform="translate(500,0)" stroke="#ffbf71" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<path d="M-6 53V42Q-6 30 0 30T6 42V51Q6 55 0 56V117" stroke-width="5"/>
+<path d="M0 68C-24 76 -11 99 6 92C21 86 15 73 4 75" stroke-width="6"/>
+<path d="M0 112L-4 121M0 112L4 121" stroke-width="3"/>
+<g font-family="DejaVu Sans, sans-serif" text-anchor="middle" stroke="none">
+<text y="155" fill="#ffffff" font-weight="bold" font-size="21">Blind test</text>
+<text y="185" fill="#ffbf71" font-size="17">In preparation</text>
+</g></g>
+<g transform="translate(700,0)" stroke="#a9bfc5" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<path d="M-6 53V42Q-6 30 0 30T6 42V51Q6 55 0 56V117" stroke-width="5"/>
+<circle cy="83" r="13" stroke-dasharray="3 5" stroke-width="2.5"/>
+<path d="M0 112L-4 121M0 112L4 121" stroke-width="3"/>
+<g font-family="DejaVu Sans, sans-serif" text-anchor="middle" stroke="none">
+<text y="155" fill="#ffffff" font-weight="bold" font-size="21">New archive</text>
+<text y="185" fill="#a9bfc5" font-size="17">Planned</text>
+</g></g>
+<g transform="translate(900,0)" stroke="#a9bfc5" stroke-linecap="round" stroke-linejoin="round" fill="none">
+<path d="M-6 53V42Q-6 30 0 30T6 42V51Q6 55 0 56V117" stroke-width="5"/>
+<circle cy="83" r="13" stroke-dasharray="3 5" stroke-width="2.5"/>
+<path d="M0 112L-4 121M0 112L4 121" stroke-width="3"/>
+<g font-family="DejaVu Sans, sans-serif" text-anchor="middle" stroke="none">
+<text y="155" fill="#ffffff" font-weight="bold" font-size="21">Inspection</text>
+<text y="185" fill="#a9bfc5" font-size="17">Planned</text>
+</g></g>
+</svg>

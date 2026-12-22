@@ -1,0 +1,112 @@
+# Khipu Research
+
+**Can one khipu tell us which cord on another deserves a second look, and what number a curator might find there?**
+
+Khipus are Andean records made of cords and knots. On some accounting khipus, researchers can read numbers and compare totals across objects. We use these relationships to study missing information, catalogue errors and the limits of what the surviving records can tell us.
+
+[Progress](#progress) · [Quick start](#start) · [Reproduce the results](#reproduce) · [AI research review](docs/ai.md) · [Contribute](CONTRIBUTING.md)
+
+<a id="progress"></a>
+## Research progress
+
+![Research milestones represented by knots. The table below explains each stage and links to the evidence.](assets/progress.svg)
+
+<!-- progress:start -->
+**Updated 2026-12-22**
+
+| Milestone | Status | Evidence or next step |
+| --- | --- | --- |
+| [1. Corpus](data/README.md) | Complete | Built the local database from nine files and verified their checksums. |
+| [2. Reproduction](experiments/E01.md) | Complete | Two scripts reproduced the Puruchuco comparison from the same records. |
+| [3. Blind test](theories/current/README.md) | In preparation | Identify cords with independent checks, including unchanged readings. |
+| [4. New archive](experiments/PLAN.md) | Planned | Test the same prediction rules and thresholds on a separate archive. |
+| [5. Inspection](docs/submission.md) | Planned | Compare predictions recorded in advance with a new physical examination. |
+<!-- progress:end -->
+
+The knots mark project milestones. The [research log](LOG.md) tracks experiments, and the [review history](DISCOVERY_REVIEWS.md) records changes to our conclusions.
+
+## Our first result · The missing six at Puruchuco
+
+In a published comparison, three cords on khipu UR068 add up to **3 + 2 + 1 = 6**. The corresponding cord on UR067, pendant 13, was listed as **0** in an earlier catalogue. Karen Thompson later corrected it to **6** using a published drawing.
+
+We repeated the calculation across editions to see how much the result depended on transcription and damage.
+
+| Reading of UR067 | Exact matches |
+| --- | ---: |
+| Earlier transcription, all positions | 16 of 20 |
+| Revised transcription, all positions | 17 of 20 |
+| Revised transcription, excluding any comparison involving a broken or cut cord | 16 of 18 |
+
+One excluded position matched and one did not. The two remaining discrepancies are **2,908 vs 2,904** and **162 vs 161**. We knew the correction before running the analysis, so this family is useful for debugging but ineligible for our blind test.
+
+[Read experiment E01](experiments/E01.md) · [Inspect individual cords](reports/puruchuco.csv) · [Check the arithmetic independently](experiments/check_puruchuco.py)
+
+## What we want to learn
+
+- **T01 · Predict a correction.** Given the same number of museum inspections, does evidence from related khipus improve on arithmetic within a single object? Both methods must name the cord and predict its value in advance.
+- **T02 · Test color correspondences.** Learn how colors correspond in one part of a pair. Predict the colors in a hidden block and compare against simple repetition.
+- **T03 · Revisit a calendar claim.** Check whether the proposed period on UR006 survives alternative ways of classifying loops and pendant cords.
+
+[Study designs and failure criteria](theories/current/README.md) · [Claims we reconsidered](theories/failed/README.md)
+
+<a id="start"></a>
+## Explore the catalogue
+
+[Download the project ZIP](https://github.com/storozhukkk/khipu-research/archive/refs/heads/main.zip), extract it and open `catalog/index.html` in a browser. Search and filters work offline. Try **Puruchuco** with the **Contested** filter. No installation is required.
+
+You can also read the reviews and browse the tables on GitHub.
+
+| Collection | Coverage |
+| --- | --- |
+| [Numbers and accounting](docs/numbers.md) · [CSV](catalog/numbers.csv) | 50 observations and hypotheses about arithmetic, resource allocation and calendars |
+| [Signs and culture](docs/meaning.md) · [CSV](catalog/meaning.csv) | 43 claims about color, material, writing, names and social practices |
+| [AI and computational methods](docs/ai.md) · [CSV](catalog/ai.csv) | 35 research entries covering studies, projects, audits and their limitations |
+
+[How we assessed the evidence and where coverage is incomplete](catalog/README.md)
+
+<a id="reproduce"></a>
+## Reproduce the results
+
+You need Git, Python 3.11 or later and curl. All Python scripts use the standard library. Substitute `python3` for `python` if needed.
+
+```sh
+git clone https://github.com/storozhukkk/khipu-research.git
+cd khipu-research
+python scripts/inputs.py --fetch
+python scripts/build.py
+python scripts/puruchuco.py
+python experiments/check_puruchuco.py --compare
+```
+
+The first download is about 119 MB. The loader checks each file against the SHA-256 hashes in the [manifest](data/manifest.json). The build creates `data/derived/corpus.sqlite`. The final command reads the original files directly and should print `Verified 60 rows x 5 fields.`
+
+[Database schema and sample SQL](data/README.md) · [Inventory](reports/inventory.json) · [What to do if a checksum changes](SOURCES.md)
+
+### Find an object or an earlier attempt
+
+```sh
+python scripts/find.py Puruchuco --in catalog
+python scripts/find.py KH0304 --in kbcr --limit 15
+python scripts/find.py G750 --in prior
+```
+
+The first command works immediately after cloning. The other two search the local database for KBCR bibliography entries and numbered studies from the khipu-links research log. Try different identifiers for the same object, such as KH0304 and UR067.
+
+## How to help
+
+We are looking for **independent re-examinations of cords**, including cases where the original value was confirmed. If you know of a suitable collection, [open an issue](https://github.com/storozhukkk/khipu-research/issues) describing its origin and size. Please keep the individual answers hidden until predictions are recorded.
+
+Before running an experiment, write a [short plan](experiments/PLAN.md). Name the strongest alternative explanation and a result that would make you reject your hypothesis. We welcome negative findings and corrections. Our workflow draws on [whales2human](https://github.com/DenisSergeevitch/whales2human).
+
+<details>
+<summary>Starter prompt for a research agent</summary>
+
+> Read AGENTS.md and the bundled autoresearch skill. Start with T01. Estimate how many independent families have repeat examinations without revealing the revised readings. Record a plan before scoring. Verify the main count a second way, explain limitations and update the research log. Work locally and do not publish.
+
+</details>
+
+[Contributing and updating milestones](CONTRIBUTING.md) · [Agent instructions](AGENTS.md) · [Where to share results](docs/submission.md)
+
+## Data and credits
+
+We use the [Open Khipu Repository](https://github.com/khipulab/open-khipu-repository), the [Khipu Field Guide](https://www.khipufieldguide.com/) and [KBCR](https://doi.org/10.26188/25661322.v6). These collections overlap. Different transcriptions of a single object count as one physical observation. Source datasets download separately. See the [source ledger](SOURCES.md) and [third-party notices](THIRD_PARTY_NOTICES.md) for credits and terms.

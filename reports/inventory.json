@@ -1,0 +1,21 @@
+{
+  "broken": 9392,
+  "cords": 54403,
+  "distinct_kh_summary": 647,
+  "distinct_literature_with_links": 442,
+  "distinct_log_ids": 800,
+  "kfg2024_cords": 57752,
+  "kfg2026_cords": 143,
+  "knots": 110677,
+  "level1": 38854,
+  "literature": 745,
+  "mention_labels": 1204,
+  "mentions": 4749,
+  "no_knot_row": 17321,
+  "objects": 619,
+  "objects_with_cords": 612,
+  "prior": 801,
+  "summary": 650,
+  "unmatched_knots": 526,
+  "zero_knot_rows": 212
+}

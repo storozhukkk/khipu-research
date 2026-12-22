@@ -1,0 +1,763 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Reading khipus · Khipu Research</title>
+<style>
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0;color:#1c3331;background:#f4f2eb;font:16px/1.52 "Segoe UI",Arial,sans-serif}
+.wrap{max-width:1216px;margin:auto;padding:0 clamp(16px,4vw,52px)}
+header{background:#143f3c;color:#fff9e9;padding:36px 0;border-top:5px solid #d59255}
+.brand,dt,label{font-size:.78rem;letter-spacing:.07em;text-transform:uppercase;font-weight:700}
+.brand{color:#ffcf99}.brand span{margin:0 .6rem}
+h1,h2{font-family:Georgia,"Times New Roman",serif;line-height:1.16;font-weight:normal}
+h1{font-size:clamp(2.6rem,5vw,4rem);margin:20px 0 10px}
+header p{max-width:740px;color:#e5efec;margin:0}
+.stats,.eyebrow,.info,footer{display:flex;align-items:center;gap:8px 14px;flex-wrap:wrap}
+.stats{margin-top:20px;font-size:.92rem;gap:6px}
+b{color:#ffd3a5;font-size:1.1rem}b+b{margin-left:12px}
+form{position:sticky;top:0;display:grid;grid-template-columns:1.3fr 1fr 1fr auto;
+ gap:14px;padding:20px 0 14px;background:#f4f2eb;border-bottom:1px solid #d6d9cf}
+input,select,button{display:block;margin-top:6px;border:1px solid #8e9d95;border-radius:6px;
+ width:100%;background:white;color:inherit;padding:8px 10px;font:1rem "Segoe UI",Arial,sans-serif;height:44px}
+label{min-width:0}
+button{align-self:end;cursor:pointer;background:#1e504c;color:white;border-color:transparent;padding:0 16px}
+button:hover{background:#143f3c}
+:focus-visible{outline:3px solid #cd782d;outline-offset:2px}
+.info{font-size:.9rem;color:#52625e;justify-content:space-between;margin:15px 0 20px}
+output{font-weight:700;color:#143f3c}
+article{background:#fff;border:1px solid #daded7;border-radius:10px;padding:clamp(16px,2.6vw,32px);
+ margin:0 0 20px;scroll-margin-top:120px;overflow-wrap:anywhere}
+article:target{outline:3px solid #cb7d3e;outline-offset:1px}
+.eyebrow,footer{font-size:.9rem}
+.eyebrow{color:#546962}
+a{color:#075e5c;text-underline-offset:3px}
+a:hover{color:#923d17}
+.id{font:700 1rem Consolas,monospace}
+strong{margin-left:auto;border-radius:5px;padding:4px 10px;font-size:.85rem;
+ background:#ebefed;color:#374d47}
+[data-state="documented"] strong{background:#d6ece8;color:#13534a}
+[data-state="supported"] strong{background:#e4edd8;color:#345621}
+[data-state="open"] strong{background:#e5eff8;color:#285677}
+[data-state="contested"] strong{background:#fef0cd;color:#77470c}
+[data-state="disfavored"] strong{background:#fae8e1;color:#8b361c}
+h2{font-size:clamp(1.45rem,2.3vw,1.9rem);margin:14px 0 6px}
+.scope{color:#55635d;margin:0}
+dl{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin:22px 0}
+dt{color:#29625b}dd{margin:6px 0 0}
+footer{border-top:1px solid #e2e7e2;padding-top:15px}
+@media(max-width:900px){
+ form{position:static;grid-template-columns:1fr 1fr}
+ article{scroll-margin-top:12px}dl{grid-template-columns:1fr;gap:15px}
+}
+@media(max-width:620px){
+ form{grid-template-columns:1fr;gap:9px}.stats{display:block}
+ strong{margin:0}.eyebrow{gap:6px 12px}header{padding:25px 0}
+}
+@media print{form,.info{display:none}article{break-inside:avoid}header{background:white}
+ header,header p,.brand,b{color:black}}
+</style></head><body>
+
+<header><div class="wrap">
+<div class="brand">Khipu Research <span> / </span> Catalogue</div>
+<h1>Reading khipus</h1>
+<p>From counting knots to reading names, each claim has a scope.
+We assess the evidence for each hypothesis. Study results reflect the authors’ own reports.</p>
+<div class="stats"><b>93</b> observations and hypotheses
+<b>35</b> research entries</div>
+</div></header>
+<main class="wrap">
+<noscript>All entries appear below. Enable JavaScript to filter them.</noscript>
+<form role="search" hidden>
+<label>Search<input type="search" id="query" autocomplete="off"
+ placeholder="Puruchuco, color, A08…"></label>
+<label>Topic<select id="topic"><option value="">All topics</option><option value="numbers">Numbers and accounting (50)</option><option value="meaning">Signs and culture (43)</option><option value="ai">AI and computational methods (35)</option></select></label>
+<label>Status<select id="state"><option value="">All statuses</option><option value="documented">Documented (13)</option><option value="supported">Supported (25)</option><option value="open">Open question (36)</option><option value="contested">Contested (8)</option><option value="disfavored">Evidence against (11)</option><option value="work">Reported by authors (35)</option></select></label>
+<button type="reset">Reset</button>
+</form>
+<div class="info"><output aria-live="polite"></output><span>Select an entry ID to link to it.
+Source links require internet access.</span></div>
+<p id="empty" hidden>No matches. Shorten your search or reset the filters.</p>
+<article id="N01" data-topic="numbers" data-state="documented">
+<div class="eyebrow"><a class="id" href="#N01" title="Link to entry N01">#N01</a>
+<span>Numbers and accounting · Observation</span><strong>Documented</strong></div>
+<h2>Knot placement and type can encode decimal numbers</h2><p class="scope">Some Inka-style accounting khipus</p>
+<dl><div><dt>Supporting evidence</dt><dd>In Locke’s example from the American Museum of Natural History, this reading gives the top cord the same value as the sum of its attached pendants.</dd></div><div><dt>Limitations and objections</dt><dd>The units of measurement are unknown. Some knots have unusual forms, and other traditions use different conventions.</dd></div><div><dt>How to test it</dt><dd>Read the knots independently and predict the value of the top cord before examining it.</dd></div></dl><footer><a href="https://en.wikisource.org/wiki/The_Ancient_Quipu,_a_Peruvian_Knot_Record" target="_blank" rel="noopener noreferrer">Source 1 · en.wikisource.org ↗</a> <a href="https://www.gresham.ac.uk/watch-now/knot-just-numbers" target="_blank" rel="noopener noreferrer">Source 2 · gresham.ac.uk ↗</a> <a href="https://doi.org/10.1017/laq.2026.10171" target="_blank" rel="noopener noreferrer">Source 3 · doi.org ↗</a></footer></article>
+<article id="N02" data-topic="numbers" data-state="supported">
+<div class="eyebrow"><a class="id" href="#N02" title="Link to entry N02">#N02</a>
+<span>Numbers and accounting · Hypothesis</span><strong>Supported</strong></div>
+<h2>An empty place between known decimal positions represents zero</h2><p class="scope">Intact decimal records</p>
+<dl><div><dt>Supporting evidence</dt><dd>This reading is consistent with totals that can be checked independently under a place-value system.</dd></div><div><dt>Limitations and objections</dt><dd>An empty decimal place, an intact unknotted cord, a broken cord and an unknown value are four different observations.</dd></div><div><dt>How to test it</dt><dd>Hide one digit at a time and check it against an independent total. Exclude damaged sections from the control.</dd></div></dl><footer><a href="https://en.wikisource.org/wiki/The_Ancient_Quipu,_a_Peruvian_Knot_Record" target="_blank" rel="noopener noreferrer">Source 1 · en.wikisource.org ↗</a> <a href="https://www.mali.pe/wp-content/uploads/2020/11/Los-khipus-Wari.pdf" target="_blank" rel="noopener noreferrer">Source 2 · mali.pe ↗</a> <a href="https://arxiv.org/abs/2612.08613" target="_blank" rel="noopener noreferrer">Source 3 · arxiv.org ↗</a></footer></article>
+<article id="N03" data-topic="numbers" data-state="disfavored">
+<div class="eyebrow"><a class="id" href="#N03" title="Link to entry N03">#N03</a>
+<span>Numbers and accounting · Hypothesis</span><strong>Evidence against</strong></div>
+<h2>Visually distinct knots always belong to different types</h2><p class="scope">Classifying knots in digital records</p>
+<dl><div><dt>Supporting evidence</dt><dd>Numerical readings rely on visual categories.</dd></div><div><dt>Limitations and objections</dt><dd>FitzPatrick shows that some knots can change shape without being untied.</dd></div><div><dt>How to test it</dt><dd>Compare independent descriptions and measure how often uncertainty about shape changes a numerical reading.</dd></div></dl><footer><a href="https://doi.org/10.1017/laq.2026.10171" target="_blank" rel="noopener noreferrer">Source 1 · doi.org ↗</a></footer></article>
+<article id="N04" data-topic="numbers" data-state="open">
+<div class="eyebrow"><a class="id" href="#N04" title="Link to entry N04">#N04</a>
+<span>Numbers and accounting · Hypothesis</span><strong>Open question</strong></div>
+<h2>Wari knot groups reflect counting in base five</h2><p class="scope">Urton’s Middle Horizon sample</p>
+<dl><div><dt>Supporting evidence</dt><dd>Groups of five occur in the sample. Four early specimens have accelerator mass spectrometry (AMS) dates.</dd></div><div><dt>Limitations and objections</dt><dd>Groups of five also occur in decimal systems. Dating cannot establish a number base.</dd></div><div><dt>How to test it</dt><dd>Look for evidence of carrying between places in complete sequences and compare with models of grouping without place value.</dd></div></dl><footer><a href="https://doi.org/10.1017/S0003598X00050316" target="_blank" rel="noopener noreferrer">Source 1 · doi.org ↗</a> <a href="https://www.mali.pe/wp-content/uploads/2020/11/Los-khipus-Wari.pdf" target="_blank" rel="noopener noreferrer">Source 2 · mali.pe ↗</a></footer></article>
+<article id="N05" data-topic="numbers" data-state="open">
+<div class="eyebrow"><a class="id" href="#N05" title="Link to entry N05">#N05</a>
+<span>Numbers and accounting · Hypothesis</span><strong>Open question</strong></div>
+<h2>Cord thickness may indicate place value</h2><p class="scope">A possible parallel between some herding khipus and Wari examples</p>
+<dl><div><dt>Supporting evidence</dt><dd>Splitstoser cites Mackey’s observations of systematic differences in cord thickness and examines variation in Wari cords.</dd></div><div><dt>Limitations and objections</dt><dd>Thickness varies with load and attachment level. A parallel across periods cannot establish a historical connection.</dd></div><div><dt>How to test it</dt><dd>Within a single attachment level, compare thickness with independently inferred orders of magnitude.</dd></div></dl><footer><a href="https://www.mali.pe/wp-content/uploads/2020/11/Los-khipus-Wari.pdf" target="_blank" rel="noopener noreferrer">Source 1 · mali.pe ↗</a></footer></article>
+<article id="N06" data-topic="numbers" data-state="contested">
+<div class="eyebrow"><a class="id" href="#N06" title="Link to entry N06">#N06</a>
+<span>Numbers and accounting · Hypothesis</span><strong>Contested</strong></div>
+<h2>An additive system can represent quantities without relying on place value</h2><p class="scope">Florio and Overmann’s reconstruction of khipu and yupana use</p>
+<dl><div><dt>Supporting evidence</dt><dd>The authors propose that physical features distinguish units of different numerical weights.</dd></div><div><dt>Limitations and objections</dt><dd>Place-value readings already predict totals on some objects. The additive model needs independent evidence for the weights.</dd></div><div><dt>How to test it</dt><dd>Fix the rules before examining the cords that record totals and compare the models’ predictions.</dd></div></dl><footer><a href="https://doi.org/10.1163/15685373-12340204" target="_blank" rel="noopener noreferrer">Source 1 · doi.org ↗</a> <a href="https://doi.org/10.1002/asna.70146" target="_blank" rel="noopener noreferrer">Source 2 · doi.org ↗</a> <a href="https://en.wikisource.org/wiki/The_Ancient_Quipu,_a_Peruvian_Knot_Record" target="_blank" rel="noopener noreferrer">Source 3 · en.wikisource.org ↗</a></footer></article>
+<article id="N07" data-topic="numbers" data-state="contested">
+<div class="eyebrow"><a class="id" href="#N07" title="Link to entry N07">#N07</a>
+<span>Numbers and accounting · Hypothesis</span><strong>Contested</strong></div>
+<h2>Calculations used place value on the yupana and additive notation on the khipu</h2><p class="scope">A hybrid reconstruction published in 2026</p>
+<dl><div><dt>Supporting evidence</dt><dd>Zen Vasconcellos and Rojas Gamarra proposed a formal scheme based on the values 1, 2, 3 and 5.</dd></div><div><dt>Limitations and objections</dt><dd>Florio and Overmann challenged its mathematical and historical basis. The ability to represent numbers does not establish how people actually worked.</dd></div><div><dt>How to test it</dt><dd>Find a specimen for which the two models make different observable predictions and test them blind.</dd></div></dl><footer><a href="https://doi.org/10.1002/asna.70103" target="_blank" rel="noopener noreferrer">Source 1 · doi.org ↗</a> <a href="https://doi.org/10.1002/asna.70146" target="_blank" rel="noopener noreferrer">Source 2 · doi.org ↗</a></footer></article>
+<article id="N08" data-topic="numbers" data-state="documented">
+<div class="eyebrow"><a class="id" href="#N08" title="Link to entry N08">#N08</a>
+<span>Numbers and accounting · Observation</span><strong>Documented</strong></div>
+<h2>Some top cords give the sum of the pendants in a group</h2><p class="scope">Examples from Locke and the Khipu Field Guide (KFG)</p>
+<dl><div><dt>Supporting evidence</dt><dd>The top cord physically joins the same set of pendants whose values add up to its own.</dd></div><div><dt>Limitations and objections</dt><dd>Most known sums take other forms. A top cord can serve another purpose.</dd></div><div><dt>How to test it</dt><dd>Compare the physically connected groups with randomly chosen neighboring groups of the same length.</dd></div></dl><footer><a href="https://en.wikisource.org/wiki/The_Ancient_Quipu,_a_Peruvian_Knot_Record" target="_blank" rel="noopener noreferrer">Source 1 · en.wikisource.org ↗</a> <a href="https://doi.org/10.1017/laq.2024.5" target="_blank" rel="noopener noreferrer">Source 2 · doi.org ↗</a> <a href="https://www.khipufieldguide.com/notebook/analyses/ascher_sums_overview.html" target="_blank" rel="noopener noreferrer">Source 3 · khipufieldguide.com ↗</a></footer></article>
+<article id="N09" data-topic="numbers" data-state="open">
+<div class="eyebrow"><a class="id" href="#N09" title="Link to entry N09">#N09</a>
+<span>Numbers and accounting · Hypothesis</span><strong>Open question</strong></div>
+<h2>Top cords occur more often in day-to-day accounting records</h2><p class="scope">Medrano and Khosla’s typology</p>
+<dl><div><dt>Supporting evidence</dt><dd>Their study links top cords with other features of primary accounting records.</dd></div><div><dt>Limitations and objections</dt><dd>Researchers often infer the accounting level from the structure itself, which risks circular reasoning.</dd></div><div><dt>How to test it</dt><dd>Assign accounting levels using archaeological context alone and test the relationship at new sites.</dd></div></dl><footer><a href="https://doi.org/10.1017/laq.2024.5" target="_blank" rel="noopener noreferrer">Source 1 · doi.org ↗</a> <a href="https://mali.pe/wp-content/uploads/2020/11/Coleccion-de-khipus-del-museo-de-Puruchuco.pdf" target="_blank" rel="noopener noreferrer">Source 2 · mali.pe ↗</a></footer></article>
+<article id="N10" data-topic="numbers" data-state="documented">
+<div class="eyebrow"><a class="id" href="#N10" title="Link to entry N10">#N10</a>
+<span>Numbers and accounting · Observation</span><strong>Documented</strong></div>
+<h2>One pendant can give the sum of neighboring pendants</h2><p class="scope">Contiguous runs within one khipu</p>
+<dl><div><dt>Supporting evidence</dt><dd>KFG reports many exact matches and compares them with simulations.</dd></div><div><dt>Limitations and objections</dt><dd>Small values and long sequences can produce chance matches.</dd></div><div><dt>How to test it</dt><dd>Repeat the entire search after shuffling whole blocks while preserving value frequencies and sequence lengths.</dd></div></dl><footer><a href="https://www.khipufieldguide.com/notebook/analyses/ascher_sums_overview.html" target="_blank" rel="noopener noreferrer">Source 1 · khipufieldguide.com ↗</a> <a href="https://khipufieldguide.com/notebook/appendix/notebooks/03%20-%20Monte%20Carlo%20Pendant%20Pendant%20Sum%20Simulation.html" target="_blank" rel="noopener noreferrer">Source 2 · khipufieldguide.com ↗</a></footer></article>
+<article id="N11" data-topic="numbers" data-state="supported">
+<div class="eyebrow"><a class="id" href="#N11" title="Link to entry N11">#N11</a>
+<span>Numbers and accounting · Hypothesis</span><strong>Supported</strong></div>
+<h2>Color may determine which values to add</h2><p class="scope">Pendants of the same color in different groups</p>
+<dl><div><dt>Supporting evidence</dt><dd>KFG lists sums that follow color across group boundaries.</dd></div><div><dt>Limitations and objections</dt><dd>Color also varies with position and the prevalence of different fibers.</dd></div><div><dt>How to test it</dt><dd>Compare predictions from color and position in groups where the order of colors changes.</dd></div></dl><footer><a href="https://www.khipufieldguide.com/notebook/analyses/ascher_sums_overview.html" target="_blank" rel="noopener noreferrer">Source 1 · khipufieldguide.com ↗</a> <a href="https://doi.org/10.1017/laq.2024.5" target="_blank" rel="noopener noreferrer">Source 2 · doi.org ↗</a></footer></article>
+<article id="N12" data-topic="numbers" data-state="supported">
+<div class="eyebrow"><a class="id" href="#N12" title="Link to entry N12">#N12</a>
+<span>Numbers and accounting · Hypothesis</span><strong>Supported</strong></div>
+<h2>A pendant’s position within its group may define a column to sum</h2><p class="scope">Repeated groups on one khipu</p>
+<dl><div><dt>Supporting evidence</dt><dd>Some totals combine values from corresponding positions in adjacent groups.</dd></div><div><dt>Limitations and objections</dt><dd>Results depend on group boundaries, the reconstruction of missing sections and the direction of reading.</dd></div><div><dt>How to test it</dt><dd>Define the boundaries before reading the numbers and predict a hidden group.</dd></div></dl><footer><a href="https://www.khipufieldguide.com/notebook/analyses/ascher_sums_overview.html" target="_blank" rel="noopener noreferrer">Source 1 · khipufieldguide.com ↗</a> <a href="https://www.gresham.ac.uk/watch-now/knot-just-numbers" target="_blank" rel="noopener noreferrer">Source 2 · gresham.ac.uk ↗</a></footer></article>
+<article id="N13" data-topic="numbers" data-state="supported">
+<div class="eyebrow"><a class="id" href="#N13" title="Link to entry N13">#N13</a>
+<span>Numbers and accounting · Hypothesis</span><strong>Supported</strong></div>
+<h2>Subsidiary cords may summarize values on a subset of pendants</h2><p class="scope">Relationships between different attachment levels</p>
+<dl><div><dt>Supporting evidence</dt><dd>KFG distinguishes sums of pendant values recorded on subsidiaries from sums across corresponding positions on other subsidiaries.</dd></div><div><dt>Limitations and objections</dt><dd>Two transcriptions may assign the same cord to different parents.</dd></div><div><dt>How to test it</dt><dd>Recalculate the sums for every documented version of the attachment tree.</dd></div></dl><footer><a href="https://www.khipufieldguide.com/notebook/analyses/ascher_sums_overview.html" target="_blank" rel="noopener noreferrer">Source 1 · khipufieldguide.com ↗</a> <a href="https://doi.org/10.1080/00776297.2024.2411789" target="_blank" rel="noopener noreferrer">Source 2 · doi.org ↗</a></footer></article>
+<article id="N14" data-topic="numbers" data-state="documented">
+<div class="eyebrow"><a class="id" href="#N14" title="Link to entry N14">#N14</a>
+<span>Numbers and accounting · Observation</span><strong>Documented</strong></div>
+<h2>A top cord can give twice the sum of a group</h2><p class="scope">The KFG sample</p>
+<dl><div><dt>Supporting evidence</dt><dd>The KFG overview reports 21 such matches on 10 objects.</dd></div><div><dt>Limitations and objections</dt><dd>Rare equalities alone cannot establish that doubling was a distinct operation.</dd></div><div><dt>How to test it</dt><dd>Compare the frequency of doubling with other multipliers using the same search procedure and accounting for all multipliers tested.</dd></div></dl><footer><a href="https://www.khipufieldguide.com/notebook/analyses/ascher_sums_overview.html" target="_blank" rel="noopener noreferrer">Source 1 · khipufieldguide.com ↗</a></footer></article>
+<article id="N15" data-topic="numbers" data-state="supported">
+<div class="eyebrow"><a class="id" href="#N15" title="Link to entry N15">#N15</a>
+<span>Numbers and accounting · Hypothesis</span><strong>Supported</strong></div>
+<h2>A neighboring pendant records the difference between a pendant and its subsidiary</h2><p class="scope">The Ascher difference relation</p>
+<dl><div><dt>Supporting evidence</dt><dd>KFG describes arrangements in which x − y = z.</dd></div><div><dt>Limitations and objections</dt><dd>The same equality can be written x = y + z. It leaves the direction of calculation open.</dd></div><div><dt>How to test it</dt><dd>Check whether the same pattern recurs in sequences with identical cord arrangements.</dd></div></dl><footer><a href="https://www.khipufieldguide.com/notebook/analyses/ascher_sums_overview.html" target="_blank" rel="noopener noreferrer">Source 1 · khipufieldguide.com ↗</a></footer></article>
+<article id="N16" data-topic="numbers" data-state="open">
+<div class="eyebrow"><a class="id" href="#N16" title="Link to entry N16">#N16</a>
+<span>Numbers and accounting · Hypothesis</span><strong>Open question</strong></div>
+<h2>Some records divide a whole into simple fractions</h2><p class="scope">The Aschers’ Berlin example with six groups of ten</p>
+<dl><div><dt>Supporting evidence</dt><dd>Restoring one value yields a total of 1,000. Sums across corresponding positions approximate simple fractions of that total.</dd></div><div><dt>Limitations and objections</dt><dd>Rounding and choosing the missing value can make the pattern fit.</dd></div><div><dt>How to test it</dt><dd>Specify acceptable denominators and errors in advance and compare with permutations of the same numbers.</dd></div></dl><footer><a href="https://www.gresham.ac.uk/watch-now/knot-just-numbers" target="_blank" rel="noopener noreferrer">Source 1 · gresham.ac.uk ↗</a></footer></article>
+<article id="N17" data-topic="numbers" data-state="supported">
+<div class="eyebrow"><a class="id" href="#N17" title="Link to entry N17">#N17</a>
+<span>Numbers and accounting · Hypothesis</span><strong>Supported</strong></div>
+<h2>At least 74% of the objects studied exhibit Ascher relations</h2><p class="scope">Medrano and Khosla’s fixed sample of 650 objects</p>
+<dl><div><dt>Supporting evidence</dt><dd>The authors report this estimate under their definitions.</dd></div><div><dt>Limitations and objections</dt><dd>The updated KFG overview reports about 71% by its own count. The samples and definitions need to be reconciled.</dd></div><div><dt>How to test it</dt><dd>Freeze the object lists, exclusions and versions of each formula. Compare the results object by object.</dd></div></dl><footer><a href="https://doi.org/10.1017/laq.2024.5" target="_blank" rel="noopener noreferrer">Source 1 · doi.org ↗</a> <a href="https://www.khipufieldguide.com/notebook/analyses/ascher_sums_overview.html" target="_blank" rel="noopener noreferrer">Source 2 · khipufieldguide.com ↗</a></footer></article>
+<article id="N18" data-topic="numbers" data-state="open">
+<div class="eyebrow"><a class="id" href="#N18" title="Link to entry N18">#N18</a>
+<span>Numbers and accounting · Hypothesis</span><strong>Open question</strong></div>
+<h2>A white pendant may mark the boundary of a run of values to add</h2><p class="scope">Medrano and Khosla’s hypothesis</p>
+<dl><div><dt>Supporting evidence</dt><dd>The authors observed white cords at the boundaries of groups involved in sums.</dd></div><div><dt>Limitations and objections</dt><dd>White is common and may occupy a regular position in a repeating color sequence.</dd></div><div><dt>How to test it</dt><dd>Compare boundary and interior cords at the same position in the color cycle.</dd></div></dl><footer><a href="https://doi.org/10.1017/laq.2024.5" target="_blank" rel="noopener noreferrer">Source 1 · doi.org ↗</a></footer></article>
+<article id="N19" data-topic="numbers" data-state="open">
+<div class="eyebrow"><a class="id" href="#N19" title="Link to entry N19">#N19</a>
+<span>Numbers and accounting · Hypothesis</span><strong>Open question</strong></div>
+<h2>A figure-eight knot may mark the edge of a run of addends</h2><p class="scope">An exploratory KFG analysis</p>
+<dl><div><dt>Supporting evidence</dt><dd>Figure-eight knots occur at the edges of some identified runs.</dd></div><div><dt>Limitations and objections</dt><dd>This knot often represents one. Using it to choose the span can bias the result.</dd></div><div><dt>How to test it</dt><dd>Identify spans from the numbers alone. Test whether figure eights occur unusually often at the edges after matching the frequency of final digits equal to one.</dd></div></dl><footer><a href="https://www.khipufieldguide.com/notebook/analyses/figure_eight_knots.html" target="_blank" rel="noopener noreferrer">Source 1 · khipufieldguide.com ↗</a> <a href="https://www.khipufieldguide.com/notebook/analyses/equal_sums.html" target="_blank" rel="noopener noreferrer">Source 2 · khipufieldguide.com ↗</a></footer></article>
+<article id="N20" data-topic="numbers" data-state="documented">
+<div class="eyebrow"><a class="id" href="#N20" title="Link to entry N20">#N20</a>
+<span>Numbers and accounting · Observation</span><strong>Documented</strong></div>
+<h2>One pendant may give the same total for values on its left and right</h2><p class="scope">KFG examples of equal sums on both sides</p>
+<dl><div><dt>Supporting evidence</dt><dd>KFG describes equal sums on either side of a single position.</dd></div><div><dt>Limitations and objections</dt><dd>Several spans can draw on the same repeated small numbers.</dd></div><div><dt>How to test it</dt><dd>Restrict the eligible spans in advance and compare with shuffled blocks.</dd></div></dl><footer><a href="https://www.khipufieldguide.com/notebook/analyses/equal_sums.html" target="_blank" rel="noopener noreferrer">Source 1 · khipufieldguide.com ↗</a> <a href="https://www.khipufieldguide.com/notebook/analyses/ascher_sums_overview.html" target="_blank" rel="noopener noreferrer">Source 2 · khipufieldguide.com ↗</a></footer></article>
+<article id="N21" data-topic="numbers" data-state="open">
+<div class="eyebrow"><a class="id" href="#N21" title="Link to entry N21">#N21</a>
+<span>Numbers and accounting · Hypothesis</span><strong>Open question</strong></div>
+<h2>Equal sums on opposite sides of a cord indicate double-entry bookkeeping</h2><p class="scope">KFG’s proposed accounting interpretation</p>
+<dl><div><dt>Supporting evidence</dt><dd>The balance between the two sides is consistent with paired entries.</dd></div><div><dt>Limitations and objections</dt><dd>Different ways of dividing the same total can produce the same equality. Debits and credits have not been identified.</dd></div><div><dt>How to test it</dt><dd>Look for recurring pairs of offsetting transactions and check them against an independent ledger.</dd></div></dl><footer><a href="https://www.khipufieldguide.com/notebook/analyses/equal_sums.html" target="_blank" rel="noopener noreferrer">Source 1 · khipufieldguide.com ↗</a></footer></article>
+<article id="N22" data-topic="numbers" data-state="supported">
+<div class="eyebrow"><a class="id" href="#N22" title="Link to entry N22">#N22</a>
+<span>Numbers and accounting · Hypothesis</span><strong>Supported</strong></div>
+<h2>Separate khipus may preserve parallel versions of one account</h2><p class="scope">Urton’s comparison of AS194 and AS195</p>
+<dl><div><dt>Supporting evidence</dt><dd>The structures and numbers agree almost throughout. Chronicles describe parallel recordkeeping.</dd></div><div><dt>Limitations and objections</dt><dd>Independent checks, direct copies and practice copies all remain plausible.</dd></div><div><dt>How to test it</dt><dd>Verify that the physical objects are distinct and compare systematic discrepancies with independent errors.</dd></div></dl><footer><a href="https://doi.org/10.2307/30042809" target="_blank" rel="noopener noreferrer">Source 1 · doi.org ↗</a> <a href="https://dash.harvard.edu/server/api/core/bitstreams/7312037e-6b09-6bd4-e053-0100007fdf3b/content" target="_blank" rel="noopener noreferrer">Source 2 · dash.harvard.edu ↗</a></footer></article>
+<article id="N23" data-topic="numbers" data-state="supported">
+<div class="eyebrow"><a class="id" href="#N23" title="Link to entry N23">#N23</a>
+<span>Numbers and accounting · Hypothesis</span><strong>Supported</strong></div>
+<h2>Part of a record may have been copied</h2><p class="scope">AS159 and AS173, also AS114 and AS123</p>
+<dl><div><dt>Supporting evidence</dt><dd>Seven positions correspond in the first pair. A matching section of ten cords has been described in the second.</dd></div><div><dt>Limitations and objections</dt><dd>The rest of each record differs. A shared convention can resemble copying.</dd></div><div><dt>How to test it</dt><dd>Estimate how rare the matching segment is across all offsets tested and check structural agreement outside the selected window.</dd></div></dl><footer><a href="https://dash.harvard.edu/server/api/core/bitstreams/7312037e-6b09-6bd4-e053-0100007fdf3b/content" target="_blank" rel="noopener noreferrer">Source 1 · dash.harvard.edu ↗</a></footer></article>
+<article id="N24" data-topic="numbers" data-state="supported">
+<div class="eyebrow"><a class="id" href="#N24" title="Link to entry N24">#N24</a>
+<span>Numbers and accounting · Hypothesis</span><strong>Supported</strong></div>
+<h2>Three khipus may share one numerical passage</h2><p class="scope">UR6, UR9 and UR21 from Chachapoyas</p>
+<dl><div><dt>Supporting evidence</dt><dd>Urton describes a similar segment and proposes a link between the records.</dd></div><div><dt>Limitations and objections</dt><dd>The match cannot determine which record came first or who passed information to whom.</dd></div><div><dt>How to test it</dt><dd>Verify that the objects are physically distinct. Compare order, branching and values against an independently specified null model.</dd></div></dl><footer><a href="https://doi.org/10.2307/30042809" target="_blank" rel="noopener noreferrer">Source 1 · doi.org ↗</a> <a href="https://dash.harvard.edu/server/api/core/bitstreams/7312037e-6b09-6bd4-e053-0100007fdf3b/content" target="_blank" rel="noopener noreferrer">Source 2 · dash.harvard.edu ↗</a></footer></article>
+<article id="N25" data-topic="numbers" data-state="supported">
+<div class="eyebrow"><a class="id" href="#N25" title="Link to entry N25">#N25</a>
+<span>Numbers and accounting · Hypothesis</span><strong>Supported</strong></div>
+<h2>Seven Puruchuco khipus show arithmetic correspondences across three levels</h2><p class="scope">Urton and Brezine’s hierarchy</p>
+<dl><div><dt>Supporting evidence</dt><dd>Some blocks aligned by position and color approximate the sums of blocks on an adjacent level.</dd></div><div><dt>Limitations and objections</dt><dd>There are damaged cords, numerical discrepancies, manually chosen boundaries and inserted empty positions.</dd></div><div><dt>How to test it</dt><dd>Publish every residual, distinguish empty positions from zeros and repeat the calculation with alternative annotations.</dd></div></dl><footer><a href="https://doi.org/10.1126/science.1113426" target="_blank" rel="noopener noreferrer">Source 1 · doi.org ↗</a> <a href="https://mali.pe/wp-content/uploads/2020/11/Coleccion-de-khipus-del-museo-de-Puruchuco.pdf" target="_blank" rel="noopener noreferrer">Source 2 · mali.pe ↗</a> <a href="https://www.khipufieldguide.com/notebook/appendix/notebooks/12%20-%20Replicating%20Purucucho.html" target="_blank" rel="noopener noreferrer">Source 3 · khipufieldguide.com ↗</a></footer></article>
+<article id="N26" data-topic="numbers" data-state="contested">
+<div class="eyebrow"><a class="id" href="#N26" title="Link to entry N26">#N26</a>
+<span>Numbers and accounting · Hypothesis</span><strong>Contested</strong></div>
+<h2>The Puruchuco records show reports moving up an administrative hierarchy</h2><p class="scope">One administrative interpretation of the numerical matches</p>
+<dl><div><dt>Supporting evidence</dt><dd>Smaller quantities are consistent with consolidated totals.</dd></div><div><dt>Limitations and objections</dt><dd>Brezine and Villacorta explicitly allow the reverse process of distributing assigned quotas.</dd></div><div><dt>How to test it</dt><dd>Look for independent dates, a written ledger or a traceable sequence of later corrections. Equalities alone cannot settle the issue.</dd></div></dl><footer><a href="https://doi.org/10.1126/science.1113426" target="_blank" rel="noopener noreferrer">Source 1 · doi.org ↗</a> <a href="https://mali.pe/wp-content/uploads/2020/11/Coleccion-de-khipus-del-museo-de-Puruchuco.pdf" target="_blank" rel="noopener noreferrer">Source 2 · mali.pe ↗</a></footer></article>
+<article id="N27" data-topic="numbers" data-state="open">
+<div class="eyebrow"><a class="id" href="#N27" title="Link to entry N27">#N27</a>
+<span>Numbers and accounting · Hypothesis</span><strong>Open question</strong></div>
+<h2>The Puruchuco levels reflect the allocation of quotas from the top down</h2><p class="scope">An alternative to consolidating reports</p>
+<dl><div><dt>Supporting evidence</dt><dd>A total could have been divided among territorial units.</dd></div><div><dt>Limitations and objections</dt><dd>The same arithmetic describes both division into shares and addition. Even round numbers leave the direction open.</dd></div><div><dt>How to test it</dt><dd>Compare the rules for distributing remainders with those in independently documented quota systems.</dd></div></dl><footer><a href="https://mali.pe/wp-content/uploads/2020/11/Coleccion-de-khipus-del-museo-de-Puruchuco.pdf" target="_blank" rel="noopener noreferrer">Source 1 · mali.pe ↗</a> <a href="https://www.khipufieldguide.com/notebook/appendix/notebooks/12%20-%20Replicating%20Purucucho.html" target="_blank" rel="noopener noreferrer">Source 2 · khipufieldguide.com ↗</a></footer></article>
+<article id="N28" data-topic="numbers" data-state="supported">
+<div class="eyebrow"><a class="id" href="#N28" title="Link to entry N28">#N28</a>
+<span>Numbers and accounting · Hypothesis</span><strong>Supported</strong></div>
+<h2>Two objects with different structures may regroup the same quantities</h2><p class="scope">KH0082 and KH0083 from the Lluta Valley</p>
+<dl><div><dt>Supporting evidence</dt><dd>Thompson proposes a correspondence between 1,830 cords on the first object and 540 on the second, grouped differently.</dd></div><div><dt>Limitations and objections</dt><dd>The comparison omits part of the second object. Matches are approximate, and the AS70 and UR35 descriptions of KH0083 disagree.</dd></div><div><dt>How to test it</dt><dd>Derive the transformation rules from a subset of blocks and test the remaining blocks separately under both descriptions.</dd></div></dl><footer><a href="https://doi.org/10.1080/00776297.2024.2411789" target="_blank" rel="noopener noreferrer">Source 1 · doi.org ↗</a></footer></article>
+<article id="N29" data-topic="numbers" data-state="open">
+<div class="eyebrow"><a class="id" href="#N29" title="Link to entry N29">#N29</a>
+<span>Numbers and accounting · Hypothesis</span><strong>Open question</strong></div>
+<h2>Knots below the first units position may be excluded from numerical totals</h2><p class="scope">The pair KH0082 and KH0083 only</p>
+<dl><div><dt>Supporting evidence</dt><dd>Thompson discusses this convention as a way to reconcile the two records.</dd></div><div><dt>Limitations and objections</dt><dd>The same pair inspired the rule. Excluded knots might encode an additional quantity.</dd></div><div><dt>How to test it</dt><dd>Specify both readings in advance and compare their predictions on another independently linked set of objects.</dd></div></dl><footer><a href="https://doi.org/10.1080/00776297.2024.2411789" target="_blank" rel="noopener noreferrer">Source 1 · doi.org ↗</a></footer></article>
+<article id="N30" data-topic="numbers" data-state="supported">
+<div class="eyebrow"><a class="id" href="#N30" title="Link to entry N30">#N30</a>
+<span>Numbers and accounting · Hypothesis</span><strong>Supported</strong></div>
+<h2>Arithmetic relations can help reunite two fragments</h2><p class="scope">One published case from Medrano and Khosla</p>
+<dl><div><dt>Supporting evidence</dt><dd>The authors report reconstructing a record from separated parts.</dd></div><div><dt>Limitations and objections</dt><dd>A plausible numerical join alone cannot establish a physical match for a new candidate.</dd></div><div><dt>How to test it</dt><dd>Split known complete records in a blind test and measure how often the method joins fragments to similar but unrelated objects.</dd></div></dl><footer><a href="https://doi.org/10.1017/laq.2024.5" target="_blank" rel="noopener noreferrer">Source 1 · doi.org ↗</a></footer></article>
+<article id="N31" data-topic="numbers" data-state="supported">
+<div class="eyebrow"><a class="id" href="#N31" title="Link to entry N31">#N31</a>
+<span>Numbers and accounting · Hypothesis</span><strong>Supported</strong></div>
+<h2>Storehouse records referred to specific crops</h2><p class="scope">The 34 Inkawasi finds in the first publication</p>
+<dl><div><dt>Supporting evidence</dt><dd>Some khipus were found alongside chili peppers, peanuts and beans.</dd></div><div><dt>Limitations and objections</dt><dd>Proximity in a storehouse cannot identify the commodity recorded on any particular cord.</dd></div><div><dt>How to test it</dt><dd>Look for consistent differences between rooms with known crop remains and comparable preservation.</dd></div></dl><footer><a href="https://doi.org/10.7183/1045-6635.26.4.512" target="_blank" rel="noopener noreferrer">Source 1 · doi.org ↗</a> <a href="https://www.gresham.ac.uk/watch-now/knot-just-numbers" target="_blank" rel="noopener noreferrer">Source 2 · gresham.ac.uk ↗</a></footer></article>
+<article id="N32" data-topic="numbers" data-state="open">
+<div class="eyebrow"><a class="id" href="#N32" title="Link to entry N32">#N32</a>
+<span>Numbers and accounting · Hypothesis</span><strong>Open question</strong></div>
+<h2>Inkawasi used standardized units to account for stocks</h2><p class="scope">Inkawasi storehouse records</p>
+<dl><div><dt>Supporting evidence</dt><dd>The authors describe potential recurring units and similar numerical records on physically paired khipus.</dd></div><div><dt>Limitations and objections</dt><dd>Standard packaging or a common deduction rate could also produce repetition.</dd></div><div><dt>How to test it</dt><dd>Compare with independent measures of capacity and examine the distribution for each crop.</dd></div></dl><footer><a href="https://doi.org/10.7183/1045-6635.26.4.512" target="_blank" rel="noopener noreferrer">Source 1 · doi.org ↗</a></footer></article>
+<article id="N33" data-topic="numbers" data-state="documented">
+<div class="eyebrow"><a class="id" href="#N33" title="Link to entry N33">#N33</a>
+<span>Numbers and accounting · Observation</span><strong>Documented</strong></div>
+<h2>A recurring subtraction uses the fixed number 15</h2><p class="scope">UR267A and UR267B from Inkawasi</p>
+<dl><div><dt>Supporting evidence</dt><dd>Repeated triples include 206 − 15 = 191 at positions 11–13 on UR267A.</dd></div><div><dt>Limitations and objections</dt><dd>The terms change order in neighboring records. The purpose of the operation remains unknown.</dd></div><div><dt>How to test it</dt><dd>Test both orientations across the full sample and report every triple that breaks the rule.</dd></div></dl><footer><a href="https://www.gresham.ac.uk/watch-now/knot-just-numbers" target="_blank" rel="noopener noreferrer">Source 1 · gresham.ac.uk ↗</a> <a href="https://doi.org/10.1017/laq.2018.64" target="_blank" rel="noopener noreferrer">Source 2 · doi.org ↗</a></footer></article>
+<article id="N34" data-topic="numbers" data-state="contested">
+<div class="eyebrow"><a class="id" href="#N34" title="Link to entry N34">#N34</a>
+<span>Numbers and accounting · Hypothesis</span><strong>Contested</strong></div>
+<h2>The regular deduction supported storehouse staff</h2><p class="scope">The tax-in-kind hypothesis at Inkawasi</p>
+<dl><div><dt>Supporting evidence</dt><dd>Urton and Chu suggest that running a complex storage system could explain the recurring deductions.</dd></div><div><dt>Limitations and objections</dt><dd>A seed reserve is also plausible. The numbers do not name the recipient.</dd></div><div><dt>How to test it</dt><dd>Compare deductions with independently documented staff rations and seasonal patterns of deliveries.</dd></div></dl><footer><a href="https://doi.org/10.1017/laq.2018.64" target="_blank" rel="noopener noreferrer">Source 1 · doi.org ↗</a> <a href="https://www.gresham.ac.uk/watch-now/knot-just-numbers" target="_blank" rel="noopener noreferrer">Source 2 · gresham.ac.uk ↗</a></footer></article>
+<article id="N35" data-topic="numbers" data-state="open">
+<div class="eyebrow"><a class="id" href="#N35" title="Link to entry N35">#N35</a>
+<span>Numbers and accounting · Hypothesis</span><strong>Open question</strong></div>
+<h2>The fixed deduction set aside seed for planting</h2><p class="scope">An alternative interpretation at Inkawasi</p>
+<dl><div><dt>Supporting evidence</dt><dd>The literature discusses deductions for seed.</dd></div><div><dt>Limitations and objections</dt><dd>The evidence is insufficient to link a single number to both crop type and area planted.</dd></div><div><dt>How to test it</dt><dd>Test whether crop type and the planting cycle predict the deduction when other conditions are held constant.</dd></div></dl><footer><a href="https://www.gresham.ac.uk/watch-now/knot-just-numbers" target="_blank" rel="noopener noreferrer">Source 1 · gresham.ac.uk ↗</a> <a href="https://doi.org/10.1017/laq.2018.64" target="_blank" rel="noopener noreferrer">Source 2 · doi.org ↗</a></footer></article>
+<article id="N36" data-topic="numbers" data-state="contested">
+<div class="eyebrow"><a class="id" href="#N36" title="Link to entry N36">#N36</a>
+<span>Numbers and accounting · Hypothesis</span><strong>Contested</strong></div>
+<h2>Six Santa Valley khipus are linked to the 1670 census</h2><p class="scope">San Pedro de Corongo</p>
+<dl><div><dt>Supporting evidence</dt><dd>The census lists 132 taxpayers and six ayllus. The six objects contain 133 groups of six cords.</dd></div><div><dt>Limitations and objections</dt><dd>The counts differ by one. FitzPatrick proposed another grouping. Recounting a single transcription provides no independent confirmation.</dd></div><div><dt>How to test it</dt><dd>Compare all available alternative censuses from the region and specify penalties for omissions and rearrangements in advance.</dd></div></dl><footer><a href="https://doi.org/10.1215/00141801-4260638" target="_blank" rel="noopener noreferrer">Source 1 · doi.org ↗</a> <a href="https://doi.org/10.1215/00141801-11266328" target="_blank" rel="noopener noreferrer">Source 2 · doi.org ↗</a> <a href="https://arxiv.org/abs/2607.00185v2" target="_blank" rel="noopener noreferrer">Source 3 · arxiv.org ↗</a></footer></article>
+<article id="N37" data-topic="numbers" data-state="open">
+<div class="eyebrow"><a class="id" href="#N37" title="Link to entry N37">#N37</a>
+<span>Numbers and accounting · Hypothesis</span><strong>Open question</strong></div>
+<h2>Part of UR6 represents a two-year calendar</h2><p class="scope">Laguna de los Cóndores, UR006 or KH0242</p>
+<dl><div><dt>Supporting evidence</dt><dd>Urton identifies 730 of 762 pendants in 24 pairs of groups, consistent with two years of 365 days.</dd></div><div><dt>Limitations and objections</dt><dd>The count depends on how loops are classified. Twenty-four synodic months alone do not span 730 days.</dd></div><div><dt>How to test it</dt><dd>Map the loops and account for the unused positions before comparing alternative calendars.</dd></div></dl><footer><a href="https://doi.org/10.2307/972052" target="_blank" rel="noopener noreferrer">Source 1 · doi.org ↗</a> <a href="https://dash.harvard.edu/server/api/core/bitstreams/7312037e-6b09-6bd4-e053-0100007fdf3b/content" target="_blank" rel="noopener noreferrer">Source 2 · dash.harvard.edu ↗</a> <a href="https://www.khipufieldguide.com/catalog/KH0242.html" target="_blank" rel="noopener noreferrer">Source 3 · khipufieldguide.com ↗</a></footer></article>
+<article id="N38" data-topic="numbers" data-state="open">
+<div class="eyebrow"><a class="id" href="#N38" title="Link to entry N38">#N38</a>
+<span>Numbers and accounting · Hypothesis</span><strong>Open question</strong></div>
+<h2>The same object records people who owed tribute</h2><p class="scope">UR6 from the Chachapoyas burial complex</p>
+<dl><div><dt>Supporting evidence</dt><dd>Urton combined calendar and population readings in his analysis of the burial archive.</dd></div><div><dt>Limitations and objections</dt><dd>Accepting the calendar interpretation would still leave individual identities unverified.</dd></div><div><dt>How to test it</dt><dd>Test the population model separately against independent settlement evidence and plausible levels of tribute obligations.</dd></div></dl><footer><a href="https://doi.org/10.2307/972052" target="_blank" rel="noopener noreferrer">Source 1 · doi.org ↗</a> <a href="https://dash.harvard.edu/server/api/core/bitstreams/7312037e-6b09-6bd4-e053-0100007fdf3b/content" target="_blank" rel="noopener noreferrer">Source 2 · dash.harvard.edu ↗</a></footer></article>
+<article id="N39" data-topic="numbers" data-state="open">
+<div class="eyebrow"><a class="id" href="#N39" title="Link to entry N39">#N39</a>
+<span>Numbers and accounting · Hypothesis</span><strong>Open question</strong></div>
+<h2>The hierarchy of ritual ceque lines reflects a calendar sequence recorded on a khipu</h2><p class="scope">Zuidema’s reconstruction of Cusco</p>
+<dl><div><dt>Supporting evidence</dt><dd>The account transmitted through Polo and Cobo describes 41 lines and 328 shrines. Zuidema proposes a correspondence with a sequence of days.</dd></div><div><dt>Limitations and objections</dt><dd>The original khipu is missing. Several calendar schemes could fit the ritual geography.</dd></div><div><dt>How to test it</dt><dd>Compare independently dated festivals against permutations that preserve the geometry and number of lines.</dd></div></dl><footer><a href="https://qhapaqnan.cultura.pe/sites/default/files/articulos/Quipu%20y%20Tocapu%20%28Zuidema%29.pdf" target="_blank" rel="noopener noreferrer">Source 1 · qhapaqnan.cultura.pe ↗</a></footer></article>
+<article id="N40" data-topic="numbers" data-state="open">
+<div class="eyebrow"><a class="id" href="#N40" title="Link to entry N40">#N40</a>
+<span>Numbers and accounting · Hypothesis</span><strong>Open question</strong></div>
+<h2>AS84 may reconcile solar and lunar cycles</h2><p class="scope">Juliana Martins’s exploratory reconstruction</p>
+<dl><div><dt>Supporting evidence</dt><dd>With the chosen grouping, 62 periods of 29.5 days approximate five solar years.</dd></div><div><dt>Limitations and objections</dt><dd>The analyst selected the order and grouping. The findspot is unknown, and other approximations are possible.</dd></div><div><dt>How to test it</dt><dd>Repeat the entire search over groupings on shuffled copies and check for independent lunar phase markers.</dd></div></dl><footer><a href="https://www.gcsu.edu/sites/files/page-assets/node-808/attachments/martins.pdf" target="_blank" rel="noopener noreferrer">Source 1 · gcsu.edu ↗</a></footer></article>
+<article id="N41" data-topic="numbers" data-state="disfavored">
+<div class="eyebrow"><a class="id" href="#N41" title="Link to entry N41">#N41</a>
+<span>Numbers and accounting · Hypothesis</span><strong>Evidence against</strong></div>
+<h2>Leading digits reliably distinguish narrative khipus from accounting records</h2><p class="scope">KFG’s comparison with Benford’s law</p>
+<dl><div><dt>Supporting evidence</dt><dd>KFG compares the distribution of leading digits with the number of sums found.</dd></div><div><dt>Limitations and objections</dt><dd>Even Locke’s verified arithmetic example can fit Benford’s law poorly. Small samples and fixed quotas distort digit frequencies.</dd></div><div><dt>How to test it</dt><dd>First test records classified independently and matched for sample size and range of values.</dd></div></dl><footer><a href="https://www.khipufieldguide.com/notebook/analyses/benford_match.html" target="_blank" rel="noopener noreferrer">Source 1 · khipufieldguide.com ↗</a> <a href="https://en.wikisource.org/wiki/The_Ancient_Quipu,_a_Peruvian_Knot_Record" target="_blank" rel="noopener noreferrer">Source 2 · en.wikisource.org ↗</a></footer></article>
+<article id="N42" data-topic="numbers" data-state="disfavored">
+<div class="eyebrow"><a class="id" href="#N42" title="Link to entry N42">#N42</a>
+<span>Numbers and accounting · Hypothesis</span><strong>Evidence against</strong></div>
+<h2>Matching catalogue entries always represent distinct physical objects</h2><p class="scope">Combining digital catalogues</p>
+<dl><div><dt>Supporting evidence</dt><dd>Two records can have different identifiers and measurements.</dd></div><div><dt>Limitations and objections</dt><dd>KFG has identified and removed multiple descriptions of the same objects.</dd></div><div><dt>How to test it</dt><dd>Check museum numbers, former owners, images and aliases before counting independent cases.</dd></div></dl><footer><a href="https://khipufieldguide.com/notebook/appendix/notebooks/07%20-%20Removing%20Duplicate%20Khipus.html" target="_blank" rel="noopener noreferrer">Source 1 · khipufieldguide.com ↗</a> <a href="https://www.khipufieldguide.com/databook/DatabaseBuild.html" target="_blank" rel="noopener noreferrer">Source 2 · khipufieldguide.com ↗</a></footer></article>
+<article id="N43" data-topic="numbers" data-state="supported">
+<div class="eyebrow"><a class="id" href="#N43" title="Link to entry N43">#N43</a>
+<span>Numbers and accounting · Hypothesis</span><strong>Supported</strong></div>
+<h2>Aligning short passages can identify possible pairs across museums</h2><p class="scope">Contreras’s December 2026 preprint</p>
+<dl><div><dt>Supporting evidence</dt><dd>Among 9,114 selected pairs, the author reports 18 matches in 12 families, including a known Lima–Gothenburg pair.</dd></div><div><dt>Limitations and objections</dt><dd>The threshold, sample selection and null model affect the result. Curators still need to verify the proposed new links.</dd></div><div><dt>How to test it</dt><dd>Repeat the full selection process with other transcriptions, flagging known pairs and multiple descriptions of the same object.</dd></div></dl><footer><a href="https://arxiv.org/abs/2612.08613" target="_blank" rel="noopener noreferrer">Source 1 · arxiv.org ↗</a> <a href="https://khipufieldguide.com/notebook/appendix/notebooks/07%20-%20Removing%20Duplicate%20Khipus.html" target="_blank" rel="noopener noreferrer">Source 2 · khipufieldguide.com ↗</a></footer></article>
+<article id="N44" data-topic="numbers" data-state="disfavored">
+<div class="eyebrow"><a class="id" href="#N44" title="Link to entry N44">#N44</a>
+<span>Numbers and accounting · Hypothesis</span><strong>Evidence against</strong></div>
+<h2>The higher frequency of zeros on dark brown cords must carry meaning</h2><p class="scope">Contreras’s analysis of individual pendants in a preprint</p>
+<dl><div><dt>Supporting evidence</dt><dd>In the raw data, dark cords appear to record zero more often.</dd></div><div><dt>Limitations and objections</dt><dd>The excess falls sharply after accounting for breakage. Fiber type matters, and a chemical cause remains unproven.</dd></div><div><dt>How to test it</dt><dd>Distinguish broken cords from intact unknotted cords and compare estimates within each object by material.</dd></div></dl><footer><a href="https://arxiv.org/abs/2612.08613" target="_blank" rel="noopener noreferrer">Source 1 · arxiv.org ↗</a></footer></article>
+<article id="N45" data-topic="numbers" data-state="disfavored">
+<div class="eyebrow"><a class="id" href="#N45" title="Link to entry N45">#N45</a>
+<span>Numbers and accounting · Hypothesis</span><strong>Evidence against</strong></div>
+<h2>Clustering structural features reliably reveals origin or record type</h2><p class="scope">OKR and KFG models tested in Contreras’s preprints</p>
+<dl><div><dt>Supporting evidence</dt><dd>Initial analyses found distinct groups and promising classification scores.</dd></div><div><dt>Limitations and objections</dt><dd>Results depend on size, catalogue, museum and completeness. The author withdrew the typological interpretation in version 2.</dd></div><div><dt>How to test it</dt><dd>Compare with null corpora, hold out entire institutions and measure how much information remains after accounting for object size.</dd></div></dl><footer><a href="https://arxiv.org/abs/2607.00185v2" target="_blank" rel="noopener noreferrer">Source 1 · arxiv.org ↗</a> <a href="https://arxiv.org/abs/2610.38580" target="_blank" rel="noopener noreferrer">Source 2 · arxiv.org ↗</a></footer></article>
+<article id="N46" data-topic="numbers" data-state="supported">
+<div class="eyebrow"><a class="id" href="#N46" title="Link to entry N46">#N46</a>
+<span>Numbers and accounting · Hypothesis</span><strong>Supported</strong></div>
+<h2>The number of distinct sum types varies with khipu size and recording conventions</h2><p class="scope">The KFG corpus in Contreras’s preprint</p>
+<dl><div><dt>Supporting evidence</dt><dd>Size explained 42–70% of the variance in many derived measures. Results also differed by cataloguer prefix.</dd></div><div><dt>Limitations and objections</dt><dd>Collection composition and the identity of the cataloguer are partly confounded. Causation remains unresolved.</dd></div><div><dt>How to test it</dt><dd>Compare repeated descriptions of the same object and select comparison objects of similar size and completeness.</dd></div></dl><footer><a href="https://arxiv.org/abs/2610.38580" target="_blank" rel="noopener noreferrer">Source 1 · arxiv.org ↗</a> <a href="https://www.khipufieldguide.com/databook/DatabaseBuild.html" target="_blank" rel="noopener noreferrer">Source 2 · khipufieldguide.com ↗</a></footer></article>
+<article id="N47" data-topic="numbers" data-state="open">
+<div class="eyebrow"><a class="id" href="#N47" title="Link to entry N47">#N47</a>
+<span>Numbers and accounting · Hypothesis</span><strong>Open question</strong></div>
+<h2>A khipu from Ica combines solar and lunar counts</h2><p class="scope">Zuidema’s reconstruction</p>
+<dl><div><dt>Supporting evidence</dt><dd>The six values 54, 60, 61, 60, 70 and 60 sum to 365.</dd></div><div><dt>Limitations and objections</dt><dd>The proposed interpretation allows reordering. The total alone cannot establish a lunar cycle.</dd></div><div><dt>How to test it</dt><dd>Preserve the original order, predict the internal boundaries and measure how often all blocks of that length sum to 365.</dd></div></dl><footer><a href="https://amsacta.unibo.it/id/eprint/2350/7/Cap2.pdf" target="_blank" rel="noopener noreferrer">Source 1 · amsacta.unibo.it ↗</a> <a href="https://qhapaqnan.cultura.pe/sites/default/files/articulos/Quipu%20y%20Tocapu%20%28Zuidema%29.pdf" target="_blank" rel="noopener noreferrer">Source 2 · qhapaqnan.cultura.pe ↗</a></footer></article>
+<article id="N48" data-topic="numbers" data-state="open">
+<div class="eyebrow"><a class="id" href="#N48" title="Link to entry N48">#N48</a>
+<span>Numbers and accounting · Hypothesis</span><strong>Open question</strong></div>
+<h2>The Chachapoyas calendar reading may reflect early European influence</h2><p class="scope">Alternating month lengths in Zuidema’s analysis</p>
+<dl><div><dt>Supporting evidence</dt><dd>A short month among groups of 30 and 31 positions reminded the author of February.</dd></div><div><dt>Limitations and objections</dt><dd>The resemblance depends on the grouping and cannot date the object.</dd></div><div><dt>How to test it</dt><dd>Compare independent dates and the frequency of short months in other plausible groupings.</dd></div></dl><footer><a href="https://amsacta.unibo.it/id/eprint/2350/7/Cap2.pdf" target="_blank" rel="noopener noreferrer">Source 1 · amsacta.unibo.it ↗</a> <a href="https://doi.org/10.2307/972052" target="_blank" rel="noopener noreferrer">Source 2 · doi.org ↗</a></footer></article>
+<article id="N49" data-topic="numbers" data-state="open">
+<div class="eyebrow"><a class="id" href="#N49" title="Link to entry N49">#N49</a>
+<span>Numbers and accounting · Hypothesis</span><strong>Open question</strong></div>
+<h2>Knot directions encode the coordinates of stars in the Pleiades</h2><p class="scope">A Pachacamac khipu studied by Saez-Rodriguez</p>
+<dl><div><dt>Supporting evidence</dt><dd>The author divided the record into quadrants and matched pairs of values to celestial coordinates.</dd></div><div><dt>Limitations and objections</dt><dd>Choices of scale, axes, star group and order leave many degrees of freedom. Independent confirmation is lacking.</dd></div><div><dt>How to test it</dt><dd>Fix the transformation before revealing the remaining points and compare the fit with other star groups.</dd></div></dl><footer><a href="https://revista.etnomatematica.org/index.php/RevLatEm/article/view/37" target="_blank" rel="noopener noreferrer">Source 1 · revista.etnomatematica.org ↗</a></footer></article>
+<article id="N50" data-topic="numbers" data-state="open">
+<div class="eyebrow"><a class="id" href="#N50" title="Link to entry N50">#N50</a>
+<span>Numbers and accounting · Hypothesis</span><strong>Open question</strong></div>
+<h2>UR19 may record the Moon’s diameter and distance from Earth</h2><p class="scope">Saez-Rodriguez’s astronomical interpretation</p>
+<dl><div><dt>Supporting evidence</dt><dd>The proposed reconstruction uses a classification of knot types and a conversion of units.</dd></div><div><dt>Limitations and objections</dt><dd>Neither the units nor the astronomical purpose has independent support. Searching enough alternatives can produce close numerical matches.</dd></div><div><dt>How to test it</dt><dd>Establish units from an external source and repeat the full search on similar khipus, accounting for the number of constants sought.</dd></div></dl><footer><a href="https://revista.etnomatematica.org/index.php/RevLatEm/article/view/106" target="_blank" rel="noopener noreferrer">Source 1 · revista.etnomatematica.org ↗</a></footer></article>
+<article id="M01" data-topic="meaning" data-state="disfavored">
+<div class="eyebrow"><a class="id" href="#M01" title="Link to entry M01">#M01</a>
+<span>Signs and culture · Hypothesis</span><strong>Evidence against</strong></div>
+<h2>All khipus are private memory aids that only their makers can understand</h2><p class="scope">Strong version of the claim, across all periods</p>
+<dl><div><dt>Supporting evidence</dt><dd>Personal cues could suffice for confession or oral storytelling.</dd></div><div><dt>Limitations and objections</dt><dd>In Anchucaya, a specialist explained stable accounting categories. In Collata, local people remember an exchange of messages.</dd></div><div><dt>How to test it</dt><dd>Compare how different makers in one community recorded the same kinds of information.</dd></div></dl><footer><a href="https://doi.org/10.1353/tam.2007.0099" target="_blank" rel="noopener noreferrer">Source 1 · doi.org ↗</a> <a href="https://research-repository.st-andrews.ac.uk/handle/10023/9237" target="_blank" rel="noopener noreferrer">Source 2 · research-repository.st-andrews.ac.uk ↗</a> <a href="https://doi.org/10.1086/691682" target="_blank" rel="noopener noreferrer">Source 3 · doi.org ↗</a></footer></article>
+<article id="M02" data-topic="meaning" data-state="supported">
+<div class="eyebrow"><a class="id" href="#M02" title="Link to entry M02">#M02</a>
+<span>Signs and culture · Hypothesis</span><strong>Supported</strong></div>
+<h2>Makers could share signs for concepts without having to represent speech sounds</h2><p class="scope">Numerical khipus in the Inka tradition</p>
+<dl><div><dt>Supporting evidence</dt><dd>Combinations of grouping, color and construction recur. Accounts from Anchucaya explain some of them.</dd></div><div><dt>Limitations and objections</dt><dd>Several systems could use the same features. Reading a record aloud does not establish how the maker encoded it.</dd></div><div><dt>How to test it</dt><dd>Predict categories listed in independent inventories and test whether the predictions hold across languages of description.</dd></div></dl><footer><a href="https://dash.harvard.edu/entities/publication/9d33330d-3b2b-4fec-a8f1-91c310ba2034" target="_blank" rel="noopener noreferrer">Source 1 · dash.harvard.edu ↗</a> <a href="https://research-repository.st-andrews.ac.uk/handle/10023/9237" target="_blank" rel="noopener noreferrer">Source 2 · research-repository.st-andrews.ac.uk ↗</a> <a href="https://www.tandfonline.com/doi/full/10.1080/02757206.2020.1854749" target="_blank" rel="noopener noreferrer">Source 3 · tandfonline.com ↗</a></footer></article>
+<article id="M03" data-topic="meaning" data-state="open">
+<div class="eyebrow"><a class="id" href="#M03" title="Link to entry M03">#M03</a>
+<span>Signs and culture · Hypothesis</span><strong>Open question</strong></div>
+<h2>The physical features of a khipu form a system of binary choices</h2><p class="scope">Gary Urton’s model for Inka khipus</p>
+<dl><div><dt>Supporting evidence</dt><dd>Cord twist, knot direction and attachment orientation each offer observable alternatives.</dd></div><div><dt>Limitations and objections</dt><dd>Manufacturing techniques constrain some of these choices. The number of possible combinations alone cannot tell us how many signs people used.</dd></div><div><dt>How to test it</dt><dd>Measure dependencies between features while holding material and provenance constant.</dd></div></dl><footer><a href="https://www.jstor.org/stable/10.7560/785397" target="_blank" rel="noopener noreferrer">Source 1 · jstor.org ↗</a> <a href="https://dash.harvard.edu/entities/publication/9d33330d-3b2b-4fec-a8f1-91c310ba2034" target="_blank" rel="noopener noreferrer">Source 2 · dash.harvard.edu ↗</a> <a href="https://www.cambridge.org/core/journals/latin-american-antiquity/article/knot-tricks-what-mathematical-knot-theory-can-reveal-about-the-structure-of-khipu-knot-encoding/41EA129948DF7555A99F4B11E57C30F5" target="_blank" rel="noopener noreferrer">Source 3 · cambridge.org ↗</a></footer></article>
+<article id="M04" data-topic="meaning" data-state="open">
+<div class="eyebrow"><a class="id" href="#M04" title="Link to entry M04">#M04</a>
+<span>Signs and culture · Hypothesis</span><strong>Open question</strong></div>
+<h2>The meaning of a contrast depends on its place in the hierarchy</h2><p class="scope">Jon Clindaniel’s model</p>
+<dl><div><dt>Supporting evidence</dt><dd>Pairs of features at the level of the whole khipu, the group, the cord and the knot fit a system of nested categories.</dd></div><div><dt>Limitations and objections</dt><dd>An explanation that fits familiar examples may fail in another archive.</dd></div><div><dt>How to test it</dt><dd>Compare models with and without interactions using independently labeled records from another archive.</dd></div></dl><footer><a href="https://dash.harvard.edu/entities/publication/9d33330d-3b2b-4fec-a8f1-91c310ba2034" target="_blank" rel="noopener noreferrer">Source 1 · dash.harvard.edu ↗</a> <a href="https://dash.harvard.edu/server/api/core/bitstreams/4d1a7a66-75ac-404e-b344-92cc8cfe6497/content#page=81" target="_blank" rel="noopener noreferrer">Source 2 · dash.harvard.edu ↗</a></footer></article>
+<article id="M05" data-topic="meaning" data-state="open">
+<div class="eyebrow"><a class="id" href="#M05" title="Link to entry M05">#M05</a>
+<span>Signs and culture · Hypothesis</span><strong>Open question</strong></div>
+<h2>Local traditions can give the same feature different meanings</h2><p class="scope">Different regions of the Andes</p>
+<dl><div><dt>Supporting evidence</dt><dd>Clindaniel identifies an unusual group from northern Chile in his analysis of color patterns.</dd></div><div><dt>Limitations and objections</dt><dd>The six specimens may differ in age, purpose or cataloging practice.</dd></div><div><dt>How to test it</dt><dd>Control for genre, age and cataloger. Test the pattern at additional sites.</dd></div></dl><footer><a href="https://dash.harvard.edu/server/api/core/bitstreams/4d1a7a66-75ac-404e-b344-92cc8cfe6497/content#page=125" target="_blank" rel="noopener noreferrer">Source 1 · dash.harvard.edu ↗</a> <a href="https://dash.harvard.edu/entities/publication/9d33330d-3b2b-4fec-a8f1-91c310ba2034" target="_blank" rel="noopener noreferrer">Source 2 · dash.harvard.edu ↗</a></footer></article>
+<article id="M06" data-topic="meaning" data-state="open">
+<div class="eyebrow"><a class="id" href="#M06" title="Link to entry M06">#M06</a>
+<span>Signs and culture · Hypothesis</span><strong>Open question</strong></div>
+<h2>Some Collata messages use signs for words and syllables</h2><p class="scope">Two late colonial khipus from San Juan de Collata</p>
+<dl><div><dt>Supporting evidence</dt><dd>Hyland identified 95 distinct combinations of features. Local tradition describes these objects as messages.</dd></div><div><dt>Limitations and objections</dt><dd>A system of nonphonetic categories could also have a large inventory. No one has demonstrated a continuous reading of the text.</dd></div><div><dt>How to test it</dt><dd>Define the units in advance. With the custodians’ permission, test whether the proposed readings recur beyond these two objects.</dd></div></dl><footer><a href="https://doi.org/10.1086/691682" target="_blank" rel="noopener noreferrer">Source 1 · doi.org ↗</a> <a href="https://research-repository.st-andrews.ac.uk/bitstream/handle/10023/12326/Hyland_2017_CA_TwistedCords_AAM.pdf#page=14" target="_blank" rel="noopener noreferrer">Source 2 · research-repository.st-andrews.ac.uk ↗</a></footer></article>
+<article id="M07" data-topic="meaning" data-state="contested">
+<div class="eyebrow"><a class="id" href="#M07" title="Link to entry M07">#M07</a>
+<span>Signs and culture · Hypothesis</span><strong>Contested</strong></div>
+<h2>The last three cords on each khipu spell the ayllu names Alluka and Yakapar</h2><p class="scope">Endings of Collata khipus A and B</p>
+<dl><div><dt>Supporting evidence</dt><dd>Hyland assigns consistent readings to two combinations that recur and links the golden hue called paru to the second name.</dd></div><div><dt>Limitations and objections</dt><dd>Local tradition supplied the first name. The reading allows for alternative color names and omitted sounds.</dd></div><div><dt>How to test it</dt><dd>Specify the segmentation rules, candidate names and permissible sound changes in advance. Estimate the rate of false matches on other endings.</dd></div></dl><footer><a href="https://doi.org/10.1086/691682" target="_blank" rel="noopener noreferrer">Source 1 · doi.org ↗</a> <a href="https://research-repository.st-andrews.ac.uk/bitstream/handle/10023/12326/Hyland_2017_CA_TwistedCords_VoR.pdf?isAllowed=y&amp;sequence=5#page=1" target="_blank" rel="noopener noreferrer">Source 2 · research-repository.st-andrews.ac.uk ↗</a></footer></article>
+<article id="M08" data-topic="meaning" data-state="disfavored">
+<div class="eyebrow"><a class="id" href="#M08" title="Link to entry M08">#M08</a>
+<span>Signs and culture · Hypothesis</span><strong>Evidence against</strong></div>
+<h2>The Naples manuscripts independently confirm an ancient syllabary</h2><p class="scope">The Miccinelli manuscripts and de Sangro’s 1750 publication</p>
+<dl><div><dt>Supporting evidence</dt><dd>The manuscripts and the book describe similar ways of recording syllables.</dd></div><div><dt>Limitations and objections</dt><dd>Domenici traces much of the manuscript material to the book itself. This undermines the claim of independent confirmation.</dd></div><div><dt>How to test it</dt><dd>Look for an independent early tradition and dated objects that follow the same rule.</dd></div></dl><footer><a href="https://tidsskrift.dk/fundogforskning/article/view/118875" target="_blank" rel="noopener noreferrer">Source 1 · tidsskrift.dk ↗</a></footer></article>
+<article id="M09" data-topic="meaning" data-state="disfavored">
+<div class="eyebrow"><a class="id" href="#M09" title="Link to entry M09">#M09</a>
+<span>Signs and culture · Hypothesis</span><strong>Evidence against</strong></div>
+<h2>Most khipus in museums record continuous speech</h2><p class="scope">Khipu Field Guide corpus</p>
+<dl><div><dt>Supporting evidence</dt><dd>Chroniclers report that people passed on stories using khipus. This gives us a reason to test a model of spoken language.</dd></div><div><dt>Limitations and objections</dt><dd>The KFG review finds little support in the distribution of colors and values. The unit of writing remains unknown, and accounting records dominate the sample.</dd></div><div><dt>How to test it</dt><dd>Test several ways of dividing the cords into signs. Compare them with equally sized lists of goods, texts, names and random data.</dd></div></dl><footer><a href="https://doi.org/10.1086/691682" target="_blank" rel="noopener noreferrer">Source 1 · doi.org ↗</a> <a href="https://www.khipufieldguide.com/notebook/analyses/analytical_overview.html" target="_blank" rel="noopener noreferrer">Source 2 · khipufieldguide.com ↗</a></footer></article>
+<article id="M10" data-topic="meaning" data-state="open">
+<div class="eyebrow"><a class="id" href="#M10" title="Link to entry M10">#M10</a>
+<span>Signs and culture · Hypothesis</span><strong>Open question</strong></div>
+<h2>A sequence of topics may have guided the reconstruction of a story</h2><p class="scope">Biographies of rulers in colonial sources</p>
+<dl><div><dt>Supporting evidence</dt><dd>Brokaw identifies shared structural features in two texts that draw on readings of khipus.</dd></div><div><dt>Limitations and objections</dt><dd>A narrator, translator or editor could have selected the details and set their order.</dd></div><div><dt>How to test it</dt><dd>Compare biographies by the same authors that make no claim to draw on khipus.</dd></div></dl><footer><a href="https://doi.org/10.1353/lar.2003.0029" target="_blank" rel="noopener noreferrer">Source 1 · doi.org ↗</a> <a href="https://www.tandfonline.com/doi/full/10.1080/02757206.2020.1854749" target="_blank" rel="noopener noreferrer">Source 2 · tandfonline.com ↗</a></footer></article>
+<article id="M11" data-topic="meaning" data-state="documented">
+<div class="eyebrow"><a class="id" href="#M11" title="Link to entry M11">#M11</a>
+<span>Signs and culture · Observation</span><strong>Documented</strong></div>
+<h2>Witnesses drew on khipus when testifying in court</h2><p class="scope">Early colonial court records</p>
+<dl><div><dt>Supporting evidence</dt><dd>Researchers have studied testimony that refers to khipus and examined changes made by scribes.</dd></div><div><dt>Limitations and objections</dt><dd>Several people mediated the wording of the written record. Linking a particular surviving object to a transcript requires separate evidence.</dd></div><div><dt>How to test it</dt><dd>Compare versions that show corrections and mark the keeper’s own words separately.</dd></div></dl><footer><a href="https://www.tandfonline.com/doi/full/10.1080/02757206.2020.1854749" target="_blank" rel="noopener noreferrer">Source 1 · tandfonline.com ↗</a> <a href="https://research-repository.st-andrews.ac.uk/handle/10023/28761" target="_blank" rel="noopener noreferrer">Source 2 · research-repository.st-andrews.ac.uk ↗</a></footer></article>
+<article id="M12" data-topic="meaning" data-state="documented">
+<div class="eyebrow"><a class="id" href="#M12" title="Link to entry M12">#M12</a>
+<span>Signs and culture · Observation</span><strong>Documented</strong></div>
+<h2>Khipus helped parishioners remember Christian teachings and prepare for confession</h2><p class="scope">Colonial parishes</p>
+<dl><div><dt>Supporting evidence</dt><dd>Charles examines missionaries’ accounts of parishioners using knotted cords.</dd></div><div><dt>Limitations and objections</dt><dd>The use of memory cues tells us little about the meaning of individual knots. Missionary descriptions reflect institutional priorities.</dd></div><div><dt>How to test it</dt><dd>Compare evidence from separate parishes, distinguishing observed practices from instructions to priests.</dd></div></dl><footer><a href="https://doi.org/10.1353/tam.2007.0099" target="_blank" rel="noopener noreferrer">Source 1 · doi.org ↗</a></footer></article>
+<article id="M13" data-topic="meaning" data-state="supported">
+<div class="eyebrow"><a class="id" href="#M13" title="Link to entry M13">#M13</a>
+<span>Signs and culture · Hypothesis</span><strong>Supported</strong></div>
+<h2>Bundles called kaytes on the primary cord may identify the subject of a record</h2><p class="scope">Post-Inka objects, including an example from Huarochirí</p>
+<dl><div><dt>Supporting evidence</dt><dd>Ethnographic testimony and a close study of one bundle suggest it served as a heading.</dd></div><div><dt>Limitations and objections</dt><dd>Decoration, ownership marks and subjects may coincide within a community. Many bundles have been lost.</dd></div><div><dt>How to test it</dt><dd>Compare different subjects within a community and the same subject across owners.</dd></div></dl><footer><a href="https://research-repository.st-andrews.ac.uk/handle/10023/24421" target="_blank" rel="noopener noreferrer">Source 1 · research-repository.st-andrews.ac.uk ↗</a> <a href="https://mali.pe/wp-content/uploads/2020/11/Khipus-en-el-Peru-Colonial-y-Republicano.pdf#page=4" target="_blank" rel="noopener noreferrer">Source 2 · mali.pe ↗</a></footer></article>
+<article id="M14" data-topic="meaning" data-state="open">
+<div class="eyebrow"><a class="id" href="#M14" title="Link to entry M14">#M14</a>
+<span>Signs and culture · Hypothesis</span><strong>Open question</strong></div>
+<h2>Three figure-eight knots on separate introductory cords may stand for Puruchuco</h2><p class="scope">Proposed levels II and III of the Puruchuco archive</p>
+<dl><div><dt>Supporting evidence</dt><dd>Urton and Brezine’s Figure 8 shows a recurring combination outside the arithmetic of the record.</dd></div><div><dt>Limitations and objections</dt><dd>The pattern could also identify a type of report or its recipient. The lowest level lacks this marker.</dd></div><div><dt>How to test it</dt><dd>Define the motif in advance and measure its frequency at other sites with introductory groups of comparable length.</dd></div></dl><footer><a href="https://www.academia.edu/12559815/Information_Control_in_the_Palace_of_Puruchuco_An_Accounting_Hierarchy_in_a_Khipu_Archive_from_Coastal_Peru" target="_blank" rel="noopener noreferrer">Source 1 · academia.edu ↗</a></footer></article>
+<article id="M15" data-topic="meaning" data-state="open">
+<div class="eyebrow"><a class="id" href="#M15" title="Link to entry M15">#M15</a>
+<span>Signs and culture · Hypothesis</span><strong>Open question</strong></div>
+<h2>Recurring triples of values may identify the subjects of records</h2><p class="scope">Related specimens from Chachapoyas</p>
+<dl><div><dt>Supporting evidence</dt><dd>Urton found three-part sequences in matching accounts.</dd></div><div><dt>Limitations and objections</dt><dd>Stable values could also reflect a recurring quota or a standard record format.</dd></div><div><dt>How to test it</dt><dd>Check whether the same triple recurs across events involving a subject whose identity is independently known.</dd></div></dl><footer><a href="https://doi.org/10.2307/30042809" target="_blank" rel="noopener noreferrer">Source 1 · doi.org ↗</a></footer></article>
+<article id="M16" data-topic="meaning" data-state="disfavored">
+<div class="eyebrow"><a class="id" href="#M16" title="Link to entry M16">#M16</a>
+<span>Signs and culture · Hypothesis</span><strong>Evidence against</strong></div>
+<h2>Each color always represents the same concept</h2><p class="scope">A universal reading of the chronicles</p>
+<dl><div><dt>Supporting evidence</dt><dd>Garcilaso associates yellow with gold, white with silver and red with warriors.</dd></div><div><dt>Limitations and objections</dt><dd>Calancha describes different military categories. Ethnography and material studies show that context matters.</dd></div><div><dt>How to test it</dt><dd>Compare a fixed dictionary with local mappings using independent labels cleared for research.</dd></div></dl><footer><a href="https://dash.harvard.edu/server/api/core/bitstreams/4d1a7a66-75ac-404e-b344-92cc8cfe6497/content#page=81" target="_blank" rel="noopener noreferrer">Source 1 · dash.harvard.edu ↗</a> <a href="https://research-repository.st-andrews.ac.uk/handle/10023/9237" target="_blank" rel="noopener noreferrer">Source 2 · research-repository.st-andrews.ac.uk ↗</a> <a href="https://www.mdpi.com/2571-9408/6/3/124" target="_blank" rel="noopener noreferrer">Source 3 · mdpi.com ↗</a></footer></article>
+<article id="M17" data-topic="meaning" data-state="open">
+<div class="eyebrow"><a class="id" href="#M17" title="Link to entry M17">#M17</a>
+<span>Signs and culture · Hypothesis</span><strong>Open question</strong></div>
+<h2>A color may derive its meaning from the colors beside it</h2><p class="scope">Pairs of light and dark colors or solid and composite colors</p>
+<dl><div><dt>Supporting evidence</dt><dd>In Clindaniel’s model, a color’s role varies with the contrast and the level of grouping.</dd></div><div><dt>Limitations and objections</dt><dd>The selection of shades and the effects of fading can create or obscure contrasts.</dd></div><div><dt>How to test it</dt><dd>Compare predictions based on relative and absolute color using independently known roles in collections held out for testing.</dd></div></dl><footer><a href="https://dash.harvard.edu/entities/publication/9d33330d-3b2b-4fec-a8f1-91c310ba2034" target="_blank" rel="noopener noreferrer">Source 1 · dash.harvard.edu ↗</a> <a href="https://dash.harvard.edu/server/api/core/bitstreams/4d1a7a66-75ac-404e-b344-92cc8cfe6497/content#page=81" target="_blank" rel="noopener noreferrer">Source 2 · dash.harvard.edu ↗</a> <a href="https://www.mdpi.com/2571-9408/6/3/124" target="_blank" rel="noopener noreferrer">Source 3 · mdpi.com ↗</a></footer></article>
+<article id="M18" data-topic="meaning" data-state="supported">
+<div class="eyebrow"><a class="id" href="#M18" title="Link to entry M18">#M18</a>
+<span>Signs and culture · Hypothesis</span><strong>Supported</strong></div>
+<h2>Single-color bands indicate individual records and repeated color sequences indicate aggregate records</h2><p class="scope">Labor records from Anchucaya and their potential relevance to Inka collections</p>
+<dl><div><dt>Supporting evidence</dt><dd>Clindaniel’s corpus analysis provides additional support for a local explanation.</dd></div><div><dt>Limitations and objections</dt><dd>Color boundaries can diverge from cord groups, as on khipu 83003. Regional exceptions also occur.</dd></div><div><dt>How to test it</dt><dd>Identify group boundaries without using color. Verify the level of aggregation using external inventories or an independent match.</dd></div></dl><footer><a href="https://research-repository.st-andrews.ac.uk/handle/10023/9237" target="_blank" rel="noopener noreferrer">Source 1 · research-repository.st-andrews.ac.uk ↗</a> <a href="https://dash.harvard.edu/server/api/core/bitstreams/4d1a7a66-75ac-404e-b344-92cc8cfe6497/content#page=131" target="_blank" rel="noopener noreferrer">Source 2 · dash.harvard.edu ↗</a> <a href="https://www.ccincagarcilaso.gob.pe/wp-content/uploads/2023/01/ey-libro-quipus-y-quipucamayoc-codificacion-administracion-antiguo-peru-v2.pdf#page=137" target="_blank" rel="noopener noreferrer">Source 3 · ccincagarcilaso.gob.pe ↗</a> <a href="https://dash.harvard.edu/server/api/core/bitstreams/4d1a7a66-75ac-404e-b344-92cc8cfe6497/content#page=125" target="_blank" rel="noopener noreferrer">Source 4 · dash.harvard.edu ↗</a></footer></article>
+<article id="M19" data-topic="meaning" data-state="open">
+<div class="eyebrow"><a class="id" href="#M19" title="Link to entry M19">#M19</a>
+<span>Signs and culture · Hypothesis</span><strong>Open question</strong></div>
+<h2>The point where a cord changes color may carry meaning</h2><p class="scope">Two-color pendants, including an example in Hannover</p>
+<dl><div><dt>Supporting evidence</dt><dd>Medrano observed two colors meeting inside a long knot.</dd></div><div><dt>Limitations and objections</dt><dd>The join could be a by-product of manufacture.</dd></div><div><dt>How to test it</dt><dd>Compare the proportion of joins inside knots with permutations that account for knot length and available thread length.</dd></div></dl><footer><a href="https://research-repository.st-andrews.ac.uk/bitstream/handle/10023/28761/Thesis-Manuel-Medrano-complete-version.pdf?sequence=2#page=156" target="_blank" rel="noopener noreferrer">Source 1 · research-repository.st-andrews.ac.uk ↗</a></footer></article>
+<article id="M20" data-topic="meaning" data-state="disfavored">
+<div class="eyebrow"><a class="id" href="#M20" title="Link to entry M20">#M20</a>
+<span>Signs and culture · Hypothesis</span><strong>Evidence against</strong></div>
+<h2>A thread’s present appearance always preserves its original pattern</h2><p class="scope">Two Wari objects, 1932.08.0001 and 1932.08.0002</p>
+<dl><div><dt>Supporting evidence</dt><dd>Visual inventories usually describe the color visible today.</dd></div><div><dt>Limitations and objections</dt><dd>Milillo and colleagues detected a hidden second component and remnants of a lost wrapping.</dd></div><div><dt>How to test it</dt><dd>Compare color assignments from conventional photographs with available instrumental measurements.</dd></div></dl><footer><a href="https://www.mdpi.com/2571-9408/6/3/124" target="_blank" rel="noopener noreferrer">Source 1 · mdpi.com ↗</a></footer></article>
+<article id="M21" data-topic="meaning" data-state="supported">
+<div class="eyebrow"><a class="id" href="#M21" title="Link to entry M21">#M21</a>
+<span>Signs and culture · Hypothesis</span><strong>Supported</strong></div>
+<h2>Dye composition may offer additional evidence of a link between two objects</h2><p class="scope">Two Wari objects in one collection</p>
+<dl><div><dt>Supporting evidence</dt><dd>Similar X-ray fluorescence spectra from corresponding wrappings strengthen the case that the two objects form a pair.</dd></div><div><dt>Limitations and objections</dt><dd>A shared workshop or material source could explain the similarity. The meaning of the sign remains unknown.</dd></div><div><dt>How to test it</dt><dd>Estimate how specific the similarity is by comparing other pairs from the same period and area.</dd></div></dl><footer><a href="https://www.mdpi.com/2571-9408/6/3/124" target="_blank" rel="noopener noreferrer">Source 1 · mdpi.com ↗</a></footer></article>
+<article id="M22" data-topic="meaning" data-state="supported">
+<div class="eyebrow"><a class="id" href="#M22" title="Link to entry M22">#M22</a>
+<span>Signs and culture · Hypothesis</span><strong>Supported</strong></div>
+<h2>Ply direction distinguishes an unmarked category from a marked one</h2><p class="scope">A khipu made by an Aymara speaker and documented by Max Uhle in 1895</p>
+<dl><div><dt>Supporting evidence</dt><dd>Hyland compared the maker’s explanation with the object itself. In this reading, S-ply denotes the more highly valued category.</dd></div><div><dt>Limitations and objections</dt><dd>In other collections, ply can be uniform. Manufacturing conventions can dictate its direction.</dd></div><div><dt>How to test it</dt><dd>Measure variation within a single manufacturing tradition and try to predict independently known categories.</dd></div></dl><footer><a href="https://research-repository.st-andrews.ac.uk/handle/10023/6639" target="_blank" rel="noopener noreferrer">Source 1 · research-repository.st-andrews.ac.uk ↗</a> <a href="https://research-repository.st-andrews.ac.uk/handle/10023/28761" target="_blank" rel="noopener noreferrer">Source 2 · research-repository.st-andrews.ac.uk ↗</a></footer></article>
+<article id="M23" data-topic="meaning" data-state="supported">
+<div class="eyebrow"><a class="id" href="#M23" title="Link to entry M23">#M23</a>
+<span>Signs and culture · Hypothesis</span><strong>Supported</strong></div>
+<h2>Knot direction distinguishes the upper and lower halves of a community</h2><p class="scope">The Mangas khipu board</p>
+<dl><div><dt>Supporting evidence</dt><dd>Using names on the board, Hyland, Ware and Clark linked S-knots to Hanan and Z-knots to Urin.</dd></div><div><dt>Limitations and objections</dt><dd>Some cords are missing. The two sides share holes, so the researchers had to infer which side was active.</dd></div><div><dt>How to test it</dt><dd>Recalculate the association under alternative assignments of the active side and group observations by family. Repeat on another board.</dd></div></dl><footer><a href="https://research-portal.st-andrews.ac.uk/en/publications/knot-direction-in-a-khipualphabetic-text-from-the-central-andes/" target="_blank" rel="noopener noreferrer">Source 1 · research-portal.st-andrews.ac.uk ↗</a> <a href="https://research-repository.st-andrews.ac.uk/bitstream/handle/10023/6637/LAQ25_2_Hyland.pdf?isAllowed=y&amp;sequence=1#page=7" target="_blank" rel="noopener noreferrer">Source 2 · research-repository.st-andrews.ac.uk ↗</a> <a href="https://doi.org/10.25222/larr.1032" target="_blank" rel="noopener noreferrer">Source 3 · doi.org ↗</a></footer></article>
+<article id="M24" data-topic="meaning" data-state="documented">
+<div class="eyebrow"><a class="id" href="#M24" title="Link to entry M24">#M24</a>
+<span>Signs and culture · Observation</span><strong>Documented</strong></div>
+<h2>The position of a cord on a board marked whether a person had fulfilled an obligation</h2><p class="scope">Hybrid boards in selected nineteenth-century accounts</p>
+<dl><div><dt>Supporting evidence</dt><dd>An eyewitness describes a cord being pulled tight beside the name of a person who attended a lesson.</dd></div><div><dt>Limitations and objections</dt><dd>A cord may have shifted while the board was in storage.</dd></div><div><dt>How to test it</dt><dd>Compare the sequence of actions in written accounts and historical images cleared for use.</dd></div></dl><footer><a href="https://research-repository.st-andrews.ac.uk/bitstream/handle/10023/6637/LAQ25_2_Hyland.pdf?isAllowed=y&amp;sequence=1#page=6" target="_blank" rel="noopener noreferrer">Source 1 · research-repository.st-andrews.ac.uk ↗</a> <a href="https://doi.org/10.25222/larr.1032" target="_blank" rel="noopener noreferrer">Source 2 · doi.org ↗</a></footer></article>
+<article id="M25" data-topic="meaning" data-state="contested">
+<div class="eyebrow"><a class="id" href="#M25" title="Link to entry M25">#M25</a>
+<span>Signs and culture · Hypothesis</span><strong>Contested</strong></div>
+<h2>Six khipus relate to the 1670 census</h2><p class="scope">Santa Valley, San Pedro de Corongo</p>
+<dl><div><dt>Supporting evidence</dt><dd>The document calls for a khipu record. The headcounts and the main portion of the tribute total are close.</dd></div><div><dt>Limitations and objections</dt><dd>There are 133 groups for 132 tribute payers. Different estimates for two missing values yield 367 or 368. The exact amount also includes reales and a cuartillo.</dd></div><div><dt>How to test it</dt><dd>Assess the fit to the full document under each plausible reconstruction. Compare the fit to other censuses.</dd></div></dl><footer><a href="https://doi.org/10.1215/00141801-4260638" target="_blank" rel="noopener noreferrer">Source 1 · doi.org ↗</a> <a href="https://research-repository.st-andrews.ac.uk/bitstream/handle/10023/28761/Thesis-Manuel-Medrano-complete-version.pdf?isAllowed=y&amp;sequence=2#page=127" target="_blank" rel="noopener noreferrer">Source 2 · research-repository.st-andrews.ac.uk ↗</a> <a href="https://doi.org/10.31235/osf.io/sr8kw_v1" target="_blank" rel="noopener noreferrer">Source 3 · doi.org ↗</a></footer></article>
+<article id="M26" data-topic="meaning" data-state="contested">
+<div class="eyebrow"><a class="id" href="#M26" title="Link to entry M26">#M26</a>
+<span>Signs and culture · Hypothesis</span><strong>Contested</strong></div>
+<h2>The attachment of the first pendant in each group distinguishes social moieties</h2><p class="scope">Six Santa Valley khipus</p>
+<dl><div><dt>Supporting evidence</dt><dd>Researchers have proposed ways to align recto and verso attachments with the grouping of tribute payers.</dd></div><div><dt>Limitations and objections</dt><dd>FitzPatrick proposes a different alignment. Contreras reproduced the pattern from the same transcriptions. Independent labels are lacking.</dd></div><div><dt>How to test it</dt><dd>Account for all plausible groupings and orientations. Check the result against an external register.</dd></div></dl><footer><a href="https://artsandculture.google.com/asset/khipu-procedente-del-valle-del-santa/UgFvS5UkgQ9-Mg?hl=es" target="_blank" rel="noopener noreferrer">Source 1 · artsandculture.google.com ↗</a> <a href="https://research-repository.st-andrews.ac.uk/bitstream/handle/10023/28761/Thesis-Manuel-Medrano-complete-version.pdf?isAllowed=y&amp;sequence=2#page=147" target="_blank" rel="noopener noreferrer">Source 2 · research-repository.st-andrews.ac.uk ↗</a> <a href="https://doi.org/10.31235/osf.io/sr8kw_v1" target="_blank" rel="noopener noreferrer">Source 3 · doi.org ↗</a> <a href="https://arxiv.org/abs/2607.00185v2" target="_blank" rel="noopener noreferrer">Source 4 · arxiv.org ↗</a></footer></article>
+<article id="M27" data-topic="meaning" data-state="open">
+<div class="eyebrow"><a class="id" href="#M27" title="Link to entry M27">#M27</a>
+<span>Signs and culture · Hypothesis</span><strong>Open question</strong></div>
+<h2>A combination of colors identifies a tribute payer by name</h2><p class="scope">Six Santa Valley khipus</p>
+<dl><div><dt>Supporting evidence</dt><dd>The census names nearly all tribute payers, and the cords have distinctive colors.</dd></div><div><dt>Limitations and objections</dt><dd>Similar counts do not establish the order of correspondence. Color might identify a type of tribute or a lineage.</dd></div><div><dt>How to test it</dt><dd>Test for the same name in other records with a known correspondence. Keep the row order fixed once the data are visible.</dd></div></dl><footer><a href="https://doi.org/10.1215/00141801-4260638" target="_blank" rel="noopener noreferrer">Source 1 · doi.org ↗</a> <a href="https://research-repository.st-andrews.ac.uk/bitstream/handle/10023/28761/Thesis-Manuel-Medrano-complete-version.pdf?isAllowed=y&amp;sequence=2#page=127" target="_blank" rel="noopener noreferrer">Source 2 · research-repository.st-andrews.ac.uk ↗</a></footer></article>
+<article id="M28" data-topic="meaning" data-state="supported">
+<div class="eyebrow"><a class="id" href="#M28" title="Link to entry M28">#M28</a>
+<span>Signs and culture · Hypothesis</span><strong>Supported</strong></div>
+<h2>The fiber may come from the species of animal being counted</h2><p class="scope">Herders’ khipus in twentieth-century testimony</p>
+<dl><div><dt>Supporting evidence</dt><dd>One of Carol Mackey’s informants said he chose wool according to the livestock he was recording.</dd></div><div><dt>Limitations and objections</dt><dd>Makers usually used whatever fiber was at hand. Horsehair could mark the death of sheep.</dd></div><div><dt>How to test it</dt><dd>Use published inventories to check consistency across several herds belonging to one owner.</dd></div></dl><footer><a href="https://research-repository.st-andrews.ac.uk/handle/10023/28761" target="_blank" rel="noopener noreferrer">Source 1 · research-repository.st-andrews.ac.uk ↗</a></footer></article>
+<article id="M29" data-topic="meaning" data-state="open">
+<div class="eyebrow"><a class="id" href="#M29" title="Link to entry M29">#M29</a>
+<span>Signs and culture · Hypothesis</span><strong>Open question</strong></div>
+<h2>Human hair may have linked an entry to the person responsible</h2><p class="scope">Santa Valley khipus and later accounts of herders</p>
+<dl><div><dt>Supporting evidence</dt><dd>Radicati reported hair in two khipus and relayed an account of hair being used to assign responsibility.</dd></div><div><dt>Limitations and objections</dt><dd>The contexts differ, the source of the testimony is unclear and no link to individual names has been established.</dd></div><div><dt>How to test it</dt><dd>Reexamine published descriptions and alternative explanations. Avoid inferring personal identities from biological material.</dd></div></dl><footer><a href="https://research-repository.st-andrews.ac.uk/handle/10023/28761" target="_blank" rel="noopener noreferrer">Source 1 · research-repository.st-andrews.ac.uk ↗</a></footer></article>
+<article id="M30" data-topic="meaning" data-state="open">
+<div class="eyebrow"><a class="id" href="#M30" title="Link to entry M30">#M30</a>
+<span>Signs and culture · Hypothesis</span><strong>Open question</strong></div>
+<h2>Rare agave-fiber pendants may indicate high social rank</h2><p class="scope">Milillo’s hypothesis as reviewed by Medrano</p>
+<dl><div><dt>Supporting evidence</dt><dd>An unusual material in a mixed record could distinguish the hanan category.</dd></div><div><dt>Limitations and objections</dt><dd>Repairs, fiber availability and a different method of manufacture are alternative explanations.</dd></div><div><dt>How to test it</dt><dd>Compare cords of the same type against independently established rank.</dd></div></dl><footer><a href="https://research-repository.st-andrews.ac.uk/bitstream/handle/10023/28761/Thesis-Manuel-Medrano-complete-version.pdf?isAllowed=y&amp;sequence=2#page=99" target="_blank" rel="noopener noreferrer">Source 1 · research-repository.st-andrews.ac.uk ↗</a></footer></article>
+<article id="M31" data-topic="meaning" data-state="open">
+<div class="eyebrow"><a class="id" href="#M31" title="Link to entry M31">#M31</a>
+<span>Signs and culture · Hypothesis</span><strong>Open question</strong></div>
+<h2>Food found near a khipu can identify the commodity it records</h2><p class="scope">Inkawasi in the Cañete Valley</p>
+<dl><div><dt>Supporting evidence</dt><dd>Excavators found some of the 34 objects studied alongside chili peppers, peanuts or black beans.</dd></div><div><dt>Limitations and objections</dt><dd>A storeroom context cannot link a commodity to a specific cord. One record could cover several goods.</dd></div><div><dt>How to test it</dt><dd>Distinguish direct physical contact from proximity in a room. Test the association in separate storage areas.</dd></div></dl><footer><a href="https://doi.org/10.7183/1045-6635.26.4.512" target="_blank" rel="noopener noreferrer">Source 1 · doi.org ↗</a></footer></article>
+<article id="M32" data-topic="meaning" data-state="open">
+<div class="eyebrow"><a class="id" href="#M32" title="Link to entry M32">#M32</a>
+<span>Signs and culture · Hypothesis</span><strong>Open question</strong></div>
+<h2>A single reading direction applies to all objects</h2><p class="scope">Cord numbering in catalogs</p>
+<dl><div><dt>Supporting evidence</dt><dd>The Khipu Field Guide cites the role of white cords as evidence for the Aschers’ reading direction.</dd></div><div><dt>Limitations and objections</dt><dd>The observer chooses the orientation of a drawing. The order of manufacture may differ from the order of reading.</dd></div><div><dt>How to test it</dt><dd>Test both directions and adjust for trying both. Analyze objects with an independently identified starting point separately.</dd></div></dl><footer><a href="https://www.khipufieldguide.com/notebook/analyses/analytical_overview.html" target="_blank" rel="noopener noreferrer">Source 1 · khipufieldguide.com ↗</a> <a href="https://www.tandfonline.com/doi/full/10.1080/00776297.2024.2411789" target="_blank" rel="noopener noreferrer">Source 2 · tandfonline.com ↗</a></footer></article>
+<article id="M33" data-topic="meaning" data-state="disfavored">
+<div class="eyebrow"><a class="id" href="#M33" title="Link to entry M33">#M33</a>
+<span>Signs and culture · Hypothesis</span><strong>Evidence against</strong></div>
+<h2>Every visually distinct knot shape represents a different sign</h2><p class="scope">Inka knot forms and their variants</p>
+<dl><div><dt>Supporting evidence</dt><dd>Catalogs distinguish several forms and record unusual variants.</dd></div><div><dt>Limitations and objections</dt><dd>FitzPatrick showed that some forms can change into others without untying. Observers may also misclassify knots.</dd></div><div><dt>How to test it</dt><dd>Repeat the analysis with equivalent forms grouped together and with independently verified images.</dd></div></dl><footer><a href="https://www.cambridge.org/core/journals/latin-american-antiquity/article/knot-tricks-what-mathematical-knot-theory-can-reveal-about-the-structure-of-khipu-knot-encoding/41EA129948DF7555A99F4B11E57C30F5" target="_blank" rel="noopener noreferrer">Source 1 · cambridge.org ↗</a> <a href="https://research-portal.st-andrews.ac.uk/en/publications/knot-anomalies-on-inka-khipus-revising-lockes-knot-typology/" target="_blank" rel="noopener noreferrer">Source 2 · research-portal.st-andrews.ac.uk ↗</a></footer></article>
+<article id="M34" data-topic="meaning" data-state="open">
+<div class="eyebrow"><a class="id" href="#M34" title="Link to entry M34">#M34</a>
+<span>Signs and culture · Hypothesis</span><strong>Open question</strong></div>
+<h2>A change in the orientation of a long knot may have marked a correction</h2><p class="scope">Reconstructing revisions to records</p>
+<dl><div><dt>Supporting evidence</dt><dd>Medrano proposes testing this association. FitzPatrick shows that a knot can change form.</dd></div><div><dt>Limitations and objections</dt><dd>Handling in storage could have caused the change. Physical feasibility alone cannot establish intent.</dd></div><div><dt>How to test it</dt><dd>For a confirmed pair, compare exact positions against documented corrections.</dd></div></dl><footer><a href="https://research-repository.st-andrews.ac.uk/handle/10023/28761" target="_blank" rel="noopener noreferrer">Source 1 · research-repository.st-andrews.ac.uk ↗</a> <a href="https://www.cambridge.org/core/journals/latin-american-antiquity/article/knot-tricks-what-mathematical-knot-theory-can-reveal-about-the-structure-of-khipu-knot-encoding/41EA129948DF7555A99F4B11E57C30F5" target="_blank" rel="noopener noreferrer">Source 2 · cambridge.org ↗</a></footer></article>
+<article id="M35" data-topic="meaning" data-state="open">
+<div class="eyebrow"><a class="id" href="#M35" title="Link to entry M35">#M35</a>
+<span>Signs and culture · Hypothesis</span><strong>Open question</strong></div>
+<h2>Extra knots lower down a pendant form a distinct class of marks</h2><p class="scope">So-called nether knots</p>
+<dl><div><dt>Supporting evidence</dt><dd>Hyland reports these knots on more than a fifth of the khipus in the database version she studied.</dd></div><div><dt>Limitations and objections</dt><dd>The form recurs, but it could serve a practical purpose in cord construction.</dd></div><div><dt>How to test it</dt><dd>Measure associations with distance from the end of the pendant, wear and group boundaries.</dd></div></dl><footer><a href="https://research-portal.st-andrews.ac.uk/en/publications/knot-anomalies-on-inka-khipus-revising-lockes-knot-typology/" target="_blank" rel="noopener noreferrer">Source 1 · research-portal.st-andrews.ac.uk ↗</a> <a href="https://www.cambridge.org/core/journals/latin-american-antiquity/article/knot-tricks-what-mathematical-knot-theory-can-reveal-about-the-structure-of-khipu-knot-encoding/41EA129948DF7555A99F4B11E57C30F5" target="_blank" rel="noopener noreferrer">Source 2 · cambridge.org ↗</a></footer></article>
+<article id="M36" data-topic="meaning" data-state="supported">
+<div class="eyebrow"><a class="id" href="#M36" title="Link to entry M36">#M36</a>
+<span>Signs and culture · Hypothesis</span><strong>Supported</strong></div>
+<h2>Groups of pendant cords serve as units of record</h2><p class="scope">Inka accounting khipus</p>
+<dl><div><dt>Supporting evidence</dt><dd>Gaps, color sequences and shared top cords mark groups. The Aschers and Radicati discuss their structure.</dd></div><div><dt>Limitations and objections</dt><dd>Different boundary markers can conflict, and cords may shift.</dd></div><div><dt>How to test it</dt><dd>On previously unseen objects, mark boundaries using a single feature and measure agreement with the other features.</dd></div></dl><footer><a href="https://research-repository.st-andrews.ac.uk/handle/10023/28761" target="_blank" rel="noopener noreferrer">Source 1 · research-repository.st-andrews.ac.uk ↗</a> <a href="https://www.ccincagarcilaso.gob.pe/wp-content/uploads/2023/01/ey-libro-quipus-y-quipucamayoc-codificacion-administracion-antiguo-peru-v2.pdf#page=137" target="_blank" rel="noopener noreferrer">Source 2 · ccincagarcilaso.gob.pe ↗</a></footer></article>
+<article id="M37" data-topic="meaning" data-state="open">
+<div class="eyebrow"><a class="id" href="#M37" title="Link to entry M37">#M37</a>
+<span>Signs and culture · Hypothesis</span><strong>Open question</strong></div>
+<h2>Parallel groups allow readers to recover divinatory messages</h2><p class="scope">Radicati’s proposal</p>
+<dl><div><dt>Supporting evidence</dt><dd>Parallel rows and several ways of grouping the cords prompted the idea.</dd></div><div><dt>Limitations and objections</dt><dd>Accounting records also exhibit parallel structures. The hypothesis makes no prediction unique to divination.</dd></div><div><dt>How to test it</dt><dd>Look for an independent account of a specific procedure that refers to a surviving object.</dd></div></dl><footer><a href="https://research-repository.st-andrews.ac.uk/handle/10023/28761" target="_blank" rel="noopener noreferrer">Source 1 · research-repository.st-andrews.ac.uk ↗</a></footer></article>
+<article id="M38" data-topic="meaning" data-state="supported">
+<div class="eyebrow"><a class="id" href="#M38" title="Link to entry M38">#M38</a>
+<span>Signs and culture · Hypothesis</span><strong>Supported</strong></div>
+<h2>Wari cord-keeping techniques may be ancestral to the Inka tradition</h2><p class="scope">The Middle Horizon and later periods in the Andes</p>
+<dl><div><dt>Supporting evidence</dt><dd>Urton compared eight early objects with later methods of keeping records on cords.</dd></div><div><dt>Limitations and objections</dt><dd>The long interval and differences in wrapping leave the continuity of meaning unresolved.</dd></div><div><dt>How to test it</dt><dd>Compare the construction of dated specimens from intervening periods without assuming a shared vocabulary.</dd></div></dl><footer><a href="https://doi.org/10.1017/S0003598X00050316" target="_blank" rel="noopener noreferrer">Source 1 · doi.org ↗</a> <a href="https://www.mdpi.com/2571-9408/6/3/124" target="_blank" rel="noopener noreferrer">Source 2 · mdpi.com ↗</a></footer></article>
+<article id="M39" data-topic="meaning" data-state="documented">
+<div class="eyebrow"><a class="id" href="#M39" title="Link to entry M39">#M39</a>
+<span>Signs and culture · Observation</span><strong>Documented</strong></div>
+<h2>Boards recorded labor, equipment and assessments of participation in an irrigation ritual</h2><p class="scope">San Pedro de Casta in the twentieth century</p>
+<dl><div><dt>Supporting evidence</dt><dd>Tello and Miranda’s account and the local Entablo manuscript document the use of boards during the Champería.</dd></div><div><dt>Limitations and objections</dt><dd>These sources describe the procedure but do not identify the meaning of every cord.</dd></div><div><dt>How to test it</dt><dd>For each obligation, distinguish explicit references to the board from a researcher’s reconstruction.</dd></div></dl><footer><a href="https://doi.org/10.25222/larr.1032" target="_blank" rel="noopener noreferrer">Source 1 · doi.org ↗</a></footer></article>
+<article id="M40" data-topic="meaning" data-state="supported">
+<div class="eyebrow"><a class="id" href="#M40" title="Link to entry M40">#M40</a>
+<span>Signs and culture · Hypothesis</span><strong>Supported</strong></div>
+<h2>Boards may have recorded men’s and women’s contributions separately</h2><p class="scope">Rituals in Casta</p>
+<dl><div><dt>Supporting evidence</dt><dd>The Entablo manuscript distinguishes groups of participants and kinds of offerings.</dd></div><div><dt>Limitations and objections</dt><dd>This local practice gives no basis for assuming a universal gender marker on Inka objects.</dd></div><div><dt>How to test it</dt><dd>Compare lists of participants and duties across rituals from the same period.</dd></div></dl><footer><a href="https://doi.org/10.25222/larr.1032" target="_blank" rel="noopener noreferrer">Source 1 · doi.org ↗</a></footer></article>
+<article id="M41" data-topic="meaning" data-state="documented">
+<div class="eyebrow"><a class="id" href="#M41" title="Link to entry M41">#M41</a>
+<span>Signs and culture · Observation</span><strong>Documented</strong></div>
+<h2>Khipus serve as emblems of authority for ayllu leaders</h2><p class="scope">Ethnographic accounts from Tupicocha</p>
+<dl><div><dt>Supporting evidence</dt><dd>Accounts describe leaders wearing khipus during the transfer of authority.</dd></div><div><dt>Limitations and objections</dt><dd>The modern ceremonial role cannot tell us what the knots meant in earlier use.</dd></div><div><dt>How to test it</dt><dd>Document the earlier accounting role and later ceremonial use separately.</dd></div></dl><footer><a href="https://www.jstor.org/stable/j.ctv11hpp2t" target="_blank" rel="noopener noreferrer">Source 1 · jstor.org ↗</a> <a href="https://mali.pe/wp-content/uploads/2020/11/Khipus-en-el-Peru-Colonial-y-Republicano.pdf#page=4" target="_blank" rel="noopener noreferrer">Source 2 · mali.pe ↗</a></footer></article>
+<article id="M42" data-topic="meaning" data-state="documented">
+<div class="eyebrow"><a class="id" href="#M42" title="Link to entry M42">#M42</a>
+<span>Signs and culture · Observation</span><strong>Documented</strong></div>
+<h2>A collection of cords serves as a messenger carrying prayers in local accounts</h2><p class="scope">San Cristóbal de Rapaz</p>
+<dl><div><dt>Supporting evidence</dt><dd>Hyland reports a local explanation of the ritual object as a messenger.</dd></div><div><dt>Limitations and objections</dt><dd>The testimony describes a ritual role. It leaves open whether anyone represented the sounds of a prayer in the cords.</dd></div><div><dt>How to test it</dt><dd>Keep the interpretation tied to the specific testimony and discuss it with the custodians.</dd></div></dl><footer><a href="https://mali.pe/wp-content/uploads/2020/11/Khipus-en-el-Peru-Colonial-y-Republicano.pdf#page=4" target="_blank" rel="noopener noreferrer">Source 1 · mali.pe ↗</a> <a href="https://www.cambridge.org/core/journals/advances-in-archaeological-practice/article/connecting-objects-and-literature-a-case-study-with-khipus-the-khipubiblio-crossreference/2736F37CFEC0FD9A041B6B92B8D5BEA5" target="_blank" rel="noopener noreferrer">Source 2 · cambridge.org ↗</a></footer></article>
+<article id="M43" data-topic="meaning" data-state="documented">
+<div class="eyebrow"><a class="id" href="#M43" title="Link to entry M43">#M43</a>
+<span>Signs and culture · Observation</span><strong>Documented</strong></div>
+<h2>Differences between digital descriptions can reflect how observers recorded an object</h2><p class="scope">KH0083, recorded as AS70 and UR35</p>
+<dl><div><dt>Supporting evidence</dt><dd>Thompson compared two descriptions of the same object. Different generations of catalogs cover different features.</dd></div><div><dt>Limitations and objections</dt><dd>In some cases, the physical condition of the object may also have changed.</dd></div><div><dt>How to test it</dt><dd>Link descriptions by physical object and measure agreement between observers for each feature.</dd></div></dl><footer><a href="https://www.tandfonline.com/doi/abs/10.1080/00776297.2024.2411789" target="_blank" rel="noopener noreferrer">Source 1 · tandfonline.com ↗</a> <a href="https://www.khipufieldguide.com/notebook/analyses/analytical_overview.html" target="_blank" rel="noopener noreferrer">Source 2 · khipufieldguide.com ↗</a> <a href="https://zenodo.org/records/20275992" target="_blank" rel="noopener noreferrer">Source 3 · zenodo.org ↗</a></footer></article>
+<article id="A01" data-topic="ai" data-state="work">
+<div class="eyebrow"><a class="id" href="#A01" title="Link to entry A01">#A01</a>
+<span>AI and computational methods · Research project</span><strong>Reported by authors</strong></div>
+<h2>Knot Language</h2><p class="scope">MIT Khipu Research Group · 2007 · Project</p>
+<dl><div><dt>Method</dt><dd>Computational methods, linguistics and reconstruction of sample khipus</dd></div><div><dt>Reported findings</dt><dd>The research group formed after a course in January 2007.</dd></div><div><dt>Limitations</dt><dd>The project page gives no evaluation of a translation model.</dd></div></dl><footer><a href="https://projects.csail.mit.edu/khipu/" target="_blank" rel="noopener noreferrer">Study · projects.csail.mit.edu ↗</a></footer></article>
+<article id="A02" data-topic="ai" data-state="work">
+<div class="eyebrow"><a class="id" href="#A02" title="Link to entry A02">#A02</a>
+<span>AI and computational methods · Research project</span><strong>Reported by authors</strong></div>
+<h2>How Can Data Science Contribute to Understanding the Khipu Code?</h2><p class="scope">Manuel Medrano, Ashok Khosla · 2024 · Journal article</p>
+<dl><div><dt>Method</dt><dd>Search for the Aschers’ arithmetic relations in 650 Khipu Field Guide (KFG) records</dd></div><div><dt>Reported findings</dt><dd>The authors found these relations in at least 74% of the sample, matched two fragments and proposed that white cords mark the boundaries of groups of sum cords.</dd></div><div><dt>Limitations</dt><dd>The detection rate alone cannot tell us how many sums were intentional. See A16.</dd></div></dl><footer><a href="https://www.cambridge.org/core/journals/latin-american-antiquity/article/how-can-data-science-contribute-to-understanding-the-khipu-code/E2D0E68A0515F3F9582A23C63693F4CE" target="_blank" rel="noopener noreferrer">Study · cambridge.org ↗</a> <a href="https://github.com/khipufieldguide/data-science-khipu-article" target="_blank" rel="noopener noreferrer">Code · github.com ↗</a></footer></article>
+<article id="A03" data-topic="ai" data-state="work">
+<div class="eyebrow"><a class="id" href="#A03" title="Link to entry A03">#A03</a>
+<span>AI and computational methods · Research project</span><strong>Reported by authors</strong></div>
+<h2>Khipu Field Guide — Analytical Overview</h2><p class="scope">Ashok Khosla · 2026 · Online notebooks</p>
+<dl><div><dt>Method</dt><dd>Clustering textual representations, similarity measures and images of khipu diagrams</dd></div><div><dt>Reported findings</dt><dd>Some objects grouped together, including possible calendars. Hierarchical clustering gave poor results.</dd></div><div><dt>Limitations</dt><dd>Dimensions and recurring shapes may determine clusters regardless of the objects’ function.</dd></div></dl><footer><a href="https://www.khipufieldguide.com/notebook/analyses/analytical_overview.html" target="_blank" rel="noopener noreferrer">Study · khipufieldguide.com ↗</a> <a href="https://www.khipufieldguide.com/notebook/Khipu_EDA.html" target="_blank" rel="noopener noreferrer">Code · khipufieldguide.com ↗</a></footer></article>
+<article id="A04" data-topic="ai" data-state="work">
+<div class="eyebrow"><a class="id" href="#A04" title="Link to entry A04">#A04</a>
+<span>AI and computational methods · Research project</span><strong>Reported by authors</strong></div>
+<h2>Colorful Insights from an AI Khipukamayuq</h2><p class="scope">Jon Clindaniel · 2024 · Preprint, in press</p>
+<dl><div><dt>Method</dt><dd>BERT trained to predict masked cord colors in Open Khipu Repository (OKR) 2.0.0 sequences and produce contextual embeddings</dd></div><div><dt>Reported findings</dt><dd>The author interprets nearby vectors as evidence of shared semantic domains and suggests that some colors have multiple meanings.</dd></div><div><dt>Limitations</dt><dd>Similar patterns emerge without training. See A05.</dd></div></dl><footer><a href="https://doi.org/10.31235/osf.io/4p7s5" target="_blank" rel="noopener noreferrer">Study · doi.org ↗</a> <a href="https://github.com/jonclindaniel/colorful-ai-khipukamayuq" target="_blank" rel="noopener noreferrer">Code · github.com ↗</a></footer></article>
+<article id="A05" data-topic="ai" data-state="work">
+<div class="eyebrow"><a class="id" href="#A05" title="Link to entry A05">#A05</a>
+<span>AI and computational methods · Research project</span><strong>Reported by authors</strong></div>
+<h2>Study 03 — Color BERT random init control</h2><p class="scope">takzen · 2026 · GitHub audit</p>
+<dl><div><dt>Method</dt><dd>Random weights, color frequency controls and training on shuffled colors</dd></div><div><dt>Reported findings</dt><dd>Even after shuffling, the matrix of similarities between colors correlated with the original model’s matrix at about 0.85.</dd></div><div><dt>Limitations</dt><dd>The released checkpoint failed to reproduce the published embeddings for the four colors tested. The audit assesses the method.</dd></div></dl><footer><a href="https://github.com/takzen/undeciphered/tree/main/studies/khipu/03-color-bert-random-init-control" target="_blank" rel="noopener noreferrer">Study · github.com ↗</a> <a href="https://github.com/takzen/undeciphered" target="_blank" rel="noopener noreferrer">Code · github.com ↗</a></footer></article>
+<article id="A06" data-topic="ai" data-state="work">
+<div class="eyebrow"><a class="id" href="#A06" title="Link to entry A06">#A06</a>
+<span>AI and computational methods · Research project</span><strong>Reported by authors</strong></div>
+<h2>Structural Pattern Mining in Inka Khipus — OKR v1</h2><p class="scope">Maria Contreras · 2026 · Preprint, superseded by v2</p>
+<dl><div><dt>Method</dt><dd>UMAP, HDBSCAN and XGBoost applied to 619 objects with 27 features</dd></div><div><dt>Reported findings</dt><dd>The first version reported three clusters and an F1 score of 0.86 for the Late Horizon class.</dd></div><div><dt>Limitations</dt><dd>The author withdrew the imperial style interpretation. See A07 and A08.</dd></div></dl><footer><a href="https://arxiv.org/abs/2607.00185v1" target="_blank" rel="noopener noreferrer">Study · arxiv.org ↗</a> <a href="https://github.com/Disentangle-Lab/Khipu-ML" target="_blank" rel="noopener noreferrer">Code · github.com ↗</a></footer></article>
+<article id="A07" data-topic="ai" data-state="work">
+<div class="eyebrow"><a class="id" href="#A07" title="Link to entry A07">#A07</a>
+<span>AI and computational methods · Research project</span><strong>Reported by authors</strong></div>
+<h2>Verification of Khipu-ML</h2><p class="scope">Steven Fazzio · 2026 · GitHub audit</p>
+<dl><div><dt>Method</dt><dd>Repeated the analysis and examined cord twist codes, museum affiliations and empty records</dd></div><div><dt>Reported findings</dt><dd>The audit found systematic differences between cataloging practices.</dd></div><div><dt>Limitations</dt><dd>Provenance metadata and documentation quality are confounded.</dd></div></dl><footer><a href="https://github.com/Disentangle-Lab/Khipu-ML/issues/4" target="_blank" rel="noopener noreferrer">Study · github.com ↗</a> <a href="https://github.com/stevenfazzio/Khipu-ML/tree/okr-verification/verification" target="_blank" rel="noopener noreferrer">Code · github.com ↗</a></footer></article>
+<article id="A08" data-topic="ai" data-state="work">
+<div class="eyebrow"><a class="id" href="#A08" title="Link to entry A08">#A08</a>
+<span>AI and computational methods · Research project</span><strong>Reported by authors</strong></div>
+<h2>Structural Pattern Mining in Inka Khipus — An Audit, v2</h2><p class="scope">Maria Contreras · 2026 · Preprint</p>
+<dl><div><dt>Method</dt><dd>Tests in the original feature space, sequential exclusions and cross-validation grouped by institution</dd></div><div><dt>Reported findings</dt><dd>The silhouette score was 0.82 in the UMAP projection and 0.06 in the original space. Documentation features predicted cluster membership with 91.4% accuracy against a 71.6% baseline.</dd></div><div><dt>Limitations</dt><dd>Recounting the six Santa Valley khipus from the same transcriptions cannot independently verify their meaning.</dd></div></dl><footer><a href="https://arxiv.org/abs/2607.00185v2" target="_blank" rel="noopener noreferrer">Study · arxiv.org ↗</a> <a href="https://github.com/Disentangle-Lab/Khipu-ML" target="_blank" rel="noopener noreferrer">Code · github.com ↗</a></footer></article>
+<article id="A09" data-topic="ai" data-state="work">
+<div class="eyebrow"><a class="id" href="#A09" title="Link to entry A09">#A09</a>
+<span>AI and computational methods · Research project</span><strong>Reported by authors</strong></div>
+<h2>Structural Pattern Mining in Inka Khipus — A KFG Re-Analysis</h2><p class="scope">Maria Contreras · 2026 · Preprint</p>
+<dl><div><dt>Method</dt><dd>Analysis of 650 objects with size and cataloger controls, null models and a search for spatial blocks of S/Z knots</dd></div><div><dt>Reported findings</dt><dd>Size explained 42–70% of the variance in several structural counts. The search recovered 8 of 10 known calendar candidates and proposed 34 more.</dd></div><div><dt>Limitations</dt><dd>Clustering across the full corpus did no better than two null models. The candidates’ function remains open.</dd></div></dl><footer><a href="https://arxiv.org/abs/2610.38580" target="_blank" rel="noopener noreferrer">Study · arxiv.org ↗</a></footer></article>
+<article id="A10" data-topic="ai" data-state="work">
+<div class="eyebrow"><a class="id" href="#A10" title="Link to entry A10">#A10</a>
+<span>AI and computational methods · Research project</span><strong>Reported by authors</strong></div>
+<h2>Parallel Ledgers and Damaged Signs in a Digital Khipu Corpus</h2><p class="scope">Maria Contreras · 2026 · Preprint</p>
+<dl><div><dt>Method</dt><dd>Smith–Waterman local alignment of 9,114 pairs drawn from 405 eligible objects, calibrated against 1,000 null corpora</dd></div><div><dt>Reported findings</dt><dd>The study reported 18 hits in 12 families. Among 36,992 pendants, the breakage rate for dark brown cords was 24.35 percentage points higher.</dd></div><div><dt>Limitations</dt><dd>The Berlin and Paris–Lima cases need checks for distinct physical objects and earlier reports. The cause of breakage remains uncertain.</dd></div></dl><footer><a href="https://arxiv.org/abs/2612.08613" target="_blank" rel="noopener noreferrer">Study · arxiv.org ↗</a> <a href="https://github.com/Disentangle-Lab/khipu-semantic-alignment" target="_blank" rel="noopener noreferrer">Code · github.com ↗</a></footer></article>
+<article id="A11" data-topic="ai" data-state="work">
+<div class="eyebrow"><a class="id" href="#A11" title="Link to entry A11">#A11</a>
+<span>AI and computational methods · Research project</span><strong>Reported by authors</strong></div>
+<h2>Within-khipu structural grammar</h2><p class="scope">Maria Contreras · 2026 · Code and report</p>
+<dl><div><dt>Method</dt><dd>Within-khipu permutations and circular shifts on 512 objects</dd></div><div><dt>Reported findings</dt><dd>After Benjamini–Hochberg correction, colors repeated by position in 133 of 299 khipus and numerical patterns in 133 of 326.</dd></div><div><dt>Limitations</dt><dd>The test requires groups of equal size, which limits generalization.</dd></div></dl><footer><a href="https://doi.org/10.5281/zenodo.24619730" target="_blank" rel="noopener noreferrer">Study · doi.org ↗</a> <a href="https://github.com/Disentangle-Lab/khipu-intra-grammar" target="_blank" rel="noopener noreferrer">Code · github.com ↗</a></footer></article>
+<article id="A12" data-topic="ai" data-state="work">
+<div class="eyebrow"><a class="id" href="#A12" title="Link to entry A12">#A12</a>
+<span>AI and computational methods · Research project</span><strong>Reported by authors</strong></div>
+<h2>Structural Graphs of Andean Khipus</h2><p class="scope">Maria Contreras · 2026 · Code and report</p>
+<dl><div><dt>Method</dt><dd>Directed graphs of parent and subsidiary cords with controls for preservation</dd></div><div><dt>Reported findings</dt><dd>Across 172 khipus, parent and subsidiary cords agreed on the presence or absence of knots 20.7 percentage points more often than expected under the null model.</dd></div><div><dt>Limitations</dt><dd>This relationship does not specify how a subsidiary cord enters a calculation.</dd></div></dl><footer><a href="https://doi.org/10.5281/zenodo.24619732" target="_blank" rel="noopener noreferrer">Study · doi.org ↗</a> <a href="https://github.com/Disentangle-Lab/khipu-structural-graphs" target="_blank" rel="noopener noreferrer">Code · github.com ↗</a></footer></article>
+<article id="A13" data-topic="ai" data-state="work">
+<div class="eyebrow"><a class="id" href="#A13" title="Link to entry A13">#A13</a>
+<span>AI and computational methods · Research project</span><strong>Reported by authors</strong></div>
+<h2>Cross-Repository Concordance &amp; Schema Audit</h2><p class="scope">Maria Contreras · 2026 · Code and report</p>
+<dl><div><dt>Method</dt><dd>Comparison of OKR 2.1.0 with the January 2024 KFG snapshot across 611 one-to-one matches</dd></div><div><dt>Reported findings</dt><dd>Twist (S/Z) and attachment (R/V) agreed wherever both sources recorded them. Numerical values agreed in 93.66% of the subset with clear decimal readings.</dd></div><div><dt>Limitations</dt><dd>The databases share source material. Disagreements may reflect different readings of empty place values or errors in summary tables.</dd></div></dl><footer><a href="https://doi.org/10.5281/zenodo.24619586" target="_blank" rel="noopener noreferrer">Study · doi.org ↗</a> <a href="https://github.com/Disentangle-Lab/khipu-okr-kfg-concordance" target="_blank" rel="noopener noreferrer">Code · github.com ↗</a></footer></article>
+<article id="A14" data-topic="ai" data-state="work">
+<div class="eyebrow"><a class="id" href="#A14" title="Link to entry A14">#A14</a>
+<span>AI and computational methods · Research project</span><strong>Reported by authors</strong></div>
+<h2>A Categorical Framework for Khipu Analysis</h2><p class="scope">Juan J. Segura · 2026 · Code archive</p>
+<dl><div><dt>Method</dt><dd>Structural features, principal component analysis and reconstruction of missing values using sums and repeated patterns</dd></div><div><dt>Reported findings</dt><dd>The author reports implementations for OKR and the KFG export with several ways of inferring cord groups.</dd></div><div><dt>Limitations</dt><dd>The method covers selected types of relationships. Ambiguity in decimal place values can remain.</dd></div></dl><footer><a href="https://zenodo.org/records/18395875" target="_blank" rel="noopener noreferrer">Study · zenodo.org ↗</a></footer></article>
+<article id="A15" data-topic="ai" data-state="work">
+<div class="eyebrow"><a class="id" href="#A15" title="Link to entry A15">#A15</a>
+<span>AI and computational methods · Research project</span><strong>Reported by authors</strong></div>
+<h2>Metrological Domain Profiling III–IV</h2><p class="scope">Adrian Sharman · 2026 · Author publications</p>
+<dl><div><dt>Method</dt><dd>Tree depth, fiber type and the entropy of color combinations</dd></div><div><dt>Reported findings</dt><dd>In paper IV, the author reports a 27% loss of color information when simplifying codes across 39,172 pendants.</dd></div><div><dt>Limitations</dt><dd>Reduced diversity establishes neither the meaning of the signs nor an imperial standard.</dd></div></dl><footer><a href="https://doi.org/10.17613/2d7r8-26m93" target="_blank" rel="noopener noreferrer">Study · doi.org ↗</a> <a href="https://github.com/souldriver007/mdp-ancient-scripts" target="_blank" rel="noopener noreferrer">Code · github.com ↗</a></footer></article>
+<article id="A16" data-topic="ai" data-state="work">
+<div class="eyebrow"><a class="id" href="#A16" title="Link to entry A16">#A16</a>
+<span>AI and computational methods · Research project</span><strong>Reported by authors</strong></div>
+<h2>Khipus — a computational analysis of the digital corpus</h2><p class="scope">Dario Morales · 2026 · Code and report</p>
+<dl><div><dt>Method</dt><dd>KFG and an expanded corpus, null models and selected tests on 39 held-out objects</dd></div><div><dt>Reported findings</dt><dd>Adding a pendant’s value to that of its first subsidiary links UR270 to UR278. Test C27 reproduces the Puruchuco hierarchy.</dd></div><div><dt>Limitations</dt><dd>C01 estimates about 24% power for the prevalence test. The critique of the 74% figure leaves the accounting interpretation open.</dd></div></dl><footer><a href="https://doi.org/10.5281/zenodo.24579814" target="_blank" rel="noopener noreferrer">Study · doi.org ↗</a> <a href="https://github.com/dariodemh/quipus" target="_blank" rel="noopener noreferrer">Code · github.com ↗</a></footer></article>
+<article id="A17" data-topic="ai" data-state="work">
+<div class="eyebrow"><a class="id" href="#A17" title="Link to entry A17">#A17</a>
+<span>AI and computational methods · Research project</span><strong>Reported by authors</strong></div>
+<h2>khipu-links</h2><p class="scope">Vladimir Muravev · 2026 · Code and author preprint</p>
+<dl><div><dt>Method</dt><dd>Claude-assisted search for copies, vector sums and hierarchies in OKR and KFG using offsets and permutations of groups</dd></div><div><dt>Reported findings</dt><dd>The author reports that all five entries of group 4 in AS143 equal the corresponding sums of groups 1 and 2 in AS149. The log includes negative results.</dd></div><div><dt>Limitations</dt><dd>The proposed links need provenance checks, correction for multiple searches and comparison with field records.</dd></div></dl><footer><a href="https://github.com/VladimirMoor/khipu-links/blob/main/docs/project_log_ru.md" target="_blank" rel="noopener noreferrer">Study · github.com ↗</a> <a href="https://github.com/VladimirMoor/khipu-links" target="_blank" rel="noopener noreferrer">Code · github.com ↗</a></footer></article>
+<article id="A18" data-topic="ai" data-state="work">
+<div class="eyebrow"><a class="id" href="#A18" title="Link to entry A18">#A18</a>
+<span>AI and computational methods · Research project</span><strong>Reported by authors</strong></div>
+<h2>Quipus de l’Open Khipu Repository et transcriptions coloniales</h2><p class="scope">wil-pe · 2026 · Code and report</p>
+<dl><div><dt>Method</dt><dd>Prespecified protocols, shifts, partner substitution and controls for matching numerical values</dd></div><div><dt>Reported findings</dt><dd>The study found no reliable match to a colonial document. Some aspects of color organization persisted across copies in a sample of 14 pairs from 10 families.</dd></div><div><dt>Limitations</dt><dd>Only four families were informative for exact color codes. The report identifies tests that the author revised.</dd></div></dl><footer><a href="https://github.com/wil-pe/khipu-okr-matching/blob/main/REPORT.md" target="_blank" rel="noopener noreferrer">Study · github.com ↗</a> <a href="https://github.com/wil-pe/khipu-okr-matching" target="_blank" rel="noopener noreferrer">Code · github.com ↗</a></footer></article>
+<article id="A19" data-topic="ai" data-state="work">
+<div class="eyebrow"><a class="id" href="#A19" title="Link to entry A19">#A19</a>
+<span>AI and computational methods · Research project</span><strong>Reported by authors</strong></div>
+<h2>Hidden Ledgers in the Open Khipu Repository</h2><p class="scope">Alim Maasoglu · 2026 · AI-assisted author report</p>
+<dl><div><dt>Method</dt><dd>Exhaustive search across ordered pairs and comparison with 3,722 representations of colonial documents</dd></div><div><dt>Reported findings</dt><dd>The author rechecked the Berlin pair and accounting levels at Inkawasi. No new census matches survived correction.</dd></div><div><dt>Limitations</dt><dd>Representations of a common document are dependent. The report credits earlier work on several findings.</dd></div></dl><footer><a href="https://almmaasoglu.github.io/khipu-accounting-study/" target="_blank" rel="noopener noreferrer">Study · almmaasoglu.github.io ↗</a> <a href="https://github.com/almmaasoglu/khipu-accounting-study" target="_blank" rel="noopener noreferrer">Code · github.com ↗</a></footer></article>
+<article id="A20" data-topic="ai" data-state="work">
+<div class="eyebrow"><a class="id" href="#A20" title="Link to entry A20">#A20</a>
+<span>AI and computational methods · Research project</span><strong>Reported by authors</strong></div>
+<h2>Repeated runs of cord values in six pairs of khipus</h2><p class="scope">Salvador Farfán, Ezequiel Koile · 2026 · Tables and code</p>
+<dl><div><dt>Method</dt><dd>Search for long runs of matching numbers and comparison of OKR and KFG</dd></div><div><dt>Reported findings</dt><dd>The authors published tables for six previously known pairs, including KH0303 and KH0304.</dd></div><div><dt>Limitations</dt><dd>Agreement between tables provides no independent measurement of the objects.</dd></div></dl><footer><a href="https://github.com/JokerSF5/khipu-repeated-runs/blob/main/six_pairs_cords.csv" target="_blank" rel="noopener noreferrer">Study · github.com ↗</a> <a href="https://github.com/JokerSF5/khipu-repeated-runs" target="_blank" rel="noopener noreferrer">Code · github.com ↗</a></footer></article>
+<article id="A21" data-topic="ai" data-state="work">
+<div class="eyebrow"><a class="id" href="#A21" title="Link to entry A21">#A21</a>
+<span>AI and computational methods · Research project</span><strong>Reported by authors</strong></div>
+<h2>Khipu colours and numbers</h2><p class="scope">Crafter Research · 2026 · Code and report</p>
+<dl><div><dt>Method</dt><dd>Estimate of how much color reveals about numerical magnitude after controlling for layout, using permutations within groups</dd></div><div><dt>Reported findings</dt><dd>The estimate of 0.016 bits per cord held across two cataloging traditions.</dd></div><div><dt>Limitations</dt><dd>The estimate fell below the authors’ threshold of 0.02 bits for inferring a color key.</dd></div></dl><footer><a href="https://github.com/crafter-research/khipu" target="_blank" rel="noopener noreferrer">Study · github.com ↗</a></footer></article>
+<article id="A22" data-topic="ai" data-state="work">
+<div class="eyebrow"><a class="id" href="#A22" title="Link to entry A22">#A22</a>
+<span>AI and computational methods · Research project</span><strong>Reported by authors</strong></div>
+<h2>khipu-null</h2><p class="scope">Crafter Research · 2026 · Tool</p>
+<dl><div><dt>Method</dt><dd>Comparison with a reference pattern by shuffling the target field while keeping groups and positions fixed</dd></div><div><dt>Reported findings</dt><dd>The tool offers reproducible tests of the ranking and of individual candidates.</dd></div><div><dt>Limitations</dt><dd>The appropriate null model depends on the relationship under study.</dd></div></dl><footer><a href="https://pypi.org/project/khipu-null/" target="_blank" rel="noopener noreferrer">Study · pypi.org ↗</a> <a href="https://github.com/crafter-research/khipu-null" target="_blank" rel="noopener noreferrer">Code · github.com ↗</a></footer></article>
+<article id="A23" data-topic="ai" data-state="work">
+<div class="eyebrow"><a class="id" href="#A23" title="Link to entry A23">#A23</a>
+<span>AI and computational methods · Research project</span><strong>Reported by authors</strong></div>
+<h2>ALBA — KhipuReader</h2><p class="scope">Julien Sivan · 2026 · Author hypothesis and code</p>
+<dl><div><dt>Method</dt><dd>Mapping knot types to syllables and searching a Quechua dictionary for words</dd></div><div><dt>Reported findings</dt><dd>The author proposes readings for some sequences and provides tools for fitting and testing the mapping.</dd></div><div><dt>Limitations</dt><dd>No independent parallel text verifies the proposed translation. See A24.</dd></div></dl><footer><a href="https://github.com/Alba-Research/KhipuReader" target="_blank" rel="noopener noreferrer">Study · github.com ↗</a></footer></article>
+<article id="A24" data-topic="ai" data-state="work">
+<div class="eyebrow"><a class="id" href="#A24" title="Link to entry A24">#A24</a>
+<span>AI and computational methods · Research project</span><strong>Reported by authors</strong></div>
+<h2>Study 02 — ALBA syllabary null test</h2><p class="scope">takzen · 2026 · GitHub audit</p>
+<dl><div><dt>Method</dt><dd>Tests of the calibration method using random dictionaries, Swahili and reverse reading order</dd></div><div><dt>Reported findings</dt><dd>The search can produce high scores for an unrelated language and artificial dictionaries.</dd></div><div><dt>Limitations</dt><dd>The audit tested how well the method distinguishes alternatives. It did not rescore ALBA’s exact dictionary and final mapping.</dd></div></dl><footer><a href="https://github.com/takzen/undeciphered/tree/main/studies/khipu/02-alba-syllabary-null-test" target="_blank" rel="noopener noreferrer">Study · github.com ↗</a> <a href="https://github.com/takzen/undeciphered" target="_blank" rel="noopener noreferrer">Code · github.com ↗</a></footer></article>
+<article id="A25" data-topic="ai" data-state="work">
+<div class="eyebrow"><a class="id" href="#A25" title="Link to entry A25">#A25</a>
+<span>AI and computational methods · Research project</span><strong>Reported by authors</strong></div>
+<h2>K-CAT</h2><p class="scope">adafieno · 2026 · Tool</p>
+<dl><div><dt>Method</dt><dd>Nine sum detectors, classification and geographical analysis of 709 KFG objects</dd></div><div><dt>Reported findings</dt><dd>The report identifies at least one pattern in 72.6% of the sample.</dd></div><div><dt>Limitations</dt><dd>The sample and procedures differ from A02. Estimating false positives is a prerequisite for interpreting this rate.</dd></div></dl><footer><a href="https://github.com/adafieno/khipu-computational-toolkit" target="_blank" rel="noopener noreferrer">Study · github.com ↗</a></footer></article>
+<article id="A26" data-topic="ai" data-state="work">
+<div class="eyebrow"><a class="id" href="#A26" title="Link to entry A26">#A26</a>
+<span>AI and computational methods · Research project</span><strong>Reported by authors</strong></div>
+<h2>Khipu — KDB Recovery Record and Document Specification</h2><p class="scope">Fibinachi · 2026 · Code and report</p>
+<dl><div><dt>Method</dt><dd>Comparison of archival field sheets and a structural specification for administrative records</dd></div><div><dt>Reported findings</dt><dd>In section 10, the author reports 99.99% numerical agreement across 66 sheets containing 6,686 rows.</dd></div><div><dt>Limitations</dt><dd>The records may share a source. The agreement rate cannot be generalized to other museums or types of khipu.</dd></div></dl><footer><a href="https://github.com/Fibinachi/khipu" target="_blank" rel="noopener noreferrer">Study · github.com ↗</a></footer></article>
+<article id="A27" data-topic="ai" data-state="work">
+<div class="eyebrow"><a class="id" href="#A27" title="Link to entry A27">#A27</a>
+<span>AI and computational methods · Research project</span><strong>Reported by authors</strong></div>
+<h2>Corpus-Scale Analysis of Binary Attachment Encoding</h2><p class="scope">khipu-anon-review · 2026 · Anonymous code package</p>
+<dl><div><dt>Method</dt><dd>Permutation test on 27 of 380 khipus with recto/verso (R/V) attachment data</dd></div><div><dt>Reported findings</dt><dd>Nine objects passed the threshold in both implementations. For KH0257 the p-value changed from 0.048 to about 0.052.</dd></div><div><dt>Limitations</dt><dd>The outcome depends on the random number generator and sample selection. The test does not address the meaning of the signs.</dd></div></dl><footer><a href="https://github.com/khipu-anon-review/khipu-rv-reproducibility" target="_blank" rel="noopener noreferrer">Study · github.com ↗</a></footer></article>
+<article id="A28" data-topic="ai" data-state="work">
+<div class="eyebrow"><a class="id" href="#A28" title="Link to entry A28">#A28</a>
+<span>AI and computational methods · Research project</span><strong>Reported by authors</strong></div>
+<h2>Huánuco — Chiqaq</h2><p class="scope">Chiqaq · 2026 · Hackathon project</p>
+<dl><div><dt>Method</dt><dd>Two specifications, positive control QU1001 and Benjamini–Hochberg correction</dd></div><div><dt>Reported findings</dt><dd>None of the 605 OKR records met the project’s compatibility rule. The positive control passed.</dd></div><div><dt>Limitations</dt><dd>The rule may miss partial matches and damaged examples.</dd></div></dl><footer><a href="https://github.com/LuisAlejandroCR/Chiqaq" target="_blank" rel="noopener noreferrer">Study · github.com ↗</a></footer></article>
+<article id="A29" data-topic="ai" data-state="work">
+<div class="eyebrow"><a class="id" href="#A29" title="Link to entry A29">#A29</a>
+<span>AI and computational methods · Research project</span><strong>Reported by authors</strong></div>
+<h2>QuipuBLAST</h2><p class="scope">KnotZero · 2026 · Hackathon project</p>
+<dl><div><dt>Method</dt><dd>Local search for the Huánuco structure using permutations of cords and groups and decoy templates</dd></div><div><dt>Reported findings</dt><dd>Of 587 records, three were strong candidates and seven others were compatible. The team could not assess 216 records.</dd></div><div><dt>Limitations</dt><dd>Different thresholds, data and scoring scales preclude a direct comparison with A28.</dd></div></dl><footer><a href="https://github.com/OwerLopez/KnotZero" target="_blank" rel="noopener noreferrer">Study · github.com ↗</a></footer></article>
+<article id="A30" data-topic="ai" data-state="work">
+<div class="eyebrow"><a class="id" href="#A30" title="Link to entry A30">#A30</a>
+<span>AI and computational methods · Research project</span><strong>Reported by authors</strong></div>
+<h2>Leer la forma del quipu</h2><p class="scope">Equipo Kiwicha · 2026 · Hackathon project</p>
+<dl><div><dt>Method</dt><dd>Huánuco model kept separate from 600 records, colors treated as codes and shuffled within objects</dd></div><div><dt>Reported findings</dt><dd>Color patterns repeated by position in 109 of 226 cases. None of 29 color pairs retained a consistent ordering by magnitude after correction.</dd></div><div><dt>Limitations</dt><dd>Positional consistency and a universal color key require separate tests.</dd></div></dl><footer><a href="https://github.com/IvanAliaga/quipu-kiwicha-2026" target="_blank" rel="noopener noreferrer">Study · github.com ↗</a></footer></article>
+<article id="A31" data-topic="ai" data-state="work">
+<div class="eyebrow"><a class="id" href="#A31" title="Link to entry A31">#A31</a>
+<span>AI and computational methods · Research project</span><strong>Reported by authors</strong></div>
+<h2>Ch’eqaq Yupay</h2><p class="scope">Daniel Castiblanco, John Fallas · 2026 · Hackathon project</p>
+<dl><div><dt>Method</dt><dd>Comparison of the Huánuco structure at the level of individual cords and blocks</dd></div><div><dt>Reported findings</dt><dd>Five attempts yielded no full alignment. The authors noted an excess of sums in the Inkawasi subgroup.</dd></div><div><dt>Limitations</dt><dd>The subgroup finding needs a separate test.</dd></div></dl><footer><a href="https://github.com/Twynzen/cheqaq-yupay" target="_blank" rel="noopener noreferrer">Study · github.com ↗</a></footer></article>
+<article id="A32" data-topic="ai" data-state="work">
+<div class="eyebrow"><a class="id" href="#A32" title="Link to entry A32">#A32</a>
+<span>AI and computational methods · Research project</span><strong>Reported by authors</strong></div>
+<h2>Hackatón Global del Quipu — Quipu Brothers</h2><p class="scope">Quipu Brothers · 2026 · Hackathon project</p>
+<dl><div><dt>Method</dt><dd>Classification and comparison of the medium and large data editions</dd></div><div><dt>Reported findings</dt><dd>The team reported nine false detections of multiples of 10 linked to damage or disputed numerical readings.</dd></div><div><dt>Limitations</dt><dd>Individual cases need checking against the original records.</dd></div></dl><footer><a href="https://github.com/stg101/quipu-brothers" target="_blank" rel="noopener noreferrer">Study · github.com ↗</a></footer></article>
+<article id="A33" data-topic="ai" data-state="work">
+<div class="eyebrow"><a class="id" href="#A33" title="Link to entry A33">#A33</a>
+<span>AI and computational methods · Research project</span><strong>Reported by authors</strong></div>
+<h2>Quipus tipo Huánuco</h2><p class="scope">Tomioka1809 · 2026 · Hackathon project</p>
+<dl><div><dt>Method</dt><dd>Ranking similar objects and planting synthetic patterns in 60 real examples</dd></div><div><dt>Reported findings</dt><dd>QU0118 ranked first. The authors report recovering 78–100% of the planted patterns.</dd></div><div><dt>Limitations</dt><dd>The experiment measures sensitivity to synthetic examples.</dd></div></dl><footer><a href="https://github.com/Tomioka1809/quipu-huanuco" target="_blank" rel="noopener noreferrer">Study · github.com ↗</a></footer></article>
+<article id="A34" data-topic="ai" data-state="work">
+<div class="eyebrow"><a class="id" href="#A34" title="Link to entry A34">#A34</a>
+<span>AI and computational methods · Research project</span><strong>Reported by authors</strong></div>
+<h2>Semantic alignment — colonial schema tests</h2><p class="scope">Maria Contreras · 2026 · Code and report</p>
+<dl><div><dt>Method</dt><dd>Comparison of 86 objects with five schemas from Textos Andinos</dd></div><div><dt>Reported findings</dt><dd>After Benjamini–Hochberg correction, no matches survived among 30 comparisons with equal column counts or 70 with a one-column difference.</dd></div><div><dt>Limitations</dt><dd>For an isolated effect with six columns, one test has zero power because the possible p-values are discrete.</dd></div></dl><footer><a href="https://github.com/Disentangle-Lab/khipu-semantic-alignment" target="_blank" rel="noopener noreferrer">Study · github.com ↗</a></footer></article>
+<article id="A35" data-topic="ai" data-state="work">
+<div class="eyebrow"><a class="id" href="#A35" title="Link to entry A35">#A35</a>
+<span>AI and computational methods · Research project</span><strong>Reported by authors</strong></div>
+<h2>Khipu Record Linkage</h2><p class="scope">adminuser-bit · 2026 · Draft protocol</p>
+<dl><div><dt>Method</dt><dd>Record linkage and prediction of attributes before their disclosure</dd></div><div><dt>Reported findings</dt><dd>The project outlines preliminary review procedures.</dd></div><div><dt>Limitations</dt><dd>At the time of review, the authors listed PHASE-0-DRAFT and reported no final tests.</dd></div></dl><footer><a href="https://github.com/adminuser-bit/khipu-linkage-protocol" target="_blank" rel="noopener noreferrer">Study · github.com ↗</a></footer></article>
+</main>
+<script>
+const form = document.querySelector('form');
+const query = document.getElementById('query');
+const topic = document.getElementById('topic');
+const state = document.getElementById('state');
+const normalize = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+const cards = Array.from(document.querySelectorAll('article'), node => ({
+  node, text: normalize(node.textContent + ' ' + Array.from(node.querySelectorAll('footer a'),
+    a => a.getAttribute('href')).join(' '))
+}));
+function filter() {
+  const words = normalize(query.value).trim().split(/\s+/);
+  let count = 0;
+  for (const {node, text} of cards) {
+    node.hidden = (topic.value !== '' && node.dataset.topic !== topic.value)
+      || (state.value !== '' && node.dataset.state !== state.value)
+      || !words.every(w => text.includes(w));
+    if (!node.hidden) count++;
+  }
+  document.querySelector('output').textContent = 'Showing ' + count + ' of ' + cards.length;
+  document.getElementById('empty').hidden = count !== 0;
+}
+function jump() {
+  const target = document.getElementById(location.hash.slice(1));
+  if (!target || target.tagName !== 'ARTICLE') return;
+  if (target.hidden) {
+    form.reset();
+    filter();
+  }
+  target.scrollIntoView();
+}
+form.hidden = false;
+form.addEventListener('input', filter);
+form.addEventListener('submit', e => e.preventDefault());
+form.addEventListener('reset', () => queueMicrotask(filter));
+window.addEventListener('hashchange', jump);
+filter();
+jump();
+</script>
+</body></html>

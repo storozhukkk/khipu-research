@@ -1,0 +1,35 @@
+{
+  "updated": "2026-12-22",
+  "stages": [
+    {
+      "title": "Corpus",
+      "status": "done",
+      "note": "Built the local database from nine files and verified their checksums.",
+      "source": "data/README.md"
+    },
+    {
+      "title": "Reproduction",
+      "status": "done",
+      "note": "Two scripts reproduced the Puruchuco comparison from the same records.",
+      "source": "experiments/E01.md"
+    },
+    {
+      "title": "Blind test",
+      "status": "preparing",
+      "note": "Identify cords with independent checks, including unchanged readings.",
+      "source": "theories/current/README.md"
+    },
+    {
+      "title": "New archive",
+      "status": "planned",
+      "note": "Test the same prediction rules and thresholds on a separate archive.",
+      "source": "experiments/PLAN.md"
+    },
+    {
+      "title": "Inspection",
+      "status": "planned",
+      "note": "Compare predictions recorded in advance with a new physical examination.",
+      "source": "docs/submission.md"
+    }
+  ]
+}

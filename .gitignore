@@ -1,0 +1,12 @@
+/data/raw/
+/data/derived/
+/dist/
+/private/
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.DS_Store
+*.log
+.idea/
+.vscode/

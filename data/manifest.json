@@ -1,0 +1,65 @@
+[
+  {
+    "source": "S01",
+    "name": "khipu.db",
+    "url": "https://raw.githubusercontent.com/khipulab/open-khipu-repository/4039ca51f4de661d80d0160596309c983a62a9c7/data/khipu.db",
+    "bytes": 39170048,
+    "sha256": "607913034a0f478c5c792025d0c3cab8a9a8f05223ed6bc9c2990122a8c1c4db"
+  },
+  {
+    "source": "S02",
+    "name": "kfg-2024.zip",
+    "url": "https://codeload.github.com/khipufieldguide/data-science-khipu-article/zip/167b8df031dc9b8f1819c7a1148e35836d02016b",
+    "bytes": 78207313,
+    "sha256": "fa58f03c7be5b8eb1691f4506e9376e7df0b40e1f1a812a16cdd98e32b4d67e9"
+  },
+  {
+    "source": "S03",
+    "name": "KH0303.xlsx",
+    "url": "https://www.khipufieldguide.com/databook/excel_khipus/KH0303.xlsx",
+    "bytes": 11635,
+    "sha256": "c0ecc746dd7cbbcd5c847e0a42541ddb9240c1b6ecb724204d5d95d63d67f9d9"
+  },
+  {
+    "source": "S03",
+    "name": "KH0304.xlsx",
+    "url": "https://www.khipufieldguide.com/databook/excel_khipus/KH0304.xlsx",
+    "bytes": 11681,
+    "sha256": "6ed08f00cfbd10983b7c095fa4974ffb024ebcfd4911a48a1293751de56d8f0f"
+  },
+  {
+    "source": "S03",
+    "name": "KH0305.xlsx",
+    "url": "https://www.khipufieldguide.com/databook/excel_khipus/KH0305.xlsx",
+    "bytes": 13675,
+    "sha256": "f0fb9f8d0fe2f6a054d435f08e6138a607e47c290e05665d3ec29ab0fa28e08d"
+  },
+  {
+    "source": "S04",
+    "name": "notes.csv",
+    "url": "https://ndownloader.figshare.com/files/62739283",
+    "bytes": 2971,
+    "sha256": "f447d5d126f35841d966352d80d30cf9e965830acbd7661d19a9c1c75d06c1d7"
+  },
+  {
+    "source": "S04",
+    "name": "literature.csv",
+    "url": "https://ndownloader.figshare.com/files/62739280",
+    "bytes": 269480,
+    "sha256": "d7ad91f8970dcca23122d24d56a948003d6dbff5f37f53dcf7cf7beb9819b287"
+  },
+  {
+    "source": "S04",
+    "name": "connections.csv",
+    "url": "https://ndownloader.figshare.com/files/62739277",
+    "bytes": 561276,
+    "sha256": "7514df01079c25a3ac6dc24b616622ad40ae72530e62c328b3ae94af1e2f47ff"
+  },
+  {
+    "source": "S05",
+    "name": "khipu-links.md",
+    "url": "https://raw.githubusercontent.com/VladimirMoor/khipu-links/7a5e8393cf1f630aff8b1b5484c1f7bb425048f2/docs/project_log_ru.md",
+    "bytes": 960651,
+    "sha256": "27b1f214a93cf2f7084eb2d82a7ecf6e0c5d947d91146597b7389b96120f5d2d"
+  }
+]
