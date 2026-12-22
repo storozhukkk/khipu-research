@@ -1,0 +1,45 @@
+{
+  "id": "E05",
+  "title": "Do neighboring pendant colors repeat beyond the group palette?",
+  "outcome": "negative",
+  "sources": ["S01"],
+  "baseline": "Compare identical neighbors with within-group shuffles and independent slot shuffles among equal-size groups on each record.",
+  "limitation": "Reused observations. Catalogue groups may reflect color, and investigator prefixes can mask earlier aliases.",
+  "plan": "experiments/E05-plan.md",
+  "forecast": "experiments/E05-forecast.csv",
+  "implementation": "scripts/color_order.py",
+  "mode": "run",
+  "verification": "experiments/check_color_order.py",
+  "reports": ["reports/color_order.json"],
+  "metrics": {
+    "Sites clearing both margins": "passes",
+    "Scored records": "full.records",
+    "Adjacent matches": "full.same",
+    "Scored pairs": "full.pairs",
+    "Gain over group palette (pp)": "full.balanced.over_group_pp",
+    "Gain over position (pp)": "full.balanced.over_position_pp"
+  },
+  "charts": [
+    {
+      "title": "Identical colors in adjacent slots",
+      "scale": "fraction",
+      "values": {
+        "Observed": "full.balanced.observed",
+        "Group palette": "full.balanced.group",
+        "Position": "full.balanced.position"
+      },
+      "note": "Equal weight per record within a site, then per site. Each control preserves a different feature of the same groups."
+    },
+    {
+      "title": "Gain over the group palette by site",
+      "scale": "number",
+      "values": {
+        "Ica": "full.sites.Ica.over_group_pp",
+        "Incahuasi": "full.sites.Incahuasi.over_group_pp",
+        "Leymebamba": "full.sites.Leymebamba.over_group_pp",
+        "Pachacamac": "full.sites.Pachacamac.over_group_pp"
+      },
+      "note": "Percentage points, equal weight per record. Every site fell short of the five-point forecast against this control."
+    }
+  ]
+}
