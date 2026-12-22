@@ -1,0 +1,26 @@
+{
+  "id": "E02",
+  "title": "Color transfer to later groups",
+  "outcome": "negative",
+  "sources": [
+    "S01"
+  ],
+  "baseline": "Compare the dictionary against position, frequency, cyclic repetition and literal identity.",
+  "limitation": "Four previously studied families contributed scores. Group boundaries may reflect color.",
+  "plan": "experiments/E02-plan.md",
+  "forecast": "reports/color_forecast.sha256",
+  "implementation": "scripts/color_transfer.py",
+  "mode": "freeze-score",
+  "verification": "experiments/check_color_transfer.py",
+  "reports": [
+    "reports/color_transfer.json"
+  ],
+  "metrics": {
+    "Eligible positions": "pooled.n",
+    "Dictionary hits": "pooled.dictionary",
+    "Position hits": "pooled.position",
+    "Family-weighted gain": "gain",
+    "Shuffle trials": "null.trials",
+    "Hypothesis passed": "passes"
+  }
+}

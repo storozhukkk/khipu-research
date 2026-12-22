@@ -68,7 +68,7 @@ One excluded position matched and one did not. The two remaining discrepancies a
 ## What we want to learn
 
 - **T01 · Predict a correction.** Given the same number of museum inspections, does evidence from related khipus improve on arithmetic within a single object? Both methods must name the cord and predict its value in advance.
-- **T02 · Test color correspondences.** Learn how colors correspond in one part of a pair. Predict the colors in a hidden block and compare against simple repetition.
+- **T02 · Test color correspondences.** In [E02](experiments/E02.md), a color mapping predicted 68 of 129 later codes correctly. Position within the target group predicted 88. These four families had been studied before. Transfer to new families remains open.
 - **T03 · Revisit a calendar claim.** Check whether the proposed period on UR006 survives alternative ways of classifying loops and pendant cords.
 
 [Study designs and failure criteria](theories/current/README.md) · [Claims we reconsidered](theories/failed/README.md)

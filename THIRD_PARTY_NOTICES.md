@@ -1,5 +1,7 @@
 # Third-party notices
 
+[Experiment E02](experiments/E02.md) uses the same MIT-licensed S01 snapshot credited below. The [report](reports/color_transfer.json) contains derived counts and checksums. The [source ledger](SOURCES.md) credits the work that motivated our test.
+
 [Experiment E01](experiments/E01.md) and its [comparison table](reports/puruchuco.csv) use values from S01–S03. See the [source ledger](SOURCES.md) for full citations, contributor credits and terms for the other inputs. The following notices apply to those third-party materials. The project has yet to select a license for its original work.
 
 ## MIT License
