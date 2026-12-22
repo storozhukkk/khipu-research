@@ -1,17 +1,26 @@
-## One claim to review
+<!-- Write in English. Use a title such as [T01] Test a correction rule or [NEW] Propose a new test.
+     See CONTRIBUTING.md for other prefixes. Remove prompts and sections that do not apply. -->
 
-- Study ID, earlier result and decision requested
-- Responsible contributor, collaborators, agents and their roles
-- One sentence describing what changed and why
+## Summary
 
-## Evidence
+- Contribution type and related study, source or PR
+- Main result or change in one sentence
+- Decision requested and any evidence still missing
+- GitHub handle, collaborators and any AI assistance
 
-- Original plan, answers already seen, deviations and failed attempts
+## How to verify
+
+- Commands, input versions, expected output and actual result
+- Checks skipped and why
+
+## Research evidence
+
+- Link to the plan commit, answers already seen, deviations and failed attempts
 - Source IDs, versions, terms and credits
 - Objects, related families, damage, exclusions, abstentions and leakage controls
 - Baseline, observed numerator and denominator, controls and uncertainty
 - Strongest alternative, falsifying observation and next test
-- Commands, outputs and second calculation from source records
+- Second calculation from source records
 
 ## Before requesting review
 

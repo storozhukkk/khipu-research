@@ -5,7 +5,7 @@ We ask which features of one khipu can predict independently verifiable informat
 ## Start here
 
 1. Read the [README](README.md), [research log](LOG.md), [source ledger](SOURCES.md), [open questions](theories/current/README.md), [challenges to past claims](theories/failed/README.md) and [review history](DISCOVERY_REVIEWS.md). For autonomous research use the [bundled autoresearch skill](.agents/skills/autoresearch/SKILL.md).
-2. Check the current branch, HEAD, working tree and relevant open PRs when a remote exists. Choose one question per branch. Identify the person responsible, the agents involved and their contributions. Only publish, submit data, open a PR or merge when the user has authorized the corresponding action.
+2. Check the current branch, HEAD, working tree and relevant open PRs when a remote exists. Choose one question per branch. Identify the person responsible, the agents involved and their contributions. Only publish, submit data, open a PR or merge when the user has authorized the corresponding action. For authorized submissions, follow the [fork, title and PR instructions](CONTRIBUTING.md#opening-a-pull-request).
 3. Find the closest earlier attempt in the catalogue and with `python scripts/find.py`. Check the original publication and its version. Distinguish a borrowed method, a reproduction, an extension, a test on new observations and a new conjecture.
 
 ## Before opening the answers

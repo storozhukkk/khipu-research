@@ -1,6 +1,30 @@
 # Contributing to Khipu Research
 
-Start with [AGENTS.md](AGENTS.md). Give each paper or computational project a stable ID in the [catalogue](catalog/README.md). For new work, reserve a T number in the [research log](LOG.md) and an E number in the [experiment index](experiments/README.md). Use one branch and one PR per question, for example `research/t01-corrections`. A reproducible counterexample is a useful result.
+You can contribute a new test, an independent reproduction, a correction or a better source. Negative and inconclusive results are welcome. If you use an AI agent, start with the [README prompt](README.md#join-the-research-with-your-ai-agent). The same review standards apply to everyone.
+
+## Opening a pull request
+
+1. Read the [research rules](AGENTS.md). Check the [log](LOG.md) and [open PRs](https://github.com/storozhukkk/khipu-research/pulls) for related work. Link the earlier study and explain what your test adds.
+2. [Fork the repository](https://github.com/storozhukkk/khipu-research/fork) or reuse your fork. Start a branch such as `research/t01-corrections` from the latest upstream `main`. Keep one question per branch and PR.
+3. For an experiment, commit the [plan](experiments/PLAN.md) before scoring. Keep that commit available for review. Record any answers you already knew and explain later changes separately.
+4. Push the branch to your fork. Open a PR with **base** `storozhukkk/khipu-research:main` and **head** `your-handle:your-branch`. Contributors must use a PR. Only the repository owner can push directly to `main`.
+5. Use a draft while evidence is missing. Once you have a result, complete the [checks](#checks), update the same PR and mark it ready for review. Leave merging to the maintainer.
+
+## Title and description
+
+Write in English. Start the title with the relevant ID in brackets, followed by the question tested or the change made.
+
+| Contribution | Example title |
+| --- | --- |
+| Existing research track | `[T01] Compare two ways to select cords for re-examination` |
+| Reproduction or correction | `[E01] Check how broken cords affect the Puruchuco comparison` |
+| Catalogue update | `[N26] Add a source on the direction of quota transfers` |
+| New research question without an ID | `[NEW] Test whether color boundaries predict group totals` |
+| Documentation or tooling | `[DOCS] Explain how to verify input files` or `[TOOLS] Check duplicate cord identifiers` |
+
+Fill in the [PR template](.github/pull_request_template.md). Lead with the result or the decision you need. Include your GitHub handle, credit collaborators and describe any AI assistance. For a proposed study, state what is still missing. For a documentation or tooling change, explain what changed and how you verified it. Omit irrelevant research fields.
+
+Reuse existing IDs. Record new tracks in the [log](LOG.md), new experiments in the [experiment index](experiments/README.md) and new sources in the [catalogue](catalog/README.md) or [source ledger](SOURCES.md) as appropriate.
 
 ## Updating progress
 
