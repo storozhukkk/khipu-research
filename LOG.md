@@ -7,7 +7,8 @@
 | E01 | [Exploratory reproduction](experiments/E01.md) | A known relationship is sensitive to transcription and damage. Exclude Puruchuco from independent testing. |
 | T01 | [Design](theories/current/README.md) | Count independent families with confirmed changes and confirmed unchanged readings. Separate the people preparing answers from those making predictions. |
 | T02 | Planned | Compare the preservation of hues and group boundaries on the same pairs. |
-| T03 | Planned | Test the effect of alternative pendant classifications on UR006. |
+| T03 | [Open](theories/current/README.md) | Check the UR006 loop at p179 and the roles of p23–24 and p68–69 against field drawings. |
+| E04 | [Exploratory recount](experiments/E04.md) | 2026-12-22 · Extending G866, the forecast matched 23/24 pairs, with one abstention. Skipping a marker after scoring gave 729. A second implementation verified the strict result. |
 
 ## Updates
 

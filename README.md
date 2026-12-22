@@ -71,6 +71,8 @@ One excluded position matched and one did not. The two remaining discrepancies a
 - **T02 · Test color correspondences.** Learn how colors correspond in one part of a pair. Predict the colors in a hidden block and compare against simple repetition.
 - **T03 · Revisit a calendar claim.** Check whether the proposed period on UR006 survives alternative ways of classifying loops and pendant cords.
 
+In [our UR006 recount](experiments/E04.md), 23 of 24 pairs matched the forecast. The rule abstained at a marker. Skipping it after scoring gave 729 pendants. The eighth loop needs a physical check.
+
 [Study designs and failure criteria](theories/current/README.md) · [Claims we reconsidered](theories/failed/README.md)
 
 <a id="start"></a>

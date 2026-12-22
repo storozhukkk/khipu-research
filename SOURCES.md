@@ -13,11 +13,16 @@ Snapshot dated 22 December 2026. The [manifest](data/manifest.json) lists the di
 | S07 | Ashok Khosla, [Replicating Puruchuco, §3.3](https://www.khipufieldguide.com/notebook/appendix/notebooks/12%20-%20Replicating%20Purucucho.html), Salvador Farfán and Ezequiel Koile, [comparison of six pairs](https://github.com/JokerSF5/khipu-repeated-runs) | These works supply the research question, block boundaries and reference reading for p13. The observations overlap with S01–S03. |
 | S08 | Denis Shiryaev and the [whales2human](https://github.com/DenisSergeevitch/whales2human) contributors, local revision `a751ee4ba9a4f6e01d175b1af58c34693fa6f0f3`, MIT | We adapted ideas for organizing the project, recording plans before analysis and tracking reviews. We wrote the rules and code for khipus. The whale data and any permissions to publish elsewhere remain with the original project. |
 
+### S10 · UR006 counts
+
+Gary Urton describes the paired groups in [2001, pp. 135–140](https://doi.org/10.2307/972052) and [2005, pp. 159–160, Figure 8](https://doi.org/10.2307/30042809). The [Harvard DASH copy](https://dash.harvard.edu/server/api/core/bitstreams/7312037e-6b09-6bd4-e053-0100007fdf3b/content#page=15) has SHA-256 `0d70110e9a90cc82b26fbef7bea730fb34b9ac547a909693ea8aa58d78b288e0`. Ashok Khosla's [KFG entry for KH0242](https://www.khipufieldguide.com/catalog/KH0242.html), consulted 2026-12-22, identifies the tail groups. We use factual counts from the 2005 schematic. Articles, images and catalogue text remain subject to their respective terms and are linked only.
+
 ## Use log
 
 - 2026-12-22 · The database and search index use S01–S05. KFG and the Open Khipu Repository (OKR) share some underlying records. Adding their sample sizes would double-count objects.
 - 2026-12-22 · [E01](experiments/E01.md) uses S01–S03 and S06–S07. We had seen the inputs before choosing the filters.
 - 2026-12-22 · T01 draws on entries G5, G712 and G750 in S05 and on catalogue entries A10, A17–A20 and A35. The research workflow draws on S08.
+- 2026-12-22 · [E04](experiments/E04.md) uses [S01 and S02 under MIT](THIRD_PARTY_NOTICES.md) for one object recorded by Urton, with credit to the Open Khipu Repository Team, Medrano and Khosla. S05 G866, G867, G872 and G877 informed the forecast from S10. Only derived counts, positions and analyses accompany the code.
 - The [catalogue](catalog/README.md) lists further sources and the strength of the evidence for each entry. Links point to the publications themselves. We do not store local copies of the papers.
 
 ## When a source changes
