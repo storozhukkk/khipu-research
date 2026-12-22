@@ -1,0 +1,25 @@
+{
+  "id": "E01",
+  "title": "Puruchuco across three catalogue editions",
+  "outcome": "reproduction",
+  "sources": [
+    "S01",
+    "S02",
+    "S03"
+  ],
+  "baseline": "Compare intact cords with the full published alignment and shifted controls.",
+  "limitation": "The three editions reuse observations from one family. The p13 correction was already known.",
+  "implementation": "scripts/puruchuco.py",
+  "mode": "run",
+  "verification": "experiments/check_puruchuco.py",
+  "reports": [
+    "reports/puruchuco.json",
+    "reports/puruchuco.csv"
+  ],
+  "metrics": {
+    "OKR matches on UR067": "okr.067.all.0",
+    "Positions compared": "okr.067.all.1",
+    "KFG 2026 matches on UR067": "2026.067.all.0",
+    "OKR matches on UR066": "okr.066.all.0"
+  }
+}
