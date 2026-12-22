@@ -80,6 +80,21 @@ Only PRs changing Markdown exclusively outside `experiments/` skip the full repl
 
 Inspect `git status --short --untracked-files=all`, `git diff --check`, `git diff --cached --check` and the files selected for publication. Keep the local SQLite database, third-party bibliographic records and private materials out of the PR. You can also use the [PR template](.github/pull_request_template.md) for a local report.
 
+### Research dashboard
+
+The [dashboard](https://storozhukkk.github.io/khipu-research/) reads the experiment registry, published reports, catalogue CSVs and `assets/progress.json`. New registered experiments appear automatically with their selected metrics. The interactive cord comparisons use the specific position maps from E01 and E04. To add another comparison, extend `scripts/pages.py` and `site/app.js` with its units and exclusion rules.
+
+Preview from the repository root with Python 3.11 or later. The published reports are enough for the preview.
+
+```sh
+python -m scripts.pages
+python -m http.server 8000 --bind 127.0.0.1 --directory dist/pages
+```
+
+Open [the local preview](http://127.0.0.1:8000/). Rebuild and refresh after editing. Keep `dist/pages/` untracked and reserved for the four site assets and `data.json`. Never serve the repository root.
+
+Each PR builds the dashboard for validation. On a push to `main`, including a merge, the workflow publishes the artifact to GitHub Pages only after Research CI passes and the commit is still current. A failed run leaves the previous site online. To rebuild the current revision, run **Research checks** manually on `main`. Scheduled audits do not deploy. The dashboard links to the source commit and its Actions run.
+
 ## Evaluating a claim
 
 A reviewer should be able to reproduce the calculation and follow each citation to its source. Replication on new data requires different physical objects and a defensible account of independence. A proposed meaning needs external evidence. Recounts of the same material improve confidence in the computation only. Document each decision in the [review history](DISCOVERY_REVIEWS.md). The maintainer decides when to publish or merge.

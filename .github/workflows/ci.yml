@@ -14,7 +14,8 @@ permissions:
   contents: read
 
 concurrency:
-  group: research-${{ github.event_name }}-${{ github.event.pull_request.number || github.ref }}
+  # Supersede older PR checks, but don't let a stale retry cancel a newer main build.
+  group: research-${{ github.event_name }}-${{ github.event.pull_request.number || github.sha }}
   cancel-in-progress: true
 
 env:
@@ -26,8 +27,12 @@ jobs:
     name: Repository and research records
     runs-on: ubuntu-24.04
     timeout-minutes: 8
+    env:
+      PAGES_ARTIFACT: github-pages-${{ github.run_attempt }}
     outputs:
       full: ${{ steps.scope.outputs.full }}
+      # A retry of failed jobs can reuse the successful build from an earlier attempt.
+      pages_artifact: ${{ env.PAGES_ARTIFACT }}
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
@@ -64,6 +69,20 @@ jobs:
           "$RUNNER_TEMP/ruff" check --isolated --no-cache --target-version py311 --select E4,E7,E9,F --ignore E402 .
       - name: Run offline tests
         run: python -m unittest discover -s tests -v
+      - name: Build and check the dashboard
+        run: |
+          node --check site/app.js
+          python -m scripts.pages
+          for file in dist/pages/{index.html,style.css,app.js,mark.svg,data.json}; do
+            test -s "$file" || { echo "::error::Missing or empty file $file"; exit 1; }
+          done
+      - name: Upload the dashboard for GitHub Pages
+        if: github.ref == 'refs/heads/main' && (github.event_name == 'push' || github.event_name == 'workflow_dispatch')
+        uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
+        with:
+          name: ${{ env.PAGES_ARTIFACT }}
+          path: dist/pages
+          retention-days: 30
 
   security:
     name: Secret scan
@@ -136,3 +155,41 @@ jobs:
             [[ "$GITHUB_EVENT_NAME" == pull_request && "$FULL" == false && "$REPRODUCE" == skipped ]]
             echo 'Only documentation outside experiments changed. No corpus was built.' >> "$GITHUB_STEP_SUMMARY"
           fi
+
+  deploy:
+    name: Publish research dashboard
+    needs: [repository, gate]
+    if: >-
+      needs.gate.result == 'success' && !cancelled() &&
+      github.ref == 'refs/heads/main' &&
+      (github.event_name == 'push' || github.event_name == 'workflow_dispatch')
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    concurrency:
+      group: github-pages
+      queue: max
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Check main after acquiring the deployment slot
+        id: main
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          head=$(gh api "repos/$GITHUB_REPOSITORY/git/ref/heads/main" --jq .object.sha)
+          if [[ "$head" == "$GITHUB_SHA" ]]; then
+            echo 'current=true' >> "$GITHUB_OUTPUT"
+          else
+            echo "Skipped deployment because main is now at $head." >> "$GITHUB_STEP_SUMMARY"
+          fi
+      - name: Deploy to GitHub Pages
+        id: deployment
+        if: steps.main.outputs.current == 'true'
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1
+        with:
+          artifact_name: ${{ needs.repository.outputs.pages_artifact }}

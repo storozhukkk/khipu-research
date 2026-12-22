@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore numerical relationships on Andean khipus, compare cord readings and inspect the evidence for each experiment.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>Khipu Research</title>
+  <link rel="icon" type="image/svg+xml" href="./mark.svg">
+  <link rel="stylesheet" href="./style.css">
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <a href="#content" class="skip">Skip to research</a>
+  <header>
+    <div class="wrap bar">
+      <a class="brand" href="#overview"><img src="./mark.svg" width="42" height="42" alt="">Khipu Research</a>
+      <nav aria-label="Main">
+        <a href="#overview">Overview</a>
+        <a href="#experiments">Experiments</a>
+        <a href="#catalogue">Catalogue</a>
+        <a href="#methods">Methods</a>
+      </nav>
+      <a class="github" href="https://github.com/storozhukkk/khipu-research">
+        <svg viewBox="0 0 24 24" width="21" height="21" fill="currentColor" aria-hidden="true"><path d="M12 .8A11.5 11.5 0 0 0 8.36 23.2c.58.1.79-.25.79-.56v-2.2c-3.21.7-3.89-1.36-3.89-1.36-.53-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.18 1.77 1.18 1.03 1.77 2.7 1.26 3.36.96.11-.75.41-1.26.74-1.55-2.56-.29-5.26-1.28-5.26-5.71 0-1.26.45-2.29 1.19-3.09-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.75.8 1.19 1.83 1.19 3.09 0 4.44-2.7 5.41-5.27 5.7.41.36.78 1.06.78 2.14v3.22c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .8Z"/></svg>
+        GitHub <span aria-hidden="true">↗</span>
+      </a>
+    </div>
+  </header>
+  <main class="wrap" id="content" tabindex="-1">
+    <p id="message" role="status">Loading research records…</p>
+    <noscript>JavaScript is required to use the explorer. <a href="https://github.com/storozhukkk/khipu-research">Read the reports on GitHub</a>.</noscript>
+    <div id="heading"></div>
+    <div id="home" hidden>
+      <div id="counts"></div>
+      <div class="panels">
+        <section class="box explorer" aria-labelledby="cord-title">
+          <div class="row">
+            <h2 id="cord-title">Cord explorer</h2>
+            <div class="controls">
+              <select id="target" aria-label="Target khipu">
+                <option>UR067</option><option>UR066</option><option>UR006</option>
+              </select>
+              <select id="edition" aria-label="Catalogue edition">
+                <option value="2026">KFG 2026</option><option value="2024">KFG 2024</option><option value="okr">OKR</option>
+              </select>
+              <select id="rule" aria-label="Counting rule" hidden>
+                <option value="fixed">Fixed rule</option><option value="skip">Skip marker</option>
+              </select>
+            </div>
+          </div>
+          <p id="context"></p>
+          <div id="stepper" hidden>
+            <button type="button" id="previous" aria-label="Previous position">←</button>
+            <span id="selection"></span>
+            <button type="button" id="next" aria-label="Next position">→</button>
+          </div>
+          <div id="scroll">
+            <div id="plot">
+              <canvas aria-hidden="true"></canvas>
+              <div id="positions" role="group" aria-label="Select a position with the arrow keys or pointer"></div>
+            </div>
+          </div>
+          <div id="legend"></div>
+          <div id="reading" aria-live="polite" aria-atomic="true"></div>
+          <details class="guide">
+            <summary>How to read the cords</summary>
+            <p id="explanation"></p>
+          </details>
+        </section>
+        <section class="box milestones" aria-labelledby="milestone-title">
+          <h2 id="milestone-title">Research milestones</h2>
+          <div id="stages"></div>
+          <a class="log" id="log" href="https://github.com/storozhukkk/khipu-research/blob/main/LOG.md">Research log <span aria-hidden="true">↗</span></a>
+        </section>
+      </div>
+    </div>
+    <section id="records" hidden>
+      <div class="row" id="section-heading"></div>
+      <div class="filters" hidden>
+        <input id="search" type="search" autocomplete="off" aria-label="Search records">
+        <select id="topic" aria-label="Topic"></select>
+        <select id="status" aria-label="Status"></select>
+        <button id="clear" type="button">Reset</button>
+      </div>
+      <p id="total" role="status"></p>
+      <div class="box" id="results"></div>
+      <button id="more" type="button" hidden>Show more</button>
+    </section>
+    <section id="about" hidden></section>
+  </main>
+  <footer class="wrap">
+    <span>Open research on Andean khipus</span>
+    <div id="provenance"></div>
+  </footer>
+</body>
+</html>

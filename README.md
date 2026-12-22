@@ -1,10 +1,12 @@
 # Khipu Research
 
-[Progress](#progress) · [Quick start](#start) · [Reproduce the results](#reproduce) · [AI research review](docs/ai.md) · [Contribute](CONTRIBUTING.md)
+[**Interactive dashboard**](https://storozhukkk.github.io/khipu-research/) · [Progress](#progress) · [Quick start](#start) · [Reproduce the results](#reproduce) · [AI research review](docs/ai.md) · [Contribute](CONTRIBUTING.md)
 
 **Can one khipu tell us which cord on another deserves a second look, and what number a curator might find there?**
 
 Khipus are Andean records made of cords and knots. On some accounting khipus, researchers can read numbers and compare totals across objects. We use these relationships to study missing information, catalogue errors and the limits of what the surviving records can tell us.
+
+Try the [cord explorer](https://storozhukkk.github.io/khipu-research/). Select position 1 on UR067 and switch from KFG 2024 to KFG 2026 to see how a corrected reading changes the comparison. Browse [experiments](https://storozhukkk.github.io/khipu-research/#experiments) and [catalogue entries](https://storozhukkk.github.io/khipu-research/#catalogue) to inspect the evidence and its limitations. The dashboard updates after successful checks on `main`.
 
 ## Join the research with your AI agent
 
