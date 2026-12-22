@@ -7,13 +7,16 @@
 | E01 | [Exploratory reproduction](experiments/E01.md) | A known relationship is sensitive to transcription and damage. Exclude Puruchuco from independent testing. |
 | E03 | [Source audit](experiments/E03.md) | No shared key, 0/324 predictions correct. Compare with an earlier export retaining parent cords. |
 | T01 | [Design](theories/current/README.md) | Count independent families with confirmed changes and confirmed unchanged readings. Separate the people preparing answers from those making predictions. |
-| T02 | Planned | Compare the preservation of hues and group boundaries on the same pairs. |
+| T02 | [Exploratory test](experiments/E02.md) | Test whether a mapping adds information beyond position in new families with independently documented groups. |
+| E02 | [Negative result](experiments/E02.md) | Dictionary 68/129, position 88/129. The dictionary trailed by 11.63 percentage points with equal weight per family. |
 | T03 | Planned | Test the effect of alternative pendant classifications on UR006. |
 
 ## Updates
+
+**2026-12-22** · [E02](experiments/E02.md) tested a first-block color mapping on later groups. Six of eight pairs supplied scorable positions across four families. A separate S01 calculation agreed. These reused records leave the blind-test milestone unchanged.
 
 **2026-12-22** · Initial release with a [milestone table](README.md#progress), offline catalogue and reproducible E01 example. The next question is whether independent observations are available for T01. [How to update progress](CONTRIBUTING.md).
 
 **2026-12-22** · [E03](experiments/E03.md) extended A12 and OKR issue #7. The 330 absent color IDs and 124 absent knot IDs were disjoint. All rotations scored zero. An independent SQL recount agreed. We left the records and milestones unchanged.
 
-Codex assisted with the review, software and checks. Separate agents wrote the second E01 and E03 scripts using the same source material. The project has yet to receive external review.
+Codex assisted with the review, software and checks. For each experiment, a separate agent wrote a verification script using the same source material. The project has yet to receive external review.

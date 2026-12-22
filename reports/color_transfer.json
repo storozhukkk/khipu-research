@@ -1,0 +1,624 @@
+{
+  "accuracy": {
+    "cyclic": 0.4298793597706641,
+    "dictionary": 0.5607600732600733,
+    "frequency": 0.38410176779741995,
+    "identity": 0.34799729256250994,
+    "position": 0.6771062271062271
+  },
+  "best": "position",
+  "families": {
+    "HP055": {
+      "cyclic": 15,
+      "dictionary": 27,
+      "frequency": 10,
+      "identity": 6,
+      "n": 52,
+      "position": 46
+    },
+    "Huacho": {
+      "cyclic": 8,
+      "dictionary": 23,
+      "frequency": 4,
+      "identity": 9,
+      "n": 46,
+      "position": 23
+    },
+    "Inkawasi": {
+      "cyclic": 4,
+      "dictionary": 7,
+      "frequency": 4,
+      "identity": 7,
+      "n": 10,
+      "position": 8
+    },
+    "Leymebamba": {
+      "cyclic": 18,
+      "dictionary": 11,
+      "frequency": 18,
+      "identity": 8,
+      "n": 21,
+      "position": 11
+    }
+  },
+  "forecast_sha256": "7a099679260ab78b56e6fbb4a36a919002f31f074ebbce8f9d8afed171c4840b",
+  "gain": -0.11634615384615385,
+  "null": {
+    "at_least_observed": 0,
+    "p": 0.0001,
+    "seed": 20261222,
+    "trials": 9999
+  },
+  "numeric_screen": {
+    "KH0049": {
+      "broken_or_cut": 5,
+      "no_knot": 1,
+      "positive": 102
+    },
+    "KH0097": {
+      "broken_or_cut": 52,
+      "no_knot": 26,
+      "positive": 241
+    },
+    "KH0192": {
+      "broken_or_cut": 7,
+      "no_knot": 37,
+      "positive": 180
+    },
+    "KH0242": {
+      "broken_or_cut": 1,
+      "no_knot": 262,
+      "positive": 306,
+      "zero_knot": 1
+    },
+    "KH0245": {
+      "no_knot": 58,
+      "positive": 91
+    },
+    "KH0362": {
+      "broken_or_cut": 41,
+      "positive": 31
+    },
+    "KH0469": {
+      "broken_or_cut": 22,
+      "no_knot": 28,
+      "positive": 75
+    },
+    "KH0470": {
+      "broken_or_cut": 6,
+      "no_knot": 31,
+      "positive": 89
+    },
+    "KH0491": {
+      "broken_or_cut": 12,
+      "no_knot": 16,
+      "positive": 58
+    },
+    "KH0492": {
+      "broken_or_cut": 14,
+      "no_knot": 15,
+      "positive": 89
+    },
+    "KH0502": {
+      "broken_or_cut": 39,
+      "no_knot": 16,
+      "positive": 77
+    },
+    "KH0503": {
+      "broken_or_cut": 11,
+      "no_knot": 4,
+      "positive": 67
+    },
+    "KH0504": {
+      "broken_or_cut": 22,
+      "no_knot": 4,
+      "positive": 77
+    },
+    "KH0514": {
+      "broken_or_cut": 19,
+      "no_knot": 3,
+      "positive": 90
+    },
+    "KH0586": {
+      "broken_or_cut": 16,
+      "no_knot": 17,
+      "positive": 156
+    }
+  },
+  "omit": {
+    "HP055": -0.03333333333333333,
+    "Huacho": -0.15512820512820513,
+    "Inkawasi": -0.12179487179487179,
+    "Leymebamba": -0.15512820512820513
+  },
+  "pairs": {
+    "KH0097-KH0586": {
+      "alignment_sha256": "02447064482b9b8750af4af1314640fee7ebb13e454566336c1614045e0fa3b5",
+      "dictionary_hits": {
+        "fallback": 1,
+        "substitution": 21,
+        "unchanged": 5
+      },
+      "dictionary_uses": {
+        "fallback": 1,
+        "substitution": 43,
+        "unchanged": 8
+      },
+      "eligible": 52,
+      "ends": {
+        "K": 103,
+        "U": 1
+      },
+      "exclusions": {
+        "A_multiple": 2,
+        "B_no_diversity": 4
+      },
+      "family": "HP055",
+      "hits": {
+        "cyclic": 15,
+        "dictionary": 27,
+        "frequency": 10,
+        "identity": 6,
+        "position": 46
+      },
+      "issued": 56,
+      "movable_scored": 52,
+      "movable_test": 56,
+      "movable_train": 56,
+      "paired": {
+        "both": 27,
+        "neither": 6,
+        "position_only": 19
+      },
+      "period": 8,
+      "position_only_by_slot": {
+        "2": 8,
+        "5": 4,
+        "6": 1,
+        "7": 4,
+        "9": 2
+      },
+      "relaxed": {
+        "eligible": 56,
+        "hits": {
+          "cyclic": 15,
+          "dictionary": 27,
+          "frequency": 10,
+          "identity": 6,
+          "position": 46
+        }
+      },
+      "test_matches": 58,
+      "train_eligible": 51,
+      "train_exclusions": {
+        "A_multiple": 1,
+        "B_no_diversity": 6
+      },
+      "train_matches": 58
+    },
+    "KH0192-KH0469": {
+      "alignment_sha256": "298275cbdf0bb02f814a444dbecfd7f52ba0edbac1e1a4a6823da9dbd283bf82",
+      "dictionary_hits": {
+        "substitution": 3,
+        "unchanged": 4
+      },
+      "dictionary_uses": {
+        "substitution": 9,
+        "unchanged": 4
+      },
+      "eligible": 13,
+      "ends": {
+        "K": 26
+      },
+      "exclusions": {},
+      "family": "Huacho",
+      "hits": {
+        "cyclic": 2,
+        "dictionary": 7,
+        "frequency": 1,
+        "identity": 4,
+        "position": 8
+      },
+      "issued": 13,
+      "movable_scored": 12,
+      "movable_test": 12,
+      "movable_train": 12,
+      "paired": {
+        "both": 7,
+        "neither": 5,
+        "position_only": 1
+      },
+      "period": 5,
+      "position_only_by_slot": {
+        "5": 1
+      },
+      "relaxed": {
+        "eligible": 13,
+        "hits": {
+          "cyclic": 2,
+          "dictionary": 7,
+          "frequency": 1,
+          "identity": 4,
+          "position": 8
+        }
+      },
+      "test_matches": 13,
+      "train_eligible": 12,
+      "train_exclusions": {},
+      "train_matches": 12
+    },
+    "KH0192-KH0470": {
+      "alignment_sha256": "537d839a9bac01157a95d094a35046abd00af994dac1b29e6e906ba0f7ff3a7e",
+      "dictionary_hits": {
+        "substitution": 16
+      },
+      "dictionary_uses": {
+        "substitution": 33
+      },
+      "eligible": 33,
+      "ends": {
+        "K": 66
+      },
+      "exclusions": {
+        "B_multiple": 1
+      },
+      "family": "Huacho",
+      "hits": {
+        "cyclic": 6,
+        "dictionary": 16,
+        "frequency": 3,
+        "identity": 5,
+        "position": 15
+      },
+      "issued": 34,
+      "movable_scored": 33,
+      "movable_test": 34,
+      "movable_train": 32,
+      "paired": {
+        "both": 15,
+        "dictionary_only": 1,
+        "neither": 17
+      },
+      "period": 3,
+      "position_only_by_slot": {},
+      "relaxed": {
+        "eligible": 33,
+        "hits": {
+          "cyclic": 6,
+          "dictionary": 16,
+          "frequency": 3,
+          "identity": 5,
+          "position": 15
+        }
+      },
+      "test_matches": 34,
+      "train_eligible": 31,
+      "train_exclusions": {
+        "B_no_diversity": 1
+      },
+      "train_matches": 32
+    },
+    "KH0245-KH0242": {
+      "alignment_sha256": "3d5aead1469ba86a370387ab08610a1625c383cb47bd76b519065daf819f2e94",
+      "dictionary_hits": {
+        "fallback": 3,
+        "substitution": 0,
+        "unchanged": 8
+      },
+      "dictionary_uses": {
+        "fallback": 7,
+        "substitution": 4,
+        "unchanged": 10
+      },
+      "eligible": 21,
+      "ends": {
+        "K": 31,
+        "U": 11
+      },
+      "exclusions": {},
+      "family": "Leymebamba",
+      "hits": {
+        "cyclic": 18,
+        "dictionary": 11,
+        "frequency": 18,
+        "identity": 8,
+        "position": 11
+      },
+      "issued": 21,
+      "movable_scored": 19,
+      "movable_test": 19,
+      "movable_train": 27,
+      "paired": {
+        "both": 7,
+        "dictionary_only": 4,
+        "neither": 6,
+        "position_only": 4
+      },
+      "period": 2,
+      "position_only_by_slot": {
+        "5": 1,
+        "7": 1,
+        "8": 1,
+        "15": 1
+      },
+      "relaxed": {
+        "eligible": 21,
+        "hits": {
+          "cyclic": 18,
+          "dictionary": 11,
+          "frequency": 18,
+          "identity": 8,
+          "position": 11
+        }
+      },
+      "test_matches": 21,
+      "train_eligible": 29,
+      "train_exclusions": {},
+      "train_matches": 29
+    },
+    "KH0362-KH0049": {
+      "alignment_sha256": "9ff87e756b56f8eb0cfa04b817cfd1a47434e8975e1f41b9bc09b69d5bd51ce1",
+      "dictionary_hits": {},
+      "dictionary_uses": {},
+      "eligible": 0,
+      "ends": {},
+      "exclusions": {
+        "A_no_diversity": 7
+      },
+      "family": "Nazca",
+      "hits": {
+        "cyclic": 0,
+        "dictionary": 0,
+        "frequency": 0,
+        "identity": 0,
+        "position": 0
+      },
+      "issued": 0,
+      "movable_scored": 0,
+      "movable_test": 0,
+      "movable_train": 9,
+      "paired": {},
+      "period": 1,
+      "position_only_by_slot": {},
+      "relaxed": {
+        "eligible": 0,
+        "hits": {
+          "cyclic": 0,
+          "dictionary": 0,
+          "frequency": 0,
+          "identity": 0,
+          "position": 0
+        }
+      },
+      "test_matches": 7,
+      "train_eligible": 10,
+      "train_exclusions": {},
+      "train_matches": 10
+    },
+    "KH0491-KH0503": {
+      "alignment_sha256": "007b5fa6cd66eec0412360de2875feb038f87dba91de25cb8e1782ef534d2f2f",
+      "dictionary_hits": {
+        "fallback": 1,
+        "substitution": 0
+      },
+      "dictionary_uses": {
+        "fallback": 1,
+        "substitution": 2
+      },
+      "eligible": 3,
+      "ends": {
+        "K": 5,
+        "R": 1
+      },
+      "exclusions": {
+        "A_no_diversity": 15
+      },
+      "family": "Inkawasi",
+      "hits": {
+        "cyclic": 2,
+        "dictionary": 1,
+        "frequency": 1,
+        "identity": 3,
+        "position": 2
+      },
+      "issued": 3,
+      "movable_scored": 2,
+      "movable_test": 2,
+      "movable_train": 2,
+      "paired": {
+        "both": 1,
+        "neither": 1,
+        "position_only": 1
+      },
+      "period": 1,
+      "position_only_by_slot": {
+        "3": 1
+      },
+      "relaxed": {
+        "eligible": 3,
+        "hits": {
+          "cyclic": 2,
+          "dictionary": 1,
+          "frequency": 1,
+          "identity": 3,
+          "position": 2
+        }
+      },
+      "test_matches": 18,
+      "train_eligible": 3,
+      "train_exclusions": {
+        "A_no_diversity": 17
+      },
+      "train_matches": 20
+    },
+    "KH0492-KH0504": {
+      "alignment_sha256": "811e86f9102a4086c3e339f7edf771f2e820ec0b5540bc24aa251248189363cd",
+      "dictionary_hits": {},
+      "dictionary_uses": {},
+      "eligible": 0,
+      "ends": {},
+      "exclusions": {
+        "A_no_diversity": 6,
+        "B_no_diversity": 2
+      },
+      "family": "Inkawasi",
+      "hits": {
+        "cyclic": 0,
+        "dictionary": 0,
+        "frequency": 0,
+        "identity": 0,
+        "position": 0
+      },
+      "issued": 0,
+      "movable_scored": 0,
+      "movable_test": 2,
+      "movable_train": 0,
+      "paired": {},
+      "period": null,
+      "position_only_by_slot": {},
+      "relaxed": {
+        "eligible": 2,
+        "hits": {
+          "cyclic": 0,
+          "dictionary": 0,
+          "frequency": 0,
+          "identity": 0,
+          "position": 0
+        }
+      },
+      "test_matches": 8,
+      "train_eligible": 0,
+      "train_exclusions": {
+        "A_no_diversity": 6
+      },
+      "train_matches": 6
+    },
+    "KH0502-KH0514": {
+      "alignment_sha256": "76eb9d34ffcbb836a519181896f903e1d502cf2e96f05a6b342e14d2eb9a5041",
+      "dictionary_hits": {
+        "fallback": 1,
+        "substitution": 2,
+        "unchanged": 3
+      },
+      "dictionary_uses": {
+        "fallback": 2,
+        "substitution": 2,
+        "unchanged": 3
+      },
+      "eligible": 7,
+      "ends": {
+        "K": 12,
+        "R": 2
+      },
+      "exclusions": {},
+      "family": "Inkawasi",
+      "hits": {
+        "cyclic": 2,
+        "dictionary": 6,
+        "frequency": 3,
+        "identity": 4,
+        "position": 6
+      },
+      "issued": 7,
+      "movable_scored": 7,
+      "movable_test": 7,
+      "movable_train": 2,
+      "paired": {
+        "both": 6,
+        "neither": 1
+      },
+      "period": 3,
+      "position_only_by_slot": {},
+      "relaxed": {
+        "eligible": 7,
+        "hits": {
+          "cyclic": 2,
+          "dictionary": 6,
+          "frequency": 3,
+          "identity": 4,
+          "position": 6
+        }
+      },
+      "test_matches": 7,
+      "train_eligible": 6,
+      "train_exclusions": {},
+      "train_matches": 6
+    }
+  },
+  "passes": false,
+  "percentile95": [
+    -0.27403846153846156,
+    -0.0036231884057971015
+  ],
+  "pooled": {
+    "cyclic": 45,
+    "dictionary": 68,
+    "frequency": 36,
+    "identity": 30,
+    "n": 129,
+    "position": 88
+  },
+  "relaxed": {
+    "accuracy": {
+      "cyclic": 0.40806159420289856,
+      "dictionary": 0.5223214285714286,
+      "frequency": 0.36400103519668736,
+      "identity": 0.3167701863354037,
+      "position": 0.6279761904761905
+    },
+    "best": "position",
+    "families": {
+      "HP055": {
+        "cyclic": 15,
+        "dictionary": 27,
+        "frequency": 10,
+        "identity": 6,
+        "n": 56,
+        "position": 46
+      },
+      "Huacho": {
+        "cyclic": 8,
+        "dictionary": 23,
+        "frequency": 4,
+        "identity": 9,
+        "n": 46,
+        "position": 23
+      },
+      "Inkawasi": {
+        "cyclic": 4,
+        "dictionary": 7,
+        "frequency": 4,
+        "identity": 7,
+        "n": 12,
+        "position": 8
+      },
+      "Leymebamba": {
+        "cyclic": 18,
+        "dictionary": 11,
+        "frequency": 18,
+        "identity": 8,
+        "n": 21,
+        "position": 11
+      }
+    },
+    "gain": -0.1056547619047619
+  },
+  "screened_out": {
+    "KH0128-KH0137": [
+      0,
+      10
+    ],
+    "KH0132-KH0456": [
+      6,
+      1
+    ],
+    "KH0143-KH0591": [
+      0,
+      4
+    ],
+    "KH0284-KH0285": [
+      0,
+      20
+    ]
+  }
+}
