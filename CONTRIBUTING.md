@@ -37,7 +37,7 @@ Reuse existing IDs. Record new tracks in the [log](LOG.md), new experiments in t
 
 1. Pick an unused ID such as `E05`. Commit `experiments/E05-plan.md` before opening the answers. Commit your forecast in the same commit or a later one. Use a shareable CSV or a SHA-256 digest of the local predictions. Preserve both the plan and the forecast unchanged. Record deviations in the study.
 2. In a later commit add `experiments/E05.md`, your calculation, a separate verifier and the generated reports. Mention the ID in `experiments/README.md`, `LOG.md`, `SOURCES.md` and `DISCOVERY_REVIEWS.md`. Keep raw data, private predictions and the local database out of Git.
-3. Add `experiments/E05.json`. Copy the [E01 record](experiments/E01.json), replace the values and include the two additional fields below. E01 predates registration and is the only study exempt from the plan and forecast requirements.
+3. Add `experiments/E05.json`. If you copy the [E01 record](experiments/E01.json), replace its values, remove or adapt its optional [charts](#experiment-charts) and include the two additional fields below. E01 predates registration and is the only study exempt from the plan and forecast requirements.
 
 ```json
 {
@@ -49,6 +49,39 @@ Reuse existing IDs. Record new tracks in the [log](LOG.md), new experiments in t
 - Use source IDs from the [input manifest](data/manifest.json). Describe the baseline and one limitation. Set `outcome` to `positive`, `negative`, `inconclusive` or `reproduction`. Any of these can pass CI.
 - Set `mode` to `run` for a single calculation or `freeze-score` to run the implementation with `freeze` and then `score`. Verify the frozen predictions before scoring. For a digest file, include the matching `forecast_sha256` in the primary report.
 - List every generated JSON and CSV under `reports/`, primary JSON first. Map metric labels to scalar values using dotted keys and zero-based array indices, for example `okr.067.all.0`. The verifier must fail on disagreement with the source recount.
+
+### Experiment charts
+
+Every registered study gets a [dashboard chart](https://storozhukkk.github.io/khipu-research/#experiments). With just `metrics`, each number gets its own labelled scale. Text, booleans and integers too large to plot exactly appear as labels. No website edits or extra files are needed.
+
+When methods share comparable units, add an optional `charts` list to the experiment JSON. Each entry gives readers one view. This example uses the [E02 report](reports/color_transfer.json).
+
+```json
+{
+  "charts": [
+    {
+      "title": "Correct color predictions",
+      "scale": "count",
+      "total": "pooled.n",
+      "values": {
+        "Color dictionary": "pooled.dictionary",
+        "Position": "pooled.position"
+      },
+      "note": "Each eligible position counts once. Larger families contribute more positions."
+    }
+  ]
+}
+```
+
+Use dotted paths into the first JSON report for every value, just as for `metrics`. Keep `metrics` for the CI summary. The dashboard shows rows in the order given.
+
+| Scale | Use for | Display |
+| --- | --- | --- |
+| `count` | Nonnegative integer counts | Optionally supply a common `total` as a report path or a fixed positive integer from the plan. |
+| `fraction` | Proportions from 0 to 1 | Percentages on the chart and fractions in the table. |
+| `number` | Measurements in the same unit, including signed differences | A shared scale with a zero baseline. |
+
+Name the unit or weighting rule in the title or note. Show the strongest baseline alongside the method. Keep different denominators and post hoc changes in separate views. Check each note against the results when updating a report. The build rejects missing paths, invalid values and counts above the stated total. The [local preview](#research-dashboard) supports direct links such as `#experiments/E05`.
 
 ## Checks
 
@@ -82,7 +115,7 @@ Inspect `git status --short --untracked-files=all`, `git diff --check`, `git dif
 
 ### Research dashboard
 
-The [dashboard](https://storozhukkk.github.io/khipu-research/) reads the experiment registry, published reports, catalogue CSVs and `assets/progress.json`. New registered experiments appear automatically with their selected metrics. The interactive cord comparisons use the specific position maps from E01 and E04. To add another comparison, extend `scripts/pages.py` and `site/app.js` with its units and exclusion rules.
+The [dashboard](https://storozhukkk.github.io/khipu-research/) reads the experiment registry, published reports, catalogue CSVs and `assets/progress.json`. The [experiment charts](#experiment-charts) are generated for every study. The separate cord explorer uses the position maps from E01 and E04.
 
 Preview from the repository root with Python 3.11 or later. The published reports are enough for the preview.
 

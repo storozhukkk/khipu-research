@@ -8,6 +8,7 @@ import unittest
 from unittest.mock import patch
 
 from scripts import pages
+from scripts.charts import study_data
 from scripts.ci.validate import validate
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -46,6 +47,31 @@ class Pages(unittest.TestCase):
         self.assertTrue(all(isinstance(v, int) for row in pairs for v in row.values()))
         self.assertEqual((pairs[2]["loop"], pairs[2]["post_loop"]), (0, 9))
         self.assertEqual((pairs[7]["figure_loop"], pairs[7]["predicted_loop"]), (10, 9))
+
+    def test_published_comparisons_preserve_units_and_denominators(self):
+        data = pages.dashboard(ROOT)
+        charts = {item["id"]: item["charts"] for item in data["studies"]}
+
+        def values(chart):
+            return [row["value"] for row in chart["rows"]]
+
+        report = json.loads((ROOT / "reports/puruchuco.json").read_bytes())
+        for chart, rule in zip(charts["E01"], ("intact", "all"), strict=True):
+            editions = [report[edition]["067"][rule] for edition in ("okr", "2024", "2026")]
+            self.assertEqual({total for _, total in editions}, {chart["total"]})
+            self.assertEqual(values(chart), [hits for hits, _ in editions])
+
+        weighted, pooled = charts["E02"]
+        self.assertEqual(weighted["scale"], "fraction")
+        self.assertAlmostEqual(values(weighted)[0], (27/52 + 23/46 + 7/10 + 11/21) / 4)
+        self.assertEqual((values(pooled), pooled["total"]), ([68, 88, 45, 36, 30], 129))
+        missing, controls = charts["E03"]
+        self.assertEqual(values(missing), [330, 124, 0])
+        self.assertEqual((values(controls), controls["total"]), ([0, 0, 0, 0], 324))
+        strict, post_hoc = charts["E04"]
+        self.assertEqual(strict["total"], len(data["ur006"]))
+        self.assertEqual(post_hoc["total"], len(data["ur006"]))
+        self.assertEqual((values(strict), values(post_hoc)), ([23, 22, 20], [24, 23, 21]))
 
     def public_checkout(self):
         """Copy only public inputs, without a Git checkout or local database."""
@@ -103,14 +129,91 @@ class Pages(unittest.TestCase):
                 stream.write("\nE900 E1000\n")
         for study in ("E900", "E1000"):
             spec = json.loads((root / "experiments/E04.json").read_bytes())
+            spec.pop("charts", None)
             spec.update(id=study, plan=f"experiments/{study}-plan.md", forecast=f"experiments/{study}.csv",
-                        reports=[f"reports/{study.lower()}.json"], metrics={"New metric": "nested.0"},
+                        reports=[f"reports/{study.lower()}.json"],
+                        metrics={"New metric": "nested.0", "Passed": "ok", "Reason": "reason", "Ways": "ways"},
                         notes="unpublished-sentinel")
             (root / f"experiments/{study}.json").write_text(json.dumps(spec), encoding="utf8")
             for name in (f"experiments/{study}.md", spec["plan"], spec["forecast"]):
                 (root / name).write_text("fixture", encoding="utf8")
-            (root / spec["reports"][0]).write_bytes(b'{"nested":[42,"unpublished-sentinel"]}')
+            report = {"nested": [-1.25, "unpublished-sentinel"], "ok": False,
+                      "reason": "Insufficient data", "ways": 9007199254740993}
+            (root / spec["reports"][0]).write_text(json.dumps(report), encoding="utf8")
         data = pages.dashboard(root)
         self.assertEqual([item["id"] for item in data["studies"][-2:]], ["E900", "E1000"])
-        self.assertEqual(data["studies"][-1]["metrics"], {"New metric": 42})
+        item = data["studies"][-1]
+        self.assertEqual(item["metrics"], {"New metric": -1.25, "Passed": False,
+                                           "Reason": "Insufficient data", "Ways": "9007199254740993"})
+        self.assertEqual(len(item["charts"]), 1)
+        chart = item["charts"][0]
+        self.assertEqual(chart["scale"], "profile")
+        self.assertEqual(chart["rows"], [{"label": "New metric", "value": -1.25},
+                                         {"label": "Passed", "value": False},
+                                         {"label": "Reason", "value": "Insufficient data"},
+                                         {"label": "Ways", "value": "9007199254740993"}])
+        self.assertIs(chart["rows"][1]["value"], False)
         self.assertNotIn("unpublished-sentinel", json.dumps(data))
+
+    def test_build_resolves_charts_from_current_report(self):
+        root = self.public_checkout()
+        record = root / "experiments/E01.json"
+        spec = json.loads(record.read_bytes())
+        spec["charts"] = [
+            {"title": "Matches", "note": "Same family", "scale": "count", "total": "okr.067.all.1",
+             "values": {"OKR": "okr.067.all.0", "Revised": "2026.067.all.0"}},
+            {"title": "Control", "note": "Fixed design", "scale": "count", "total": 20,
+             "values": {"Offset": "okr.067.offset_checks.4.0"}},
+        ]
+        record.write_text(json.dumps(spec), encoding="utf8")
+
+        def first_study():
+            pages.build(root)
+            return json.loads((root / "dist/pages/data.json").read_bytes())["studies"][0]
+
+        charts = first_study()["charts"]
+        self.assertEqual(charts[0], {"title": "Matches", "note": "Same family", "scale": "count",
+                                     "total": 20, "rows": [{"label": "OKR", "value": 16},
+                                                           {"label": "Revised", "value": 17}]})
+        self.assertEqual(charts[1]["rows"], [{"label": "Offset", "value": 0}])
+        report = root / spec["reports"][0]
+        changed = json.loads(report.read_bytes())
+        changed["okr"]["067"]["all"] = [18, 21]
+        report.write_text(json.dumps(changed), encoding="utf8")
+        updated = first_study()
+        self.assertEqual(updated["metrics"]["OKR matches on UR067"], 18)
+        self.assertEqual(updated["charts"][0]["rows"][0]["value"], 18)
+        self.assertEqual(updated["charts"][0]["total"], 21)
+        self.assertEqual(updated["charts"][1]["total"], 20)
+
+    def test_explicit_charts_only_publish_selected_scalars(self):
+        chart = {"title": "Change", "note": "Signed difference", "scale": "number",
+                 "values": {"Method": "gain.0", "Control": "gain.1"}}
+        spec = {"id": "E90", "metrics": {"Passed": "passed"}, "charts": [chart]}
+        data = study_data(spec, {"passed": False, "gain": [-0.1, 0.5, "unpublished-sentinel"]})
+        self.assertEqual(data["charts"][0]["rows"], [{"label": "Method", "value": -0.1},
+                                                      {"label": "Control", "value": 0.5}])
+        self.assertNotIn("unpublished-sentinel", json.dumps(data))
+        self.assertNotIn("gain.0", json.dumps(data))
+
+    def test_invalid_chart_definitions_and_values_fail_the_build(self):
+        study = {"id": "E90", "metrics": {"Trials": "n"}}
+        chart = {"title": "Results", "note": "Fixed rule", "scale": "count", "values": {"Hits": "hits"}}
+        report = {"hits": 2, "n": 3}
+        invalid = [None, [], {}, [None], [{}], [dict(chart, title=" ")], [dict(chart, note=False)],
+                   [dict(chart, scale="profile")], [dict(chart, values={})], [dict(chart, values={"": "hits"})],
+                   [dict(chart, values={"Hits": "missing"})], [dict(chart, values={"Hits": 1})],
+                   [dict(chart, typo=True)], [dict(chart, total=1)], [dict(chart, total="unknown")],
+                   [dict(chart, total=True)], [dict(chart, total=0)], [dict(chart, total=2**53)],
+                   [dict(chart, scale="number", total="n")]]
+        for charts in invalid:
+            with self.subTest(charts=charts), self.assertRaisesRegex(ValueError, "E90"):
+                study_data(dict(study, charts=charts), report)
+        for scale, values in {
+            "count": [-1, 2.5, "1e3", " 0", "3.0", "9007199254740992"],
+            "fraction": [-0.1, 1.1, "0.5"],
+            "number": [True, None, float("nan"), float("inf"), 2**53, [], {}, "0"],
+        }.items():
+            for value in values:
+                with self.subTest(scale=scale, value=value), self.assertRaisesRegex(ValueError, "E90 chart 1"):
+                    study_data(dict(study, charts=[dict(chart, scale=scale)]), dict(report, hits=value))

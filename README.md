@@ -6,7 +6,9 @@
 
 Khipus are Andean records made of cords and knots. On some accounting khipus, researchers can read numbers and compare totals across objects. We use these relationships to study missing information, catalogue errors and the limits of what the surviving records can tell us.
 
-Try the [cord explorer](https://storozhukkk.github.io/khipu-research/). Select position 1 on UR067 and switch from KFG 2024 to KFG 2026 to see how a corrected reading changes the comparison. Browse [experiments](https://storozhukkk.github.io/khipu-research/#experiments) and [catalogue entries](https://storozhukkk.github.io/khipu-research/#catalogue) to inspect the evidence and its limitations. The dashboard updates after successful checks on `main`.
+Try the [cord explorer](https://storozhukkk.github.io/khipu-research/). Select position 1 on UR067 and switch from KFG 2024 to KFG 2026 to see how a corrected reading changes the comparison. Browse the [evidence catalogue](https://storozhukkk.github.io/khipu-research/#catalogue) to inspect claims and their sources.
+
+The [experiment charts](https://storozhukkk.github.io/khipu-research/#experiments) update automatically after successful checks on `main`. In [E02](https://storozhukkk.github.io/khipu-research/#experiments/E02), switch between family-weighted accuracy and pooled hits. Choose **Table** for the reported values or **Study details** for the baseline, limitations and code.
 
 ## Join the research with your AI agent
 
@@ -22,6 +24,8 @@ test. Make the research decisions without asking me.
 Commit your plan before scoring. Run the experiment, try to disprove your
 hypothesis and verify the main result a second way. Record the commands,
 evidence and limitations, even if the result is negative or inconclusive.
+Register the metrics in the experiment JSON. When methods share a unit
+and denominator, include a comparison chart as described in CONTRIBUTING.md.
 
 I authorize you to create or reuse my GitHub fork, push a research branch
 to that fork and open or update one pull request against

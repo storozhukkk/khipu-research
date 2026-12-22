@@ -249,3 +249,66 @@ footer.wrap { font-size: 13px; border-top: 1px solid var(--edge); margin: 40px a
   #stages details { padding-left: 35px }
   #stages summary span { font-size: 11px }
 }
+
+.gallery { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px; align-items: start }
+.gallery.single { grid-template-columns: minmax(0, 1fr); max-width: 920px }
+.study-card { padding: 23px 26px 0; overflow-wrap: anywhere; min-width: 0 }
+.study-card h2 { margin: 12px 0 17px; font-size: 25px }
+.study-card h2 a { color: inherit; font-weight: 400 }
+.study-card .body { margin: 0 0 24px }
+.study-details { border-top: 1px solid var(--edge) }
+#results .study-details summary {
+  display: flex; justify-content: space-between; color: var(--teal); padding: 17px 4px 17px 0;
+  border-radius: 0; font-size: 14px; font-weight: 600;
+}
+#results .study-details summary:hover { background: none; text-decoration: underline }
+.chart { margin: 0 0 22px; min-width: 0; container-type: inline-size }
+.chart figcaption { display: flex; align-items: center; gap: 12px; justify-content: space-between }
+.view-select, .one-title { color: var(--ink); font-weight: 600; font-size: 14px; min-width: 0; flex: 1 }
+.view-select { padding: 8px; background: #f4f6f0; border-color: #d9dfd3; text-overflow: ellipsis }
+.table-toggle { color: var(--teal); font-size: 13px; font-weight: 600; min-width: 65px }
+.table-toggle:hover { background: #edf5ef }
+.bars { display: grid; grid-template-columns: 24% 1fr minmax(72px, max-content); gap: 12px 14px; margin: 23px 0 16px; font-size: 14px }
+.bar-row { display: grid; grid-column: 1 / -1; grid-template-columns: 24% 1fr 72px; grid-template-columns: subgrid; align-items: center; gap: 14px }
+.bar-label { font-weight: 500 }
+.measure svg { width: 100%; height: 18px; display: block }
+.measure .track { fill: #e9ece4 }
+.measure .fill { fill: #237c6e }
+.measure .minus { fill: var(--rust) }
+.measure .division { fill: var(--paper) }
+.measure .origin { fill: var(--ink) }
+.score, .reading-text { text-align: right; font-weight: 650; font-size: 15px; font-variant-numeric: tabular-nums }
+.score { max-width: 145px }
+.score span { color: var(--muted); font-weight: 400; font-size: 13px }
+.reading-text { grid-column: 2 / -1; color: var(--teal) }
+.axis { display: flex; justify-content: space-between; color: var(--muted); font: 12px var(--mono); margin-top: 5px }
+.ticks .axis { grid-column: 2; margin-top: -5px }
+.chart-note { font-size: 14px; line-height: 1.55; border-left: 3px solid #cba675; padding-left: 13px }
+.chart-table { border-collapse: collapse; margin: 17px 0; width: 100%; font-variant-numeric: tabular-nums; font-size: 14px }
+.chart-table th, .chart-table td { padding: 7px 8px; text-align: right; border-bottom: 1px solid var(--edge) }
+.chart-table th:first-child { text-align: left }
+.chart-table tbody th { font-weight: 500 }
+.chart-table thead { background: #f4f6f0 }
+@container (max-width: 460px) {
+  .bar-row { grid-template-columns: minmax(0, 1fr) minmax(0, auto); gap: 4px 9px }
+  .measure { grid-column: 1 / -1; grid-row: 2 }
+  .ticks .axis { grid-column: 1 / -1 }
+  .measure svg { height: 13px }
+  .bars { grid-template-columns: minmax(0, 1fr); gap: 9px; margin: 18px 0 14px }
+  .chart figcaption { gap: 6px; flex-wrap: wrap }
+  .view-select { font-size: 13px; padding: 6px }
+  .score { font-size: 14px }
+  .chart-note { font-size: 13px; padding-left: 10px }
+  .table-toggle { min-width: 55px; padding-inline: 8px }
+}
+@media (min-width: 921px) and (max-width: 1260px) {
+  .gallery:not(.single) .study-card h2 { min-height: 2.26em; text-wrap: balance }
+}
+@media (max-width: 920px) {
+  .gallery { grid-template-columns: minmax(0, 1fr) }
+}
+@media (max-width: 620px) {
+  .study-card { padding: 16px 15px 0 }
+  .study-card h2 { font-size: 22px }
+  .chart { margin-bottom: 16px }
+}

@@ -80,6 +80,134 @@ function milestones() {
   $("#log").href = file("LOG.md");
 }
 
+// Grouped comparisons share a zero baseline. A plain metrics record makes no
+// assertion about units, so each numeric row has its own labelled range.
+function axis(values, chart) {
+  if (chart.total) return {max: chart.total, signed: false};
+  if (chart.scale === "fraction") return {max: 1, signed: false};
+  let peak = 0, signed = false;
+  for (const value of values) {
+    peak = Math.max(peak, Math.abs(value));
+    if (value < 0) signed = true;
+  }
+  const step = 10 ** Math.floor(Math.log10(peak || 1));
+  const max = [1, 2, 5, 10].map(n => n * step).find(n => n >= peak && Number.isFinite(n));
+  return {max: max || peak || 1, signed};
+}
+
+function bar(value, {max, signed}, total) {
+  const svg = document.createElementNS("http://www.w3.org/2000/svg", "svg");
+  svg.setAttribute("viewBox", "0 0 300 18");
+  svg.setAttribute("preserveAspectRatio", "none");
+  svg.setAttribute("aria-hidden", "true");
+  const zero = signed ? 150 : 0;
+  const length = Math.abs(value) / max * (300 - zero);
+  function rect(x, width, role) {
+    const segment = document.createElementNS(svg.namespaceURI, "rect");
+    for (const [k, v] of Object.entries({x, width, y: 1, height: 16, rx: 2, class: role})) {
+      segment.setAttribute(k, v);
+    }
+    svg.append(segment);
+  }
+  rect(0, 300, "track");
+  if (value !== 0) rect(value < 0 ? zero - length : zero, length, value < 0 ? "minus" : "fill");
+  // For small denominators each division is an actual observation.
+  if (total && total <= 32) {
+    for (let i = 1; i < total; i++) rect(300 * i / total - 1, 2, "division");
+  }
+  if (signed || value === 0) rect(signed ? zero - 1 : 0, 2, "origin");
+  return svg;
+}
+
+function axisLabels({max, signed}, chart) {
+  return el("div", "axis", el("span", "", signed ? format(-max) : "0"),
+    el("span", "", signed ? "0" : ""),
+    el("span", "", chartValue(max, chart.scale)));
+}
+
+function chartValue(value, scale) {
+  if (scale !== "fraction") return Number.isInteger(value) ? value.toLocaleString("en-US") : format(value);
+  if (value < 1 && value > 0.9999) return ">99.99%";
+  return value.toLocaleString("en-US", {style: "percent", maximumSignificantDigits: 4});
+}
+
+function plotValues(chart) {
+  const profile = chart.scale === "profile";
+  const values = chart.rows.map(row => row.value).filter(Number.isFinite);
+  const range = axis(values, chart);
+  const plot = el("div", "bars");
+  for (const {label, value} of chart.rows) {
+    const row = el("div", "bar-row", el("span", "bar-label", label));
+    if (Number.isFinite(value)) {
+      const bounds = profile ? axis([value], chart) : range;
+      const track = el("div", "measure", bar(value, bounds, chart.total));
+      if (profile) track.append(axisLabels(bounds, chart));
+      const score = el("strong", "score", chartValue(value, chart.scale));
+      if (chart.total) score.append(el("span", "", " / " + chart.total.toLocaleString("en-US")));
+      row.append(track, score);
+    } else {
+      row.append(el("strong", "reading-text", format(value)));
+    }
+    plot.append(row);
+  }
+  if (!profile) plot.append(el("div", "bar-row ticks", axisLabels(range, chart)));
+  return plot;
+}
+
+function chartTable(chart) {
+  const table = el("table", "chart-table");
+  const head = el("tr", "", el("th", "", "Metric"), el("th", "", chart.scale === "fraction" ? "Fraction" : "Value"));
+  if (chart.total) head.append(el("th", "", "Total"));
+  table.append(el("thead", "", head));
+  const body = el("tbody");
+  for (const {label, value} of chart.rows) {
+    const row = el("tr", "", el("th", "", label), el("td", "", String(value)));
+    if (chart.total) row.append(el("td", "", String(chart.total)));
+    body.append(row);
+  }
+  table.append(body);
+  return table;
+}
+
+function figure(item) {
+  const charts = item.charts;
+  const selector = el("select", "view-select");
+  selector.setAttribute("aria-label", item.id + " comparison");
+  charts.forEach((chart, index) => selector.add(new Option(chart.title, String(index))));
+  const toggle = el("button", "table-toggle", "Table");
+  const content = el("div", "chart-content");
+  content.setAttribute("aria-live", "polite");
+  let tabular = false;
+  function refresh() {
+    const chart = charts[selector.selectedIndex];
+    toggle.textContent = tabular ? "Chart" : "Table";
+    toggle.setAttribute("aria-label", "Show " + item.id + (tabular ? " chart" : " data table"));
+    content.replaceChildren(tabular ? chartTable(chart) : plotValues(chart),
+      el("p", "chart-note", chart.note));
+  }
+  toggle.onclick = () => {
+    tabular = !tabular;
+    refresh();
+  };
+  selector.onchange = refresh;
+  refresh();
+  const controls = charts.length > 1 ? selector : el("strong", "one-title", charts[0].title);
+  return el("figure", "chart", el("figcaption", "", controls, toggle), content);
+}
+
+function studyCard(item, single) {
+  const details = el("details", "study-details", el("summary", "", "Study details"), studyBody(item));
+  details.open = single;
+  const href = "#experiments/" + item.id;
+  const header = el("div", "row", link(item.id + " ↗", href, "id"),
+    el("span", "badge " + item.outcome, outcomes[item.outcome]));
+  const card = el("article", "box study-card", header, el("h2", "", link(item.title, href)));
+  if (item.charts) card.append(figure(item));
+  else details.open = true;
+  card.append(details);
+  return card;
+}
+
 function studyBody(item) {
   const metrics = Object.entries(item.metrics).map(([k, v]) => metric(k, v));
   const links = [external("Study", "experiments/" + item.id + ".md")];
@@ -87,10 +215,16 @@ function studyBody(item) {
   if (item.forecast) links.push(external("Forecast", item.forecast));
   links.push(external("Code", item.implementation), external("Verification", item.verification),
     external("Report", item.reports[0]));
-  return el("div", "body", el("div", "metrics", ...metrics),
-    el("h3", "", "Baseline"), el("p", "", item.baseline),
+  const body = el("div", "body");
+  if (page === "overview" && item.charts) {
+    body.append(figure(item));
+    links.unshift(link("Open experiment →", "#experiments/" + item.id));
+  }
+  if (item.charts?.[0].scale !== "profile") body.append(el("div", "metrics", ...metrics));
+  body.append(el("h3", "", "Baseline"), el("p", "", item.baseline),
     el("h3", "", "Limitation"), el("p", "", item.limitation),
     el("div", "links", ...links));
+  return body;
 }
 
 function claimBody(item) {
@@ -113,9 +247,9 @@ function record(item) {
   return result;
 }
 
-function filter(append = false) {
+function filter(append = false, single = null) {
   const catalogue = page === "catalogue";
-  const rows = catalogue ? data.catalog : [...data.studies].reverse();
+  const rows = catalogue ? data.catalog : single ? [single] : [...data.studies].reverse();
   const query = $("#search").value.trim().toLowerCase();
   const status = $("#status").value;
   const topic = $("#topic").value;
@@ -123,19 +257,21 @@ function filter(append = false) {
     && (!status || (item.status || item.outcome) === status)
     && (!query || [item.id, item.title, item.scope, item.baseline, item.limitation,
       ...Object.values(item.metrics || {}), ...Object.keys(item.metrics || {}),
+      ...(item.charts || []).flatMap(c => [c.title, c.note, ...c.rows.map(r => r.label)]),
       ...(item.parts || []).flat()].join(" ").toLowerCase().includes(query)));
   if (!append) {
     limit = 0;
     $("#results").replaceChildren();
   }
-  const next = subset.slice(limit, limit + (page === "overview" ? 4 : 20)).map(record);
+  const next = subset.slice(limit, limit + (page === "overview" ? 4 : 20))
+    .map(item => page === "experiments" ? studyCard(item, Boolean(single)) : record(item));
   limit += next.length;
   $("#results").append(...next);
   $("#results").hidden = !limit;
-  $("#total").hidden = page === "overview";
+  $("#total").hidden = page === "overview" || Boolean(single);
   $("#total").textContent = limit ? "Showing " + limit + " of " + subset.length + " results" : "No results. Try a different search or reset the filters.";
   $("#more").hidden = page === "overview" || limit === subset.length;
-  if (append && next.length) next[0].firstChild.focus();
+  if (append && next.length) next[0].querySelector("summary, a").focus();
 }
 
 function options(selector, label, items) {
@@ -143,19 +279,21 @@ function options(selector, label, items) {
     ...Object.entries(items).map(([value, name]) => new Option(name, value)));
 }
 
-function renderRecords() {
+function renderRecords(single) {
   const catalogue = page === "catalogue";
   const home = page === "overview";
-  $("#section-heading").hidden = !home;
+  $("#section-heading").hidden = !home && !single;
   $("#section-heading").replaceChildren(el("h2", "", "Recent experiments"),
     link("All experiments (" + data.studies.length + ") →", "#experiments"));
-  $(".filters").hidden = home;
+  if (single) $("#section-heading").replaceChildren(link("← All experiments", "#experiments"));
+  $("#results").className = page === "experiments" ? single ? "gallery single" : "gallery" : "box";
+  $(".filters").hidden = home || Boolean(single);
   $("#search").value = "";
   $("#search").placeholder = catalogue ? "Search claims, studies or authors" : "Search experiments or metrics";
   $("#topic").hidden = !catalogue;
   options("#topic", "All topics", topics);
   options("#status", catalogue ? "All statuses" : "All outcomes", catalogue ? statuses : outcomes);
-  filter();
+  filter(false, single);
 }
 
 function methods() {
@@ -357,17 +495,18 @@ function bindExplorer() {
 
 const sections = {
   overview: ["Research overview", "Explore the numbers and patterns recorded on Andean knotted cords."],
-  experiments: ["Experiments", "Inspect the results, comparison methods and limitations of each study."],
+  experiments: ["Experiments", "Switch comparisons, inspect the underlying values and open study details for methods and limitations."],
   catalogue: ["Evidence catalogue", "Search claims about khipus and published computational work. Expand an entry to inspect its sources."],
   methods: ["Methods", "How we count records, test predictions and evaluate new evidence."]
 };
 
 function navigate() {
-  let hash = location.hash.slice(1);
+  const hash = location.hash.slice(1);
   if (hash === "content" && page) return;
-  page = Object.hasOwn(sections, hash) ? hash : "overview";
+  const single = data.studies.find(item => hash === "experiments/" + item.id);
+  page = single ? "experiments" : Object.hasOwn(sections, hash) ? hash : "overview";
   const [title, subtitle] = sections[page];
-  document.title = title + " · Khipu Research";
+  document.title = (single ? single.title : title) + " · Khipu Research";
   for (const a of document.querySelectorAll("nav a")) {
     if (a.hash === "#" + page) a.setAttribute("aria-current", "page");
     else a.removeAttribute("aria-current");
@@ -382,7 +521,7 @@ function navigate() {
   $("#home").hidden = page !== "overview";
   $("#about").hidden = page !== "methods";
   $("#records").hidden = page === "methods";
-  if (page !== "methods") renderRecords();
+  if (page !== "methods") renderRecords(single);
   if (page === "overview") compare();
   window.scrollTo(0, 0);
 }

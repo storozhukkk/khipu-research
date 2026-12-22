@@ -8,7 +8,7 @@ import re
 import subprocess
 
 from scripts import catalog_page
-from scripts.ci.summary import _metric
+from scripts.charts import study_data
 from scripts.ci.validate import validate
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -38,7 +38,7 @@ def studies(root):
         public_file(root, f"experiments/{spec['id']}.json")
         report = read_json(root, spec["reports"][0])
         item = {key: spec[key] for key in FIELDS if key in spec}
-        item["metrics"] = {label: _metric(report, path) for label, path in spec["metrics"].items()}
+        item.update(study_data(spec, report))
         yield item
 
 

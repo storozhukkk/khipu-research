@@ -22,5 +22,32 @@
     "Family-weighted gain": "gain",
     "Shuffle trials": "null.trials",
     "Hypothesis passed": "passes"
-  }
+  },
+  "charts": [
+    {
+      "title": "Family-weighted color accuracy",
+      "scale": "fraction",
+      "values": {
+        "Color dictionary": "accuracy.dictionary",
+        "Position": "accuracy.position",
+        "Cyclic repetition": "accuracy.cyclic",
+        "Frequency": "accuracy.frequency",
+        "Identity": "accuracy.identity"
+      },
+      "note": "Each family carries equal weight. The dictionary needed to beat the strongest baseline by five percentage points. Position alone did better."
+    },
+    {
+      "title": "Correct color predictions",
+      "scale": "count",
+      "total": "pooled.n",
+      "values": {
+        "Color dictionary": "pooled.dictionary",
+        "Position": "pooled.position",
+        "Cyclic repetition": "pooled.cyclic",
+        "Frequency": "pooled.frequency",
+        "Identity": "pooled.identity"
+      },
+      "note": "Here each eligible position counts once. Families with more positions have more influence on the pooled result."
+    }
+  ]
 }

@@ -23,5 +23,29 @@
     "Constant-nine matches": "strict.rotation_hits.nine.0",
     "Strict subtotal for covered pairs": "strict.covered_subtotal",
     "Post-score subtotal after skipping marker": "post_skip.covered_subtotal"
-  }
+  },
+  "charts": [
+    {
+      "title": "Exact matches under the fixed rule",
+      "scale": "count",
+      "total": 24,
+      "values": {
+        "Frozen forecast": "strict.rotation_hits.forecast.0",
+        "Urton’s Figure 8": "strict.rotation_hits.figure.0",
+        "Nine per loop": "strict.rotation_hits.nine.0"
+      },
+      "note": "The forecast needed all 24 pairs. It abstained at pair 3. Pair 8 gave it a single extra match over Figure 8."
+    },
+    {
+      "title": "Skipping the marker · Post hoc",
+      "scale": "count",
+      "total": 24,
+      "values": {
+        "Frozen forecast": "post_skip.rotation_hits.forecast.0",
+        "Urton’s Figure 8": "post_skip.rotation_hits.figure.0",
+        "Nine per loop": "post_skip.rotation_hits.nine.0"
+      },
+      "note": "Moving past the marker at p68 recovers pair 3. We chose this change after scoring, so the original test still failed."
+    }
+  ]
 }

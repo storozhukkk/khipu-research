@@ -23,5 +23,29 @@
     "Hits": "primary.hits",
     "Expected hits": "primary.expected_hits",
     "Specificity identifiable": "primary.identifiable"
-  }
+  },
+  "charts": [
+    {
+      "title": "Missing cord IDs across tables",
+      "scale": "count",
+      "values": {
+        "Color records": "counts.missing_color_ids",
+        "Knot records": "counts.missing_knot_ids",
+        "Shared IDs": "counts.shared_ids"
+      },
+      "note": "These counts refer to distinct cord IDs. The two sets have no IDs in common, so joining by ID cannot recover a link in this edition."
+    },
+    {
+      "title": "Matches against controls",
+      "scale": "count",
+      "total": "primary.issued",
+      "values": {
+        "Exact ID": "primary.hits",
+        "Rotation mean": "primary.expected_hits",
+        "Rotate −1 step": "primary.minus_one_hits",
+        "Rotate +1 step": "primary.plus_one_hits"
+      },
+      "note": "Six color IDs fell outside the scoring range. The remaining predictions and every within-gap rotation gave zero hits, so the control cannot distinguish causes."
+    }
+  ]
 }

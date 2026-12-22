@@ -21,5 +21,29 @@
     "Positions compared": "okr.067.all.1",
     "KFG 2026 matches on UR067": "2026.067.all.0",
     "OKR matches on UR066": "okr.066.all.0"
-  }
+  },
+  "charts": [
+    {
+      "title": "UR067 matches across editions",
+      "scale": "count",
+      "total": "2026.067.intact.1",
+      "values": {
+        "OKR": "okr.067.intact.0",
+        "KFG 2024": "2024.067.intact.0",
+        "KFG 2026": "2026.067.intact.0"
+      },
+      "note": "Excluding positions with a broken or cut cord leaves 18 comparisons. A known correction at p13 accounts for the extra match in 2026."
+    },
+    {
+      "title": "UR067 including damaged cords",
+      "scale": "count",
+      "total": "2026.067.all.1",
+      "values": {
+        "OKR": "okr.067.all.0",
+        "KFG 2024": "2024.067.all.0",
+        "KFG 2026": "2026.067.all.0"
+      },
+      "note": "This view includes every position as recorded. The damaged p24 matches, while the zero at the broken p28 leaves its original value unknown."
+    }
+  ]
 }
