@@ -10,7 +10,7 @@
 | E09 | [Sensitivity test](experiments/E09.md) | A six-match margin survives 22 unknown pendants. Check the eight further readings released by the knotted-end rule. |
 | E03 | [Source audit](experiments/E03.md) | No shared key, 0/324 predictions correct. Compare with an earlier export retaining parent cords. |
 | E10 | [Object-key audit](experiments/E10.md) | Both neighbors agreed on 265/330 missing color cord IDs. Check the six knot-side leads against a dated register with a cord crosswalk. |
-| T01 | [Design](theories/current/README.md) | Count independent families with confirmed changes and confirmed unchanged readings. Separate the people preparing answers from those making predictions. |
+| T01 | [First source review](docs/t01-evidence.md) | Ten leads yielded no verified family with both a correction and an unchanged control. Seek independent records before sizing the blind test. |
 | E11 | [Negative pilot](experiments/E11.md) | Paired context restored 300/2,206 injected changes. Frequency restored 354. Check false alerts on verified unchanged readings. |
 | E13 | [Withholding proposals](experiments/E13.md) | Neither method halved sham alerts while retaining 90% of its equal-block recovery rate. The paired rule lost 162 exact repairs. |
 | E15 | [Global score cutoffs](experiments/E15.md) | At most 12 alerts retained 71.86% for frequency and 71.28% for paired context at best. Test scores adjusted for repetition and record size. |

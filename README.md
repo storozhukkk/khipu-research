@@ -85,6 +85,7 @@ One excluded position matched and one did not. The two remaining discrepancies a
   In [E11](experiments/E11.md), the paired rule reversed 300 of 2,206 synthetic changes. Target frequency alone reversed 354. All eight untouched blocks also drew three alerts each. Independent checks are still needed.
   [E13](experiments/E13.md) halved paired alerts on untouched inputs but retained only 44.97% of the original recovery rate with equal weight per block.
   In [E15](experiments/E15.md), even the best single cutoff for each method needed 22 of 24 alerts to retain 90% on those same trials.
+  Our [first source review](docs/t01-evidence.md) found no verified family with both a correction and an unchanged control among ten leads. Access to some sources remains incomplete.
 - **T02 · Test color correspondences.** In [E02](experiments/E02.md), a color mapping predicted 68 of 129 later codes correctly. Position within the target group predicted 88. These four families had been studied before. Transfer to new families remains open.
   In [E05](experiments/E05.md), identical colors on neighboring pendants exceeded the expectation from group palettes by 1.41 percentage points on average, balancing sites and records. None of four sites reached the five-point margin.
 - **T03 · Revisit a calendar claim.** Check whether the proposed period on UR006 survives alternative ways of classifying loops and pendant cords.

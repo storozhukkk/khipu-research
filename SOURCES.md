@@ -36,6 +36,10 @@ Gary Urton describes the paired groups in [2001, pp. 135–140](https://doi.org/
 - 2026-12-22 · [E04](experiments/E04.md) uses [S01 and S02 under MIT](THIRD_PARTY_NOTICES.md) for one object recorded by Urton, with credit to the Open Khipu Repository Team, Medrano and Khosla. S05 G866, G867, G872 and G877 informed the forecast from S10. Only derived counts, positions and analyses accompany the code.
 - The [catalogue](catalog/README.md) lists further sources and the strength of the evidence for each entry. Links point to the publications themselves. We do not store local copies of the papers.
 
+### T01 · Sources for a blind test
+
+2026-12-23 · The [first source review](docs/t01-evidence.md) used the S02 summary from Medrano and Khosla’s GitHub snapshot `167b8df` and Karen M. Thompson’s S04 KBCR v6 (v09, 13 March 2026). The [source archive](https://api.figshare.com/v2/articles/25661322/versions/6) identifies the three CSVs in our manifest under CC BY-NC-SA 4.0. S05 supplied a check for possible prior exposure. The [access record](docs/t01-evidence.md#how-to-repeat-the-review) links public sources. We share aggregate counts only and retain no answer key in Git.
+
 ### E15 · Global score cutoffs
 
 - 2026-12-23 · [E15](experiments/E15.md) uses the Open Khipu Repository Team’s S01 revision `4039ca5` under the [MIT notice and credits](THIRD_PARTY_NOTICES.md). [E11](experiments/E11.md) supplies rankings from S01 on wil-pe’s S09 candidate pairs. [E13](experiments/E13.md) supplies the comparison, alert budget and retention target. S05 G712 and G750 provide context for the limits of synthetic changes. Only our aggregate results are distributed.

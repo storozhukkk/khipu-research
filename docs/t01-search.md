@@ -1,0 +1,22 @@
+# T01 · First source review protocol
+
+2026-12-23 UTC · [Issue #25](https://github.com/storozhukkk/khipu-research/issues/25) · @storozhukkk with OpenAI Codex · base `47590df`. This is an eligibility review for the [proposed blind test](../theories/current/README.md). No predictions or answers will be collected for scoring.
+
+**Decision.** Does any family have documented support for both a real correction and an unchanged reading, each checked independently? A positive count warrants assessing sample size and coverage. Otherwise seek further evidence. A later citation, even a photograph, may reuse earlier work. We already know the repository demonstrations and the aggregate S05 correction studies. Before freezing this search I checked field definitions, label formats and the existing study descriptions.
+
+## Freeze the shortlist before reading the sources
+
+1. Verify [S02 and S04](../SOURCES.md) against the [manifest](../data/manifest.json). Take distinct `okr_name` labels in S02’s summary. In S04 v6 use `connections.csv` rows whose stripped `KFG_Khipu_Code` begins with `^(KH[0-9]{4})\b` and whose captured code is in that set. Use the connection year and group by `LitREF`, then code. Treat a code as illustrated if any of its four photograph, diagram or drawing fields contains X (case insensitive). A reference with inconsistent years stops the screen.
+2. Look for a possible relationship in each reference through 2023 with **two to eight** distinct matched codes. This restricts the search to relatively small groups. Set aside references touching the [E11 pairs](../experiments/E11-plan.md), the three E01 records, both E06 equation members or the E08 case. In the review, also quarantine any other familiar example, Puruchuco material or exposed answers, including those known from S05.
+3. Form one lead per earlier and later reference sharing any retained code, where the later year strictly exceeds the earlier year and is at most 2026 in this S04 snapshot. Prioritize, in order, a relationship cue in the earlier title, an illustration of a shared object in the later reference, a more recent later year, fewer earlier codes and a more recent earlier year. Break ties by earlier then later LitREF in ascending Unicode order. For the cue, casefold the S04 `Title` and look for any substring in `pair|match|account|correspond|contab|paralel|dupli|double|registr|arithm|igual|compar|repet`.
+4. Traverse once. Keep a lead if neither reference nor any of its **earlier** codes has already been accepted. Reserve both references and all its earlier codes. Stop at ten accepted groups or exhaustion. Never replace a disappointing lead. These groups screen for possible families. A co-mention alone cannot demonstrate a relationship.
+
+## Review gates
+
+Use S04’s metadata, references and locators. Seek originals by title or DOI, then author and collection where necessary. Review material available by 2026-12-23 UTC. Assess both sources for each group, including original observation credits, published dates and links to S02’s underlying records. Publication order alone cannot date an examination.
+
+- Require an explicit accounting relationship across distinct physical objects, established before the later check. Identify shared observations, multiple names, copies, related fragments or the same archive and collapse dependencies before counting families. Uncertain identities cannot qualify.
+- Require a traceable later firsthand check of a corresponding cord on one member, independent of both the earlier reading and the inferred relationship. A new publication date, identical database entries, a copied drawing, a renumbering or a total alone cannot qualify. Separate inaccessible, incomplete and unresolved evidence.
+- Count independently supported changes, independently confirmed unchanged readings and their intersection at family level. Report the screening funnel and unexamined material. Count a change or confirmation only when explicit evidence supports that classification. Leave uncertain cases open. Repeat the metadata counts directly from the raw tables. Reassess after provenance corrections or new access.
+
+Keep individual traces and any exposed readings outside Git. Publish only aggregate counts and non-identifying source references. No small-group breakdown linking candidates to outcomes. A reviewer exposed to answers must stay out of prediction. Preserve a role-separated procedure for a new sample.
