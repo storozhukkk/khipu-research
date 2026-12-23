@@ -7,6 +7,7 @@ import tempfile
 import unittest
 from zipfile import ZipFile
 
+from scripts import pages
 from scripts.ci import bundle
 from scripts.ci.validate import validate
 
@@ -31,8 +32,9 @@ class Bundle(unittest.TestCase):
         self.addCleanup(temp.cleanup)
         self.root = Path(temp.name).resolve()
         self.git("init", "-q", "-b", "main")
-        names = {"scripts/build.py", "tests/test_project.py", "docs/numbers.md", "docs/t01-evidence.md",
-                 "reports/inventory.json", *bundle.PUBLIC}
+        names = {"scripts/build.py", "tests/test_project.py", "docs/numbers.md", "reports/inventory.json", *bundle.PUBLIC}
+        for direction in pages.roadmap(ROOT)["directions"]:
+            names.update(item["path"] for item in direction["evidence"])
         for spec in validate(ROOT):
             names.update(spec["reports"])
             names.update(spec[key] for key in ("implementation", "verification", "plan", "forecast") if key in spec)
@@ -73,6 +75,9 @@ class Bundle(unittest.TestCase):
             self.assertEqual(files[path], (self.root / path).read_bytes())
         data = json.loads(files["dashboard/data.json"])
         self.assertEqual(data["roadmap"], json.loads(files["research/directions.json"]))
+        for direction in data["roadmap"]["directions"]:
+            for item in direction["evidence"]:
+                self.assertIn(item["path"], files)
         self.assertEqual((data["revision"], data["runId"]), (self.sha, "123"))
         for name in ("app.js", "locale.js", "cleveland.jpg", "dallas.jpg", "social-card.jpg"):
             self.assertEqual(files[f"dashboard/{name}"], files[f"site/{name}"])

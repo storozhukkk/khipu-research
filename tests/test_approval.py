@@ -124,7 +124,16 @@ class Approval(unittest.TestCase):
             with self.subTest(changes), patch.dict(self.issue, changes), self.assertRaises(ValueError):
                 approval.check(PR)
 
+    def test_manual_connection_requires_assignment_even_with_valid_claim(self):
+        self.events.append({"event": "connected"})
+        with self.assertRaisesRegex(ValueError, "manual connection"):
+            approval.check(PR)
+        self.events.append({"event": "disconnected"})
+        with self.assertRaisesRegex(ValueError, "manual connection"):
+            approval.check(PR)
+
     def test_manual_assignment_is_sole_and_ready_without_conflicting_claim(self):
+        self.events.append({"event": "connected"})
         self.files["fork:experiments/E25-plan.md"] = PLAN.replace("12345", "assigned")
         self.issue.update(assignees=[{"id": 7}], labels=[{"name": "ready"}])
         with self.assertRaisesRegex(ValueError, "assignee"):

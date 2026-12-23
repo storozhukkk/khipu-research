@@ -84,11 +84,15 @@ def bot_label(events):
                 (changes[-1].get("actor") or {}).get("login") == BOT)
 
 
+def manually_connected(events):
+    # The timeline cannot identify the target, even after a later disconnect.
+    return any(event["event"] == "connected" for event in events)
+
+
 def linked(events):
-    # A connected event does not identify its target. Leave ambiguous links for review.
+    if manually_connected(events):
+        return True
     for event in events:
-        if event["event"] == "connected":
-            return True
         if event["event"] == "cross-referenced":
             source = event["source"]["issue"]
             if "pull_request" in source and source.get("state") != "closed":
@@ -108,7 +112,8 @@ def setup(seed=False):
             if (available(issue) and issue["title"].startswith(f"[{code}]") and not issue["comments"]
                     and "help wanted" in labels(issue) and not labels(issue).intersection(LABELS)):
                 events = api(f"{path}/timeline?per_page=100", pages=True)
-                if (not linked(events) and not any(e.get("label", {}).get("name") in LABELS for e in events)
+                if (not linked(events)
+                        and not any((e.get("label") or {}).get("name", "").casefold() in LABELS for e in events)
                         and api(path) == issue):
                     api(f"{path}/labels", "POST", labels=["ready"])
 

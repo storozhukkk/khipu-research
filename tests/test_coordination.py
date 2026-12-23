@@ -175,6 +175,18 @@ class Coordination(unittest.TestCase):
         self.assertEqual(self.writes[1][:2], ("issues/comments/39", "PATCH"))
         self.assertIn("@person4", self.writes[1][2]["body"])
 
+    def test_seed_respects_previous_coordination_labels_regardless_of_case(self):
+        existing = [{"name": name.title()} for name in flow.LABELS]
+        issue = task("help wanted")
+        with patch.object(flow, "SEEDS", {47: "T01"}):
+            for label in ("Ready", "IN PROGRESS", "Needs Data", "Blocked"):
+                with self.subTest(label=label):
+                    self.api.reset_mock()
+                    history = [{"event": "unlabeled", "label": {"name": label}}]
+                    self.api.side_effect = [existing, issue, history, issue, None]
+                    flow.setup(seed=True)
+                    self.assertFalse(any("POST" in c.args for c in self.api.call_args_list))
+
     def test_setup_preserves_labels_and_only_seeds_untouched_issues(self):
         existing = [{"name": name} for name in flow.LABELS]
         self.api.side_effect = [existing]

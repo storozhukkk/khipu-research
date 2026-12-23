@@ -178,7 +178,9 @@ class Pages(unittest.TestCase):
         names = {"data/manifest.json", "LOG.md", "SOURCES.md", "DISCOVERY_REVIEWS.md",
                  "experiments/README.md", "reports/inventory.json", "assets/progress.json",
                  "catalog/ai.csv", "catalog/numbers.csv", "catalog/meaning.csv",
-                 "research/directions.json", "theories/current/README.md", "docs/t01-evidence.md"}
+                 "research/directions.json", "theories/current/README.md"}
+        for direction in pages.roadmap(ROOT)["directions"]:
+            names.update(item["path"] for item in direction["evidence"])
         for spec in validate(ROOT):
             names.update(spec["reports"])
             names.update(spec[k] for k in ("implementation", "verification", "plan", "forecast") if k in spec)

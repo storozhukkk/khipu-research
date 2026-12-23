@@ -48,6 +48,8 @@ def live_approval(pr, number, claim):
     if claim == "assigned":
         if owner or claims.BUSY in labels or [a["id"] for a in issue["assignees"]] != [author]:
             raise ValueError("Expected the PR author as sole assignee with no conflicting reservation")
+    elif claims.manually_connected(events):
+        raise ValueError("A manual connection requires maintainer review and sole assignment")
     elif (issue["assignees"] or claims.BUSY not in labels or not claims.bot_label(events)
           or author != owner or claim != str(winner) or at < datetime.fromisoformat(receipt["updated_at"])
           or claims.expired(comments, at)):
