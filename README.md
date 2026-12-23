@@ -94,6 +94,8 @@ In [our UR006 recount](experiments/E04.md), 23 of 24 pairs matched the forecast.
 
 In [our Santa Valley test](experiments/E08.md), we omitted one pendant and changed one branch count on a single catalogue record. At least 50 of 53 rows had a unique address in 2,330 of 2,862 synthetic lists. The historical inventory still needs an independent reading.
 
+[E17](experiments/E17.md) changed two counts while the search allowed only one disagreement. Of 74,412 synthetic lists, just 1,118 still had a match. Every one of those matches gave at least one wrong unanimous address. Allowing two disagreements restored the true map in every case.
+
 In [our Ica comparison](experiments/E06.md), one of 74,501 candidate equations matched at all five positions. Sorting each group by magnitude recovered the same known pair. A blind reading of the two objects would test whether the transcribed sums survive physical inspection.
 
 [Study designs and failure criteria](theories/current/README.md) · [Claims we reconsidered](theories/failed/README.md)
