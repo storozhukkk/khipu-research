@@ -3,6 +3,7 @@
 | ID | Status on 2026-12-23 | Evidence and next step |
 | --- | --- | --- |
 | E07 | [Negative joint test](experiments/E07.md) | With equal weights across 321 accessions the adjusted nine ratio missed its threshold. The zero excess persisted. Resolve identities and reread units blind. |
+| E23 | [Negative result](experiments/E23.md) | Four features reached 50.52% balanced accuracy for recorded children, below color alone at 55.32%. Test color separately on new families. |
 | E20 | [Negative result](experiments/E20.md) | Adding full color to layout gained 0.72 points of mean recall across 12 blocks. Seek independent families with overlapping layouts and palettes. |
 | E05 | [Negative result](experiments/E05.md) | In 79 records, neighboring colors matched 1,594/3,159 times. No site cleared both five-point margins. Check group boundaries without using color. |
 | E18 | [Below the forecast](experiments/E18.md) | Slot and previous color gained 7.96 points over slot alone and 2.87 over the strongest baseline. Repeat with independently established boundaries. |
@@ -35,6 +36,8 @@
 **2026-12-23** · [E09](experiments/E09.md) follows [issue #6](https://github.com/storozhukkk/khipu-research/issues/6). The published Puruchuco alignment retained a lower bound of 24/40. The highest shifted upper bound was 18/40. Requiring knotted ends for all fixed readings produced overlapping ranges.
 
 **2026-12-23** · [E07](experiments/E07.md) addresses [issue #5](https://github.com/storozhukkk/khipu-research/issues/5). The same 3,978 distinct readings yield C/W of 0.709 pooled and 0.908 with equal accession weights. Direct SQL confirmed the result. The blind test still needs independent material.
+
+**2026-12-23** · [E23](experiments/E23.md) addressed [issue #41](https://github.com/storozhukkk/khipu-research/issues/41). A vote using color, twist, attachment and position detected 1,116 of 5,221 pendants with recorded children. It trailed color alone by 4.80 points of balanced accuracy across 24,735 pendants. A raw recount reproduced both holdouts and 99 matched refits.
 
 **2026-12-23** · [E20](experiments/E20.md) addressed [issue #38](https://github.com/storozhukkk/khipu-research/issues/38). On 7,365 pendants from 202 records, color reached 25.91% mean recall against 25.18% for layout. The gain missed the five-point margin and 67/99 shuffles matched or beat it. A separate raw calculation verified all refits.
 

@@ -1,0 +1,4355 @@
+{
+  "by_original_series": {
+    "AS": {
+      "baseline": {
+        "abstained": 0,
+        "balanced": 0.62229155,
+        "fn": 87,
+        "fp": 995,
+        "precision": 0.16456759,
+        "recall": 0.69257951,
+        "tn": 1226,
+        "tp": 196
+      },
+      "best": "C",
+      "full": {
+        "abstained": 0,
+        "balanced": 0.52153154,
+        "fn": 228,
+        "fp": 336,
+        "precision": 0.14066496,
+        "recall": 0.19434629,
+        "tn": 1885,
+        "tp": 55
+      },
+      "gain_pp": -10.07600116,
+      "n": 2504,
+      "negative": 2221,
+      "positive": 283
+    },
+    "HP": {
+      "baseline": {
+        "abstained": 0,
+        "balanced": 0.5409318,
+        "fn": 164,
+        "fp": 889,
+        "precision": 0.18812785,
+        "recall": 0.55675676,
+        "tn": 983,
+        "tp": 206
+      },
+      "best": "C",
+      "full": {
+        "abstained": 0,
+        "balanced": 0.50433559,
+        "fn": 282,
+        "fp": 429,
+        "precision": 0.17021277,
+        "recall": 0.23783784,
+        "tn": 1443,
+        "tp": 88
+      },
+      "gain_pp": -3.65962116,
+      "n": 2242,
+      "negative": 1872,
+      "positive": 370
+    },
+    "JC": {
+      "baseline": {
+        "abstained": 0,
+        "balanced": 0.58872385,
+        "fn": 127,
+        "fp": 127,
+        "precision": 0.52255639,
+        "recall": 0.52255639,
+        "tn": 241,
+        "tp": 139
+      },
+      "best": "C",
+      "full": {
+        "abstained": 0,
+        "balanced": 0.49559701,
+        "fn": 58,
+        "fp": 291,
+        "precision": 0.41683367,
+        "recall": 0.78195489,
+        "tn": 77,
+        "tp": 208
+      },
+      "gain_pp": -9.31268388,
+      "n": 634,
+      "negative": 368,
+      "positive": 266
+    },
+    "QU": {
+      "baseline": {
+        "abstained": 0,
+        "balanced": 0.64697802,
+        "fn": 4,
+        "fp": 21,
+        "precision": 0.125,
+        "recall": 0.42857143,
+        "tn": 135,
+        "tp": 3
+      },
+      "best": "C",
+      "full": {
+        "abstained": 0,
+        "balanced": 0.48397436,
+        "fn": 7,
+        "fp": 5,
+        "precision": 0.0,
+        "recall": 0.0,
+        "tn": 151,
+        "tp": 0
+      },
+      "gain_pp": -16.3003663,
+      "n": 163,
+      "negative": 156,
+      "positive": 7
+    },
+    "UR": {
+      "baseline": {
+        "abstained": 0,
+        "balanced": 0.5446383,
+        "fn": 1520,
+        "fp": 8295,
+        "precision": 0.25067751,
+        "recall": 0.64610012,
+        "tn": 6602,
+        "tp": 2775
+      },
+      "best": "C",
+      "full": {
+        "abstained": 0,
+        "balanced": 0.49148706,
+        "fn": 3530,
+        "fp": 2907,
+        "precision": 0.20833333,
+        "recall": 0.17811409,
+        "tn": 11990,
+        "tp": 765
+      },
+      "gain_pp": -5.31512349,
+      "n": 19192,
+      "negative": 14897,
+      "positive": 4295
+    }
+  },
+  "by_site": {
+    "\"Chancay, Central Coast\"": {
+      "baseline": {
+        "abstained": 0,
+        "balanced": 0.66666667,
+        "fn": 3,
+        "fp": 22,
+        "precision": 0.24137931,
+        "recall": 0.7,
+        "tn": 38,
+        "tp": 7
+      },
+      "best": "slot",
+      "full": {
+        "abstained": 0,
+        "balanced": 0.425,
+        "fn": 10,
+        "fp": 9,
+        "precision": 0.0,
+        "recall": 0.0,
+        "tn": 51,
+        "tp": 0
+      },
+      "gain_pp": -24.16666667,
+      "n": 70,
+      "negative": 60,
+      "positive": 10
+    },
+    "\"Cieneguilla, Valle de Lurin\"": {
+      "baseline": {
+        "abstained": 0,
+        "balanced": 0.88888889,
+        "fn": 0,
+        "fp": 2,
+        "precision": 0.6,
+        "recall": 1.0,
+        "tn": 7,
+        "tp": 3
+      },
+      "best": "A",
+      "full": {
+        "abstained": 0,
+        "balanced": 0.5,
+        "fn": 3,
+        "fp": 0,
+        "precision": null,
+        "recall": 0.0,
+        "tn": 9,
+        "tp": 0
+      },
+      "gain_pp": -38.88888889,
+      "n": 12,
+      "negative": 9,
+      "positive": 3
+    },
+    "\"Hacienda Copara, Nazca\"": {
+      "best": null,
+      "full": {
+        "abstained": 0,
+        "balanced": null,
+        "fn": 0,
+        "fp": 6,
+        "precision": 0.0,
+        "recall": null,
+        "tn": 20,
+        "tp": 0
+      },
+      "gain_pp": null,
+      "n": 26,
+      "negative": 26,
+      "positive": 0
+    },
+    "\"Hda. Huando, Chancay\"": {
+      "baseline": {
+        "abstained": 0,
+        "balanced": 0.59219858,
+        "fn": 2,
+        "fp": 7,
+        "precision": 0.125,
+        "recall": 0.33333333,
+        "tn": 40,
+        "tp": 1
+      },
+      "best": "PTA",
+      "full": {
+        "abstained": 0,
+        "balanced": 0.62411348,
+        "fn": 2,
+        "fp": 4,
+        "precision": 0.2,
+        "recall": 0.33333333,
+        "tn": 43,
+        "tp": 1
+      },
+      "gain_pp": 3.19148936,
+      "n": 50,
+      "negative": 47,
+      "positive": 3
+    },
+    "\"Huaca Perez, Lima (a.k.a Hda. Infantas and Tambo Inca)\"": {
+      "baseline": {
+        "abstained": 0,
+        "balanced": 0.52970957,
+        "fn": 23,
+        "fp": 37,
+        "precision": 0.09756098,
+        "recall": 0.14814815,
+        "tn": 380,
+        "tp": 4
+      },
+      "best": "A",
+      "full": {
+        "abstained": 0,
+        "balanced": 0.48681055,
+        "fn": 27,
+        "fp": 11,
+        "precision": 0.0,
+        "recall": 0.0,
+        "tn": 406,
+        "tp": 0
+      },
+      "gain_pp": -4.28990141,
+      "n": 444,
+      "negative": 417,
+      "positive": 27
+    },
+    "\"Huando, Chancay, Peru (Gaffron Collection)\"": {
+      "best": null,
+      "full": {
+        "abstained": 0,
+        "balanced": null,
+        "fn": 0,
+        "fp": 0,
+        "precision": null,
+        "recall": null,
+        "tn": 23,
+        "tp": 0
+      },
+      "gain_pp": null,
+      "n": 23,
+      "negative": 23,
+      "positive": 0
+    },
+    "\"Huaura Valley, near Lima, on Santa Rosalia Hacienda\"": {
+      "baseline": {
+        "abstained": 0,
+        "balanced": 0.56033058,
+        "fn": 18,
+        "fp": 58,
+        "precision": 0.31764706,
+        "recall": 0.6,
+        "tn": 63,
+        "tp": 27
+      },
+      "best": "C",
+      "full": {
+        "abstained": 0,
+        "balanced": 0.5,
+        "fn": 45,
+        "fp": 0,
+        "precision": null,
+        "recall": 0.0,
+        "tn": 121,
+        "tp": 0
+      },
+      "gain_pp": -6.03305785,
+      "n": 166,
+      "negative": 121,
+      "positive": 45
+    },
+    "\"Ica Valley, near Callango\"": {
+      "baseline": {
+        "abstained": 0,
+        "balanced": 0.57967836,
+        "fn": 47,
+        "fp": 4,
+        "precision": 0.87878788,
+        "recall": 0.38157895,
+        "tn": 14,
+        "tp": 29
+      },
+      "best": "slot",
+      "full": {
+        "abstained": 0,
+        "balanced": 0.32236842,
+        "fn": 65,
+        "fp": 9,
+        "precision": 0.55,
+        "recall": 0.14473684,
+        "tn": 9,
+        "tp": 11
+      },
+      "gain_pp": -25.73099415,
+      "n": 94,
+      "negative": 18,
+      "positive": 76
+    },
+    "\"La puntilla, between Paracas and Pisco\"": {
+      "baseline": {
+        "abstained": 0,
+        "balanced": 0.84210526,
+        "fn": 0,
+        "fp": 6,
+        "precision": 0.33333333,
+        "recall": 1.0,
+        "tn": 13,
+        "tp": 3
+      },
+      "best": "slot",
+      "full": {
+        "abstained": 0,
+        "balanced": 0.5877193,
+        "fn": 2,
+        "fp": 3,
+        "precision": 0.25,
+        "recall": 0.33333333,
+        "tn": 16,
+        "tp": 1
+      },
+      "gain_pp": -25.43859649,
+      "n": 22,
+      "negative": 19,
+      "positive": 3
+    },
+    "\"Peru, Fundort: Pachacmac\"": {
+      "baseline": {
+        "abstained": 0,
+        "balanced": 0.65549451,
+        "fn": 24,
+        "fp": 9,
+        "precision": 0.83636364,
+        "recall": 0.65714286,
+        "tn": 17,
+        "tp": 46
+      },
+      "best": "PCA",
+      "full": {
+        "abstained": 0,
+        "balanced": 0.5,
+        "fn": 0,
+        "fp": 26,
+        "precision": 0.72916667,
+        "recall": 1.0,
+        "tn": 0,
+        "tp": 70
+      },
+      "gain_pp": -15.54945055,
+      "n": 96,
+      "negative": 26,
+      "positive": 70
+    },
+    "\"Playa Miller #6, Arica, Chile\"": {
+      "baseline": {
+        "abstained": 0,
+        "balanced": 0.50559579,
+        "fn": 36,
+        "fp": 20,
+        "precision": 0.56521739,
+        "recall": 0.41935484,
+        "tn": 29,
+        "tp": 26
+      },
+      "best": "P",
+      "full": {
+        "abstained": 0,
+        "balanced": 0.38512179,
+        "fn": 56,
+        "fp": 16,
+        "precision": 0.27272727,
+        "recall": 0.09677419,
+        "tn": 33,
+        "tp": 6
+      },
+      "gain_pp": -12.04739961,
+      "n": 111,
+      "negative": 49,
+      "positive": 62
+    },
+    "\"Pueblo Libre, Lima, Peru\"": {
+      "baseline": {
+        "abstained": 0,
+        "balanced": 0.62962963,
+        "fn": 4,
+        "fp": 16,
+        "precision": 0.23809524,
+        "recall": 0.55555556,
+        "tn": 38,
+        "tp": 5
+      },
+      "best": "C",
+      "full": {
+        "abstained": 0,
+        "balanced": 0.48148148,
+        "fn": 9,
+        "fp": 2,
+        "precision": 0.0,
+        "recall": 0.0,
+        "tn": 52,
+        "tp": 0
+      },
+      "gain_pp": -14.81481481,
+      "n": 63,
+      "negative": 54,
+      "positive": 9
+    },
+    "\"Santa Clara, Nazca\"": {
+      "baseline": {
+        "abstained": 0,
+        "balanced": 0.63736861,
+        "fn": 38,
+        "fp": 20,
+        "precision": 0.54545455,
+        "recall": 0.38709677,
+        "tn": 158,
+        "tp": 24
+      },
+      "best": "PC",
+      "full": {
+        "abstained": 0,
+        "balanced": 0.5,
+        "fn": 62,
+        "fp": 0,
+        "precision": null,
+        "recall": 0.0,
+        "tn": 178,
+        "tp": 0
+      },
+      "gain_pp": -13.73686118,
+      "n": 240,
+      "negative": 178,
+      "positive": 62
+    },
+    "Acari": {
+      "baseline": {
+        "abstained": 0,
+        "balanced": 0.5,
+        "fn": 11,
+        "fp": 0,
+        "precision": null,
+        "recall": 0.0,
+        "tn": 14,
+        "tp": 0
+      },
+      "best": "majority",
+      "full": {
+        "abstained": 0,
+        "balanced": 0.41558442,
+        "fn": 5,
+        "fp": 10,
+        "precision": 0.375,
+        "recall": 0.54545455,
+        "tn": 4,
+        "tp": 6
+      },
+      "gain_pp": -8.44155844,
+      "n": 25,
+      "negative": 14,
+      "positive": 11
+    },
+    "Armatambo, Huaca San Pedro": {
+      "baseline": {
+        "abstained": 0,
+        "balanced": 0.52507056,
+        "fn": 24,
+        "fp": 201,
+        "precision": 0.2055336,
+        "recall": 0.68421053,
+        "tn": 116,
+        "tp": 52
+      },
+      "best": "PCT",
+      "full": {
+        "abstained": 0,
+        "balanced": 0.4431139,
+        "fn": 53,
+        "fp": 132,
+        "precision": 0.1483871,
+        "recall": 0.30263158,
+        "tn": 185,
+        "tp": 23
+      },
+      "gain_pp": -8.19566661,
+      "n": 393,
+      "negative": 317,
+      "positive": 76
+    },
+    "Armatambo, Lima, Central Coast": {
+      "baseline": {
+        "abstained": 0,
+        "balanced": 0.97058824,
+        "fn": 0,
+        "fp": 1,
+        "precision": 0.5,
+        "recall": 1.0,
+        "tn": 16,
+        "tp": 1
+      },
+      "best": "C",
+      "full": {
+        "abstained": 0,
+        "balanced": 0.5,
+        "fn": 1,
+        "fp": 0,
+        "precision": null,
+        "recall": 0.0,
+        "tn": 17,
+        "tp": 0
+      },
+      "gain_pp": -47.05882353,
+      "n": 18,
+      "negative": 17,
+      "positive": 1
+    },
+    "Atarco": {
+      "baseline": {
+        "abstained": 0,
+        "balanced": 0.69142814,
+        "fn": 5,
+        "fp": 40,
+        "precision": 0.6875,
+        "recall": 0.94623656,
+        "tn": 31,
+        "tp": 88
+      },
+      "best": "C",
+      "full": {
+        "abstained": 0,
+        "balanced": 0.50575496,
+        "fn": 88,
+        "fp": 3,
+        "precision": 0.625,
+        "recall": 0.05376344,
+        "tn": 68,
+        "tp": 5
+      },
+      "gain_pp": -18.56731789,
+      "n": 164,
+      "negative": 71,
+      "positive": 93
+    },
+    "Cajamarquilla": {
+      "best": null,
+      "full": {
+        "abstained": 0,
+        "balanced": null,
+        "fn": 0,
+        "fp": 6,
+        "precision": 0.0,
+        "recall": null,
+        "tn": 46,
+        "tp": 0
+      },
+      "gain_pp": null,
+      "n": 52,
+      "negative": 52,
+      "positive": 0
+    },
+    "Chuquitanta": {
+      "baseline": {
+        "abstained": 0,
+        "balanced": 0.5766369,
+        "fn": 42,
+        "fp": 16,
+        "precision": 0.57894737,
+        "recall": 0.34375,
+        "tn": 68,
+        "tp": 22
+      },
+      "best": "A",
+      "full": {
+        "abstained": 0,
+        "balanced": 0.45089286,
+        "fn": 36,
+        "fp": 45,
+        "precision": 0.38356164,
+        "recall": 0.4375,
+        "tn": 39,
+        "tp": 28
+      },
+      "gain_pp": -12.57440476,
+      "n": 148,
+      "negative": 84,
+      "positive": 64
+    },
+    "Costa Central, Huacho": {
+      "baseline": {
+        "abstained": 0,
+        "balanced": 0.71052632,
+        "fn": 0,
+        "fp": 11,
+        "precision": 0.3125,
+        "recall": 1.0,
+        "tn": 8,
+        "tp": 5
+      },
+      "best": "width",
+      "full": {
+        "abstained": 0,
+        "balanced": 0.54736842,
+        "fn": 4,
+        "fp": 2,
+        "precision": 0.33333333,
+        "recall": 0.2,
+        "tn": 17,
+        "tp": 1
+      },
+      "gain_pp": -16.31578947,
+      "n": 24,
+      "negative": 19,
+      "positive": 5
+    },
+    "Costa Sur": {
+      "baseline": {
+        "abstained": 0,
+        "balanced": 0.92,
+        "fn": 0,
+        "fp": 20,
+        "precision": 0.78021978,
+        "recall": 1.0,
+        "tn": 105,
+        "tp": 71
+      },
+      "best": "width",
+      "full": {
+        "abstained": 0,
+        "balanced": 0.65222535,
+        "fn": 42,
+        "fp": 13,
+        "precision": 0.69047619,
+        "recall": 0.4084507,
+        "tn": 112,
+        "tp": 29
+      },
+      "gain_pp": -26.77746479,
+      "n": 196,
+      "negative": 125,
+      "positive": 71
+    },
+    "Cuzco": {
+      "baseline": {
+        "abstained": 0,
+        "balanced": 0.54166667,
+        "fn": 1,
+        "fp": 9,
+        "precision": 0.35714286,
+        "recall": 0.83333333,
+        "tn": 3,
+        "tp": 5
+      },
+      "best": "C",
+      "full": {
+        "abstained": 0,
+        "balanced": 0.5,
+        "fn": 6,
+        "fp": 0,
+        "precision": null,
+        "recall": 0.0,
+        "tn": 12,
+        "tp": 0
+      },
+      "gain_pp": -4.16666667,
+      "n": 18,
+      "negative": 12,
+      "positive": 6
+    },
+    "Donation from the collection Belli": {
+      "baseline": {
+        "abstained": 0,
+        "balanced": 0.68,
+        "fn": 0,
+        "fp": 16,
+        "precision": 0.30434783,
+        "recall": 1.0,
+        "tn": 9,
+        "tp": 7
+      },
+      "best": "width",
+      "full": {
+        "abstained": 0,
+        "balanced": 0.32,
+        "fn": 7,
+        "fp": 9,
+        "precision": 0.0,
+        "recall": 0.0,
+        "tn": 16,
+        "tp": 0
+      },
+      "gain_pp": -36.0,
+      "n": 32,
+      "negative": 25,
+      "positive": 7
+    },
+    "Hacienda Ullujalla y Callengo": {
+      "baseline": {
+        "abstained": 0,
+        "balanced": 0.5,
+        "fn": 55,
+        "fp": 0,
+        "precision": null,
+        "recall": 0.0,
+        "tn": 139,
+        "tp": 0
+      },
+      "best": "majority",
+      "full": {
+        "abstained": 0,
+        "balanced": 0.46252453,
+        "fn": 52,
+        "fp": 18,
+        "precision": 0.14285714,
+        "recall": 0.05454545,
+        "tn": 121,
+        "tp": 3
+      },
+      "gain_pp": -3.74754742,
+      "n": 194,
+      "negative": 139,
+      "positive": 55
+    },
+    "Huaca San Pedro, Armatambo": {
+      "baseline": {
+        "abstained": 0,
+        "balanced": 0.56582064,
+        "fn": 8,
+        "fp": 66,
+        "precision": 0.09589041,
+        "recall": 0.46666667,
+        "tn": 131,
+        "tp": 7
+      },
+      "best": "C",
+      "full": {
+        "abstained": 0,
+        "balanced": 0.44500846,
+        "fn": 5,
+        "fp": 153,
+        "precision": 0.06134969,
+        "recall": 0.66666667,
+        "tn": 44,
+        "tp": 10
+      },
+      "gain_pp": -12.08121827,
+      "n": 212,
+      "negative": 197,
+      "positive": 15
+    },
+    "Huacho": {
+      "baseline": {
+        "abstained": 0,
+        "balanced": 0.60721839,
+        "fn": 20,
+        "fp": 231,
+        "precision": 0.175,
+        "recall": 0.71014493,
+        "tn": 235,
+        "tp": 49
+      },
+      "best": "C",
+      "full": {
+        "abstained": 0,
+        "balanced": 0.48017354,
+        "fn": 63,
+        "fp": 59,
+        "precision": 0.09230769,
+        "recall": 0.08695652,
+        "tn": 407,
+        "tp": 6
+      },
+      "gain_pp": -12.70448467,
+      "n": 535,
+      "negative": 466,
+      "positive": 69
+    },
+    "Huaquerones": {
+      "baseline": {
+        "abstained": 0,
+        "balanced": 0.63953948,
+        "fn": 7,
+        "fp": 293,
+        "precision": 0.06984127,
+        "recall": 0.75862069,
+        "tn": 318,
+        "tp": 22
+      },
+      "best": "width",
+      "full": {
+        "abstained": 0,
+        "balanced": 0.56433772,
+        "fn": 20,
+        "fp": 111,
+        "precision": 0.075,
+        "recall": 0.31034483,
+        "tn": 500,
+        "tp": 9
+      },
+      "gain_pp": -7.52017608,
+      "n": 640,
+      "negative": 611,
+      "positive": 29
+    },
+    "Ica": {
+      "baseline": {
+        "abstained": 0,
+        "balanced": 0.5839685,
+        "fn": 25,
+        "fp": 375,
+        "precision": 0.15919283,
+        "recall": 0.73958333,
+        "tn": 281,
+        "tp": 71
+      },
+      "best": "C",
+      "full": {
+        "abstained": 0,
+        "balanced": 0.484375,
+        "fn": 87,
+        "fp": 82,
+        "precision": 0.0989011,
+        "recall": 0.09375,
+        "tn": 574,
+        "tp": 9
+      },
+      "gain_pp": -9.95934959,
+      "n": 752,
+      "negative": 656,
+      "positive": 96
+    },
+    "Ica/Pisco": {
+      "baseline": {
+        "abstained": 0,
+        "balanced": 0.55405405,
+        "fn": 0,
+        "fp": 792,
+        "precision": 0.10810811,
+        "recall": 1.0,
+        "tn": 96,
+        "tp": 96
+      },
+      "best": "width",
+      "full": {
+        "abstained": 0,
+        "balanced": 0.45340653,
+        "fn": 79,
+        "fp": 240,
+        "precision": 0.06614786,
+        "recall": 0.17708333,
+        "tn": 648,
+        "tp": 17
+      },
+      "gain_pp": -10.06475225,
+      "n": 984,
+      "negative": 888,
+      "positive": 96
+    },
+    "Incahuasi": {
+      "baseline": {
+        "abstained": 0,
+        "balanced": 0.55755747,
+        "fn": 762,
+        "fp": 367,
+        "precision": 0.42022117,
+        "recall": 0.25875486,
+        "tn": 2188,
+        "tp": 266
+      },
+      "best": "T",
+      "full": {
+        "abstained": 0,
+        "balanced": 0.52055556,
+        "fn": 688,
+        "fp": 740,
+        "precision": 0.31481481,
+        "recall": 0.3307393,
+        "tn": 1815,
+        "tp": 340
+      },
+      "gain_pp": -3.70019113,
+      "n": 3583,
+      "negative": 2555,
+      "positive": 1028
+    },
+    "La Molina": {
+      "baseline": {
+        "abstained": 0,
+        "balanced": 0.6879526,
+        "fn": 29,
+        "fp": 1,
+        "precision": 0.95238095,
+        "recall": 0.40816327,
+        "tn": 30,
+        "tp": 20
+      },
+      "best": "C",
+      "full": {
+        "abstained": 0,
+        "balanced": 0.6122449,
+        "fn": 38,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 0.2244898,
+        "tn": 31,
+        "tp": 11
+      },
+      "gain_pp": -7.57077024,
+      "n": 80,
+      "negative": 31,
+      "positive": 49
+    },
+    "Leymebamba": {
+      "baseline": {
+        "abstained": 0,
+        "balanced": 0.57397239,
+        "fn": 416,
+        "fp": 552,
+        "precision": 0.33493976,
+        "recall": 0.40057637,
+        "tn": 1633,
+        "tp": 278
+      },
+      "best": "PC",
+      "full": {
+        "abstained": 0,
+        "balanced": 0.47992502,
+        "fn": 645,
+        "fp": 242,
+        "precision": 0.16838488,
+        "recall": 0.07060519,
+        "tn": 1943,
+        "tp": 49
+      },
+      "gain_pp": -9.40473757,
+      "n": 2879,
+      "negative": 2185,
+      "positive": 694
+    },
+    "Lluta Valley": {
+      "baseline": {
+        "abstained": 0,
+        "balanced": 0.53763158,
+        "fn": 49,
+        "fp": 28,
+        "precision": 0.49090909,
+        "recall": 0.35526316,
+        "tn": 72,
+        "tp": 27
+      },
+      "best": "width",
+      "full": {
+        "abstained": 0,
+        "balanced": 0.48789474,
+        "fn": 71,
+        "fp": 9,
+        "precision": 0.35714286,
+        "recall": 0.06578947,
+        "tn": 91,
+        "tp": 5
+      },
+      "gain_pp": -4.97368421,
+      "n": 176,
+      "negative": 100,
+      "positive": 76
+    },
+    "Mollepampa": {
+      "baseline": {
+        "abstained": 0,
+        "balanced": 0.56513648,
+        "fn": 11,
+        "fp": 9,
+        "precision": 0.85,
+        "recall": 0.82258065,
+        "tn": 4,
+        "tp": 51
+      },
+      "best": "P",
+      "full": {
+        "abstained": 0,
+        "balanced": 0.55707196,
+        "fn": 12,
+        "fp": 9,
+        "precision": 0.84745763,
+        "recall": 0.80645161,
+        "tn": 4,
+        "tp": 50
+      },
+      "gain_pp": -0.80645161,
+      "n": 75,
+      "negative": 13,
+      "positive": 62
+    },
+    "Monte de Cacatilla, Valle de Nazca": {
+      "baseline": {
+        "abstained": 0,
+        "balanced": 0.89719626,
+        "fn": 0,
+        "fp": 44,
+        "precision": 0.02222222,
+        "recall": 1.0,
+        "tn": 170,
+        "tp": 1
+      },
+      "best": "width",
+      "full": {
+        "abstained": 0,
+        "balanced": 0.62383178,
+        "fn": 0,
+        "fp": 161,
+        "precision": 0.00617284,
+        "recall": 1.0,
+        "tn": 53,
+        "tp": 1
+      },
+      "gain_pp": -27.3364486,
+      "n": 215,
+      "negative": 214,
+      "positive": 1
+    },
+    "Nazca": {
+      "baseline": {
+        "abstained": 0,
+        "balanced": 0.52774953,
+        "fn": 220,
+        "fp": 182,
+        "precision": 0.36140351,
+        "recall": 0.31888545,
+        "tn": 509,
+        "tp": 103
+      },
+      "best": "slot",
+      "full": {
+        "abstained": 0,
+        "balanced": 0.45149489,
+        "fn": 273,
+        "fp": 174,
+        "precision": 0.22321429,
+        "recall": 0.15479876,
+        "tn": 517,
+        "tp": 50
+      },
+      "gain_pp": -7.62546316,
+      "n": 1014,
+      "negative": 691,
+      "positive": 323
+    },
+    "Ocucaje": {
+      "baseline": {
+        "abstained": 0,
+        "balanced": 0.64137931,
+        "fn": 5,
+        "fp": 30,
+        "precision": 0.4,
+        "recall": 0.8,
+        "tn": 28,
+        "tp": 20
+      },
+      "best": "C",
+      "full": {
+        "abstained": 0,
+        "balanced": 0.55310345,
+        "fn": 12,
+        "fp": 24,
+        "precision": 0.35135135,
+        "recall": 0.52,
+        "tn": 34,
+        "tp": 13
+      },
+      "gain_pp": -8.82758621,
+      "n": 83,
+      "negative": 58,
+      "positive": 25
+    },
+    "Pachacamac": {
+      "baseline": {
+        "abstained": 0,
+        "balanced": 0.5985863,
+        "fn": 177,
+        "fp": 1011,
+        "precision": 0.20643642,
+        "recall": 0.59772727,
+        "tn": 1513,
+        "tp": 263
+      },
+      "best": "C",
+      "full": {
+        "abstained": 0,
+        "balanced": 0.497992,
+        "fn": 375,
+        "fp": 383,
+        "precision": 0.14508929,
+        "recall": 0.14772727,
+        "tn": 2141,
+        "tp": 65
+      },
+      "gain_pp": -10.05942948,
+      "n": 2964,
+      "negative": 2524,
+      "positive": 440
+    },
+    "Paracas": {
+      "baseline": {
+        "abstained": 0,
+        "balanced": 0.5,
+        "fn": 126,
+        "fp": 0,
+        "precision": null,
+        "recall": 0.0,
+        "tn": 207,
+        "tp": 0
+      },
+      "best": "majority",
+      "full": {
+        "abstained": 0,
+        "balanced": 0.48619738,
+        "fn": 124,
+        "fp": 9,
+        "precision": 0.18181818,
+        "recall": 0.01587302,
+        "tn": 198,
+        "tp": 2
+      },
+      "gain_pp": -1.38026225,
+      "n": 333,
+      "negative": 207,
+      "positive": 126
+    },
+    "Peru": {
+      "baseline": {
+        "abstained": 0,
+        "balanced": 0.61651235,
+        "fn": 1,
+        "fp": 52,
+        "precision": 0.11864407,
+        "recall": 0.875,
+        "tn": 29,
+        "tp": 7
+      },
+      "best": "C",
+      "full": {
+        "abstained": 0,
+        "balanced": 0.60339506,
+        "fn": 2,
+        "fp": 44,
+        "precision": 0.12,
+        "recall": 0.75,
+        "tn": 37,
+        "tp": 6
+      },
+      "gain_pp": -1.3117284,
+      "n": 89,
+      "negative": 81,
+      "positive": 8
+    },
+    "Pisco": {
+      "baseline": {
+        "abstained": 0,
+        "balanced": 0.5,
+        "fn": 21,
+        "fp": 0,
+        "precision": null,
+        "recall": 0.0,
+        "tn": 144,
+        "tp": 0
+      },
+      "best": "majority",
+      "full": {
+        "abstained": 0,
+        "balanced": 0.30208333,
+        "fn": 21,
+        "fp": 57,
+        "precision": 0.0,
+        "recall": 0.0,
+        "tn": 87,
+        "tp": 0
+      },
+      "gain_pp": -19.79166667,
+      "n": 165,
+      "negative": 144,
+      "positive": 21
+    },
+    "Regi\u00f3n Sur, Quillagua, Valle de Loa": {
+      "baseline": {
+        "abstained": 0,
+        "balanced": 0.58928571,
+        "fn": 3,
+        "fp": 9,
+        "precision": 0.25,
+        "recall": 0.5,
+        "tn": 19,
+        "tp": 3
+      },
+      "best": "slot",
+      "full": {
+        "abstained": 0,
+        "balanced": 0.5,
+        "fn": 6,
+        "fp": 0,
+        "precision": null,
+        "recall": 0.0,
+        "tn": 28,
+        "tp": 0
+      },
+      "gain_pp": -8.92857143,
+      "n": 34,
+      "negative": 28,
+      "positive": 6
+    },
+    "Santa": {
+      "baseline": {
+        "abstained": 0,
+        "balanced": 0.58473684,
+        "fn": 126,
+        "fp": 63,
+        "precision": 0.4375,
+        "recall": 0.28,
+        "tn": 507,
+        "tp": 49
+      },
+      "best": "P",
+      "full": {
+        "abstained": 0,
+        "balanced": 0.46135338,
+        "fn": 148,
+        "fp": 132,
+        "precision": 0.16981132,
+        "recall": 0.15428571,
+        "tn": 438,
+        "tp": 27
+      },
+      "gain_pp": -12.33834586,
+      "n": 745,
+      "negative": 570,
+      "positive": 175
+    },
+    "Tambo Colorado": {
+      "baseline": {
+        "abstained": 0,
+        "balanced": 0.55645161,
+        "fn": 3,
+        "fp": 12,
+        "precision": 0.2,
+        "recall": 0.5,
+        "tn": 19,
+        "tp": 3
+      },
+      "best": "slot",
+      "full": {
+        "abstained": 0,
+        "balanced": 0.36021505,
+        "fn": 4,
+        "fp": 19,
+        "precision": 0.0952381,
+        "recall": 0.33333333,
+        "tn": 12,
+        "tp": 2
+      },
+      "gain_pp": -19.62365591,
+      "n": 37,
+      "negative": 31,
+      "positive": 6
+    },
+    "Ullujaya, Ocucaje, Ica": {
+      "baseline": {
+        "abstained": 0,
+        "balanced": 0.86842105,
+        "fn": 0,
+        "fp": 25,
+        "precision": 0.07407407,
+        "recall": 1.0,
+        "tn": 70,
+        "tp": 2
+      },
+      "best": "PCT",
+      "full": {
+        "abstained": 0,
+        "balanced": 0.41578947,
+        "fn": 2,
+        "fp": 16,
+        "precision": 0.0,
+        "recall": 0.0,
+        "tn": 79,
+        "tp": 0
+      },
+      "gain_pp": -45.26315789,
+      "n": 97,
+      "negative": 95,
+      "positive": 2
+    },
+    "Unknown": {
+      "baseline": {
+        "abstained": 0,
+        "balanced": 0.55851306,
+        "fn": 480,
+        "fp": 2080,
+        "precision": 0.20701487,
+        "recall": 0.53079179,
+        "tn": 2947,
+        "tp": 543
+      },
+      "best": "width",
+      "full": {
+        "abstained": 0,
+        "balanced": 0.52198237,
+        "fn": 779,
+        "fp": 978,
+        "precision": 0.19967267,
+        "recall": 0.23851417,
+        "tn": 4049,
+        "tp": 244
+      },
+      "gain_pp": -3.65306913,
+      "n": 6050,
+      "negative": 5027,
+      "positive": 1023
+    },
+    "Valle de Ica Hacienda Callango Ocucaje": {
+      "baseline": {
+        "abstained": 0,
+        "balanced": 0.65847093,
+        "fn": 36,
+        "fp": 8,
+        "precision": 0.71428571,
+        "recall": 0.35714286,
+        "tn": 191,
+        "tp": 20
+      },
+      "best": "A",
+      "full": {
+        "abstained": 0,
+        "balanced": 0.59318916,
+        "fn": 45,
+        "fp": 2,
+        "precision": 0.84615385,
+        "recall": 0.19642857,
+        "tn": 197,
+        "tp": 11
+      },
+      "gain_pp": -6.5281766,
+      "n": 255,
+      "negative": 199,
+      "positive": 56
+    },
+    "foothills of Cerro Solar": {
+      "baseline": {
+        "abstained": 0,
+        "balanced": 0.66666667,
+        "fn": 6,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 0.33333333,
+        "tn": 11,
+        "tp": 3
+      },
+      "best": "C",
+      "full": {
+        "abstained": 0,
+        "balanced": 0.5,
+        "fn": 9,
+        "fp": 0,
+        "precision": null,
+        "recall": 0.0,
+        "tn": 11,
+        "tp": 0
+      },
+      "gain_pp": -16.66666667,
+      "n": 20,
+      "negative": 11,
+      "positive": 9
+    },
+    "probably Central Coast Late Period": {
+      "baseline": {
+        "abstained": 0,
+        "balanced": 0.75925926,
+        "fn": 13,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 0.51851852,
+        "tn": 10,
+        "tp": 14
+      },
+      "best": "A",
+      "full": {
+        "abstained": 0,
+        "balanced": 0.59259259,
+        "fn": 22,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 0.18518519,
+        "tn": 10,
+        "tp": 5
+      },
+      "gain_pp": -16.66666667,
+      "n": 37,
+      "negative": 10,
+      "positive": 27
+    }
+  },
+  "by_size": {
+    "1-24": {
+      "baseline": {
+        "abstained": 0,
+        "balanced": 0.55079193,
+        "fn": 150,
+        "fp": 800,
+        "precision": 0.26739927,
+        "recall": 0.66063348,
+        "tn": 631,
+        "tp": 292
+      },
+      "best": "C",
+      "full": {
+        "abstained": 0,
+        "balanced": 0.50889879,
+        "fn": 339,
+        "fp": 308,
+        "precision": 0.25060827,
+        "recall": 0.23303167,
+        "tn": 1123,
+        "tp": 103
+      },
+      "gain_pp": -4.18931482,
+      "n": 1873,
+      "negative": 1431,
+      "positive": 442
+    },
+    "100+": {
+      "baseline": {
+        "abstained": 0,
+        "balanced": 0.56323507,
+        "fn": 1051,
+        "fp": 5882,
+        "precision": 0.2361039,
+        "recall": 0.63367027,
+        "tn": 5715,
+        "tp": 1818
+      },
+      "best": "C",
+      "full": {
+        "abstained": 0,
+        "balanced": 0.49343997,
+        "fn": 2351,
+        "fp": 2246,
+        "precision": 0.18740955,
+        "recall": 0.18055071,
+        "tn": 9351,
+        "tp": 518
+      },
+      "gain_pp": -6.97950964,
+      "n": 14466,
+      "negative": 11597,
+      "positive": 2869
+    },
+    "25-99": {
+      "baseline": {
+        "abstained": 0,
+        "balanced": 0.54699756,
+        "fn": 1254,
+        "fp": 1618,
+        "precision": 0.28847845,
+        "recall": 0.3434555,
+        "tn": 4868,
+        "tp": 656
+      },
+      "best": "PCT",
+      "full": {
+        "abstained": 0,
+        "balanced": 0.52057714,
+        "fn": 1415,
+        "fp": 1414,
+        "precision": 0.25929806,
+        "recall": 0.2591623,
+        "tn": 5072,
+        "tp": 495
+      },
+      "gain_pp": -2.64204174,
+      "n": 8396,
+      "negative": 6486,
+      "positive": 1910
+    }
+  },
+  "coverage": {
+    "affected_records": 2,
+    "attachment": {
+      "R": 12983,
+      "V": 11752
+    },
+    "blocks": 92,
+    "colors": 443,
+    "damaged": 4815,
+    "eligible_blocks": 66,
+    "eligible_records": 404,
+    "excluded": {
+      "blank_color": 8,
+      "disputed_color": 1,
+      "duplicate": 30,
+      "irregular_layout": 969,
+      "missing_attachment": 4243,
+      "missing_color": 1256,
+      "missing_twist": 5976,
+      "multiple_colors": 1336,
+      "unclear_parent": 289,
+      "unknown_color": 11
+    },
+    "layouts": 1792,
+    "marginal": {
+      "blank_color": 9,
+      "disputed_color": 1,
+      "duplicate": 30,
+      "irregular_layout": 969,
+      "missing_attachment": 12626,
+      "missing_color": 1330,
+      "missing_twist": 7527,
+      "multiple_colors": 1343,
+      "unclear_parent": 289,
+      "unknown_color": 11
+    },
+    "pendants": 38854,
+    "raw": {
+      "attachment": {
+        "R": 13780,
+        "U": 11654,
+        "V": 12448,
+        "blank": 965,
+        "null": 7
+      },
+      "end": {
+        "B": 6381,
+        "C": 1,
+        "D": 52,
+        "K": 26940,
+        "R": 1468,
+        "TT": 359,
+        "U": 2118,
+        "blank": 1530,
+        "null": 5
+      },
+      "twist": {
+        "S": 28695,
+        "U": 6422,
+        "Z": 2632,
+        "blank": 1047,
+        "null": 58
+      }
+    },
+    "records": 619,
+    "records_with_pendants": 611,
+    "resolved_links": 13487,
+    "slots": 101,
+    "twist": {
+      "S": 22967,
+      "Z": 1768
+    },
+    "unresolved_links": 12,
+    "widths": 57
+  },
+  "family": {
+    "alternatives": {
+      "A": {
+        "abstained": 0,
+        "balanced": 0.45986123,
+        "fn": 2658,
+        "fp": 11146,
+        "precision": 0.18695747,
+        "recall": 0.49090213,
+        "tn": 8368,
+        "tp": 2563
+      },
+      "C": {
+        "abstained": 0,
+        "balanced": 0.55324609,
+        "fn": 1902,
+        "fp": 10327,
+        "precision": 0.24322146,
+        "recall": 0.63570197,
+        "tn": 9187,
+        "tp": 3319
+      },
+      "CTA": {
+        "abstained": 0,
+        "balanced": 0.50314129,
+        "fn": 3455,
+        "fp": 6478,
+        "precision": 0.2142164,
+        "recall": 0.33824938,
+        "tn": 13036,
+        "tp": 1766
+      },
+      "P": {
+        "abstained": 0,
+        "balanced": 0.49294844,
+        "fn": 3269,
+        "fp": 7571,
+        "precision": 0.20497742,
+        "recall": 0.37387474,
+        "tn": 11943,
+        "tp": 1952
+      },
+      "PC": {
+        "abstained": 0,
+        "balanced": 0.53495065,
+        "fn": 3270,
+        "fp": 5928,
+        "precision": 0.24762026,
+        "recall": 0.3736832,
+        "tn": 13586,
+        "tp": 1951
+      },
+      "PCA": {
+        "abstained": 0,
+        "balanced": 0.49762845,
+        "fn": 2616,
+        "fp": 9829,
+        "precision": 0.20950619,
+        "recall": 0.49894656,
+        "tn": 9685,
+        "tp": 2605
+      },
+      "PCT": {
+        "abstained": 0,
+        "balanced": 0.52825796,
+        "fn": 3677,
+        "fp": 4668,
+        "precision": 0.24855119,
+        "recall": 0.29572879,
+        "tn": 14846,
+        "tp": 1544
+      },
+      "PTA": {
+        "abstained": 0,
+        "balanced": 0.49220705,
+        "fn": 3879,
+        "fp": 5320,
+        "precision": 0.20144101,
+        "recall": 0.25703888,
+        "tn": 14194,
+        "tp": 1342
+      },
+      "T": {
+        "abstained": 0,
+        "balanced": 0.51551544,
+        "fn": 4720,
+        "fp": 1267,
+        "precision": 0.28337104,
+        "recall": 0.09595863,
+        "tn": 18247,
+        "tp": 501
+      },
+      "majority": {
+        "abstained": 0,
+        "balanced": 0.5,
+        "fn": 5221,
+        "fp": 0,
+        "precision": null,
+        "recall": 0.0,
+        "tn": 19514,
+        "tp": 0
+      },
+      "slot": {
+        "abstained": 0,
+        "balanced": 0.48637446,
+        "fn": 3465,
+        "fp": 7095,
+        "precision": 0.19839566,
+        "recall": 0.33633404,
+        "tn": 12419,
+        "tp": 1756
+      },
+      "width": {
+        "abstained": 0,
+        "balanced": 0.47253915,
+        "fn": 2722,
+        "fp": 10412,
+        "precision": 0.19355588,
+        "recall": 0.47864394,
+        "tn": 9102,
+        "tp": 2499
+      }
+    },
+    "best": "C",
+    "full": {
+      "abstained": 0,
+      "balanced": 0.50520548,
+      "fn": 4105,
+      "fp": 3968,
+      "precision": 0.2195122,
+      "recall": 0.21375215,
+      "tn": 15546,
+      "tp": 1116
+    },
+    "gain_pp": -4.80406054,
+    "n": 24735,
+    "negative": 19514,
+    "positive": 5221
+  },
+  "forecast_sha256": "14530628153398ded421ccba73b09f641bdfab7fca66ecfa483e0d870cdce5e8",
+  "largest": {
+    "baseline": {
+      "abstained": 0,
+      "balanced": 0.59053985,
+      "fn": 354,
+      "fp": 2584,
+      "precision": 0.24992743,
+      "recall": 0.70864198,
+      "tn": 2314,
+      "tp": 861
+    },
+    "best": "C",
+    "block": "KH0033",
+    "full": {
+      "abstained": 0,
+      "balanced": 0.48079303,
+      "fn": 1028,
+      "fp": 942,
+      "precision": 0.1656333,
+      "recall": 0.15390947,
+      "tn": 3956,
+      "tp": 187
+    },
+    "gain_pp": -10.97468186,
+    "n": 6113,
+    "negative": 4898,
+    "positive": 1215
+  },
+  "omission_range_pp": [
+    -5.58269156,
+    -2.94744835
+  ],
+  "omit_series": {
+    "AS": {
+      "alternatives": {
+        "A": {
+          "abstained": 0,
+          "balanced": 0.48592315,
+          "fn": 2300,
+          "fp": 10255,
+          "precision": 0.19995319,
+          "recall": 0.52704092,
+          "tn": 8216,
+          "tp": 2563
+        },
+        "C": {
+          "abstained": 0,
+          "balanced": 0.55222041,
+          "fn": 1810,
+          "fp": 9667,
+          "precision": 0.24001572,
+          "recall": 0.62780177,
+          "tn": 8804,
+          "tp": 3053
+        },
+        "CTA": {
+          "abstained": 0,
+          "balanced": 0.52556536,
+          "fn": 3031,
+          "fp": 6014,
+          "precision": 0.23349477,
+          "recall": 0.37672219,
+          "tn": 12457,
+          "tp": 1832
+        },
+        "P": {
+          "abstained": 0,
+          "balanced": 0.49941033,
+          "fn": 3020,
+          "fp": 7022,
+          "precision": 0.20789622,
+          "recall": 0.37898417,
+          "tn": 11449,
+          "tp": 1843
+        },
+        "PC": {
+          "abstained": 0,
+          "balanced": 0.53974289,
+          "fn": 3000,
+          "fp": 5608,
+          "precision": 0.24936421,
+          "recall": 0.38309685,
+          "tn": 12863,
+          "tp": 1863
+        },
+        "PCA": {
+          "abstained": 0,
+          "balanced": 0.52357489,
+          "fn": 2260,
+          "fp": 9016,
+          "precision": 0.22402961,
+          "recall": 0.5352663,
+          "tn": 9455,
+          "tp": 2603
+        },
+        "PCT": {
+          "abstained": 0,
+          "balanced": 0.53491616,
+          "fn": 3400,
+          "fp": 4267,
+          "precision": 0.25532286,
+          "recall": 0.3008431,
+          "tn": 14204,
+          "tp": 1463
+        },
+        "PTA": {
+          "abstained": 0,
+          "balanced": 0.49984989,
+          "fn": 3621,
+          "fp": 4723,
+          "precision": 0.20821459,
+          "recall": 0.2553979,
+          "tn": 13748,
+          "tp": 1242
+        },
+        "T": {
+          "abstained": 0,
+          "balanced": 0.52293152,
+          "fn": 4363,
+          "fp": 1052,
+          "precision": 0.32216495,
+          "recall": 0.10281719,
+          "tn": 17419,
+          "tp": 500
+        },
+        "majority": {
+          "abstained": 0,
+          "balanced": 0.5,
+          "fn": 4863,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tn": 18471,
+          "tp": 0
+        },
+        "slot": {
+          "abstained": 0,
+          "balanced": 0.49342728,
+          "fn": 3005,
+          "fp": 7300,
+          "precision": 0.20288273,
+          "recall": 0.38206868,
+          "tn": 11171,
+          "tp": 1858
+        },
+        "width": {
+          "abstained": 0,
+          "balanced": 0.4936856,
+          "fn": 2393,
+          "fp": 9615,
+          "precision": 0.2043856,
+          "recall": 0.50791692,
+          "tn": 8856,
+          "tp": 2470
+        }
+      },
+      "best": "C",
+      "full": {
+        "abstained": 0,
+        "balanced": 0.52393313,
+        "fn": 3669,
+        "fp": 3651,
+        "precision": 0.24643963,
+        "recall": 0.24552745,
+        "tn": 14820,
+        "tp": 1194
+      },
+      "gain_pp": -2.82872854,
+      "n": 23334,
+      "negative": 18471,
+      "positive": 4863
+    },
+    "HP": {
+      "alternatives": {
+        "A": {
+          "abstained": 0,
+          "balanced": 0.48496696,
+          "fn": 2390,
+          "fp": 9799,
+          "precision": 0.21007658,
+          "recall": 0.52161729,
+          "tn": 7963,
+          "tp": 2606
+        },
+        "C": {
+          "abstained": 0,
+          "balanced": 0.55267825,
+          "fn": 1813,
+          "fp": 9445,
+          "precision": 0.25205892,
+          "recall": 0.63710969,
+          "tn": 8317,
+          "tp": 3183
+        },
+        "CTA": {
+          "abstained": 0,
+          "balanced": 0.52246562,
+          "fn": 3076,
+          "fp": 6028,
+          "precision": 0.24157021,
+          "recall": 0.38430745,
+          "tn": 11734,
+          "tp": 1920
+        },
+        "P": {
+          "abstained": 0,
+          "balanced": 0.49363551,
+          "fn": 2916,
+          "fp": 7621,
+          "precision": 0.21441089,
+          "recall": 0.41633307,
+          "tn": 10141,
+          "tp": 2080
+        },
+        "PC": {
+          "abstained": 0,
+          "balanced": 0.53568576,
+          "fn": 2965,
+          "fp": 5953,
+          "precision": 0.25438377,
+          "recall": 0.40652522,
+          "tn": 11809,
+          "tp": 2031
+        },
+        "PCA": {
+          "abstained": 0,
+          "balanced": 0.51720653,
+          "fn": 2213,
+          "fp": 9283,
+          "precision": 0.2306481,
+          "recall": 0.55704564,
+          "tn": 8479,
+          "tp": 2783
+        },
+        "PCT": {
+          "abstained": 0,
+          "balanced": 0.52806689,
+          "fn": 3366,
+          "fp": 4798,
+          "precision": 0.2535781,
+          "recall": 0.32626101,
+          "tn": 12964,
+          "tp": 1630
+        },
+        "PTA": {
+          "abstained": 0,
+          "balanced": 0.48987252,
+          "fn": 3598,
+          "fp": 5330,
+          "precision": 0.20778835,
+          "recall": 0.27982386,
+          "tn": 12432,
+          "tp": 1398
+        },
+        "T": {
+          "abstained": 0,
+          "balanced": 0.51447408,
+          "fn": 4495,
+          "fp": 1267,
+          "precision": 0.28337104,
+          "recall": 0.10028022,
+          "tn": 16495,
+          "tp": 501
+        },
+        "majority": {
+          "abstained": 0,
+          "balanced": 0.5,
+          "fn": 4996,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tn": 17762,
+          "tp": 0
+        },
+        "slot": {
+          "abstained": 0,
+          "balanced": 0.48777501,
+          "fn": 3381,
+          "fp": 6176,
+          "precision": 0.20729046,
+          "recall": 0.32325861,
+          "tn": 11586,
+          "tp": 1615
+        },
+        "width": {
+          "abstained": 0,
+          "balanced": 0.47542069,
+          "fn": 2356,
+          "fp": 10259,
+          "precision": 0.20466703,
+          "recall": 0.52842274,
+          "tn": 7503,
+          "tp": 2640
+        }
+      },
+      "best": "C",
+      "full": {
+        "abstained": 0,
+        "balanced": 0.516963,
+        "fn": 3691,
+        "fp": 4037,
+        "precision": 0.24429053,
+        "recall": 0.26120897,
+        "tn": 13725,
+        "tp": 1305
+      },
+      "gain_pp": -3.57152516,
+      "n": 22758,
+      "negative": 17762,
+      "positive": 4996
+    },
+    "JC": {
+      "alternatives": {
+        "A": {
+          "abstained": 0,
+          "balanced": 0.43869333,
+          "fn": 2841,
+          "fp": 10516,
+          "precision": 0.16737926,
+          "recall": 0.42663976,
+          "tn": 8630,
+          "tp": 2114
+        },
+        "C": {
+          "abstained": 0,
+          "balanced": 0.5508577,
+          "fn": 1775,
+          "fp": 10340,
+          "precision": 0.2352071,
+          "recall": 0.64177598,
+          "tn": 8806,
+          "tp": 3180
+        },
+        "CTA": {
+          "abstained": 0,
+          "balanced": 0.45601362,
+          "fn": 2703,
+          "fp": 10386,
+          "precision": 0.17819275,
+          "recall": 0.45449041,
+          "tn": 8760,
+          "tp": 2252
+        },
+        "P": {
+          "abstained": 0,
+          "balanced": 0.50667921,
+          "fn": 2983,
+          "fp": 7364,
+          "precision": 0.21122536,
+          "recall": 0.39798184,
+          "tn": 11782,
+          "tp": 1972
+        },
+        "PC": {
+          "abstained": 0,
+          "balanced": 0.54622124,
+          "fn": 2962,
+          "fp": 5931,
+          "precision": 0.25151439,
+          "recall": 0.40221998,
+          "tn": 13215,
+          "tp": 1993
+        },
+        "PCA": {
+          "abstained": 0,
+          "balanced": 0.49517181,
+          "fn": 2596,
+          "fp": 9300,
+          "precision": 0.20233296,
+          "recall": 0.47608476,
+          "tn": 9846,
+          "tp": 2359
+        },
+        "PCT": {
+          "abstained": 0,
+          "balanced": 0.48537458,
+          "fn": 2786,
+          "fp": 8941,
+          "precision": 0.19522952,
+          "recall": 0.43773966,
+          "tn": 10205,
+          "tp": 2169
+        },
+        "PTA": {
+          "abstained": 0,
+          "balanced": 0.44350729,
+          "fn": 3189,
+          "fp": 8987,
+          "precision": 0.16423324,
+          "recall": 0.35640767,
+          "tn": 10159,
+          "tp": 1766
+        },
+        "T": {
+          "abstained": 0,
+          "balanced": 0.42405048,
+          "fn": 3174,
+          "fp": 9790,
+          "precision": 0.15391928,
+          "recall": 0.35943491,
+          "tn": 9356,
+          "tp": 1781
+        },
+        "majority": {
+          "abstained": 0,
+          "balanced": 0.5,
+          "fn": 4955,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tn": 19146,
+          "tp": 0
+        },
+        "slot": {
+          "abstained": 0,
+          "balanced": 0.48647759,
+          "fn": 3295,
+          "fp": 6932,
+          "precision": 0.19320298,
+          "recall": 0.33501514,
+          "tn": 12214,
+          "tp": 1660
+        },
+        "width": {
+          "abstained": 0,
+          "balanced": 0.48770117,
+          "fn": 2522,
+          "fp": 9872,
+          "precision": 0.1977245,
+          "recall": 0.49101917,
+          "tn": 9274,
+          "tp": 2433
+        }
+      },
+      "best": "C",
+      "full": {
+        "abstained": 0,
+        "balanced": 0.47541571,
+        "fn": 3401,
+        "fp": 6946,
+        "precision": 0.18282353,
+        "recall": 0.3136226,
+        "tn": 12200,
+        "tp": 1554
+      },
+      "gain_pp": -7.54419884,
+      "n": 24101,
+      "negative": 19146,
+      "positive": 4955
+    },
+    "LL": {
+      "alternatives": {
+        "A": {
+          "abstained": 0,
+          "balanced": 0.46105927,
+          "fn": 2616,
+          "fp": 11146,
+          "precision": 0.18695747,
+          "recall": 0.49488318,
+          "tn": 8314,
+          "tp": 2563
+        },
+        "C": {
+          "abstained": 0,
+          "balanced": 0.55298192,
+          "fn": 1897,
+          "fp": 10270,
+          "precision": 0.24217828,
+          "recall": 0.63371307,
+          "tn": 9190,
+          "tp": 3282
+        },
+        "CTA": {
+          "abstained": 0,
+          "balanced": 0.50931968,
+          "fn": 3178,
+          "fp": 7156,
+          "precision": 0.21852135,
+          "recall": 0.38636802,
+          "tn": 12304,
+          "tp": 2001
+        },
+        "P": {
+          "abstained": 0,
+          "balanced": 0.49218135,
+          "fn": 3248,
+          "fp": 7560,
+          "precision": 0.20345591,
+          "recall": 0.3728519,
+          "tn": 11900,
+          "tp": 1931
+        },
+        "PC": {
+          "abstained": 0,
+          "balanced": 0.5347434,
+          "fn": 3246,
+          "fp": 5911,
+          "precision": 0.24643039,
+          "recall": 0.37323808,
+          "tn": 13549,
+          "tp": 1933
+        },
+        "PCA": {
+          "abstained": 0,
+          "balanced": 0.49833379,
+          "fn": 2586,
+          "fp": 9808,
+          "precision": 0.20909604,
+          "recall": 0.50067581,
+          "tn": 9652,
+          "tp": 2593
+        },
+        "PCT": {
+          "abstained": 0,
+          "balanced": 0.53019985,
+          "fn": 3391,
+          "fp": 5543,
+          "precision": 0.24389579,
+          "recall": 0.34524039,
+          "tn": 13917,
+          "tp": 1788
+        },
+        "PTA": {
+          "abstained": 0,
+          "balanced": 0.4820622,
+          "fn": 3694,
+          "fp": 6278,
+          "precision": 0.19129203,
+          "recall": 0.28673489,
+          "tn": 13182,
+          "tp": 1485
+        },
+        "T": {
+          "abstained": 0,
+          "balanced": 0.51424449,
+          "fn": 4224,
+          "fp": 3034,
+          "precision": 0.23940837,
+          "recall": 0.18439853,
+          "tn": 16426,
+          "tp": 955
+        },
+        "majority": {
+          "abstained": 0,
+          "balanced": 0.5,
+          "fn": 5179,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tn": 19460,
+          "tp": 0
+        },
+        "slot": {
+          "abstained": 0,
+          "balanced": 0.48899811,
+          "fn": 3434,
+          "fp": 6985,
+          "precision": 0.19988545,
+          "recall": 0.33693763,
+          "tn": 12475,
+          "tp": 1745
+        },
+        "width": {
+          "abstained": 0,
+          "balanced": 0.47536582,
+          "fn": 2541,
+          "fp": 10871,
+          "precision": 0.19527722,
+          "recall": 0.50936474,
+          "tn": 8589,
+          "tp": 2638
+        }
+      },
+      "best": "C",
+      "full": {
+        "abstained": 0,
+        "balanced": 0.49973143,
+        "fn": 3903,
+        "fp": 4805,
+        "precision": 0.20983391,
+        "recall": 0.24637961,
+        "tn": 14655,
+        "tp": 1276
+      },
+      "gain_pp": -5.32504926,
+      "n": 24639,
+      "negative": 19460,
+      "positive": 5179
+    },
+    "QU": {
+      "alternatives": {
+        "A": {
+          "abstained": 0,
+          "balanced": 0.45826573,
+          "fn": 2653,
+          "fp": 11124,
+          "precision": 0.1871392,
+          "recall": 0.4911776,
+          "tn": 8234,
+          "tp": 2561
+        },
+        "C": {
+          "abstained": 0,
+          "balanced": 0.55266266,
+          "fn": 1907,
+          "fp": 10239,
+          "precision": 0.24413111,
+          "recall": 0.63425393,
+          "tn": 9119,
+          "tp": 3307
+        },
+        "CTA": {
+          "abstained": 0,
+          "balanced": 0.50230031,
+          "fn": 3453,
+          "fp": 6449,
+          "precision": 0.21449452,
+          "recall": 0.33774453,
+          "tn": 12909,
+          "tp": 1761
+        },
+        "P": {
+          "abstained": 0,
+          "balanced": 0.49245494,
+          "fn": 3254,
+          "fp": 7569,
+          "precision": 0.2056879,
+          "recall": 0.37591101,
+          "tn": 11789,
+          "tp": 1960
+        },
+        "PC": {
+          "abstained": 0,
+          "balanced": 0.53485535,
+          "fn": 3256,
+          "fp": 5920,
+          "precision": 0.24854024,
+          "recall": 0.37552743,
+          "tn": 13438,
+          "tp": 1958
+        },
+        "PCA": {
+          "abstained": 0,
+          "balanced": 0.49634711,
+          "fn": 2609,
+          "fp": 9813,
+          "precision": 0.20977613,
+          "recall": 0.49961642,
+          "tn": 9545,
+          "tp": 2605
+        },
+        "PCT": {
+          "abstained": 0,
+          "balanced": 0.52894973,
+          "fn": 3661,
+          "fp": 4645,
+          "precision": 0.2505647,
+          "recall": 0.29785194,
+          "tn": 14713,
+          "tp": 1553
+        },
+        "PTA": {
+          "abstained": 0,
+          "balanced": 0.4914432,
+          "fn": 3866,
+          "fp": 5336,
+          "precision": 0.20167564,
+          "recall": 0.25853471,
+          "tn": 14022,
+          "tp": 1348
+        },
+        "T": {
+          "abstained": 0,
+          "balanced": 0.51534407,
+          "fn": 4713,
+          "fp": 1266,
+          "precision": 0.28353141,
+          "recall": 0.09608746,
+          "tn": 18092,
+          "tp": 501
+        },
+        "majority": {
+          "abstained": 0,
+          "balanced": 0.5,
+          "fn": 5214,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tn": 19358,
+          "tp": 0
+        },
+        "slot": {
+          "abstained": 0,
+          "balanced": 0.4865006,
+          "fn": 3461,
+          "fp": 7031,
+          "precision": 0.1995674,
+          "recall": 0.3362102,
+          "tn": 12327,
+          "tp": 1753
+        },
+        "width": {
+          "abstained": 0,
+          "balanced": 0.47090617,
+          "fn": 2717,
+          "fp": 10397,
+          "precision": 0.19365596,
+          "recall": 0.47890295,
+          "tn": 8961,
+          "tp": 2497
+        }
+      },
+      "best": "C",
+      "full": {
+        "abstained": 0,
+        "balanced": 0.50475082,
+        "fn": 4093,
+        "fp": 3978,
+        "precision": 0.21984703,
+        "recall": 0.21499808,
+        "tn": 15380,
+        "tp": 1121
+      },
+      "gain_pp": -4.79118384,
+      "n": 24572,
+      "negative": 19358,
+      "positive": 5214
+    },
+    "UR": {
+      "alternatives": {
+        "A": {
+          "abstained": 0,
+          "balanced": 0.56046724,
+          "fn": 545,
+          "fp": 918,
+          "precision": 0.27773407,
+          "recall": 0.39309577,
+          "tn": 2455,
+          "tp": 353
+        },
+        "C": {
+          "abstained": 0,
+          "balanced": 0.57409109,
+          "fn": 397,
+          "fp": 1382,
+          "precision": 0.26606479,
+          "recall": 0.55790646,
+          "tn": 1991,
+          "tp": 501
+        },
+        "CTA": {
+          "abstained": 0,
+          "balanced": 0.53362151,
+          "fn": 684,
+          "fp": 577,
+          "precision": 0.27054362,
+          "recall": 0.23830735,
+          "tn": 2796,
+          "tp": 214
+        },
+        "P": {
+          "abstained": 0,
+          "balanced": 0.55283804,
+          "fn": 662,
+          "fp": 530,
+          "precision": 0.30809399,
+          "recall": 0.26280624,
+          "tn": 2843,
+          "tp": 236
+        },
+        "PC": {
+          "abstained": 0,
+          "balanced": 0.6013226,
+          "fn": 527,
+          "fp": 710,
+          "precision": 0.34320074,
+          "recall": 0.41314031,
+          "tn": 2663,
+          "tp": 371
+        },
+        "PCA": {
+          "abstained": 0,
+          "balanced": 0.60223381,
+          "fn": 503,
+          "fp": 794,
+          "precision": 0.33221194,
+          "recall": 0.43986637,
+          "tn": 2579,
+          "tp": 395
+        },
+        "PCT": {
+          "abstained": 0,
+          "balanced": 0.56565501,
+          "fn": 668,
+          "fp": 421,
+          "precision": 0.35330261,
+          "recall": 0.25612472,
+          "tn": 2952,
+          "tp": 230
+        },
+        "PTA": {
+          "abstained": 0,
+          "balanced": 0.52212018,
+          "fn": 780,
+          "fp": 294,
+          "precision": 0.28640777,
+          "recall": 0.13140312,
+          "tn": 3079,
+          "tp": 118
+        },
+        "T": {
+          "abstained": 0,
+          "balanced": 0.48377014,
+          "fn": 855,
+          "fp": 271,
+          "precision": 0.13694268,
+          "recall": 0.04788419,
+          "tn": 3102,
+          "tp": 43
+        },
+        "majority": {
+          "abstained": 0,
+          "balanced": 0.5,
+          "fn": 898,
+          "fp": 0,
+          "precision": null,
+          "recall": 0.0,
+          "tn": 3373,
+          "tp": 0
+        },
+        "slot": {
+          "abstained": 0,
+          "balanced": 0.5542415,
+          "fn": 504,
+          "fp": 1114,
+          "precision": 0.26127321,
+          "recall": 0.43875278,
+          "tn": 2259,
+          "tp": 394
+        },
+        "width": {
+          "abstained": 0,
+          "balanced": 0.56642937,
+          "fn": 509,
+          "fp": 1013,
+          "precision": 0.27746077,
+          "recall": 0.43318486,
+          "tn": 2360,
+          "tp": 389
+        }
+      },
+      "best": "PCA",
+      "full": {
+        "abstained": 0,
+        "balanced": 0.5544901,
+        "fn": 720,
+        "fp": 301,
+        "precision": 0.37160752,
+        "recall": 0.19821826,
+        "tn": 3072,
+        "tp": 178
+      },
+      "gain_pp": -4.77437095,
+      "n": 4271,
+      "negative": 3373,
+      "positive": 898
+    }
+  },
+  "passes": false,
+  "shuffle": {
+    "changed": 610316,
+    "draws": 99,
+    "high_pp": -4.12037114,
+    "low_pp": -6.36046477,
+    "max_changed": 6347,
+    "median_pp": -4.77349399,
+    "min_changed": 6058,
+    "movable": 2338,
+    "movable_rows": 11045,
+    "p": 0.52,
+    "strata": 12943,
+    "ties_or_higher": 51
+  },
+  "site_transfer": {
+    "alternatives": {
+      "A": {
+        "abstained": 0,
+        "balanced": 0.47089167,
+        "fn": 2698,
+        "fp": 10566,
+        "precision": 0.19275728,
+        "recall": 0.48324076,
+        "tn": 8948,
+        "tp": 2523
+      },
+      "C": {
+        "abstained": 0,
+        "balanced": 0.54667596,
+        "fn": 1969,
+        "fp": 10333,
+        "precision": 0.23938167,
+        "recall": 0.62286918,
+        "tn": 9181,
+        "tp": 3252
+      },
+      "CTA": {
+        "abstained": 0,
+        "balanced": 0.50344856,
+        "fn": 3535,
+        "fp": 6167,
+        "precision": 0.21469502,
+        "recall": 0.32292664,
+        "tn": 13347,
+        "tp": 1686
+      },
+      "P": {
+        "abstained": 0,
+        "balanced": 0.48381514,
+        "fn": 3313,
+        "fp": 7763,
+        "precision": 0.19729087,
+        "recall": 0.36544723,
+        "tn": 11751,
+        "tp": 1908
+      },
+      "PC": {
+        "abstained": 0,
+        "balanced": 0.52221219,
+        "fn": 3338,
+        "fp": 6171,
+        "precision": 0.23379687,
+        "recall": 0.36065888,
+        "tn": 13343,
+        "tp": 1883
+      },
+      "PCA": {
+        "abstained": 0,
+        "balanced": 0.49390461,
+        "fn": 2710,
+        "fp": 9623,
+        "precision": 0.20693918,
+        "recall": 0.48094235,
+        "tn": 9891,
+        "tp": 2511
+      },
+      "PCT": {
+        "abstained": 0,
+        "balanced": 0.5218054,
+        "fn": 3731,
+        "fp": 4718,
+        "precision": 0.24001289,
+        "recall": 0.28538594,
+        "tn": 14796,
+        "tp": 1490
+      },
+      "PTA": {
+        "abstained": 0,
+        "balanced": 0.49796341,
+        "fn": 3912,
+        "fp": 4972,
+        "precision": 0.2084063,
+        "recall": 0.25071825,
+        "tn": 14542,
+        "tp": 1309
+      },
+      "T": {
+        "abstained": 0,
+        "balanced": 0.51551544,
+        "fn": 4720,
+        "fp": 1267,
+        "precision": 0.28337104,
+        "recall": 0.09595863,
+        "tn": 18247,
+        "tp": 501
+      },
+      "majority": {
+        "abstained": 0,
+        "balanced": 0.5,
+        "fn": 5221,
+        "fp": 0,
+        "precision": null,
+        "recall": 0.0,
+        "tn": 19514,
+        "tp": 0
+      },
+      "slot": {
+        "abstained": 0,
+        "balanced": 0.48463995,
+        "fn": 3409,
+        "fp": 7372,
+        "precision": 0.19729965,
+        "recall": 0.34705995,
+        "tn": 12142,
+        "tp": 1812
+      },
+      "width": {
+        "abstained": 0,
+        "balanced": 0.46087777,
+        "fn": 2672,
+        "fp": 11054,
+        "precision": 0.18738514,
+        "recall": 0.48822065,
+        "tn": 8460,
+        "tp": 2549
+      }
+    },
+    "best": "C",
+    "full": {
+      "abstained": 0,
+      "balanced": 0.50218599,
+      "fn": 4178,
+      "fp": 3813,
+      "precision": 0.21478583,
+      "recall": 0.19977016,
+      "tn": 15701,
+      "tp": 1043
+    },
+    "gain_pp": -4.44899646,
+    "n": 24735,
+    "negative": 19514,
+    "positive": 5221
+  },
+  "transfer_by_site": {
+    "\"Chancay, Central Coast\"": {
+      "baseline": {
+        "abstained": 0,
+        "balanced": 0.66666667,
+        "fn": 3,
+        "fp": 22,
+        "precision": 0.24137931,
+        "recall": 0.7,
+        "tn": 38,
+        "tp": 7
+      },
+      "best": "slot",
+      "full": {
+        "abstained": 0,
+        "balanced": 0.425,
+        "fn": 10,
+        "fp": 9,
+        "precision": 0.0,
+        "recall": 0.0,
+        "tn": 51,
+        "tp": 0
+      },
+      "gain_pp": -24.16666667,
+      "n": 70,
+      "negative": 60,
+      "positive": 10
+    },
+    "\"Cieneguilla, Valle de Lurin\"": {
+      "baseline": {
+        "abstained": 0,
+        "balanced": 0.88888889,
+        "fn": 0,
+        "fp": 2,
+        "precision": 0.6,
+        "recall": 1.0,
+        "tn": 7,
+        "tp": 3
+      },
+      "best": "A",
+      "full": {
+        "abstained": 0,
+        "balanced": 0.5,
+        "fn": 3,
+        "fp": 0,
+        "precision": null,
+        "recall": 0.0,
+        "tn": 9,
+        "tp": 0
+      },
+      "gain_pp": -38.88888889,
+      "n": 12,
+      "negative": 9,
+      "positive": 3
+    },
+    "\"Hacienda Copara, Nazca\"": {
+      "best": null,
+      "full": {
+        "abstained": 0,
+        "balanced": null,
+        "fn": 0,
+        "fp": 6,
+        "precision": 0.0,
+        "recall": null,
+        "tn": 20,
+        "tp": 0
+      },
+      "gain_pp": null,
+      "n": 26,
+      "negative": 26,
+      "positive": 0
+    },
+    "\"Hda. Huando, Chancay\"": {
+      "baseline": {
+        "abstained": 0,
+        "balanced": 0.59219858,
+        "fn": 2,
+        "fp": 7,
+        "precision": 0.125,
+        "recall": 0.33333333,
+        "tn": 40,
+        "tp": 1
+      },
+      "best": "PTA",
+      "full": {
+        "abstained": 0,
+        "balanced": 0.62411348,
+        "fn": 2,
+        "fp": 4,
+        "precision": 0.2,
+        "recall": 0.33333333,
+        "tn": 43,
+        "tp": 1
+      },
+      "gain_pp": 3.19148936,
+      "n": 50,
+      "negative": 47,
+      "positive": 3
+    },
+    "\"Huaca Perez, Lima (a.k.a Hda. Infantas and Tambo Inca)\"": {
+      "baseline": {
+        "abstained": 0,
+        "balanced": 0.52970957,
+        "fn": 23,
+        "fp": 37,
+        "precision": 0.09756098,
+        "recall": 0.14814815,
+        "tn": 380,
+        "tp": 4
+      },
+      "best": "A",
+      "full": {
+        "abstained": 0,
+        "balanced": 0.48681055,
+        "fn": 27,
+        "fp": 11,
+        "precision": 0.0,
+        "recall": 0.0,
+        "tn": 406,
+        "tp": 0
+      },
+      "gain_pp": -4.28990141,
+      "n": 444,
+      "negative": 417,
+      "positive": 27
+    },
+    "\"Huando, Chancay, Peru (Gaffron Collection)\"": {
+      "best": null,
+      "full": {
+        "abstained": 0,
+        "balanced": null,
+        "fn": 0,
+        "fp": 0,
+        "precision": null,
+        "recall": null,
+        "tn": 23,
+        "tp": 0
+      },
+      "gain_pp": null,
+      "n": 23,
+      "negative": 23,
+      "positive": 0
+    },
+    "\"Huaura Valley, near Lima, on Santa Rosalia Hacienda\"": {
+      "baseline": {
+        "abstained": 0,
+        "balanced": 0.56033058,
+        "fn": 18,
+        "fp": 58,
+        "precision": 0.31764706,
+        "recall": 0.6,
+        "tn": 63,
+        "tp": 27
+      },
+      "best": "C",
+      "full": {
+        "abstained": 0,
+        "balanced": 0.5,
+        "fn": 45,
+        "fp": 0,
+        "precision": null,
+        "recall": 0.0,
+        "tn": 121,
+        "tp": 0
+      },
+      "gain_pp": -6.03305785,
+      "n": 166,
+      "negative": 121,
+      "positive": 45
+    },
+    "\"Ica Valley, near Callango\"": {
+      "baseline": {
+        "abstained": 0,
+        "balanced": 0.57967836,
+        "fn": 47,
+        "fp": 4,
+        "precision": 0.87878788,
+        "recall": 0.38157895,
+        "tn": 14,
+        "tp": 29
+      },
+      "best": "slot",
+      "full": {
+        "abstained": 0,
+        "balanced": 0.32236842,
+        "fn": 65,
+        "fp": 9,
+        "precision": 0.55,
+        "recall": 0.14473684,
+        "tn": 9,
+        "tp": 11
+      },
+      "gain_pp": -25.73099415,
+      "n": 94,
+      "negative": 18,
+      "positive": 76
+    },
+    "\"La puntilla, between Paracas and Pisco\"": {
+      "baseline": {
+        "abstained": 0,
+        "balanced": 0.84210526,
+        "fn": 0,
+        "fp": 6,
+        "precision": 0.33333333,
+        "recall": 1.0,
+        "tn": 13,
+        "tp": 3
+      },
+      "best": "slot",
+      "full": {
+        "abstained": 0,
+        "balanced": 0.5877193,
+        "fn": 2,
+        "fp": 3,
+        "precision": 0.25,
+        "recall": 0.33333333,
+        "tn": 16,
+        "tp": 1
+      },
+      "gain_pp": -25.43859649,
+      "n": 22,
+      "negative": 19,
+      "positive": 3
+    },
+    "\"Peru, Fundort: Pachacmac\"": {
+      "baseline": {
+        "abstained": 0,
+        "balanced": 0.65549451,
+        "fn": 24,
+        "fp": 9,
+        "precision": 0.83636364,
+        "recall": 0.65714286,
+        "tn": 17,
+        "tp": 46
+      },
+      "best": "PCA",
+      "full": {
+        "abstained": 0,
+        "balanced": 0.5,
+        "fn": 0,
+        "fp": 26,
+        "precision": 0.72916667,
+        "recall": 1.0,
+        "tn": 0,
+        "tp": 70
+      },
+      "gain_pp": -15.54945055,
+      "n": 96,
+      "negative": 26,
+      "positive": 70
+    },
+    "\"Playa Miller #6, Arica, Chile\"": {
+      "baseline": {
+        "abstained": 0,
+        "balanced": 0.5,
+        "fn": 62,
+        "fp": 0,
+        "precision": null,
+        "recall": 0.0,
+        "tn": 49,
+        "tp": 0
+      },
+      "best": "majority",
+      "full": {
+        "abstained": 0,
+        "balanced": 0.37705727,
+        "fn": 57,
+        "fp": 16,
+        "precision": 0.23809524,
+        "recall": 0.08064516,
+        "tn": 33,
+        "tp": 5
+      },
+      "gain_pp": -12.29427255,
+      "n": 111,
+      "negative": 49,
+      "positive": 62
+    },
+    "\"Pueblo Libre, Lima, Peru\"": {
+      "baseline": {
+        "abstained": 0,
+        "balanced": 0.62962963,
+        "fn": 4,
+        "fp": 16,
+        "precision": 0.23809524,
+        "recall": 0.55555556,
+        "tn": 38,
+        "tp": 5
+      },
+      "best": "C",
+      "full": {
+        "abstained": 0,
+        "balanced": 0.48148148,
+        "fn": 9,
+        "fp": 2,
+        "precision": 0.0,
+        "recall": 0.0,
+        "tn": 52,
+        "tp": 0
+      },
+      "gain_pp": -14.81481481,
+      "n": 63,
+      "negative": 54,
+      "positive": 9
+    },
+    "\"Santa Clara, Nazca\"": {
+      "baseline": {
+        "abstained": 0,
+        "balanced": 0.63736861,
+        "fn": 38,
+        "fp": 20,
+        "precision": 0.54545455,
+        "recall": 0.38709677,
+        "tn": 158,
+        "tp": 24
+      },
+      "best": "PC",
+      "full": {
+        "abstained": 0,
+        "balanced": 0.5,
+        "fn": 62,
+        "fp": 0,
+        "precision": null,
+        "recall": 0.0,
+        "tn": 178,
+        "tp": 0
+      },
+      "gain_pp": -13.73686118,
+      "n": 240,
+      "negative": 178,
+      "positive": 62
+    },
+    "Acari": {
+      "baseline": {
+        "abstained": 0,
+        "balanced": 0.5,
+        "fn": 11,
+        "fp": 0,
+        "precision": null,
+        "recall": 0.0,
+        "tn": 14,
+        "tp": 0
+      },
+      "best": "majority",
+      "full": {
+        "abstained": 0,
+        "balanced": 0.41558442,
+        "fn": 5,
+        "fp": 10,
+        "precision": 0.375,
+        "recall": 0.54545455,
+        "tn": 4,
+        "tp": 6
+      },
+      "gain_pp": -8.44155844,
+      "n": 25,
+      "negative": 14,
+      "positive": 11
+    },
+    "Armatambo, Huaca San Pedro": {
+      "baseline": {
+        "abstained": 0,
+        "balanced": 0.52507056,
+        "fn": 24,
+        "fp": 201,
+        "precision": 0.2055336,
+        "recall": 0.68421053,
+        "tn": 116,
+        "tp": 52
+      },
+      "best": "PCT",
+      "full": {
+        "abstained": 0,
+        "balanced": 0.4431139,
+        "fn": 53,
+        "fp": 132,
+        "precision": 0.1483871,
+        "recall": 0.30263158,
+        "tn": 185,
+        "tp": 23
+      },
+      "gain_pp": -8.19566661,
+      "n": 393,
+      "negative": 317,
+      "positive": 76
+    },
+    "Armatambo, Lima, Central Coast": {
+      "baseline": {
+        "abstained": 0,
+        "balanced": 0.97058824,
+        "fn": 0,
+        "fp": 1,
+        "precision": 0.5,
+        "recall": 1.0,
+        "tn": 16,
+        "tp": 1
+      },
+      "best": "C",
+      "full": {
+        "abstained": 0,
+        "balanced": 0.5,
+        "fn": 1,
+        "fp": 0,
+        "precision": null,
+        "recall": 0.0,
+        "tn": 17,
+        "tp": 0
+      },
+      "gain_pp": -47.05882353,
+      "n": 18,
+      "negative": 17,
+      "positive": 1
+    },
+    "Atarco": {
+      "baseline": {
+        "abstained": 0,
+        "balanced": 0.69142814,
+        "fn": 5,
+        "fp": 40,
+        "precision": 0.6875,
+        "recall": 0.94623656,
+        "tn": 31,
+        "tp": 88
+      },
+      "best": "C",
+      "full": {
+        "abstained": 0,
+        "balanced": 0.50575496,
+        "fn": 88,
+        "fp": 3,
+        "precision": 0.625,
+        "recall": 0.05376344,
+        "tn": 68,
+        "tp": 5
+      },
+      "gain_pp": -18.56731789,
+      "n": 164,
+      "negative": 71,
+      "positive": 93
+    },
+    "Cajamarquilla": {
+      "best": null,
+      "full": {
+        "abstained": 0,
+        "balanced": null,
+        "fn": 0,
+        "fp": 6,
+        "precision": 0.0,
+        "recall": null,
+        "tn": 46,
+        "tp": 0
+      },
+      "gain_pp": null,
+      "n": 52,
+      "negative": 52,
+      "positive": 0
+    },
+    "Chuquitanta": {
+      "baseline": {
+        "abstained": 0,
+        "balanced": 0.50669643,
+        "fn": 22,
+        "fp": 54,
+        "precision": 0.4375,
+        "recall": 0.65625,
+        "tn": 30,
+        "tp": 42
+      },
+      "best": "T",
+      "full": {
+        "abstained": 0,
+        "balanced": 0.47693452,
+        "fn": 22,
+        "fp": 59,
+        "precision": 0.41584158,
+        "recall": 0.65625,
+        "tn": 25,
+        "tp": 42
+      },
+      "gain_pp": -2.97619048,
+      "n": 148,
+      "negative": 84,
+      "positive": 64
+    },
+    "Costa Central, Huacho": {
+      "baseline": {
+        "abstained": 0,
+        "balanced": 0.71052632,
+        "fn": 0,
+        "fp": 11,
+        "precision": 0.3125,
+        "recall": 1.0,
+        "tn": 8,
+        "tp": 5
+      },
+      "best": "width",
+      "full": {
+        "abstained": 0,
+        "balanced": 0.54736842,
+        "fn": 4,
+        "fp": 2,
+        "precision": 0.33333333,
+        "recall": 0.2,
+        "tn": 17,
+        "tp": 1
+      },
+      "gain_pp": -16.31578947,
+      "n": 24,
+      "negative": 19,
+      "positive": 5
+    },
+    "Costa Sur": {
+      "baseline": {
+        "abstained": 0,
+        "balanced": 0.92,
+        "fn": 0,
+        "fp": 20,
+        "precision": 0.78021978,
+        "recall": 1.0,
+        "tn": 105,
+        "tp": 71
+      },
+      "best": "width",
+      "full": {
+        "abstained": 0,
+        "balanced": 0.65222535,
+        "fn": 42,
+        "fp": 13,
+        "precision": 0.69047619,
+        "recall": 0.4084507,
+        "tn": 112,
+        "tp": 29
+      },
+      "gain_pp": -26.77746479,
+      "n": 196,
+      "negative": 125,
+      "positive": 71
+    },
+    "Cuzco": {
+      "baseline": {
+        "abstained": 0,
+        "balanced": 0.54166667,
+        "fn": 1,
+        "fp": 9,
+        "precision": 0.35714286,
+        "recall": 0.83333333,
+        "tn": 3,
+        "tp": 5
+      },
+      "best": "C",
+      "full": {
+        "abstained": 0,
+        "balanced": 0.5,
+        "fn": 6,
+        "fp": 0,
+        "precision": null,
+        "recall": 0.0,
+        "tn": 12,
+        "tp": 0
+      },
+      "gain_pp": -4.16666667,
+      "n": 18,
+      "negative": 12,
+      "positive": 6
+    },
+    "Donation from the collection Belli": {
+      "baseline": {
+        "abstained": 0,
+        "balanced": 0.68,
+        "fn": 0,
+        "fp": 16,
+        "precision": 0.30434783,
+        "recall": 1.0,
+        "tn": 9,
+        "tp": 7
+      },
+      "best": "width",
+      "full": {
+        "abstained": 0,
+        "balanced": 0.32,
+        "fn": 7,
+        "fp": 9,
+        "precision": 0.0,
+        "recall": 0.0,
+        "tn": 16,
+        "tp": 0
+      },
+      "gain_pp": -36.0,
+      "n": 32,
+      "negative": 25,
+      "positive": 7
+    },
+    "Hacienda Ullujalla y Callengo": {
+      "baseline": {
+        "abstained": 0,
+        "balanced": 0.57305428,
+        "fn": 7,
+        "fp": 101,
+        "precision": 0.32214765,
+        "recall": 0.87272727,
+        "tn": 38,
+        "tp": 48
+      },
+      "best": "A",
+      "full": {
+        "abstained": 0,
+        "balanced": 0.46690647,
+        "fn": 44,
+        "fp": 37,
+        "precision": 0.22916667,
+        "recall": 0.2,
+        "tn": 102,
+        "tp": 11
+      },
+      "gain_pp": -10.6147809,
+      "n": 194,
+      "negative": 139,
+      "positive": 55
+    },
+    "Huaca San Pedro, Armatambo": {
+      "baseline": {
+        "abstained": 0,
+        "balanced": 0.56582064,
+        "fn": 8,
+        "fp": 66,
+        "precision": 0.09589041,
+        "recall": 0.46666667,
+        "tn": 131,
+        "tp": 7
+      },
+      "best": "C",
+      "full": {
+        "abstained": 0,
+        "balanced": 0.44500846,
+        "fn": 5,
+        "fp": 153,
+        "precision": 0.06134969,
+        "recall": 0.66666667,
+        "tn": 44,
+        "tp": 10
+      },
+      "gain_pp": -12.08121827,
+      "n": 212,
+      "negative": 197,
+      "positive": 15
+    },
+    "Huacho": {
+      "baseline": {
+        "abstained": 0,
+        "balanced": 0.60614543,
+        "fn": 20,
+        "fp": 232,
+        "precision": 0.17437722,
+        "recall": 0.71014493,
+        "tn": 234,
+        "tp": 49
+      },
+      "best": "C",
+      "full": {
+        "abstained": 0,
+        "balanced": 0.47347142,
+        "fn": 62,
+        "fp": 72,
+        "precision": 0.08860759,
+        "recall": 0.10144928,
+        "tn": 394,
+        "tp": 7
+      },
+      "gain_pp": -13.26740063,
+      "n": 535,
+      "negative": 466,
+      "positive": 69
+    },
+    "Huaquerones": {
+      "baseline": {
+        "abstained": 0,
+        "balanced": 0.63953948,
+        "fn": 7,
+        "fp": 293,
+        "precision": 0.06984127,
+        "recall": 0.75862069,
+        "tn": 318,
+        "tp": 22
+      },
+      "best": "width",
+      "full": {
+        "abstained": 0,
+        "balanced": 0.56433772,
+        "fn": 20,
+        "fp": 111,
+        "precision": 0.075,
+        "recall": 0.31034483,
+        "tn": 500,
+        "tp": 9
+      },
+      "gain_pp": -7.52017608,
+      "n": 640,
+      "negative": 611,
+      "positive": 29
+    },
+    "Ica": {
+      "baseline": {
+        "abstained": 0,
+        "balanced": 0.5839685,
+        "fn": 25,
+        "fp": 375,
+        "precision": 0.15919283,
+        "recall": 0.73958333,
+        "tn": 281,
+        "tp": 71
+      },
+      "best": "C",
+      "full": {
+        "abstained": 0,
+        "balanced": 0.48894817,
+        "fn": 87,
+        "fp": 76,
+        "precision": 0.10588235,
+        "recall": 0.09375,
+        "tn": 580,
+        "tp": 9
+      },
+      "gain_pp": -9.50203252,
+      "n": 752,
+      "negative": 656,
+      "positive": 96
+    },
+    "Ica/Pisco": {
+      "baseline": {
+        "abstained": 0,
+        "balanced": 0.55405405,
+        "fn": 0,
+        "fp": 792,
+        "precision": 0.10810811,
+        "recall": 1.0,
+        "tn": 96,
+        "tp": 96
+      },
+      "best": "width",
+      "full": {
+        "abstained": 0,
+        "balanced": 0.45340653,
+        "fn": 79,
+        "fp": 240,
+        "precision": 0.06614786,
+        "recall": 0.17708333,
+        "tn": 648,
+        "tp": 17
+      },
+      "gain_pp": -10.06475225,
+      "n": 984,
+      "negative": 888,
+      "positive": 96
+    },
+    "Incahuasi": {
+      "baseline": {
+        "abstained": 0,
+        "balanced": 0.55755747,
+        "fn": 762,
+        "fp": 367,
+        "precision": 0.42022117,
+        "recall": 0.25875486,
+        "tn": 2188,
+        "tp": 266
+      },
+      "best": "T",
+      "full": {
+        "abstained": 0,
+        "balanced": 0.52055556,
+        "fn": 688,
+        "fp": 740,
+        "precision": 0.31481481,
+        "recall": 0.3307393,
+        "tn": 1815,
+        "tp": 340
+      },
+      "gain_pp": -3.70019113,
+      "n": 3583,
+      "negative": 2555,
+      "positive": 1028
+    },
+    "La Molina": {
+      "baseline": {
+        "abstained": 0,
+        "balanced": 0.6879526,
+        "fn": 29,
+        "fp": 1,
+        "precision": 0.95238095,
+        "recall": 0.40816327,
+        "tn": 30,
+        "tp": 20
+      },
+      "best": "C",
+      "full": {
+        "abstained": 0,
+        "balanced": 0.6122449,
+        "fn": 38,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 0.2244898,
+        "tn": 31,
+        "tp": 11
+      },
+      "gain_pp": -7.57077024,
+      "n": 80,
+      "negative": 31,
+      "positive": 49
+    },
+    "Leymebamba": {
+      "baseline": {
+        "abstained": 0,
+        "balanced": 0.57397239,
+        "fn": 416,
+        "fp": 552,
+        "precision": 0.33493976,
+        "recall": 0.40057637,
+        "tn": 1633,
+        "tp": 278
+      },
+      "best": "PC",
+      "full": {
+        "abstained": 0,
+        "balanced": 0.47992502,
+        "fn": 645,
+        "fp": 242,
+        "precision": 0.16838488,
+        "recall": 0.07060519,
+        "tn": 1943,
+        "tp": 49
+      },
+      "gain_pp": -9.40473757,
+      "n": 2879,
+      "negative": 2185,
+      "positive": 694
+    },
+    "Lluta Valley": {
+      "baseline": {
+        "abstained": 0,
+        "balanced": 0.53763158,
+        "fn": 49,
+        "fp": 28,
+        "precision": 0.49090909,
+        "recall": 0.35526316,
+        "tn": 72,
+        "tp": 27
+      },
+      "best": "width",
+      "full": {
+        "abstained": 0,
+        "balanced": 0.48789474,
+        "fn": 71,
+        "fp": 9,
+        "precision": 0.35714286,
+        "recall": 0.06578947,
+        "tn": 91,
+        "tp": 5
+      },
+      "gain_pp": -4.97368421,
+      "n": 176,
+      "negative": 100,
+      "positive": 76
+    },
+    "Mollepampa": {
+      "baseline": {
+        "abstained": 0,
+        "balanced": 0.56513648,
+        "fn": 11,
+        "fp": 9,
+        "precision": 0.85,
+        "recall": 0.82258065,
+        "tn": 4,
+        "tp": 51
+      },
+      "best": "P",
+      "full": {
+        "abstained": 0,
+        "balanced": 0.55707196,
+        "fn": 12,
+        "fp": 9,
+        "precision": 0.84745763,
+        "recall": 0.80645161,
+        "tn": 4,
+        "tp": 50
+      },
+      "gain_pp": -0.80645161,
+      "n": 75,
+      "negative": 13,
+      "positive": 62
+    },
+    "Monte de Cacatilla, Valle de Nazca": {
+      "baseline": {
+        "abstained": 0,
+        "balanced": 0.89719626,
+        "fn": 0,
+        "fp": 44,
+        "precision": 0.02222222,
+        "recall": 1.0,
+        "tn": 170,
+        "tp": 1
+      },
+      "best": "width",
+      "full": {
+        "abstained": 0,
+        "balanced": 0.62383178,
+        "fn": 0,
+        "fp": 161,
+        "precision": 0.00617284,
+        "recall": 1.0,
+        "tn": 53,
+        "tp": 1
+      },
+      "gain_pp": -27.3364486,
+      "n": 215,
+      "negative": 214,
+      "positive": 1
+    },
+    "Nazca": {
+      "baseline": {
+        "abstained": 0,
+        "balanced": 0.52774953,
+        "fn": 220,
+        "fp": 182,
+        "precision": 0.36140351,
+        "recall": 0.31888545,
+        "tn": 509,
+        "tp": 103
+      },
+      "best": "slot",
+      "full": {
+        "abstained": 0,
+        "balanced": 0.45149489,
+        "fn": 273,
+        "fp": 174,
+        "precision": 0.22321429,
+        "recall": 0.15479876,
+        "tn": 517,
+        "tp": 50
+      },
+      "gain_pp": -7.62546316,
+      "n": 1014,
+      "negative": 691,
+      "positive": 323
+    },
+    "Ocucaje": {
+      "baseline": {
+        "abstained": 0,
+        "balanced": 0.66689655,
+        "fn": 2,
+        "fp": 34,
+        "precision": 0.40350877,
+        "recall": 0.92,
+        "tn": 24,
+        "tp": 23
+      },
+      "best": "C",
+      "full": {
+        "abstained": 0,
+        "balanced": 0.54275862,
+        "fn": 22,
+        "fp": 2,
+        "precision": 0.6,
+        "recall": 0.12,
+        "tn": 56,
+        "tp": 3
+      },
+      "gain_pp": -12.4137931,
+      "n": 83,
+      "negative": 58,
+      "positive": 25
+    },
+    "Pachacamac": {
+      "baseline": {
+        "abstained": 0,
+        "balanced": 0.58036126,
+        "fn": 177,
+        "fp": 1103,
+        "precision": 0.19253294,
+        "recall": 0.59772727,
+        "tn": 1421,
+        "tp": 263
+      },
+      "best": "C",
+      "full": {
+        "abstained": 0,
+        "balanced": 0.4969817,
+        "fn": 386,
+        "fp": 325,
+        "precision": 0.14248021,
+        "recall": 0.12272727,
+        "tn": 2199,
+        "tp": 54
+      },
+      "gain_pp": -8.33795563,
+      "n": 2964,
+      "negative": 2524,
+      "positive": 440
+    },
+    "Paracas": {
+      "baseline": {
+        "abstained": 0,
+        "balanced": 0.5,
+        "fn": 126,
+        "fp": 0,
+        "precision": null,
+        "recall": 0.0,
+        "tn": 207,
+        "tp": 0
+      },
+      "best": "majority",
+      "full": {
+        "abstained": 0,
+        "balanced": 0.48619738,
+        "fn": 124,
+        "fp": 9,
+        "precision": 0.18181818,
+        "recall": 0.01587302,
+        "tn": 198,
+        "tp": 2
+      },
+      "gain_pp": -1.38026225,
+      "n": 333,
+      "negative": 207,
+      "positive": 126
+    },
+    "Peru": {
+      "baseline": {
+        "abstained": 0,
+        "balanced": 0.61651235,
+        "fn": 1,
+        "fp": 52,
+        "precision": 0.11864407,
+        "recall": 0.875,
+        "tn": 29,
+        "tp": 7
+      },
+      "best": "C",
+      "full": {
+        "abstained": 0,
+        "balanced": 0.60339506,
+        "fn": 2,
+        "fp": 44,
+        "precision": 0.12,
+        "recall": 0.75,
+        "tn": 37,
+        "tp": 6
+      },
+      "gain_pp": -1.3117284,
+      "n": 89,
+      "negative": 81,
+      "positive": 8
+    },
+    "Pisco": {
+      "baseline": {
+        "abstained": 0,
+        "balanced": 0.5,
+        "fn": 21,
+        "fp": 0,
+        "precision": null,
+        "recall": 0.0,
+        "tn": 144,
+        "tp": 0
+      },
+      "best": "majority",
+      "full": {
+        "abstained": 0,
+        "balanced": 0.30208333,
+        "fn": 21,
+        "fp": 57,
+        "precision": 0.0,
+        "recall": 0.0,
+        "tn": 87,
+        "tp": 0
+      },
+      "gain_pp": -19.79166667,
+      "n": 165,
+      "negative": 144,
+      "positive": 21
+    },
+    "Regi\u00f3n Sur, Quillagua, Valle de Loa": {
+      "baseline": {
+        "abstained": 0,
+        "balanced": 0.58928571,
+        "fn": 3,
+        "fp": 9,
+        "precision": 0.25,
+        "recall": 0.5,
+        "tn": 19,
+        "tp": 3
+      },
+      "best": "slot",
+      "full": {
+        "abstained": 0,
+        "balanced": 0.5,
+        "fn": 6,
+        "fp": 0,
+        "precision": null,
+        "recall": 0.0,
+        "tn": 28,
+        "tp": 0
+      },
+      "gain_pp": -8.92857143,
+      "n": 34,
+      "negative": 28,
+      "positive": 6
+    },
+    "Santa": {
+      "baseline": {
+        "abstained": 0,
+        "balanced": 0.58473684,
+        "fn": 126,
+        "fp": 63,
+        "precision": 0.4375,
+        "recall": 0.28,
+        "tn": 507,
+        "tp": 49
+      },
+      "best": "P",
+      "full": {
+        "abstained": 0,
+        "balanced": 0.46135338,
+        "fn": 148,
+        "fp": 132,
+        "precision": 0.16981132,
+        "recall": 0.15428571,
+        "tn": 438,
+        "tp": 27
+      },
+      "gain_pp": -12.33834586,
+      "n": 745,
+      "negative": 570,
+      "positive": 175
+    },
+    "Tambo Colorado": {
+      "baseline": {
+        "abstained": 0,
+        "balanced": 0.55645161,
+        "fn": 3,
+        "fp": 12,
+        "precision": 0.2,
+        "recall": 0.5,
+        "tn": 19,
+        "tp": 3
+      },
+      "best": "slot",
+      "full": {
+        "abstained": 0,
+        "balanced": 0.36021505,
+        "fn": 4,
+        "fp": 19,
+        "precision": 0.0952381,
+        "recall": 0.33333333,
+        "tn": 12,
+        "tp": 2
+      },
+      "gain_pp": -19.62365591,
+      "n": 37,
+      "negative": 31,
+      "positive": 6
+    },
+    "Ullujaya, Ocucaje, Ica": {
+      "baseline": {
+        "abstained": 0,
+        "balanced": 0.86842105,
+        "fn": 0,
+        "fp": 25,
+        "precision": 0.07407407,
+        "recall": 1.0,
+        "tn": 70,
+        "tp": 2
+      },
+      "best": "PCT",
+      "full": {
+        "abstained": 0,
+        "balanced": 0.41578947,
+        "fn": 2,
+        "fp": 16,
+        "precision": 0.0,
+        "recall": 0.0,
+        "tn": 79,
+        "tp": 0
+      },
+      "gain_pp": -45.26315789,
+      "n": 97,
+      "negative": 95,
+      "positive": 2
+    },
+    "Unknown": {
+      "baseline": {
+        "abstained": 0,
+        "balanced": 0.52701006,
+        "fn": 797,
+        "fp": 839,
+        "precision": 0.21220657,
+        "recall": 0.22091887,
+        "tn": 4188,
+        "tp": 226
+      },
+      "best": "PCT",
+      "full": {
+        "abstained": 0,
+        "balanced": 0.49725247,
+        "fn": 853,
+        "fp": 863,
+        "precision": 0.16456922,
+        "recall": 0.16617791,
+        "tn": 4164,
+        "tp": 170
+      },
+      "gain_pp": -2.97575886,
+      "n": 6050,
+      "negative": 5027,
+      "positive": 1023
+    },
+    "Valle de Ica Hacienda Callango Ocucaje": {
+      "baseline": {
+        "abstained": 0,
+        "balanced": 0.65847093,
+        "fn": 36,
+        "fp": 8,
+        "precision": 0.71428571,
+        "recall": 0.35714286,
+        "tn": 191,
+        "tp": 20
+      },
+      "best": "A",
+      "full": {
+        "abstained": 0,
+        "balanced": 0.59318916,
+        "fn": 45,
+        "fp": 2,
+        "precision": 0.84615385,
+        "recall": 0.19642857,
+        "tn": 197,
+        "tp": 11
+      },
+      "gain_pp": -6.5281766,
+      "n": 255,
+      "negative": 199,
+      "positive": 56
+    },
+    "foothills of Cerro Solar": {
+      "baseline": {
+        "abstained": 0,
+        "balanced": 0.66666667,
+        "fn": 6,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 0.33333333,
+        "tn": 11,
+        "tp": 3
+      },
+      "best": "C",
+      "full": {
+        "abstained": 0,
+        "balanced": 0.5,
+        "fn": 9,
+        "fp": 0,
+        "precision": null,
+        "recall": 0.0,
+        "tn": 11,
+        "tp": 0
+      },
+      "gain_pp": -16.66666667,
+      "n": 20,
+      "negative": 11,
+      "positive": 9
+    },
+    "probably Central Coast Late Period": {
+      "baseline": {
+        "abstained": 0,
+        "balanced": 0.75925926,
+        "fn": 13,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 0.51851852,
+        "tn": 10,
+        "tp": 14
+      },
+      "best": "A",
+      "full": {
+        "abstained": 0,
+        "balanced": 0.59259259,
+        "fn": 22,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 0.18518519,
+        "tn": 10,
+        "tp": 5
+      },
+      "gain_pp": -16.66666667,
+      "n": 37,
+      "negative": 10,
+      "positive": 27
+    }
+  },
+  "without_damage": {
+    "alternatives": {
+      "A": {
+        "abstained": 0,
+        "balanced": 0.48948354,
+        "fn": 2212,
+        "fp": 7890,
+        "precision": 0.20791085,
+        "recall": 0.48353958,
+        "tn": 7747,
+        "tp": 2071
+      },
+      "C": {
+        "abstained": 0,
+        "balanced": 0.54686744,
+        "fn": 1552,
+        "fp": 8505,
+        "precision": 0.24305803,
+        "recall": 0.63763717,
+        "tn": 7132,
+        "tp": 2731
+      },
+      "CTA": {
+        "abstained": 0,
+        "balanced": 0.49563182,
+        "fn": 2972,
+        "fp": 4923,
+        "precision": 0.21029836,
+        "recall": 0.30609386,
+        "tn": 10714,
+        "tp": 1311
+      },
+      "P": {
+        "abstained": 0,
+        "balanced": 0.5304685,
+        "fn": 2515,
+        "fp": 5502,
+        "precision": 0.2431912,
+        "recall": 0.41279477,
+        "tn": 10135,
+        "tp": 1768
+      },
+      "PC": {
+        "abstained": 0,
+        "balanced": 0.55148964,
+        "fn": 2499,
+        "fp": 4903,
+        "precision": 0.2667863,
+        "recall": 0.41653047,
+        "tn": 10734,
+        "tp": 1784
+      },
+      "PCA": {
+        "abstained": 0,
+        "balanced": 0.53059251,
+        "fn": 2062,
+        "fp": 7152,
+        "precision": 0.23695722,
+        "recall": 0.51856176,
+        "tn": 8485,
+        "tp": 2221
+      },
+      "PCT": {
+        "abstained": 0,
+        "balanced": 0.53388199,
+        "fn": 2987,
+        "fp": 3672,
+        "precision": 0.26086957,
+        "recall": 0.30259164,
+        "tn": 11965,
+        "tp": 1296
+      },
+      "PTA": {
+        "abstained": 0,
+        "balanced": 0.51627225,
+        "fn": 3280,
+        "fp": 3153,
+        "precision": 0.24133782,
+        "recall": 0.23418165,
+        "tn": 12484,
+        "tp": 1003
+      },
+      "T": {
+        "abstained": 0,
+        "balanced": 0.49650414,
+        "fn": 4050,
+        "fp": 960,
+        "precision": 0.19530595,
+        "recall": 0.05440112,
+        "tn": 14677,
+        "tp": 233
+      },
+      "majority": {
+        "abstained": 0,
+        "balanced": 0.5,
+        "fn": 4283,
+        "fp": 0,
+        "precision": null,
+        "recall": 0.0,
+        "tn": 15637,
+        "tp": 0
+      },
+      "slot": {
+        "abstained": 0,
+        "balanced": 0.47601824,
+        "fn": 2544,
+        "fp": 7099,
+        "precision": 0.19676397,
+        "recall": 0.40602382,
+        "tn": 8538,
+        "tp": 1739
+      },
+      "width": {
+        "abstained": 0,
+        "balanced": 0.48289539,
+        "fn": 2358,
+        "fp": 7563,
+        "precision": 0.20288786,
+        "recall": 0.44945132,
+        "tn": 8074,
+        "tp": 1925
+      }
+    },
+    "best": "PC",
+    "full": {
+      "abstained": 0,
+      "balanced": 0.5091025,
+      "fn": 3414,
+      "fp": 2888,
+      "precision": 0.23130157,
+      "recall": 0.20289517,
+      "tn": 12749,
+      "tp": 869
+    },
+    "gain_pp": -4.23871338,
+    "n": 19920,
+    "negative": 15637,
+    "positive": 4283
+  },
+  "without_largest": {
+    "alternatives": {
+      "A": {
+        "abstained": 0,
+        "balanced": 0.5105028,
+        "fn": 2151,
+        "fp": 6461,
+        "precision": 0.22306397,
+        "recall": 0.46305542,
+        "tn": 8155,
+        "tp": 1855
+      },
+      "C": {
+        "abstained": 0,
+        "balanced": 0.53821397,
+        "fn": 1474,
+        "fp": 8121,
+        "precision": 0.23767953,
+        "recall": 0.63205192,
+        "tn": 6495,
+        "tp": 2532
+      },
+      "CTA": {
+        "abstained": 0,
+        "balanced": 0.52999281,
+        "fn": 2614,
+        "fp": 4202,
+        "precision": 0.24883804,
+        "recall": 0.34747878,
+        "tn": 10414,
+        "tp": 1392
+      },
+      "P": {
+        "abstained": 0,
+        "balanced": 0.51619337,
+        "fn": 2556,
+        "fp": 4817,
+        "precision": 0.23137067,
+        "recall": 0.36195706,
+        "tn": 9799,
+        "tp": 1450
+      },
+      "PC": {
+        "abstained": 0,
+        "balanced": 0.53939326,
+        "fn": 2474,
+        "fp": 4438,
+        "precision": 0.25661642,
+        "recall": 0.38242636,
+        "tn": 10178,
+        "tp": 1532
+      },
+      "PCA": {
+        "abstained": 0,
+        "balanced": 0.52814795,
+        "fn": 2085,
+        "fp": 6186,
+        "precision": 0.23695572,
+        "recall": 0.4795307,
+        "tn": 8430,
+        "tp": 1921
+      },
+      "PCT": {
+        "abstained": 0,
+        "balanced": 0.54101534,
+        "fn": 2791,
+        "fp": 3234,
+        "precision": 0.27309508,
+        "recall": 0.30329506,
+        "tn": 11382,
+        "tp": 1215
+      },
+      "PTA": {
+        "abstained": 0,
+        "balanced": 0.52599995,
+        "fn": 3144,
+        "fp": 2385,
+        "precision": 0.26547582,
+        "recall": 0.21517723,
+        "tn": 12231,
+        "tp": 862
+      },
+      "T": {
+        "abstained": 0,
+        "balanced": 0.5192225,
+        "fn": 3505,
+        "fp": 1266,
+        "precision": 0.28353141,
+        "recall": 0.12506241,
+        "tn": 13350,
+        "tp": 501
+      },
+      "majority": {
+        "abstained": 0,
+        "balanced": 0.5,
+        "fn": 4006,
+        "fp": 0,
+        "precision": null,
+        "recall": 0.0,
+        "tn": 14616,
+        "tp": 0
+      },
+      "slot": {
+        "abstained": 0,
+        "balanced": 0.4796977,
+        "fn": 2528,
+        "fp": 5986,
+        "precision": 0.19801715,
+        "recall": 0.36894658,
+        "tn": 8630,
+        "tp": 1478
+      },
+      "width": {
+        "abstained": 0,
+        "balanced": 0.4959658,
+        "fn": 2154,
+        "fp": 6875,
+        "precision": 0.21221497,
+        "recall": 0.46230654,
+        "tn": 7741,
+        "tp": 1852
+      }
+    },
+    "best": "PCT",
+    "full": {
+      "abstained": 0,
+      "balanced": 0.52285659,
+      "fn": 3187,
+      "fp": 2320,
+      "precision": 0.26091112,
+      "recall": 0.20444333,
+      "tn": 12296,
+      "tp": 819
+    },
+    "gain_pp": -1.81587567,
+    "n": 18622,
+    "negative": 14616,
+    "positive": 4006
+  },
+  "worst": {
+    "baseline": {
+      "abstained": 0,
+      "balanced": 0.97058824,
+      "fn": 0,
+      "fp": 1,
+      "precision": 0.5,
+      "recall": 1.0,
+      "tn": 16,
+      "tp": 1
+    },
+    "best": "C",
+    "block": "KH0577",
+    "full": {
+      "abstained": 0,
+      "balanced": 0.5,
+      "fn": 1,
+      "fp": 0,
+      "precision": null,
+      "recall": 0.0,
+      "tn": 17,
+      "tp": 0
+    },
+    "gain_pp": -47.05882353,
+    "n": 18,
+    "negative": 17,
+    "positive": 1
+  }
+}

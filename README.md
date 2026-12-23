@@ -99,6 +99,8 @@ In [our Santa Valley test](experiments/E08.md), we omitted one pendant and chang
 
 [E17](experiments/E17.md) changed two counts while the search allowed only one disagreement. Of 74,412 synthetic lists, just 1,118 still had a match. Every one of those matches gave at least one wrong unanimous address. Allowing two disagreements restored the true map in every case.
 
+[E23](experiments/E23.md) tested whether a pendant has a recorded subsidiary. A vote combining position, color, twist and attachment reached 50.52% balanced accuracy across withheld families. Color alone reached 55.32%. Missing links in the catalogue cannot establish physical absence.
+
 In [our Ica comparison](experiments/E06.md), one of 74,501 candidate equations matched at all five positions. Sorting each group by magnitude recovered the same known pair. A blind reading of the two objects would test whether the transcribed sums survive physical inspection.
 
 [Study designs and failure criteria](theories/current/README.md) · [Claims we reconsidered](theories/failed/README.md)
