@@ -74,6 +74,53 @@ class Offline(unittest.TestCase):
                     inputs.require(download=True)
                 self.assertEqual(path.read_bytes(), b"changed")
 
+    def test_restored_workbooks_are_verified_and_only_missing_inputs_are_fetched(self):
+        def entry(source, name):
+            return dict(source=source, name=name, url="https://example.org/" + name,
+                        sha256=hashlib.sha256(name.encode()).hexdigest())
+
+        files = [entry("S03", name) for name in ("KH0303.xlsx", "KH0304.xlsx", "KH0305.xlsx")]
+        files.append(entry("S04", "notes.csv"))
+        with (tempfile.TemporaryDirectory() as folder, patch.object(inputs, "RAW", Path(folder)),
+              patch.object(inputs, "LOCK", files), patch.object(inputs.time, "sleep") as pause,
+              patch("builtins.print"),
+              patch.object(inputs.subprocess, "run") as curl):
+            def download(command, *, check):
+                self.assertTrue(check)
+                target = Path(command[command.index("-o") + 1])
+                target.write_bytes(target.name.encode())
+
+            curl.side_effect = download
+            restored = Path(folder) / files[0]["name"]
+            restored.write_bytes(restored.name.encode())
+            inputs.require(download=True)
+            requests = [call.args[0] for call in curl.call_args_list]
+            self.assertEqual([cmd[-1] for cmd in requests], [f["url"] for f in files[1:]])
+            for kfg in requests[:2]:
+                self.assertEqual(kfg[kfg.index("--connect-timeout") + 1], "15")
+                self.assertEqual(kfg[kfg.index("--retry-delay") + 1], "10")
+            self.assertNotIn("--connect-timeout", requests[2])
+
+            curl.reset_mock()
+            inputs.require(download=True)
+            restored.write_bytes(b"wrong bytes")
+            with self.assertRaisesRegex(ValueError, "KH0303.xlsx"):
+                inputs.require(download=True)
+            curl.assert_not_called()
+            pause.assert_called_once_with(10)
+            self.assertEqual(restored.read_bytes(), b"wrong bytes")
+
+    def test_changed_kfg_download_is_not_installed(self):
+        file = dict(source="S03", name="test.xlsx", url="https://example.org/test.xlsx",
+                    sha256=hashlib.sha256(b"expected").hexdigest())
+        with (tempfile.TemporaryDirectory() as folder, patch.object(inputs, "RAW", Path(folder)),
+              patch.object(inputs, "LOCK", [file]), patch("builtins.print"),
+              patch.object(inputs.subprocess, "run") as curl):
+            curl.side_effect = lambda cmd, **kw: Path(cmd[cmd.index("-o") + 1]).write_bytes(b"changed")
+            with self.assertRaisesRegex(ValueError, "test.xlsx"):
+                inputs.require(download=True)
+            self.assertEqual(list(Path(folder).iterdir()), [])
+
     def test_break_on_each_side_even_if_matching(self):
         cord = experiment.Cord
         source = {p: cord(1, "K") for p in range(14, 74)}
