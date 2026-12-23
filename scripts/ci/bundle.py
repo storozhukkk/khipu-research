@@ -21,7 +21,9 @@ PUBLIC = {
     "catalog/index.html", "catalog/README.md", "catalog/ai.csv", "catalog/numbers.csv",
     "catalog/meaning.csv", "experiments/PLAN.md", "experiments/README.md",
     "theories/current/README.md", "theories/failed/README.md",
+    "site/social-card.html",
     *(f"site/{name}" for name in pages.ASSETS),
+    *(f"site/i18n/{name}.json" for name in pages.DICTIONARIES),
 }
 # Match only direct children of each public directory. Forecast tables are
 # restricted further to those referenced by the registered studies.
@@ -106,7 +108,7 @@ def build(root: Path, output: Path, *, tag: str, sha: str, run_id: str, summary:
         if json.loads(files["CITATION.cff"]).get("version") != tag[1:]:
             raise ValueError("Citation version does not match the release tag")
         pages.build(work, sha, updated, run_id)
-        for name in (*pages.ASSETS, "data.json"):
+        for name in pages.OUTPUTS:
             files[f"dashboard/{name}"] = (work / "dist/pages" / name).read_bytes()
         forecasts = {study.get("forecast") for study in json.loads(files["dashboard/data.json"])["studies"]}
         for name in list(files):

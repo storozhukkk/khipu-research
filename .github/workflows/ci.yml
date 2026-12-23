@@ -77,8 +77,9 @@ jobs:
       - name: Build and check the dashboard
         run: |
           node --check site/app.js
+          node --check site/locale.js
           python -m scripts.pages
-          for file in dist/pages/{index.html,style.css,app.js,mark.svg,data.json}; do
+          for file in dist/pages/{index.html,style.css,app.js,locale.js,mark.svg,data.json,i18n.json,cleveland.jpg,dallas.jpg,social-card.jpg}; do
             test -s "$file" || { echo "::error::Missing or empty file $file"; exit 1; }
           done
       - name: Upload the dashboard for GitHub Pages

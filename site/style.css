@@ -148,7 +148,7 @@ canvas { width: 100%; height: calc(100% - 30px); pointer-events: none; position:
 #stages a, .log { color: #ffdfa8 }
 #stages a { white-space: nowrap; font-size: 13px }
 .log { font-size: 14px; border-top: 1px solid #ffffff36; padding-top: 15px; color: #fffaf0 }
-.log span { font-size: 19px; font-weight: 400 }
+.log span[aria-hidden] { font-size: 19px; font-weight: 400 }
 #section-heading { margin: 31px 0 17px }
 #section-heading a { font-size: 14px }
 #results summary {
@@ -175,10 +175,10 @@ canvas { width: 100%; height: calc(100% - 30px); pointer-events: none; position:
 .filters input { flex: 1 }
 #total { margin: 20px 0 12px; font-size: 14px }
 #more { display: block; margin: 25px auto }
-#about { display: grid; grid-template-columns: repeat(2, 1fr); gap: 22px }
-#about section { padding: 28px }
-#about section:last-child { grid-column: 1/-1 }
-#about p { margin-top: 14px }
+#method-cards { display: grid; grid-template-columns: repeat(2, 1fr); gap: 22px }
+#method-cards section { padding: 28px }
+#method-cards section:last-child { grid-column: 1/-1 }
+#method-cards p { margin-top: 14px }
 footer.wrap { font-size: 13px; border-top: 1px solid var(--edge); margin: 40px auto 0; padding: 22px 0 30px; color: var(--muted) }
 #message { padding: 40px 0 }
 @media (max-width: 1060px) {
@@ -199,8 +199,8 @@ footer.wrap { font-size: 13px; border-top: 1px solid var(--edge); margin: 40px a
   nav { order: 3; width: 100%; height: 45px; gap: 0; justify-content: space-between }
   #stages p { max-width: 490px }
   .milestones { padding: 24px }
-  #about { grid-template-columns: 1fr }
-  #about section:last-child { grid-column: 1 }
+  #method-cards { grid-template-columns: 1fr }
+  #method-cards section:last-child { grid-column: 1 }
 }
 @media (max-width: 620px) {
   h1 { font-size: 36px }
@@ -216,7 +216,7 @@ footer.wrap { font-size: 13px; border-top: 1px solid var(--edge); margin: 40px a
   .metric span, #legend { font-size: 12px }
   .icon { width: 35px; height: 35px }
   .icon svg { width: 21px }
-  .explorer, .milestones, #about section { padding: 18px 15px }
+  .explorer, .milestones, #method-cards section { padding: 18px 15px }
   .explorer .row { flex-direction: column; align-items: flex-start }
   .controls, .controls select { width: 100% }
   #context { margin: 10px 0 5px; font-size: 13px }
@@ -311,4 +311,136 @@ footer.wrap { font-size: 13px; border-top: 1px solid var(--edge); margin: 40px a
   .study-card { padding: 16px 15px 0 }
   .study-card h2 { font-size: 22px }
   .chart { margin-bottom: 16px }
+}
+
+/* Language and navigation */
+.utilities, .language { display: flex; align-items: center; gap: 10px }
+.language { position: relative }
+.language svg { position: absolute; left: 10px; pointer-events: none; color: var(--teal) }
+.language select { font-size: 14px; font-weight: 550; padding: 5px 6px 5px 34px; min-height: 38px }
+nav { margin-right: 0; gap: clamp(16px, 2.2vw, 32px) }
+nav a, .brand { white-space: nowrap }
+nav a span + span { display: none }
+#heading p a { white-space: nowrap }
+#stages summary { gap: 8px; line-height: 1.3 }
+#stages summary span { flex-shrink: 0 }
+#reading .metric { padding: 0 10%; white-space: normal }
+.explorer .row { flex-wrap: wrap }
+#section-heading { flex-wrap: wrap }
+#section-heading a { white-space: nowrap }
+@media (max-width: 1120px) {
+  .bar { height: auto; flex-wrap: wrap; padding: 14px 0 0; gap: 5px }
+  nav { order: 3; width: 100%; min-height: 45px; height: auto; flex-wrap: wrap; gap: 0 18px; justify-content: space-between }
+  nav a { min-height: 42px }
+  #stages summary { font-size: 14px }
+}
+@media (max-width: 700px) {
+  .github span { display: none }
+  .github { padding: 8px 0 }
+  nav { justify-content: flex-start; gap: 0 20px }
+  nav a { min-height: 37px }
+  #heading p a { display: block; margin-top: 5px; width: fit-content }
+  #counts .icon { flex-shrink: 0 }
+  .metrics .metric span { overflow-wrap: anywhere }
+  .meta { font-size: 12px; gap: 8px; flex-wrap: wrap }
+  .meta span:last-child { padding-left: 8px }
+}
+@media (max-width: 500px) {
+  .language svg { display: none }
+  .language select { padding: 4px; font-size: 13px }
+  .utilities { gap: 7px }
+  nav { justify-content: space-between; gap: 0 3px; padding: 4px 0 }
+  nav a { min-height: 38px; font-size: clamp(11px, 3.3vw, 13px) }
+  nav a span:first-child { display: none }
+  nav a span + span { display: inline }
+  .brand { font-size: clamp(17px, 5.2vw, 22px) }
+  .brand img { width: 29px; height: 29px }
+  #counts a { padding: 0 8%; gap: 7px }
+  #counts .metric span { line-height: 1.25 }
+  #stages summary span { max-width: 45%; text-align: right }
+  #section-heading { gap: 6px }
+}
+
+/* A worked example for first-time readers. */
+#story { padding-top: clamp(25px, 4vw, 56px) }
+.intro { display: grid; grid-template-columns: 1.04fr 1fr; gap: 6%; align-items: center }
+.eyebrow { font: 650 12px/1.5 "Segoe UI", system-ui, sans-serif; text-transform: uppercase; color: var(--rust); letter-spacing: 1.6px }
+.story-lead h1 { font-size: clamp(43px, 5vw, 68px); line-height: 1.04; margin: 15px 0 23px; text-wrap: balance }
+.story-lead p:not(.eyebrow), .question p, .aim p { color: #334f49; font-size: 17px; line-height: 1.65 }
+.story-lead p + p { margin-top: 14px }
+.story-lead .links { margin-top: 23px }
+#lesson { padding: 26px 30px; background: #103f3b; color: #fffaf0; border-color: #103f3b }
+#lesson .row { flex-wrap: wrap }
+#lesson h2 { font-size: 25px; flex: 1 1 155px; text-wrap: balance }
+#examples { display: flex; gap: 4px; background: #082f2c; padding: 4px; border-radius: 11px }
+#examples button { background: transparent; color: #d6e6dc; border: 0; font-weight: 600; padding: 4px 10px; font-variant-numeric: tabular-nums }
+#examples button:hover { background: #19514a }
+#examples button[aria-pressed=true] { color: #113c37; background: #ffdc9e }
+#examples button:focus-visible { outline-color: white }
+.decimal-demo { margin: 12px auto; display: flex; gap: 14px; align-items: center; justify-content: center }
+.sample-cord { height: 240px; width: 146px; flex-shrink: 0 }
+.place-values { display: grid; grid-template-rows: repeat(3, 60px); margin-top: 4px; width: 60%; max-width: 225px }
+.place-values div { display: flex; align-items: center; justify-content: space-between; color: #d2e3db; font-size: 15px }
+.place-values b { color: #ffdfaa; font: 24px var(--serif); white-space: nowrap }
+#lesson[data-example="123"] :is(.two-hundreds, .one-ten, .no-tens),
+#lesson[data-example="103"] :is(.two-hundreds, .one-ten, .two-tens),
+#lesson[data-example="213"] :is(.one-hundred, .two-tens, .no-tens) { display: none }
+#lesson p { color: #f2f6eb; min-height: 4.8em; margin-bottom: 10px }
+#lesson small { color: #b1cec3 }
+.question { display: grid; grid-template-columns: 31% 1fr; align-items: center; gap: 5%; padding: 34px 4%; background: #f2e8d6; border-radius: 15px; margin: 42px 0 }
+.question h2 { font-size: clamp(37px, 4vw, 53px); color: #833a23 }
+.collection h2, .interpretations h2, .aim h2 { font-size: clamp(31px, 3vw, 39px); text-wrap: balance }
+.collection > p, .interpretations > p { margin: 12px 0 22px; font-size: 16px }
+.photographs { display: grid; grid-template-columns: 1fr 1.2fr; gap: 24px; margin-bottom: 44px }
+.photographs figure { margin: 0; min-width: 0 }
+.photographs button { display: block; position: relative; width: 100%; padding: 0; border: 0; border-radius: 15px; cursor: zoom-in }
+.photographs button::after {
+  content: "⤢"; position: absolute; right: 12px; bottom: 12px; width: 36px; border-radius: 50%;
+  font: 23px/36px system-ui, sans-serif; color: white; background: #082f2cdd
+}
+.photographs img { display: block; width: 100%; height: auto; border-radius: inherit }
+.photographs figcaption { margin-top: 12px; color: var(--muted); font-size: 14px }
+.photographs strong { display: block; color: var(--ink); margin-bottom: 4px; font-size: 16px }
+#photo { padding: 0; border: 0; border-radius: 12px; background: var(--paper) }
+#photo::backdrop { background: #072523e6 }
+#photo div { overflow: auto; max-width: 92vw }
+#photo img { display: block; max-width: max(92vw, 760px); max-height: 90dvh; cursor: zoom-out }
+#photo button { position: absolute; right: 12px; top: 12px; width: 44px; height: 44px; padding: 0; border-radius: 50%; font-size: 25px }
+.proposals { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px }
+.proposals section { padding: 25px; display: flex; flex-direction: column; align-items: flex-start }
+.proposals h3 { font: 26px/1.13 var(--serif); letter-spacing: -.6px; margin: 11px 0 15px; text-wrap: balance }
+.proposals p { flex: 1; color: #405954 }
+.proposals a { margin-top: 22px; font-size: 14px }
+.aim { margin: 46px auto 25px; max-width: 805px; text-align: center }
+.aim p { margin: 18px 0 }
+.aim .links { justify-content: center }
+@media (max-width: 1030px) {
+  .intro { gap: 3%; grid-template-columns: 1fr 1fr }
+  .proposals { gap: 12px }
+  .proposals section { padding: 20px }
+  #lesson { padding: 22px }
+  .sample-cord { width: 110px; height: 181px }
+  .place-values { grid-template-rows: repeat(3, 45px) }
+  .place-values b { font-size: 21px }
+}
+@media (max-width: 800px) {
+  #story { max-width: 610px; margin: auto }
+  .intro, .proposals, .question, .photographs { grid-template-columns: minmax(0, 1fr); gap: 18px }
+  .story-lead h1 { margin: 10px 0 16px }
+  .story-lead p:not(.eyebrow), .question p, .aim p { font-size: 16px }
+  .question { padding: 22px; margin: 24px 0 32px; gap: 10px }
+  .aim { text-align: left; margin: 33px auto }
+  .aim .links { justify-content: flex-start }
+  .proposals a { margin-top: 13px }
+}
+@media (max-width: 460px) {
+  #lesson { padding: 18px }
+  #lesson h2 { flex-basis: 100%; font-size: 22px }
+  #examples { width: 100% }
+  #examples button { flex: 1 }
+  .place-values div { flex-direction: column; align-items: flex-start; justify-content: center; font-size: 12px; line-height: 1.1 }
+  .place-values { width: 92px }
+  #lesson p { font-size: 14px }
+  .story-lead h1 { font-size: 39px }
+  .decimal-demo { margin: 15px auto }
 }

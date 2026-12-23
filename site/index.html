@@ -6,8 +6,25 @@
   <meta name="description" content="Explore numerical relationships on Andean khipus, compare cord readings and inspect the evidence for each experiment.">
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
   <title>Khipu Research</title>
+  <link rel="canonical" href="https://storozhukkk.github.io/khipu-research/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Khipu Research">
+  <meta property="og:title" content="Khipu Research">
+  <meta property="og:description" content="How did people in the Andes record numbers in knots? Read a cord, see museum photographs and explore the evidence behind each experiment.">
+  <meta property="og:url" content="https://storozhukkk.github.io/khipu-research/">
+  <meta property="og:image" content="https://storozhukkk.github.io/khipu-research/social-card.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:alt" content="Khipu Research. An Inka khipu with its cords spread like a fan. The Cleveland Museum of Art, 1940.469.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Khipu Research">
+  <meta name="twitter:description" content="How did people in the Andes record numbers in knots? Read a cord, see museum photographs and explore the evidence behind each experiment.">
+  <meta name="twitter:image" content="https://storozhukkk.github.io/khipu-research/social-card.jpg">
+  <meta name="twitter:image:alt" content="Khipu Research. An Inka khipu with its cords spread like a fan. The Cleveland Museum of Art, 1940.469.">
   <link rel="icon" type="image/svg+xml" href="./mark.svg">
   <link rel="stylesheet" href="./style.css">
+  <script src="./locale.js" defer></script>
   <script src="./app.js" defer></script>
 </head>
 <body>
@@ -17,14 +34,27 @@
       <a class="brand" href="#overview"><img src="./mark.svg" width="42" height="42" alt="">Khipu Research</a>
       <nav aria-label="Main">
         <a href="#overview">Overview</a>
+        <a href="#about"><span data-i18n>About the project</span><span data-i18n>About</span></a>
         <a href="#experiments">Experiments</a>
         <a href="#catalogue">Catalogue</a>
         <a href="#methods">Methods</a>
       </nav>
-      <a class="github" href="https://github.com/storozhukkk/khipu-research">
-        <svg viewBox="0 0 24 24" width="21" height="21" fill="currentColor" aria-hidden="true"><path d="M12 .8A11.5 11.5 0 0 0 8.36 23.2c.58.1.79-.25.79-.56v-2.2c-3.21.7-3.89-1.36-3.89-1.36-.53-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.18 1.77 1.18 1.03 1.77 2.7 1.26 3.36.96.11-.75.41-1.26.74-1.55-2.56-.29-5.26-1.28-5.26-5.71 0-1.26.45-2.29 1.19-3.09-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.75.8 1.19 1.83 1.19 3.09 0 4.44-2.7 5.41-5.27 5.7.41.36.78 1.06.78 2.14v3.22c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .8Z"/></svg>
-        GitHub <span aria-hidden="true">↗</span>
-      </a>
+      <div class="utilities">
+        <label class="language">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+            <circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.3" ry="10"/><path d="M2 12h20"/>
+          </svg>
+          <select id="language" aria-label="Language" disabled>
+            <option lang="en" value="en">English</option>
+            <option lang="ru" value="ru">Русский</option>
+            <option lang="uk" value="uk">Українська</option>
+          </select>
+        </label>
+        <a class="github" aria-label="GitHub" href="https://github.com/storozhukkk/khipu-research">
+          <svg viewBox="0 0 24 24" width="21" height="21" fill="currentColor" aria-hidden="true"><path d="M12 .8A11.5 11.5 0 0 0 8.36 23.2c.58.1.79-.25.79-.56v-2.2c-3.21.7-3.89-1.36-3.89-1.36-.53-1.33-1.28-1.68-1.28-1.68-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.18 1.77 1.18 1.03 1.77 2.7 1.26 3.36.96.11-.75.41-1.26.74-1.55-2.56-.29-5.26-1.28-5.26-5.71 0-1.26.45-2.29 1.19-3.09-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.75.8 1.19 1.83 1.19 3.09 0 4.44-2.7 5.41-5.27 5.7.41.36.78 1.06.78 2.14v3.22c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .8Z"/></svg>
+          <span>GitHub ↗</span>
+        </a>
+      </div>
     </div>
   </header>
   <main class="wrap" id="content" tabindex="-1">
@@ -71,7 +101,7 @@
         <section class="box milestones" aria-labelledby="milestone-title">
           <h2 id="milestone-title">Research milestones</h2>
           <div id="stages"></div>
-          <a class="log" id="log" href="https://github.com/storozhukkk/khipu-research/blob/main/LOG.md">Research log <span aria-hidden="true">↗</span></a>
+          <a class="log" id="log" href="https://github.com/storozhukkk/khipu-research/blob/main/LOG.md"><span data-i18n>Research log</span> <span aria-hidden="true">↗</span></a>
         </section>
       </div>
     </div>
@@ -87,10 +117,150 @@
       <div class="box" id="results"></div>
       <button id="more" type="button" hidden>Show more</button>
     </section>
-    <section id="about" hidden></section>
+    <section id="method-cards" hidden></section>
+    <article id="story" hidden>
+      <div class="intro">
+        <div class="story-lead">
+          <p class="eyebrow" data-i18n>About the project</p>
+          <h1 data-i18n>How do you read a khipu?</h1>
+          <p data-i18n>A khipu is a way of keeping records with cords. In the Andes, specialists tied strings to a main cord and sometimes hung more strings from those. They chose the colors, the spacing and where to tie each knot.</p>
+          <p data-i18n>In the Inka Empire, people used khipus to count people and keep track of supplies. On many accounting khipus, we can read the numbers. What those numbers counted is often harder to tell.</p>
+          <div class="links">
+            <a href="https://dma.org/art/collection/object/5328374" data-i18n>Dallas Museum of Art ↗</a>
+            <a href="https://inalco.fr/en/quechua-oral-numeration-and-its-writing-quipus" data-i18n>How the numbers work ↗</a>
+          </div>
+        </div>
+        <section id="lesson" class="box" data-example="123">
+          <div class="row">
+            <h2 data-i18n>Try reading one cord</h2>
+            <div id="examples" role="group" aria-label="Choose a number">
+              <button type="button" aria-pressed="true" value="123">123</button>
+              <button type="button" aria-pressed="false" value="103">103</button>
+              <button type="button" aria-pressed="false" value="213">213</button>
+            </div>
+          </div>
+          <div class="decimal-demo">
+            <svg class="sample-cord" viewBox="0 0 146 240" fill="none" aria-hidden="true" stroke-linecap="round">
+              <defs>
+                <linearGradient id="rope" x2="1" y2="0">
+                  <stop stop-color="#965833"/><stop offset=".48" stop-color="#ffe1a5"/><stop offset="1" stop-color="#b66f34"/>
+                </linearGradient>
+                <pattern id="thread" width="8" height="7" patternUnits="userSpaceOnUse">
+                  <path d="M-1 4L9 -1M-1 11L9 6" stroke="#713718" opacity=".66" stroke-width="1.8"/>
+                  <path d="M-1 6L9 1M-1 13L9 8" stroke="#fff1bd" opacity=".78"/>
+                </pattern>
+                <g id="core">
+                  <rect x="-4.5" width="9" height="208" rx="4.5" fill="url(#rope)"/>
+                  <rect x="-4.5" width="9" height="208" rx="4.5" fill="url(#thread)"/>
+                  <path d="M-2 206l-2 9m4-8v10m2-11 2 8" stroke="#c59760" stroke-width="1.7"/>
+                </g>
+                <g id="coil">
+                  <path d="M-9 -2Q-2 4 9 -2" stroke="#6b371d" stroke-width="9"/>
+                  <path d="M-9 -3Q-2 3 9 -3" stroke="#d79752" stroke-width="7"/>
+                  <path d="M-9 -5Q-2 1 9 -5" stroke="#ffda93" stroke-width="2.7"/>
+                  <path d="M-8 -4l-2 3m6-2-2 4m6-3-2 4m6-5L2 1m6-5L6 -1" stroke="#8c4b26" opacity=".62"/>
+                </g>
+                <g id="single">
+                  <path d="M1 -10C-16 -6 -11 11 1 7C15 2 8 -8 0 -7" stroke="#774227" stroke-width="8"/>
+                  <path d="M1 -10C-16 -6 -11 11 1 7C15 2 8 -8 0 -7" stroke="#e6ad67" stroke-width="5"/>
+                  <use href="#coil" transform="rotate(-21)"/>
+                </g>
+              </defs>
+              <use href="#core" transform="translate(16 18) rotate(90) translate(0 -182)"/>
+              <use href="#core" transform="translate(52 15)"/>
+              <path d="M51 34Q30 5 51 10Q72 5 53 34" stroke="#9d6237" stroke-width="8"/>
+              <path d="M50 34Q30 5 51 10Q72 5 52 34" stroke="#f5c988" stroke-width="4.5"/>
+              <use href="#coil" x="52" y="32"/>
+              <path d="M77 62H146M77 122H146M77 182H146" stroke="#84a99e" stroke-dasharray="3 5"/>
+              <g class="one-hundred"><use href="#single" x="52" y="62"/></g>
+              <g class="two-hundreds"><use href="#single" x="52" y="51"/><use href="#single" x="52" y="75"/></g>
+              <g class="two-tens"><use href="#single" x="52" y="110"/><use href="#single" x="52" y="134"/></g>
+              <g class="one-ten"><use href="#single" x="52" y="122"/></g>
+              <use href="#coil" x="52" y="175"/><use href="#coil" x="52" y="182"/><use href="#coil" x="52" y="189"/>
+            </svg>
+            <div class="place-values">
+              <div><span data-i18n>Hundreds</span><b class="one-hundred">1 × 100</b><b class="two-hundreds">2 × 100</b></div>
+              <div><span data-i18n>Tens</span><b class="two-tens">2 × 10</b><b class="one-ten">1 × 10</b><b class="no-tens">0 × 10</b></div>
+              <div><span data-i18n>Units</span><b>3 × 1</b></div>
+            </div>
+          </div>
+          <div aria-live="polite" aria-atomic="true">
+            <p class="two-tens" data-i18n>One knot for a hundred, two for the tens, then a long knot with three turns. The units sit closest to the free end.</p>
+            <p class="no-tens" data-i18n>The tens position is empty. In this example that means zero tens. On a damaged cord, a missing knot can leave the answer unknown.</p>
+            <p class="one-ten" data-i18n>Now two knots sit in the hundreds position and one in the tens. The same three turns still mean three units.</p>
+          </div>
+          <small data-i18n>Illustration of a decimal khipu</small>
+        </section>
+      </div>
+      <section class="question">
+        <h2 data-i18n>123 of what?</h2>
+        <p data-i18n>Imagine finding a ledger with the figures intact but the column headings gone. A single cord rarely tells us whether 123 meant people, baskets of maize or something else. To find out, researchers compare nearby cords, other khipus, written records and knowledge preserved by Andean communities.</p>
+      </section>
+      <section class="collection">
+        <h2 data-i18n>Two khipus from Peru</h2>
+        <p data-i18n>Look at the colors and the spacing between cords. Select a photograph to see the knots up close.</p>
+        <div class="photographs">
+          <figure>
+            <button type="button" aria-haspopup="dialog">
+              <img src="./cleveland.jpg" width="1075" height="893" loading="lazy" alt="Pale and dark cords spread out in a fan, with several loops above the main cord.">
+            </button>
+            <figcaption>
+              <strong data-i18n>Inka khipu, cotton and wool, c. 1400–1532</strong>
+              <a href="https://www.clevelandart.org/art/1940.469" data-i18n>The Cleveland Museum of Art ↗</a> · 1940.469 · <span data-i18n>Gift of John Wise</span> · <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>
+            </figcaption>
+          </figure>
+          <figure>
+            <button type="button" aria-haspopup="dialog">
+              <img src="./dallas.jpg" width="1280" height="886" loading="lazy" alt="Closely spaced brown and white cords with smaller strings branching off them.">
+            </button>
+            <figcaption>
+              <strong data-i18n>Inka khipu fragment with two main cords</strong>
+              <span data-i18n>Dallas Museum of Art</span> · <a href="https://commons.wikimedia.org/wiki/File:Fragmentary_quipu_%28khipu%29_composed_of_two_main_cords_with_subsidiary_and_tertiary_cords,_Inca,_Peru,_Late_Horizon,_1476-1534_AD,_cotton,_plant_fiber,_indigo_dye_-_Dallas_Museum_of_Art_-_DSC04703.jpg" data-i18n>Photo by Daderot, Wikimedia Commons ↗</a> · <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>
+            </figcaption>
+          </figure>
+        </div>
+        <dialog id="photo" aria-label="Enlarged photograph">
+          <button type="button" aria-label="Close photograph">×</button>
+          <div><img alt=""></div>
+        </dialog>
+      </section>
+      <section class="interpretations">
+        <h2 data-i18n>Three ideas researchers have proposed</h2>
+        <p data-i18n>These examples come from different places and periods. A reading that fits one collection may fail in another.</p>
+        <div class="proposals">
+          <section class="box">
+            <span class="eyebrow" data-i18n>Puruchuco</span>
+            <h3 data-i18n>Could one khipu summarize others?</h3>
+            <p data-i18n>Some numbers on one khipu match sums on others. Urton and Brezine proposed that officials combined local accounts into larger totals. The arithmetic alone cannot tell us who sent information to whom.</p>
+            <a href="https://doi.org/10.1126/science.1113426">Urton & Brezine · 2005 ↗</a>
+          </section>
+          <section class="box">
+            <span class="eyebrow" data-i18n>Santa Valley</span>
+            <h3 data-i18n>Could a loop identify a group?</h3>
+            <p data-i18n>A cord can loop over the main cord in two directions. Medrano and Urton compared six khipus with a colonial census. They proposed that the direction marked which of two groups someone belonged to. Several ways to line up the records remain possible.</p>
+            <a href="https://doi.org/10.1215/00141801-4260638">Medrano & Urton · 2018 ↗</a>
+          </section>
+          <section class="box">
+            <span class="eyebrow" data-i18n>San Juan de Collata</span>
+            <h3 data-i18n>Could cords spell out names?</h3>
+            <p data-i18n>People in Collata remember two khipus as letters. Hyland proposed that combinations of color, fiber and twist could stand for words or syllables. No one has yet demonstrated a complete reading of the two messages.</p>
+            <a href="https://doi.org/10.1086/691682">Hyland · 2017 ↗</a>
+          </section>
+        </div>
+      </section>
+      <section class="aim">
+        <h2 data-i18n>What we want to find out</h2>
+        <p data-i18n>Can we use one khipu to predict a number on another before anyone checks the cord? We publish the rule first, compare it with simpler guesses, and share mistakes as well as successes. The next step is to ask someone who examines the original to check the prediction independently.</p>
+        <div class="links">
+          <a href="#experiments/E01" data-i18n>See the Puruchuco comparison →</a>
+          <a href="#catalogue" data-i18n>Browse the evidence →</a>
+          <a href="https://github.com/storozhukkk/khipu-research/issues?q=is%3Aissue+is%3Aopen+label%3A%22help+wanted%22" data-i18n>Join the research ↗</a>
+        </div>
+      </section>
+    </article>
   </main>
   <footer class="wrap">
-    <span>Open research on Andean khipus</span>
+    <span data-i18n>Open research on Andean khipus</span>
     <div id="provenance"></div>
   </footer>
 </body>

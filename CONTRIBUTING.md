@@ -128,7 +128,13 @@ python -m scripts.pages
 python -m http.server 8000 --bind 127.0.0.1 --directory dist/pages
 ```
 
-Open [the local preview](http://127.0.0.1:8000/). Rebuild and refresh after editing. Keep `dist/pages/` untracked and reserved for the four site assets and `data.json`. Never serve the repository root.
+Open [the local preview](http://127.0.0.1:8000/). Rebuild and refresh after editing. Keep `dist/pages/` untracked and reserved for the dashboard files listed in [scripts/pages.py](scripts/pages.py). Never serve the repository root.
+
+The [introduction](http://127.0.0.1:8000/?lang=en#about) and dashboard support English (`en`), Russian (`ru`) and Ukrainian (`uk`). A link such as `?lang=uk#experiments/E01` chooses the language before the saved preference or browser default. The source reports and downloadable `data.json` stay in English.
+
+Keep [photo credits and permissions](THIRD_PARTY_NOTICES.md#dashboard-photographs) in sync with the captions. All links share one English social preview. To refresh it, open [the card layout](site/social-card.html) locally and capture the 1200 × 630 viewport at 1× as `site/social-card.jpg`. Check the static Open Graph and Twitter tags in [the entry page](site/index.html) against the published Pages URL. Only the JPEG goes into the public site.
+
+To translate new text, use its exact English wording as a key in the corresponding [dictionary](site/i18n). Supply a pair of strings in Russian, then Ukrainian. Preserve placeholders such as `{count}`, study IDs and numerical meaning. For new or revised text without a translation, the dashboard shows the English original. Review the terminology and chart labels in all three languages after building.
 
 Each PR builds the dashboard for validation. On a push to `main`, including a merge, the workflow publishes the artifact to GitHub Pages only after Research CI passes and the commit is still current. A failed run leaves the previous site online. To rebuild the current revision, run **Research checks** manually on `main`. Scheduled audits do not deploy. The dashboard links to the source commit and its Actions run.
 

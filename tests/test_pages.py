@@ -1,5 +1,6 @@
 """Offline checks for the public GitHub Pages artifact."""
 import csv
+from html.parser import HTMLParser
 import json
 from pathlib import Path
 import shutil
@@ -12,10 +13,59 @@ from scripts.charts import study_data
 from scripts.ci.validate import validate
 
 ROOT = Path(__file__).resolve().parents[1]
-ASSETS = {"index.html", "app.js", "style.css", "mark.svg"}
+ASSETS = {"index.html", "locale.js", "app.js", "style.css", "mark.svg",
+          "cleveland.jpg", "dallas.jpg", "social-card.jpg"}
 
 
 class Pages(unittest.TestCase):
+    def test_static_preview_and_photographs(self):
+        meta, images = {}, {}
+
+        class Page(HTMLParser):
+            def handle_starttag(self, tag, attrs):
+                values = dict(attrs)
+                if tag == "meta" and "content" in values:
+                    meta[values.get("property") or values.get("name")] = values["content"]
+                if tag == "img" and "src" in values:
+                    images[values["src"]] = values["alt"]
+
+        Page().feed((ROOT / "site/index.html").read_text(encoding="utf8"))
+        base = "https://storozhukkk.github.io/khipu-research/"
+        self.assertEqual(meta["og:url"], base)
+        self.assertEqual(meta["twitter:card"], "summary_large_image")
+        self.assertEqual((meta["og:image:width"], meta["og:image:height"]), ("1200", "630"))
+        for prefix in ("og", "twitter"):
+            self.assertEqual(meta[f"{prefix}:image"], base + "social-card.jpg")
+            for key in ("image:alt", "title", "description"):
+                self.assertTrue(meta[f"{prefix}:{key}"])
+        messages = pages.translations(ROOT)
+        for name in ("cleveland.jpg", "dallas.jpg"):
+            self.assertIn(images["./" + name], messages)
+        for name in ("cleveland.jpg", "dallas.jpg", "social-card.jpg"):
+            self.assertTrue((ROOT / "site" / name).read_bytes().startswith(b"\xff\xd8\xff"))
+
+    def test_about_and_language_assets(self):
+        messages = pages.translations(ROOT)
+        self.assertEqual(messages["About the project"], ["О проекте", "Про проєкт"])
+        self.assertEqual(messages["Units"], ["Единицы", "Одиниці"])
+        html = (ROOT / "site/index.html").read_text(encoding="utf8")
+        self.assertIn('href="#about"', html)
+        for lang in ("en", "ru", "uk"):
+            self.assertIn(f'lang="{lang}" value="{lang}"', html)
+        for source in pages.read_json(ROOT, "site/i18n/about.json"):
+            self.assertIn(source, html)
+
+    def test_invalid_translations_and_unlisted_files(self):
+        root = self.public_checkout()
+        folder = root / "site/i18n"
+        (folder / "other.json").write_text('{"unpublished-sentinel":[]}', encoding="utf8")
+        self.assertNotIn("unpublished-sentinel", pages.translations(root))
+        for pair in (["a"], ["a", ""], ["a {n}", "b"], ["a", 0], ["a", "b"]):
+            # A valid pair with a different translation also fails on a conflicting key.
+            (folder / "ai.json").write_text(json.dumps({"About the project": pair}), encoding="utf8")
+            with self.subTest(pair=pair), self.assertRaises(ValueError):
+                pages.translations(root)
+
     def test_live_reports_and_links(self):
         data = pages.dashboard(ROOT)
         for key, name in (("inventory", "reports/inventory.json"), ("progress", "assets/progress.json")):
@@ -91,6 +141,9 @@ class Pages(unittest.TestCase):
         (root / "site").mkdir()
         for name in ASSETS:
             (root / "site" / name).write_text(name, encoding="utf8")
+        (root / "site/i18n").mkdir()
+        for name in pages.DICTIONARIES:
+            shutil.copyfile(ROOT / f"site/i18n/{name}.json", root / f"site/i18n/{name}.json")
         return root
 
     def test_build_publishes_only_dashboard_files_and_rejects_leftovers(self):
@@ -113,7 +166,8 @@ class Pages(unittest.TestCase):
               patch("subprocess.check_output", return_value=f"{sha} 1767225600\n") as git):
             pages.main()
             self.assertIn(sha, git.call_args.args[0])
-        self.assertEqual({p.name for p in output.iterdir()}, ASSETS | {"data.json"})
+        self.assertEqual({p.name for p in output.iterdir()}, ASSETS | {"data.json", "i18n.json"})
+        self.assertEqual(json.loads((output / "i18n.json").read_bytes()), pages.translations(ROOT))
         self.assertEqual(archive.read_bytes(), b"unpublished-sentinel")
         for path in output.iterdir():
             self.assertNotIn(b"unpublished-sentinel", path.read_bytes())

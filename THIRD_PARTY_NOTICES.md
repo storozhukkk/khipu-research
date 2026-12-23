@@ -6,6 +6,13 @@
 
 [Experiment E03](experiments/E03.md) and its [aggregate audit](reports/missing_cords.json) use the S01 database. The original records remain with the Open Khipu Repository.
 
+## Dashboard photographs
+
+Both photographs are available under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). The introduction uses them to illustrate khipu construction. Its decimal example is a separate teaching diagram.
+
+- [Inka Khipu (Fiber Recording Device)](https://www.clevelandart.org/art/1940.469), Peru, c. 1400–1532. The Cleveland Museum of Art, Gift of John Wise, 1940.469. The [museum photograph](https://openaccess-cdn.clevelandart.org/1940.469/1940.469_web.jpg) appears in `site/cleveland.jpg` and as a detail on the social card. See the museum's [open access policy](https://www.clevelandart.org/open-access).
+- [Fragmentary Inka khipu with two main cords](https://commons.wikimedia.org/wiki/File:Fragmentary_quipu_%28khipu%29_composed_of_two_main_cords_with_subsidiary_and_tertiary_cords,_Inca,_Peru,_Late_Horizon,_1476-1534_AD,_cotton,_plant_fiber,_indigo_dye_-_Dallas_Museum_of_Art_-_DSC04703.jpg), Peru. Dallas Museum of Art. Photograph by Daderot via Wikimedia Commons. `site/dallas.jpg` is the 1280-pixel version supplied by Commons.
+
 ## MIT License
 
 - S01 · Open Khipu Repository — Copyright (c) 2022 Open Khipu Repository Team

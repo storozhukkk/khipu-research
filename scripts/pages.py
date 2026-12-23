@@ -12,7 +12,10 @@ from scripts.charts import study_data
 from scripts.ci.validate import validate
 
 ROOT = Path(__file__).resolve().parents[1]
-ASSETS = ("index.html", "style.css", "app.js", "mark.svg")
+ASSETS = ("index.html", "style.css", "locale.js", "app.js", "mark.svg",
+          "cleveland.jpg", "dallas.jpg", "social-card.jpg")
+DICTIONARIES = ("interface", "about", "studies", "numbers", "meaning", "ai")
+OUTPUTS = (*ASSETS, "data.json", "i18n.json")
 FIELDS = ("id", "title", "outcome", "sources", "baseline", "limitation",
           "implementation", "verification", "reports", "plan", "forecast")
 
@@ -26,6 +29,22 @@ def public_file(root, name):
 
 def read_json(root, name):
     return json.loads(public_file(root, name).read_text(encoding="utf8"))
+
+
+def translations(root):
+    """Only publish the named dictionaries. Keys are the original English text."""
+    messages = {}
+    for name in DICTIONARIES:
+        for source, pair in read_json(root, f"site/i18n/{name}.json").items():
+            if (not source.strip() or not isinstance(pair, list) or len(pair) != 2
+                    or not all(isinstance(s, str) and s.strip() for s in pair)):
+                raise ValueError(f"Expected Russian and Ukrainian translations for {source!r}")
+            slots = sorted(re.findall(r"{\w+}", source))
+            if any(sorted(re.findall(r"{\w+}", text)) != slots for text in pair):
+                raise ValueError(f"Changed translation placeholders for {source!r}")
+            if messages.setdefault(source, pair) != pair:
+                raise ValueError(f"Conflicting translations for {source!r}")
+    return messages
 
 
 def rows(root, name):
@@ -106,12 +125,13 @@ def build(root, revision="local", updated=None, run_id=""):
         raise ValueError("Refusing to publish through a dist link")
     output.mkdir(parents=True, exist_ok=True)
     for path in output.iterdir():
-        if (path.name not in (*ASSETS, "data.json") or path.is_symlink()
+        if (path.name not in OUTPUTS or path.is_symlink()
                 or not path.is_file() or path.stat().st_nlink != 1):
             raise ValueError(f"Unexpected file in dist/pages: {path.name}")
     files = {name: public_file(root, f"site/{name}").read_bytes() for name in ASSETS}
     data = dashboard(root, revision, updated, run_id)
     files["data.json"] = json.dumps(data, ensure_ascii=False, allow_nan=False).encode("utf8")
+    files["i18n.json"] = json.dumps(translations(root), ensure_ascii=False).encode("utf8")
     for name, content in files.items():
         (output / name).write_bytes(content)
 
