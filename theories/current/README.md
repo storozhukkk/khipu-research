@@ -14,6 +14,8 @@ The [cross-catalog audit](https://github.com/Disentangle-Lab/khipu-okr-kfg-conco
 
 [E15](../../experiments/E15.md) found that any single cutoff retaining 90% on these trials requires at least 22 of the 24 alerts for either ranking. Test whether accounting for record size and repetition improves the scores before trying to transfer a cutoff.
 
+The [first source review](../../docs/t01-evidence.md) examined ten leads. It established no eligible family for scoring. Independent checks of unchanged readings remain essential. A separate reviewer should hold any new evidence.
+
 ### Draft protocol awaiting preregistration
 
 1. **Fix the inputs.** Use S02 and build a graph of relationships between objects from publications available before a specified cutoff. Group multiple descriptions of the same physical object, aliases, suspected duplicates and related families together. Exclude self-matches. Reserve Puruchuco, all answers already seen in S05 and all demonstration cases for development.
@@ -22,7 +24,7 @@ The [cross-catalog audit](https://github.com/Disentangle-Lab/khipu-okr-kfg-conco
 4. **Compare three methods fixed in advance.** Method A uses record quality and damage indicators. B adds arithmetic within the object. C adds alignment with another khipu and can abstain. Rank cords by the expected benefit of reinspection. Fit any learned components on development data alone. Use deterministic rules if too few families are available.
 5. **Limit each family to three inspection slots.** Submit at most one prediction per position, with no alternative values. Freeze a CSV recording the object ID, exact position, old value, proposed value, rationale and any abstentions. Another participant must be able to verify the file hash before the reference values are revealed.
 6. **Measure the gain from the second khipu.** The primary outcome is the difference C − B in the number of exactly confirmed replacements per three available slots, averaged across families. An abstention uses one slot and scores zero. Report coverage and precision among issued predictions separately. An unassessed position needs follow-up inspection and cannot automatically count as an error. Check whether omitting any one family changes the sign of the result. Before evaluating a new sample, use a power analysis to fix the minimum sample size and specify how to calculate an interval across independent families. A gain of zero or less rules out the claimed improvement in this sample. If the direction remains uncertain or power is inadequate, the question stays open.
-7. **Reserve genuinely new evidence.** We have already seen part of the historical change log, so it can only inform test design. A strong result requires unpublished readings or a future edition supported by independent evidence. Next, count eligible families without revealing the new values, then preregister the protocol.
+7. **Reserve genuinely new evidence.** We have already seen part of the historical change log, so it can only inform test design. A strong result requires unpublished readings or a future edition supported by independent evidence. Seek new observations and count eligible families without revealing the new values before preregistering the protocol.
 
 ## T02 · Does a color pattern carry over from one khipu to another?
 
