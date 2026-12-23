@@ -1,0 +1,912 @@
+{
+  "forecast_sha256": "23927c7866866d5c1f241363884b0a1869b7462829aef1ac05f63fba93e6c1d6",
+  "trials": 2206,
+  "sham_slots": 24,
+  "blocks": {
+    "HP055": {
+      "trials": 312,
+      "frequency": {
+        "original": {
+          "exact": 137,
+          "issued": 936,
+          "alerts": 3,
+          "covered": 312
+        },
+        "filtered": {
+          "exact": 137,
+          "issued": 936,
+          "alerts": 3,
+          "covered": 312
+        },
+        "grouped": {
+          "exact": 137,
+          "issued": 936,
+          "alerts": 3,
+          "covered": 312
+        },
+        "matched": {
+          "exact": 137,
+          "issued": 936,
+          "alerts": 3,
+          "covered": 312
+        },
+        "silent": {
+          "exact": 0,
+          "issued": 0,
+          "alerts": 0,
+          "covered": 0
+        }
+      },
+      "paired": {
+        "original": {
+          "exact": 71,
+          "issued": 936,
+          "alerts": 3,
+          "covered": 312
+        },
+        "filtered": {
+          "exact": 71,
+          "issued": 936,
+          "alerts": 3,
+          "covered": 312
+        },
+        "grouped": {
+          "exact": 71,
+          "issued": 936,
+          "alerts": 3,
+          "covered": 312
+        },
+        "matched": {
+          "exact": 71,
+          "issued": 936,
+          "alerts": 3,
+          "covered": 312
+        },
+        "silent": {
+          "exact": 0,
+          "issued": 0,
+          "alerts": 0,
+          "covered": 0
+        }
+      }
+    },
+    "Huacho": {
+      "trials": 325,
+      "frequency": {
+        "original": {
+          "exact": 20,
+          "issued": 975,
+          "alerts": 3,
+          "covered": 325
+        },
+        "filtered": {
+          "exact": 20,
+          "issued": 975,
+          "alerts": 3,
+          "covered": 325
+        },
+        "grouped": {
+          "exact": 20,
+          "issued": 975,
+          "alerts": 3,
+          "covered": 325
+        },
+        "matched": {
+          "exact": 20,
+          "issued": 975,
+          "alerts": 3,
+          "covered": 325
+        },
+        "silent": {
+          "exact": 0,
+          "issued": 0,
+          "alerts": 0,
+          "covered": 0
+        }
+      },
+      "paired": {
+        "original": {
+          "exact": 31,
+          "issued": 975,
+          "alerts": 3,
+          "covered": 325
+        },
+        "filtered": {
+          "exact": 31,
+          "issued": 975,
+          "alerts": 3,
+          "covered": 325
+        },
+        "grouped": {
+          "exact": 31,
+          "issued": 975,
+          "alerts": 3,
+          "covered": 325
+        },
+        "matched": {
+          "exact": 31,
+          "issued": 975,
+          "alerts": 3,
+          "covered": 325
+        },
+        "silent": {
+          "exact": 0,
+          "issued": 0,
+          "alerts": 0,
+          "covered": 0
+        }
+      }
+    },
+    "Nazca": {
+      "trials": 247,
+      "frequency": {
+        "original": {
+          "exact": 3,
+          "issued": 741,
+          "alerts": 3,
+          "covered": 247
+        },
+        "filtered": {
+          "exact": 0,
+          "issued": 0,
+          "alerts": 0,
+          "covered": 0
+        },
+        "grouped": {
+          "exact": 0,
+          "issued": 0,
+          "alerts": 0,
+          "covered": 0
+        },
+        "matched": {
+          "exact": 0,
+          "issued": 0,
+          "alerts": 0,
+          "covered": 0
+        },
+        "silent": {
+          "exact": 0,
+          "issued": 0,
+          "alerts": 0,
+          "covered": 0
+        }
+      },
+      "paired": {
+        "original": {
+          "exact": 13,
+          "issued": 741,
+          "alerts": 3,
+          "covered": 247
+        },
+        "filtered": {
+          "exact": 1,
+          "issued": 1,
+          "alerts": 0,
+          "covered": 1
+        },
+        "grouped": {
+          "exact": 1,
+          "issued": 1,
+          "alerts": 0,
+          "covered": 1
+        },
+        "matched": {
+          "exact": 0,
+          "issued": 0,
+          "alerts": 0,
+          "covered": 0
+        },
+        "silent": {
+          "exact": 0,
+          "issued": 0,
+          "alerts": 0,
+          "covered": 0
+        }
+      }
+    },
+    "Inkawasi": {
+      "trials": 468,
+      "frequency": {
+        "original": {
+          "exact": 136,
+          "issued": 1404,
+          "alerts": 3,
+          "covered": 468
+        },
+        "filtered": {
+          "exact": 136,
+          "issued": 1069,
+          "alerts": 2,
+          "covered": 468
+        },
+        "grouped": {
+          "exact": 136,
+          "issued": 1069,
+          "alerts": 2,
+          "covered": 468
+        },
+        "matched": {
+          "exact": 0,
+          "issued": 8,
+          "alerts": 0,
+          "covered": 7
+        },
+        "silent": {
+          "exact": 0,
+          "issued": 0,
+          "alerts": 0,
+          "covered": 0
+        }
+      },
+      "paired": {
+        "original": {
+          "exact": 106,
+          "issued": 1404,
+          "alerts": 3,
+          "covered": 468
+        },
+        "filtered": {
+          "exact": 4,
+          "issued": 8,
+          "alerts": 0,
+          "covered": 7
+        },
+        "grouped": {
+          "exact": 4,
+          "issued": 8,
+          "alerts": 0,
+          "covered": 7
+        },
+        "matched": {
+          "exact": 4,
+          "issued": 8,
+          "alerts": 0,
+          "covered": 7
+        },
+        "silent": {
+          "exact": 0,
+          "issued": 0,
+          "alerts": 0,
+          "covered": 0
+        }
+      }
+    },
+    "Leymebamba": {
+      "trials": 492,
+      "frequency": {
+        "original": {
+          "exact": 0,
+          "issued": 1476,
+          "alerts": 3,
+          "covered": 492
+        },
+        "filtered": {
+          "exact": 0,
+          "issued": 0,
+          "alerts": 0,
+          "covered": 0
+        },
+        "grouped": {
+          "exact": 0,
+          "issued": 0,
+          "alerts": 0,
+          "covered": 0
+        },
+        "matched": {
+          "exact": 0,
+          "issued": 0,
+          "alerts": 0,
+          "covered": 0
+        },
+        "silent": {
+          "exact": 0,
+          "issued": 0,
+          "alerts": 0,
+          "covered": 0
+        }
+      },
+      "paired": {
+        "original": {
+          "exact": 6,
+          "issued": 1476,
+          "alerts": 3,
+          "covered": 492
+        },
+        "filtered": {
+          "exact": 6,
+          "issued": 1476,
+          "alerts": 3,
+          "covered": 492
+        },
+        "grouped": {
+          "exact": 6,
+          "issued": 1476,
+          "alerts": 3,
+          "covered": 492
+        },
+        "matched": {
+          "exact": 0,
+          "issued": 0,
+          "alerts": 0,
+          "covered": 0
+        },
+        "silent": {
+          "exact": 0,
+          "issued": 0,
+          "alerts": 0,
+          "covered": 0
+        }
+      }
+    },
+    "UR053": {
+      "trials": 122,
+      "frequency": {
+        "original": {
+          "exact": 5,
+          "issued": 366,
+          "alerts": 3,
+          "covered": 122
+        },
+        "filtered": {
+          "exact": 5,
+          "issued": 338,
+          "alerts": 3,
+          "covered": 122
+        },
+        "grouped": {
+          "exact": 5,
+          "issued": 338,
+          "alerts": 3,
+          "covered": 122
+        },
+        "matched": {
+          "exact": 0,
+          "issued": 22,
+          "alerts": 0,
+          "covered": 19
+        },
+        "silent": {
+          "exact": 0,
+          "issued": 0,
+          "alerts": 0,
+          "covered": 0
+        }
+      },
+      "paired": {
+        "original": {
+          "exact": 9,
+          "issued": 366,
+          "alerts": 3,
+          "covered": 122
+        },
+        "filtered": {
+          "exact": 2,
+          "issued": 22,
+          "alerts": 0,
+          "covered": 19
+        },
+        "grouped": {
+          "exact": 2,
+          "issued": 22,
+          "alerts": 0,
+          "covered": 19
+        },
+        "matched": {
+          "exact": 2,
+          "issued": 22,
+          "alerts": 0,
+          "covered": 19
+        },
+        "silent": {
+          "exact": 0,
+          "issued": 0,
+          "alerts": 0,
+          "covered": 0
+        }
+      }
+    },
+    "Ica": {
+      "trials": 116,
+      "frequency": {
+        "original": {
+          "exact": 16,
+          "issued": 348,
+          "alerts": 3,
+          "covered": 116
+        },
+        "filtered": {
+          "exact": 0,
+          "issued": 104,
+          "alerts": 1,
+          "covered": 103
+        },
+        "grouped": {
+          "exact": 0,
+          "issued": 104,
+          "alerts": 1,
+          "covered": 103
+        },
+        "matched": {
+          "exact": 0,
+          "issued": 3,
+          "alerts": 0,
+          "covered": 3
+        },
+        "silent": {
+          "exact": 0,
+          "issued": 0,
+          "alerts": 0,
+          "covered": 0
+        }
+      },
+      "paired": {
+        "original": {
+          "exact": 48,
+          "issued": 340,
+          "alerts": 3,
+          "covered": 116
+        },
+        "filtered": {
+          "exact": 7,
+          "issued": 7,
+          "alerts": 0,
+          "covered": 7
+        },
+        "grouped": {
+          "exact": 7,
+          "issued": 7,
+          "alerts": 0,
+          "covered": 7
+        },
+        "matched": {
+          "exact": 3,
+          "issued": 3,
+          "alerts": 0,
+          "covered": 3
+        },
+        "silent": {
+          "exact": 0,
+          "issued": 0,
+          "alerts": 0,
+          "covered": 0
+        }
+      }
+    },
+    "Pachacamac": {
+      "trials": 124,
+      "frequency": {
+        "original": {
+          "exact": 37,
+          "issued": 372,
+          "alerts": 3,
+          "covered": 124
+        },
+        "filtered": {
+          "exact": 16,
+          "issued": 141,
+          "alerts": 1,
+          "covered": 113
+        },
+        "grouped": {
+          "exact": 21,
+          "issued": 146,
+          "alerts": 1,
+          "covered": 113
+        },
+        "matched": {
+          "exact": 16,
+          "issued": 141,
+          "alerts": 1,
+          "covered": 113
+        },
+        "silent": {
+          "exact": 0,
+          "issued": 0,
+          "alerts": 0,
+          "covered": 0
+        }
+      },
+      "paired": {
+        "original": {
+          "exact": 16,
+          "issued": 372,
+          "alerts": 3,
+          "covered": 124
+        },
+        "filtered": {
+          "exact": 16,
+          "issued": 362,
+          "alerts": 3,
+          "covered": 124
+        },
+        "grouped": {
+          "exact": 16,
+          "issued": 362,
+          "alerts": 3,
+          "covered": 124
+        },
+        "matched": {
+          "exact": 8,
+          "issued": 141,
+          "alerts": 1,
+          "covered": 113
+        },
+        "silent": {
+          "exact": 0,
+          "issued": 0,
+          "alerts": 0,
+          "covered": 0
+        }
+      }
+    }
+  },
+  "cutoffs": {
+    "HP055": {
+      "frequency": [
+        [
+          0,
+          0,
+          4.0
+        ],
+        [
+          0,
+          0,
+          4.0
+        ]
+      ],
+      "paired": [
+        [
+          1,
+          0,
+          1.0
+        ],
+        [
+          1,
+          0,
+          1.0
+        ]
+      ]
+    },
+    "Huacho": {
+      "frequency": [
+        [
+          0,
+          0,
+          4.0
+        ],
+        [
+          0,
+          0,
+          4.0
+        ]
+      ],
+      "paired": [
+        [
+          1,
+          0,
+          1.0
+        ],
+        [
+          1,
+          0,
+          1.0
+        ]
+      ]
+    },
+    "Nazca": {
+      "frequency": [
+        [
+          0,
+          0,
+          6.0
+        ],
+        [
+          0,
+          0,
+          6.0
+        ]
+      ],
+      "paired": [
+        [
+          1,
+          2,
+          1.0
+        ],
+        [
+          1,
+          2,
+          1.0
+        ]
+      ]
+    },
+    "Inkawasi": {
+      "frequency": [
+        [
+          0,
+          0,
+          5.0
+        ],
+        [
+          0,
+          0,
+          5.0
+        ]
+      ],
+      "paired": [
+        [
+          1,
+          2,
+          1.0
+        ],
+        [
+          1,
+          2,
+          1.0
+        ]
+      ]
+    },
+    "Leymebamba": {
+      "frequency": [
+        [
+          0,
+          0,
+          6.0
+        ],
+        [
+          0,
+          0,
+          6.0
+        ]
+      ],
+      "paired": [
+        [
+          1,
+          0,
+          1.0
+        ],
+        [
+          1,
+          0,
+          1.0
+        ]
+      ]
+    },
+    "UR053": {
+      "frequency": [
+        [
+          0,
+          0,
+          4.0
+        ],
+        [
+          0,
+          0,
+          4.0
+        ]
+      ],
+      "paired": [
+        [
+          1,
+          2,
+          1.0
+        ],
+        [
+          1,
+          2,
+          1.0
+        ]
+      ]
+    },
+    "Ica": {
+      "frequency": [
+        [
+          0,
+          0,
+          5.0
+        ],
+        [
+          0,
+          0,
+          5.0
+        ]
+      ],
+      "paired": [
+        [
+          1,
+          2,
+          1.0
+        ],
+        [
+          1,
+          2,
+          1.0
+        ]
+      ]
+    },
+    "Pachacamac": {
+      "frequency": [
+        [
+          0,
+          0,
+          5.0
+        ],
+        [
+          0,
+          0,
+          4.0
+        ]
+      ],
+      "paired": [
+        [
+          1,
+          0,
+          1.0
+        ],
+        [
+          1,
+          0,
+          1.0
+        ]
+      ]
+    }
+  },
+  "methods": {
+    "frequency": {
+      "original": {
+        "exact": 354,
+        "lost": 0,
+        "issued": 6618,
+        "abstentions": 0,
+        "alerts": 24,
+        "blocks_alerted": 8,
+        "covered": 2206,
+        "slot_coverage": 1.0,
+        "precision": 0.05349048050770626,
+        "mean": 0.16008585038018747,
+        "retention": 1.0
+      },
+      "filtered": {
+        "exact": 314,
+        "lost": 40,
+        "issued": 3563,
+        "abstentions": 3055,
+        "alerts": 13,
+        "blocks_alerted": 6,
+        "covered": 1443,
+        "slot_coverage": 0.5383801752795406,
+        "precision": 0.08812798203760876,
+        "mean": 0.12015689760765118,
+        "retention": 0.7505778763225537,
+        "passed": false,
+        "omit_retention": {
+          "HP055": 0.6204401087845611,
+          "Huacho": 0.7379878958892926,
+          "Nazca": 0.7577643449453224,
+          "Inkawasi": 0.6773706409419504,
+          "Leymebamba": 0.7505778763225537,
+          "UR053": 0.7423321783099223,
+          "Ica": 0.8411728974018283,
+          "Pachacamac": 0.8472189470147581
+        }
+      },
+      "grouped": {
+        "exact": 319,
+        "lost": 35,
+        "issued": 3568,
+        "abstentions": 3050,
+        "alerts": 13,
+        "blocks_alerted": 6,
+        "covered": 1443,
+        "slot_coverage": 0.5391356905409489,
+        "precision": 0.08940582959641255,
+        "mean": 0.12519722018829635,
+        "retention": 0.782062998640828
+      },
+      "matched": {
+        "exact": 173,
+        "lost": 181,
+        "issued": 2085,
+        "abstentions": 4533,
+        "alerts": 7,
+        "blocks_alerted": 3,
+        "covered": 779,
+        "slot_coverage": 0.31504986400725293,
+        "precision": 0.08297362110311751,
+        "mean": 0.07870916046319272,
+        "retention": 0.49166844087885686
+      },
+      "silent": {
+        "exact": 0,
+        "lost": 354,
+        "issued": 0,
+        "abstentions": 6618,
+        "alerts": 0,
+        "blocks_alerted": 0,
+        "covered": 0,
+        "slot_coverage": 0.0,
+        "precision": null,
+        "mean": 0.0,
+        "retention": 0.0
+      }
+    },
+    "paired": {
+      "original": {
+        "exact": 300,
+        "lost": 0,
+        "issued": 6610,
+        "abstentions": 8,
+        "alerts": 24,
+        "blocks_alerted": 8,
+        "covered": 2206,
+        "slot_coverage": 0.9987911755817468,
+        "precision": 0.0453857791225416,
+        "mean": 0.15385837483238787,
+        "retention": 1.0
+      },
+      "filtered": {
+        "exact": 138,
+        "lost": 162,
+        "issued": 3787,
+        "abstentions": 2831,
+        "alerts": 12,
+        "blocks_alerted": 4,
+        "covered": 1287,
+        "slot_coverage": 0.5722272589906316,
+        "precision": 0.03644045418537101,
+        "mean": 0.0691887449645714,
+        "retention": 0.44969112042126463,
+        "passed": false,
+        "omit_retention": {
+          "HP055": 0.3248728359312995,
+          "Huacho": 0.4034631898126157,
+          "Nazca": 0.4663426065183563,
+          "Inkawasi": 0.5425911376335304,
+          "Leymebamba": 0.44418423704636395,
+          "UR053": 0.46419336149680884,
+          "Ica": 0.6035747011634908,
+          "Pachacamac": 0.38524624974430627
+        }
+      },
+      "grouped": {
+        "exact": 138,
+        "lost": 162,
+        "issued": 3787,
+        "abstentions": 2831,
+        "alerts": 12,
+        "blocks_alerted": 4,
+        "covered": 1287,
+        "slot_coverage": 0.5722272589906316,
+        "precision": 0.03644045418537101,
+        "mean": 0.0691887449645714,
+        "retention": 0.44969112042126463
+      },
+      "matched": {
+        "exact": 119,
+        "lost": 181,
+        "issued": 2085,
+        "abstentions": 4533,
+        "alerts": 7,
+        "blocks_alerted": 3,
+        "covered": 779,
+        "slot_coverage": 0.31504986400725293,
+        "precision": 0.05707434052757794,
+        "mean": 0.05478342088955658,
+        "retention": 0.3560639513399073
+      },
+      "silent": {
+        "exact": 0,
+        "lost": 300,
+        "issued": 0,
+        "abstentions": 6618,
+        "alerts": 0,
+        "blocks_alerted": 0,
+        "covered": 0,
+        "slot_coverage": 0.0,
+        "precision": null,
+        "mean": 0.0,
+        "retention": 0.0
+      }
+    }
+  },
+  "passed": false
+}
