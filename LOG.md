@@ -19,6 +19,7 @@
 | T03 | [Open](theories/current/README.md) | Check the UR006 loop at p179 and the roles of p23–24 and p68–69 against field drawings. |
 | E04 | [Exploratory recount](experiments/E04.md) | 2026-12-22 · Extending G866, the forecast matched 23/24 pairs, with one abstention. Skipping a marker after scoring gave 729. A second implementation verified the strict result. |
 | E08 | [Sensitivity test](experiments/E08.md) | At least 50 addresses agreed in 2,330/2,862 synthetic lists. Check the handwritten rows and trace the identity of row 6 independently. |
+| E17 | [Wrong unanimous addresses](experiments/E17.md) | With two edits and one disagreement allowed, 1,118/74,412 lists admitted a map. All 1,118 had a wrong fixed address. Check which addresses survive both allowances. |
 | E06 | [Exploratory reproduction](experiments/E06.md) | The same AS143 and AS149 groups match in recorded and sorted order. Resolve AS149's museum number and seek a blind rereading. |
 | E12 | [Paired alignment test](experiments/E12.md) | With 22 uncertain readings the lead is at least seven. Recheck UR068 p38, p64, p68 and either p27 or p34. |
 | E14 | [Bounded additions](experiments/E14.md) | A shift first wins at a cap of 13 units per cord. At that cap, check any of four UR068 positions with the separate [observation sheet](experiments/E14-inspection.md). |
@@ -39,6 +40,8 @@
 **2026-12-23** · [E10](experiments/E10.md) checked [issue #8](https://github.com/storozhukkk/khipu-research/issues/8). All 265 issued predictions matched the recorded object key. Omitting KH0083 reduced coverage to 21/47. Open Quipu Large preserves the same unmatched source keys. No record was reassigned or milestone advanced.
 
 **2026-12-23** · [E08](experiments/E08.md) extended [Aguiar's Santa Valley example](https://arxiv.org/html/2612.31802v1) in [issue #9](https://github.com/storozhukkk/khipu-research/issues/9). Only 17/54 omissions fixed at least 50 addresses for every single added branch. Two calculations agreed on the same record. No new archive or inspection.
+
+**2026-12-23** · [E17](experiments/E17.md) answers [issue #28](https://github.com/storozhukkk/khipu-research/issues/28). In 544 cases multiple maps agreed on a wrong pendant. With two disagreements allowed, 59,081 lists retained at least 50 fixed rows and none had a wrong fixed address.
 
 **2026-12-22** · Initial release with a [milestone table](README.md#progress), offline catalogue and reproducible E01 example. The next question is whether independent observations are available for T01. [How to update progress](CONTRIBUTING.md).
 

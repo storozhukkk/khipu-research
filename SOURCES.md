@@ -69,6 +69,10 @@ Gary Urton describes the paired groups in [2001, pp. 135–140](https://doi.org/
 - Victor H. Aguiar, [Revealed history in Andean quipus and the design of memory](https://arxiv.org/abs/2612.31802v1), arXiv preprint v1, 19 December 2026. [§II, §VIII and Notes 8–11](https://arxiv.org/html/2612.31802v1) supply the comparison rule and the already known example. The preprint lists the arXiv perpetual non-exclusive license. We cite it and use our own calculations.
 - Universidad del Pacífico, Archivo Radicati, [FTR-002](https://khipus.up.edu.pe/archivo-radicati/ftr-002/) and [FTR-005](https://khipus.up.edu.pe/archivo-radicati/ftr-005/). We relied on Aguiar's description because access to the original sheet timed out. No scan, archival transcription, article text or third-party code is included.
 
+### E17 · Wrong unanimous addresses
+
+2026-12-23 · [E17](experiments/E17.md) reuses [E08](experiments/E08.md)'s one record from the Open Khipu Repository Team and contributors, S01 revision `4039ca5` under the [MIT notice](THIRD_PARTY_NOTICES.md). [Aguiar v1, §II](https://arxiv.org/html/2612.31802v1) supplies the alignment rule. We generated the two edits and checked their consequences on the same catalogue. We distribute derived counts and a synthetic example. No archival reading enters the test.
+
 ### E06 · Ica group sums
 
 - 2026-12-22 · [E06](experiments/E06.md) uses S01 (Open Khipu Repository Team and contributors) and S02 (Manuel Medrano and Ashok Khosla), [MIT notices](THIRD_PARTY_NOTICES.md). The two editions describe the same records. Vladimir Muravev's S05 [A17 account](https://github.com/VladimirMoor/khipu-links/blob/7a5e8393cf1f630aff8b1b5484c1f7bb425048f2/docs/project_log_ru.md#L266-L285) supplies a prior comparison.
