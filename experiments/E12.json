@@ -1,0 +1,52 @@
+{
+  "id": "E12",
+  "title": "Which uncertain cord readings determine the Puruchuco alignment?",
+  "outcome": "positive",
+  "sources": ["S01"],
+  "baseline": "Keep E09’s 22 uncertain pendants free. Use the same values to score the published alignment and each rival in turn.",
+  "limitation": "One known family. Arbitrary nonnegative integers can produce extreme examples. No physical correction follows.",
+  "plan": "experiments/E12-plan.md",
+  "forecast": "experiments/E12-forecast.csv",
+  "implementation": "scripts/puruchuco_alignment.py",
+  "mode": "run",
+  "verification": "experiments/check_puruchuco_alignment.py",
+  "reports": ["reports/puruchuco_alignment.json", "reports/puruchuco_alignment.csv"],
+  "metrics": {
+    "Worst lead with 22 unknowns": "worst_by_count.0",
+    "Fewest extra unknowns allowing a tie": "tie_or_loss.minimum",
+    "Fewest extra unknowns allowing a loss": "loss.minimum",
+    "Published hits in loss example": "loss.witness.published",
+    "Shifted hits in loss example": "loss.witness.shifted",
+    "Worst lead with 30 unknowns": "worst_by_count.8"
+  },
+  "charts": [
+    {
+      "title": "Smallest lead over four shifts as more readings become uncertain",
+      "scale": "number",
+      "values": {
+        "22 unknowns": "worst_by_count.0",
+        "23 unknowns": "worst_by_count.1",
+        "24 unknowns": "worst_by_count.2",
+        "25 unknowns": "worst_by_count.3",
+        "26 unknowns": "worst_by_count.4",
+        "27 unknowns": "worst_by_count.5",
+        "28 unknowns": "worst_by_count.6",
+        "29 unknowns": "worst_by_count.7",
+        "30 unknowns": "worst_by_count.8"
+      },
+      "note": "Subtract shifted hits from published hits out of 40 using one assignment per comparison of alignments. Negative values show that some assignment permits a loss."
+    },
+    {
+      "title": "Two hypothetical completions of the same family",
+      "scale": "count",
+      "total": 40,
+      "values": {
+        "24 unknowns · published": "tie_or_loss.witness.published",
+        "24 unknowns · shift 8": "tie_or_loss.witness.shifted",
+        "25 unknowns · published": "loss.witness.published",
+        "25 unknowns · shift 4": "loss.witness.shifted"
+      },
+      "note": "Each pair uses identical pendant values. These examples minimize the margin at the first tie and the first loss. They change different subsets of cords."
+    }
+  ]
+}
