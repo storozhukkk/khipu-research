@@ -20,6 +20,9 @@ Gary Urton describes the paired groups in [2001, pp. 135–140](https://doi.org/
 
 ## Use log
 
+- 2026-12-23 · [E09](experiments/E09.md) uses the Open Khipu Repository Team's S01 revision `4039ca5` ([MIT notice and credits](THIRD_PARTY_NOTICES.md)). E01 and S06–S07 supply the Puruchuco windows and earlier readings. The new ranges use only S01.
+  - Kathleen Rodrigues da Rocha, [O sistema numérico Inca e o Quipu](https://dspace.unila.edu.br/items/9b3204f8-3637-474b-8ebf-506ee3064fa5/full), undergraduate mathematics final project, UNILA, deposited 15 December 2026. The [repository copy](https://dspace.unila.edu.br/server/api/core/bitstreams/ced938af-803b-4493-bf1c-2e0c110ad3f4/content), §§3.11.3, 4.8–4.9 and 6.4.2, motivates the treatment of uncertain readings. Its submission form authorizes university distribution and mentions Creative Commons 3.0 Unported without naming a specific variant. We link the text and publish our own analysis only.
+
 - 2026-12-23 · [E07](experiments/E07.md) uses S01 for all observations. Credit the Open Khipu Repository Team and [contributors](https://github.com/khipulab/open-khipu-repository/blob/4039ca51f4de661d80d0160596309c983a62a9c7/contributors) under the [MIT notice](THIRD_PARTY_NOTICES.md). S05 G106 and G213 supplied earlier digit comparisons.
   - David Bonilla, [Where are the nines?](https://doi.org/10.5281/zenodo.24759303), [working paper v1.0](https://doi.org/10.5281/zenodo.24759304), 2 December 2026. We consulted §§1–3 and P429 in `prerregistros_P4xx_CRLF.md` for the cross-decade ratio and designed a separate equal-accession comparison. The paper and author's own code carry [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Underlying sources retain separate terms. No third-party files are included.
 

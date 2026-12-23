@@ -7,6 +7,7 @@
 | R00 | Literature review | [35 computational entries](docs/ai.md), [50 numerical claims](docs/numbers.md) and [43 claims about meaning and use](docs/meaning.md). Add primary sources and counterexamples. |
 | D00 | Database built | [S01–S05](SOURCES.md), nine files. [E03](experiments/E03.md) checked the 526 unmatched knot rows and 416 unmatched color rows. Their origins remain unresolved. |
 | E01 | [Exploratory reproduction](experiments/E01.md) | A known relationship is sensitive to transcription and damage. Exclude Puruchuco from independent testing. |
+| E09 | [Sensitivity test](experiments/E09.md) | A six-match margin survives 22 unknown pendants. Check the eight further readings released by the knotted-end rule. |
 | E03 | [Source audit](experiments/E03.md) | No shared key, 0/324 predictions correct. Compare with an earlier export retaining parent cords. |
 | T01 | [Design](theories/current/README.md) | Count independent families with confirmed changes and confirmed unchanged readings. Separate the people preparing answers from those making predictions. |
 | T02 | [Exploratory test](experiments/E02.md) | Test whether a mapping adds information beyond position in new families with independently documented groups. |
@@ -17,6 +18,8 @@
 | E06 | [Exploratory reproduction](experiments/E06.md) | The same AS143 and AS149 groups match in recorded and sorted order. Resolve AS149's museum number and seek a blind rereading. |
 
 ## Updates
+
+**2026-12-23** · [E09](experiments/E09.md) follows [issue #6](https://github.com/storozhukkk/khipu-research/issues/6). The published Puruchuco alignment retained a lower bound of 24/40. The highest shifted upper bound was 18/40. Requiring knotted ends for all fixed readings produced overlapping ranges.
 
 **2026-12-23** · [E07](experiments/E07.md) addresses [issue #5](https://github.com/storozhukkk/khipu-research/issues/5). The same 3,978 distinct readings yield C/W of 0.709 pooled and 0.908 with equal accession weights. Direct SQL confirmed the result. The blind test still needs independent material.
 
