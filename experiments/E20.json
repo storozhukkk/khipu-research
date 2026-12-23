@@ -1,0 +1,58 @@
+{
+  "id": "E20",
+  "title": "Can full color predict numerical magnitude beyond site and position?",
+  "outcome": "negative",
+  "sources": ["S01"],
+  "baseline": "Compare exact full color within site, group size and slot against layout alone and the training majority, withholding whole families.",
+  "limitation": "Only 1,372 of 7,365 positions have training support for the full cell. All Leymebamba predictions use the global majority.",
+  "plan": "experiments/E20-plan.md",
+  "forecast": "experiments/E20-forecast.sha256",
+  "implementation": "scripts/color_magnitude.py",
+  "mode": "freeze-score",
+  "verification": "experiments/check_color_magnitude.py",
+  "reports": ["reports/color_magnitude.json"],
+  "metrics": {
+    "Eligible pendants": "primary.positions",
+    "Held-out blocks": "primary.blocks",
+    "Color mean recall": "primary.recalls.color",
+    "Best baseline": "primary.best",
+    "Gain in percentage points": "primary.gain_pp",
+    "Palette shuffles tying or beating observed gain": "shuffle.ties_or_higher",
+    "Shuffles": "shuffle.draws",
+    "Passed both criteria": "passes"
+  },
+  "charts": [
+    {
+      "title": "Mean recall for three numerical ranges",
+      "scale": "fraction",
+      "values": {
+        "Training majority": "primary.recalls.majority",
+        "Site, size and slot": "primary.recalls.layout",
+        "Layout plus full color": "primary.recalls.color"
+      },
+      "note": "Pool predictions across 12 held-out blocks, then weight the three ranges equally. A fixed guess gives one third. The majority learned from training varies across folds."
+    },
+    {
+      "title": "Color gain over the stronger baseline at each site",
+      "scale": "number",
+      "values": {
+        "Ica": "sites.Ica.gain_pp",
+        "Incahuasi": "sites.Incahuasi.gain_pp",
+        "Leymebamba": "sites.Leymebamba.gain_pp",
+        "Pachacamac": "sites.Pachacamac.gain_pp"
+      },
+      "note": "Percentage points. All 1,654 Leymebamba positions belonged to one block, so every rule used the same global majority there."
+    },
+    {
+      "title": "Gain after refitting with one site removed",
+      "scale": "number",
+      "values": {
+        "Omit Ica": "omit_site.Ica.gain_pp",
+        "Omit Incahuasi": "omit_site.Incahuasi.gain_pp",
+        "Omit Leymebamba": "omit_site.Leymebamba.gain_pp",
+        "Omit Pachacamac": "omit_site.Pachacamac.gain_pp"
+      },
+      "note": "Percentage points over the stronger remaining baseline. Every gain stayed below the five-point margin."
+    }
+  ]
+}

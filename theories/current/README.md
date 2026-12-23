@@ -28,6 +28,8 @@ The [first source review](../../docs/t01-evidence.md) examined ten leads. It est
 
 ## T02 · Does a color pattern carry over from one khipu to another?
 
+**2026-12-23 · [E20](../../experiments/E20.md).** With color visible and numerical ranges hidden, adding color to site and layout gained 0.72 points of mean recall across 12 withheld blocks. Group shuffles matched or beat the gain in 67 of 99 trials. For new families, measure overlap in layouts and colors before opening totals.
+
 **2026-12-23 · [E18](../../experiments/E18.md).** In held-out groups on familiar records, slot and previous color beat slot alone by 7.96 points. The gain over the strongest baseline was 2.87 points. This fell short of the five-point forecast. In a future transfer test, include transitions learned within the target object among the controls whenever the previous target color is available.
 
 **2026-12-22 · [E02](../../experiments/E02.md).** A mapping trained on the first block predicted 68/129 exact codes in later groups. Position alone predicted 88/129. The mapping beat shuffled source colors but lost to position even after omitting the largest family. The [narrow claim failed](../failed/README.md) on reused records. Whether a mapping adds information in new families with independently established group boundaries remains open.

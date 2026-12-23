@@ -1,0 +1,920 @@
+{
+  "block_positions": {
+    "KH0042": 94,
+    "KH0088": 90,
+    "KH0108": 169,
+    "KH0110": 2057,
+    "KH0113": 980,
+    "KH0237": 1654,
+    "KH0351": 41,
+    "KH0406": 37,
+    "KH0489": 17,
+    "KH0491": 1421,
+    "KH0533": 534,
+    "KH0608": 271
+  },
+  "coverage": {
+    "excluded": {
+      "blank_color": 2,
+      "broken": 2607,
+      "disputed_color": 1,
+      "irregular_slots": 39,
+      "missing_color": 229,
+      "missing_end": 122,
+      "mixed_zero": 6,
+      "multiple_colors": 413,
+      "no_knot": 1852,
+      "other_end": 1387,
+      "unknown_color": 8,
+      "unknown_group": 2,
+      "zero_sum": 3
+    },
+    "marginal": {
+      "blank_color": 2,
+      "broken": 2692,
+      "disputed_color": 1,
+      "irregular_slots": 39,
+      "missing_color": 231,
+      "missing_end": 228,
+      "mixed_zero": 8,
+      "multiple_colors": 413,
+      "no_knot": 4101,
+      "other_end": 1428,
+      "unknown_color": 8,
+      "unknown_group": 2,
+      "zero_sum": 5
+    },
+    "pendants": 14036,
+    "records": 213
+  },
+  "distinct": {
+    "abstentions": {
+      "color": 0,
+      "layout": 0,
+      "majority": 0
+    },
+    "best": "majority",
+    "blocks": 12,
+    "gain_pp": -1.43186413,
+    "positions": 3871,
+    "recalls": {
+      "color": 0.25914621,
+      "layout": 0.24728008,
+      "majority": 0.27346485
+    },
+    "records": 202,
+    "support": [
+      577,
+      1534,
+      1760
+    ]
+  },
+  "forecast_sha256": "72c937d0a221866fc4662ba62b2ae2f5f45bbb3820c921db66a0b5e0c6a1ac59",
+  "omit_largest": {
+    "abstentions": {
+      "color": 0,
+      "layout": 0,
+      "majority": 0
+    },
+    "best": "majority",
+    "block": "KH0110",
+    "blocks": 11,
+    "gain_pp": -0.01711692,
+    "positions": 5308,
+    "recalls": {
+      "color": 0.21423583,
+      "layout": 0.20944631,
+      "majority": 0.214407
+    },
+    "records": 146,
+    "support": [
+      1943,
+      1727,
+      1638
+    ]
+  },
+  "omit_original": {
+    "AS": {
+      "abstentions": {
+        "color": 0,
+        "layout": 0,
+        "majority": 0
+      },
+      "best": "majority",
+      "blocks": 8,
+      "gain_pp": -0.01782287,
+      "positions": 5268,
+      "recalls": {
+        "color": 0.26109554,
+        "layout": 0.25868538,
+        "majority": 0.26127377
+      },
+      "records": 138,
+      "support": [
+        1971,
+        1803,
+        1494
+      ]
+    },
+    "HP": {
+      "abstentions": {
+        "color": 0,
+        "layout": 0,
+        "majority": 0
+      },
+      "best": "layout",
+      "blocks": 11,
+      "gain_pp": 0.49650248,
+      "positions": 6831,
+      "recalls": {
+        "color": 0.26011375,
+        "layout": 0.25514872,
+        "majority": 0.23470452
+      },
+      "records": 175,
+      "support": [
+        2422,
+        2537,
+        1872
+      ]
+    },
+    "JC": {
+      "abstentions": {
+        "color": 0,
+        "layout": 0,
+        "majority": 0
+      },
+      "best": "majority",
+      "blocks": 11,
+      "gain_pp": -0.91485877,
+      "positions": 7094,
+      "recalls": {
+        "color": 0.24945542,
+        "layout": 0.24250323,
+        "majority": 0.25860401
+      },
+      "records": 180,
+      "support": [
+        2382,
+        2599,
+        2113
+      ]
+    },
+    "UR": {
+      "abstentions": {
+        "color": 0,
+        "layout": 0,
+        "majority": 0
+      },
+      "best": "layout",
+      "blocks": 7,
+      "gain_pp": 0.21443889,
+      "positions": 2902,
+      "recalls": {
+        "color": 0.31674636,
+        "layout": 0.31460197,
+        "majority": 0.26883454
+      },
+      "records": 113,
+      "support": [
+        896,
+        1116,
+        890
+      ]
+    }
+  },
+  "omit_series": {
+    "AS": {
+      "abstentions": {
+        "color": 0,
+        "layout": 0,
+        "majority": 0
+      },
+      "best": "layout",
+      "blocks": 11,
+      "gain_pp": 0.26979399,
+      "positions": 6896,
+      "recalls": {
+        "color": 0.26142278,
+        "layout": 0.25872484,
+        "majority": 0.2435047
+      },
+      "records": 175,
+      "support": [
+        2392,
+        2517,
+        1987
+      ]
+    },
+    "HP": {
+      "abstentions": {
+        "color": 0,
+        "layout": 0,
+        "majority": 0
+      },
+      "best": "layout",
+      "blocks": 11,
+      "gain_pp": 0.49650248,
+      "positions": 6831,
+      "recalls": {
+        "color": 0.26011375,
+        "layout": 0.25514872,
+        "majority": 0.23470452
+      },
+      "records": 175,
+      "support": [
+        2422,
+        2537,
+        1872
+      ]
+    },
+    "JC": {
+      "abstentions": {
+        "color": 0,
+        "layout": 0,
+        "majority": 0
+      },
+      "best": "majority",
+      "blocks": 11,
+      "gain_pp": -0.91485877,
+      "positions": 7094,
+      "recalls": {
+        "color": 0.24945542,
+        "layout": 0.24250323,
+        "majority": 0.25860401
+      },
+      "records": 180,
+      "support": [
+        2382,
+        2599,
+        2113
+      ]
+    },
+    "UR": {
+      "abstentions": {
+        "color": 0,
+        "layout": 0,
+        "majority": 0
+      },
+      "best": "majority",
+      "blocks": 5,
+      "gain_pp": -2.9403682,
+      "positions": 1274,
+      "recalls": {
+        "color": 0.18951894,
+        "layout": 0.19027907,
+        "majority": 0.21892262
+      },
+      "records": 76,
+      "support": [
+        475,
+        402,
+        397
+      ]
+    }
+  },
+  "omit_site": {
+    "Ica": {
+      "abstentions": {
+        "color": 0,
+        "layout": 0,
+        "majority": 0
+      },
+      "best": "layout",
+      "blocks": 10,
+      "gain_pp": 0.76909234,
+      "positions": 5994,
+      "recalls": {
+        "color": 0.26109193,
+        "layout": 0.25340101,
+        "majority": 0.23061532
+      },
+      "records": 155,
+      "support": [
+        2151,
+        2147,
+        1696
+      ]
+    },
+    "Incahuasi": {
+      "abstentions": {
+        "color": 0,
+        "layout": 0,
+        "majority": 0
+      },
+      "best": "majority",
+      "blocks": 10,
+      "gain_pp": 0.51252182,
+      "positions": 5673,
+      "recalls": {
+        "color": 0.27012543,
+        "layout": 0.25810375,
+        "majority": 0.26500021
+      },
+      "records": 151,
+      "support": [
+        2191,
+        2096,
+        1386
+      ]
+    },
+    "Leymebamba": {
+      "abstentions": {
+        "color": 0,
+        "layout": 0,
+        "majority": 0
+      },
+      "best": "majority",
+      "blocks": 11,
+      "gain_pp": 0.41621202,
+      "positions": 5711,
+      "recalls": {
+        "color": 0.27745057,
+        "layout": 0.27077071,
+        "majority": 0.27328845
+      },
+      "records": 180,
+      "support": [
+        1604,
+        2203,
+        1904
+      ]
+    },
+    "Pachacamac": {
+      "abstentions": {
+        "color": 0,
+        "layout": 0,
+        "majority": 0
+      },
+      "best": "majority",
+      "blocks": 6,
+      "gain_pp": -0.53444708,
+      "positions": 4717,
+      "recalls": {
+        "color": 0.19661808,
+        "layout": 0.19467972,
+        "majority": 0.20196255
+      },
+      "records": 120,
+      "support": [
+        1725,
+        1609,
+        1383
+      ]
+    }
+  },
+  "passes": false,
+  "primary": {
+    "abstentions": {
+      "color": 0,
+      "layout": 0,
+      "majority": 0
+    },
+    "best": "layout",
+    "blocks": 12,
+    "confusion": {
+      "color": [
+        [
+          777,
+          1411,
+          369,
+          0
+        ],
+        [
+          1266,
+          1009,
+          410,
+          0
+        ],
+        [
+          1147,
+          769,
+          207,
+          0
+        ]
+      ],
+      "layout": [
+        [
+          800,
+          1401,
+          356,
+          0
+        ],
+        [
+          1335,
+          1005,
+          345,
+          0
+        ],
+        [
+          1234,
+          744,
+          145,
+          0
+        ]
+      ],
+      "majority": [
+        [
+          1018,
+          1539,
+          0,
+          0
+        ],
+        [
+          1817,
+          868,
+          0,
+          0
+        ],
+        [
+          1623,
+          500,
+          0,
+          0
+        ]
+      ]
+    },
+    "fallback": {
+      "color": 5993,
+      "layout": 2719,
+      "site": 1654
+    },
+    "gain_pp": 0.72329329,
+    "positions": 7365,
+    "recalls": {
+      "color": 0.25905556,
+      "layout": 0.25182263,
+      "majority": 0.24046676
+    },
+    "records": 202,
+    "support": [
+      2557,
+      2685,
+      2123
+    ]
+  },
+  "shuffle": {
+    "changed_fraction": 0.3881092,
+    "changed_groups": 77399,
+    "changed_positions": 282984,
+    "draws": 99,
+    "groups": 1718,
+    "max_changed": 2958,
+    "max_gain_pp": 1.5085634,
+    "median_gain_pp": 0.8516007,
+    "min_changed": 2771,
+    "min_gain_pp": 0.2662478,
+    "movable_groups": 959,
+    "movable_positions": 5128,
+    "p": 0.68,
+    "ties_or_higher": 67
+  },
+  "sites": {
+    "Ica": {
+      "abstentions": {
+        "color": 0,
+        "layout": 0,
+        "majority": 0
+      },
+      "best": "majority",
+      "blocks": 3,
+      "confusion": {
+        "color": [
+          [
+            215,
+            60,
+            131,
+            0
+          ],
+          [
+            316,
+            106,
+            116,
+            0
+          ],
+          [
+            316,
+            76,
+            35,
+            0
+          ]
+        ],
+        "layout": [
+          [
+            211,
+            58,
+            137,
+            0
+          ],
+          [
+            319,
+            100,
+            119,
+            0
+          ],
+          [
+            312,
+            80,
+            35,
+            0
+          ]
+        ],
+        "majority": [
+          [
+            379,
+            27,
+            0,
+            0
+          ],
+          [
+            528,
+            10,
+            0,
+            0
+          ],
+          [
+            427,
+            0,
+            0,
+            0
+          ]
+        ]
+      },
+      "fallback": {
+        "color": 1254,
+        "layout": 456,
+        "site": 0
+      },
+      "gain_pp": -4.7845004,
+      "positions": 1371,
+      "recalls": {
+        "color": 0.26951663,
+        "layout": 0.26251508,
+        "majority": 0.31736163
+      },
+      "records": 47,
+      "support": [
+        406,
+        538,
+        427
+      ]
+    },
+    "Incahuasi": {
+      "abstentions": {
+        "color": 0,
+        "layout": 0,
+        "majority": 0
+      },
+      "best": "layout",
+      "blocks": 2,
+      "confusion": {
+        "color": [
+          [
+            156,
+            92,
+            118,
+            0
+          ],
+          [
+            337,
+            148,
+            104,
+            0
+          ],
+          [
+            516,
+            175,
+            46,
+            0
+          ]
+        ],
+        "layout": [
+          [
+            148,
+            99,
+            119,
+            0
+          ],
+          [
+            330,
+            157,
+            102,
+            0
+          ],
+          [
+            523,
+            169,
+            45,
+            0
+          ]
+        ],
+        "majority": [
+          [
+            191,
+            175,
+            0,
+            0
+          ],
+          [
+            503,
+            86,
+            0,
+            0
+          ],
+          [
+            727,
+            10,
+            0,
+            0
+          ]
+        ]
+      },
+      "fallback": {
+        "color": 1454,
+        "layout": 332,
+        "site": 0
+      },
+      "gain_pp": 0.26448799,
+      "positions": 1692,
+      "recalls": {
+        "color": 0.24663935,
+        "layout": 0.24399447,
+        "majority": 0.2226227
+      },
+      "records": 51,
+      "support": [
+        366,
+        589,
+        737
+      ]
+    },
+    "Leymebamba": {
+      "abstentions": {
+        "color": 0,
+        "layout": 0,
+        "majority": 0
+      },
+      "best": "majority",
+      "blocks": 1,
+      "confusion": {
+        "color": [
+          [
+            0,
+            953,
+            0,
+            0
+          ],
+          [
+            0,
+            482,
+            0,
+            0
+          ],
+          [
+            0,
+            219,
+            0,
+            0
+          ]
+        ],
+        "layout": [
+          [
+            0,
+            953,
+            0,
+            0
+          ],
+          [
+            0,
+            482,
+            0,
+            0
+          ],
+          [
+            0,
+            219,
+            0,
+            0
+          ]
+        ],
+        "majority": [
+          [
+            0,
+            953,
+            0,
+            0
+          ],
+          [
+            0,
+            482,
+            0,
+            0
+          ],
+          [
+            0,
+            219,
+            0,
+            0
+          ]
+        ]
+      },
+      "fallback": {
+        "color": 1654,
+        "layout": 1654,
+        "site": 1654
+      },
+      "gain_pp": 0.0,
+      "positions": 1654,
+      "recalls": {
+        "color": 0.33333333,
+        "layout": 0.33333333,
+        "majority": 0.33333333
+      },
+      "records": 22,
+      "support": [
+        953,
+        482,
+        219
+      ]
+    },
+    "Pachacamac": {
+      "abstentions": {
+        "color": 0,
+        "layout": 0,
+        "majority": 0
+      },
+      "best": "layout",
+      "blocks": 7,
+      "confusion": {
+        "color": [
+          [
+            406,
+            306,
+            120,
+            0
+          ],
+          [
+            613,
+            273,
+            190,
+            0
+          ],
+          [
+            315,
+            299,
+            126,
+            0
+          ]
+        ],
+        "layout": [
+          [
+            441,
+            291,
+            100,
+            0
+          ],
+          [
+            686,
+            266,
+            124,
+            0
+          ],
+          [
+            399,
+            276,
+            65,
+            0
+          ]
+        ],
+        "majority": [
+          [
+            448,
+            384,
+            0,
+            0
+          ],
+          [
+            786,
+            290,
+            0,
+            0
+          ],
+          [
+            469,
+            271,
+            0,
+            0
+          ]
+        ]
+      },
+      "fallback": {
+        "color": 1631,
+        "layout": 277,
+        "site": 0
+      },
+      "gain_pp": 1.5623567,
+      "positions": 2648,
+      "recalls": {
+        "color": 0.3039895,
+        "layout": 0.28836594,
+        "majority": 0.26932609
+      },
+      "records": 82,
+      "support": [
+        832,
+        1076,
+        740
+      ]
+    }
+  },
+  "worst": {
+    "abstentions": {
+      "color": 0,
+      "layout": 0,
+      "majority": 0
+    },
+    "best": "majority",
+    "block": "KH0088",
+    "blocks": 1,
+    "confusion": {
+      "color": [
+        [
+          32,
+          47,
+          0,
+          0
+        ],
+        [
+          6,
+          3,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ]
+      ],
+      "layout": [
+        [
+          22,
+          57,
+          0,
+          0
+        ],
+        [
+          4,
+          5,
+          1,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ]
+      ],
+      "majority": [
+        [
+          0,
+          79,
+          0,
+          0
+        ],
+        [
+          0,
+          10,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ]
+      ]
+    },
+    "fallback": {
+      "color": 45,
+      "layout": 0,
+      "site": 0
+    },
+    "gain_pp": -9.83122363,
+    "positions": 90,
+    "recalls": {
+      "color": 0.2350211,
+      "layout": 0.25949367,
+      "majority": 0.33333333
+    },
+    "records": 1,
+    "support": [
+      79,
+      10,
+      1
+    ]
+  }
+}
