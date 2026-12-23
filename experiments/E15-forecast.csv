@@ -1,0 +1,3 @@
+method,max_alerts,min_retention_percent,predict_feasible
+frequency,12,90,no
+paired,12,90,no
