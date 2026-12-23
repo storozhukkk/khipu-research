@@ -60,6 +60,10 @@ Five same-object primary-cord matches and two knot-cluster count discrepancies d
 
 [E08](experiments/E08.md) finds the four maps and 50 fixed addresses in [Aguiar's preprint](https://arxiv.org/html/2612.31802v1) conditional on the published reconstruction. Adding one branch fixes more rows in 2,831/2,862 synthetic trials under a one-disagreement allowance. Every exact map of the unaltered list still fits. This limits the gain to the ambiguity introduced by that allowance. A new reading of the handwritten counts could overturn the reconstruction. The experiment supplies no independent object or physical identification.
 
+## 2026-12-23 · E17, Santa Valley No. 1
+
+[E17](experiments/E17.md) confirms both forecasts on E08's familiar object. When we altered two counts but allowed one disagreement, 1,109 of 74,412 lists fixed at least 50 addresses with at least one mistake. Another 73,294 searches returned no maps. Allowing both disagreements kept the generating map throughout. This limits what a high fixed count can tell us when the number of errors is unknown. The raw S01 calculation agreed. The handwritten inventory still requires independent checks.
+
 ## 2026-12-22 · E06, A17
 
 [E06](experiments/E06.md) reproduces the AS143 and AS149 equality in the A17 log and Bonilla's [working paper](https://doi.org/10.5281/zenodo.25274105). Treat them as one previously inspected pair. The same 15 values occur in S01 and S02. Across 74,501 candidate equations, order and sorting each retain the same single match. No other equation survives when both records are removed. The physical grouping and the A/C suffix on AS149 need a museum check. Retain the arithmetic as an observation and keep the historical interpretation and transfer open.

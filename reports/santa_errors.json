@@ -1,0 +1,83 @@
+{
+  "e08": {
+    "cases": 2862,
+    "fixed_50": 2330
+  },
+  "forecast_matches": {
+    "wrong_multiple_maps": true,
+    "wrong_with_50": true
+  },
+  "maps": 5724,
+  "one": {
+    "ambiguous_rows": 870,
+    "cases": 74412,
+    "correct_rows": 56777,
+    "empty": 73294,
+    "fixed_50": 1109,
+    "nonempty": 1118,
+    "wrong_lists": 1118,
+    "wrong_multiple_maps": 544,
+    "wrong_rows": 1607,
+    "wrong_with_50": 1109
+  },
+  "two": {
+    "ambiguous_rows": 181757,
+    "cases": 74412,
+    "correct_rows": 3762079,
+    "empty": 0,
+    "fixed_50": 59081,
+    "nonempty": 74412,
+    "wrong_lists": 0,
+    "wrong_multiple_maps": 0,
+    "wrong_rows": 0,
+    "wrong_with_50": 0
+  },
+  "worst": {
+    "ambiguous": [
+      12
+    ],
+    "edits": [
+      10,
+      11
+    ],
+    "maps": 2,
+    "omitted": 5,
+    "wrong": [
+      {
+        "actual": 6,
+        "assigned": 5,
+        "row": 5
+      },
+      {
+        "actual": 7,
+        "assigned": 6,
+        "row": 6
+      },
+      {
+        "actual": 8,
+        "assigned": 7,
+        "row": 7
+      },
+      {
+        "actual": 9,
+        "assigned": 8,
+        "row": 8
+      },
+      {
+        "actual": 10,
+        "assigned": 9,
+        "row": 9
+      },
+      {
+        "actual": 11,
+        "assigned": 10,
+        "row": 10
+      },
+      {
+        "actual": 12,
+        "assigned": 11,
+        "row": 11
+      }
+    ]
+  }
+}

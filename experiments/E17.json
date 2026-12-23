@@ -1,0 +1,47 @@
+{
+  "id": "E17",
+  "title": "Can Santa Valley maps agree on the wrong pendant?",
+  "outcome": "positive",
+  "sources": ["S01"],
+  "baseline": "Compare the same 74,412 lists under one and two allowed disagreements. Only the latter includes the true map by construction.",
+  "limitation": "Two synthetic additions to one known record. These counts cannot authenticate the handwritten inventory or estimate a historical error rate.",
+  "plan": "experiments/E17-plan.md",
+  "forecast": "experiments/E17-forecast.csv",
+  "implementation": "scripts/santa_errors.py",
+  "mode": "run",
+  "verification": "experiments/check_santa_errors.py",
+  "reports": ["reports/santa_errors.json", "reports/santa_errors.csv"],
+  "metrics": {
+    "Lists with two edits": "one.cases",
+    "No map fits with one disagreement allowed": "one.empty",
+    "Wrong unanimous address with one allowed": "one.wrong_lists",
+    "Wrong despite at least 50 fixed rows": "one.wrong_with_50",
+    "Wrong despite multiple maps": "one.wrong_multiple_maps",
+    "Wrong unanimous address with two allowed": "two.wrong_lists"
+  },
+  "charts": [
+    {
+      "title": "What survives each error allowance?",
+      "scale": "count",
+      "total": "one.cases",
+      "values": {
+        "One allowed · any map fits": "one.nonempty",
+        "Two allowed · any map fits": "two.nonempty",
+        "One allowed · at least 50 rows fixed": "one.fixed_50",
+        "Two allowed · at least 50 rows fixed": "two.fixed_50"
+      },
+      "note": "Each inventory has two altered rows. A fixed row has one address across all surviving maps. With two disagreements allowed, all fixed addresses are correct."
+    },
+    {
+      "title": "When at least one map fits with one disagreement allowed",
+      "scale": "count",
+      "total": "one.nonempty",
+      "values": {
+        "At least one wrong fixed address": "one.wrong_lists",
+        "Wrong with at least 50 rows fixed": "one.wrong_with_50",
+        "Wrong with multiple maps left": "one.wrong_multiple_maps"
+      },
+      "note": "These counts overlap. They exclude the 73,294 searches with no surviving map. A single surviving map fixes all 53 rows."
+    }
+  ]
+}
