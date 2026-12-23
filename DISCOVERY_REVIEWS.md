@@ -8,6 +8,10 @@
 
 [E07](experiments/E07.md) tested both margins from the [forecast](experiments/E07-forecast.csv). Equal accession weights give a 17.27 percentage point excess of final zeros, but the adjusted nine ratio of 0.908 misses the 0.85 threshold. Including damaged cords or ambiguous IDs moves it below that threshold. Retain the negative joint result and the pooled observation separately. The cause, record independence and generality across archives remain open.
 
+## 2026-12-23 · E20, T02
+
+[E20](experiments/E20.md) missed both [forecast criteria](experiments/E20-plan.md). Color gained 0.72 percentage points of mean recall over layout and 67 of 99 group shuffles did at least as well. Keeping one instance per total per record reversed the gain. Exact color cells had training support for just 1,372 of 7,365 positions. Retain the negative result for this rule. Test transfer again only with documented families and report coverage before scoring.
+
 ## 2026-12-23 · E19, T02
 
 [E19](experiments/E19.md) repeated the E18 task with entire families withheld. The combined rule trailed copying by 34.95 percentage points within sites and 29.48 when transferring between sites. Missing training lengths explain only part of the deficit. The [registered exclusions](experiments/E19-plan.md) and a second calculation from S01 left the decision unchanged. Preserve E18 as evidence about familiar objects. Use copying as a control on future records.
