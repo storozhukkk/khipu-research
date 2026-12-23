@@ -1,0 +1,49 @@
+{
+  "id": "E09",
+  "title": "Can uncertain pendants erase Puruchuco’s lead over shifted alignments?",
+  "outcome": "positive",
+  "sources": ["S01"],
+  "baseline": "Compare the lowest possible count on the published alignment with the highest count at any of four phase-preserving shifts.",
+  "limitation": "One known family and one transcription. Requiring knotted ends for every fixed reading removes the guarantee.",
+  "plan": "experiments/E09-plan.md",
+  "forecast": "experiments/E09-forecast.csv",
+  "implementation": "scripts/puruchuco_bounds.py",
+  "mode": "run",
+  "verification": "experiments/check_puruchuco_bounds.py",
+  "reports": ["reports/puruchuco_bounds.json", "reports/puruchuco_bounds.csv"],
+  "metrics": {
+    "Equalities tested per alignment": "comparisons",
+    "Unknown pendants": "unknown.unknown_cords",
+    "Guaranteed matches": "unknown.shifts.0.joint_min",
+    "Maximum matches": "unknown.shifts.0.joint_max",
+    "Strongest shifted maximum": "unknown.shifted_max",
+    "Guaranteed lead": "unknown.gap",
+    "Margin with only knotted ends eligible": "knotted_end.gap"
+  },
+  "charts": [
+    {
+      "title": "Minimum at the published alignment versus maximum at each shift",
+      "scale": "count",
+      "total": "comparisons",
+      "values": {
+        "Published minimum": "unknown.shifts.0.joint_min",
+        "Shift 4 maximum": "unknown.shifts.4.joint_max",
+        "Shift 8 maximum": "unknown.shifts.8.joint_max",
+        "Shift 12 maximum": "unknown.shifts.12.joint_max",
+        "Shift 16 maximum": "unknown.shifts.16.joint_max"
+      },
+      "note": "All 22 doubtful pendants can vary. Each column uses one source sum for its two targets. The scores describe the same family."
+    },
+    {
+      "title": "Published minimum minus the strongest shifted maximum",
+      "scale": "number",
+      "values": {
+        "Recorded values, empty as zero": "recorded.gap",
+        "Release damage and zero knots": "empty_zero.gap",
+        "Also release empty cords": "unknown.gap",
+        "Also release non-K ends": "knotted_end.gap"
+      },
+      "note": "Each step treats more values as unknown. A positive difference guarantees a lead in matches. A negative difference leaves the ordering unresolved."
+    }
+  ]
+}

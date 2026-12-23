@@ -71,6 +71,8 @@ One excluded position matched and one did not. The two remaining discrepancies a
 
 [Read experiment E01](experiments/E01.md) · [Inspect individual cords](reports/puruchuco.csv) · [Check the arithmetic independently](experiments/check_puruchuco.py)
 
+**How much depends on the gaps?** In [E09](experiments/E09.md), we let 22 uncertain pendants take any nonnegative integer in the Open Khipu Repository transcription. The published alignment still guaranteed 24 of 40 matches across both targets. Four shifts reached at most 18. Treating eight more readings as unknown left the comparison unresolved.
+
 ## What we want to learn
 
 - **T01 · Predict a correction.** Given the same number of museum inspections, does evidence from related khipus improve on arithmetic within a single object? Both methods must name the cord and predict its value in advance.
