@@ -12,6 +12,7 @@
 | [E08](E08.md) | How often can we locate 50 of 53 Santa Valley rows? | 2,330/2,862 synthetic lists on one record | [Plan](E08-plan.md), [forecast](E08-forecast.csv), [calculation](../scripts/santa_alignment.py), [report](../reports/santa_alignment.json) and [raw recount](check_santa_alignment.py) |
 | [E06](E06.md) | Does pendant order distinguish the Ica sum? | Reproduced the one known match. Sorting recovers it too. | [Plan](E06-plan.md), [forecast](E06-forecast.csv), [search](../scripts/ica_sum.py), [report](../reports/ica_sum.json) and [raw recount](check_ica_sum.py) |
 | [E12](E12.md) | Which uncertain readings determine Puruchuco's lead? | Two extra unknowns permit a tie and three permit a loss. | [Plan](E12-plan.md), [forecast](E12-forecast.csv), [calculation](../scripts/puruchuco_alignment.py), [examples](../reports/puruchuco_alignment.json) and [raw recount](check_puruchuco_alignment.py) |
+| [E14](E14.md) | How much missing value would overturn the Puruchuco alignment? | A loss first becomes possible at 13 units per cord with either treatment of p13. | [Plan](E14-plan.md), [forecast](E14-forecast.csv), [calculation](../scripts/puruchuco_additions.py), [report](../reports/puruchuco_additions.json) and [raw recount](check_puruchuco_additions.py) |
 
 [Plan template](PLAN.md) · [Open questions](../theories/current/README.md)
 

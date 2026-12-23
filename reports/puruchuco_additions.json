@@ -1,0 +1,374 @@
+{
+  "candidates": [
+    "UR066 p29",
+    "UR067 p21",
+    "UR067 p26",
+    "UR068 p27",
+    "UR068 p34",
+    "UR068 p38",
+    "UR068 p64",
+    "UR068 p68"
+  ],
+  "cap": 2968,
+  "corrected": {
+    "loss": {
+      "assignment": {
+        "UR066 p14": 0,
+        "UR066 p16": 1,
+        "UR066 p20": 0,
+        "UR066 p29": 2904,
+        "UR066 p31": 13,
+        "UR067 p13": 6,
+        "UR067 p14": 0,
+        "UR067 p16": 1,
+        "UR067 p20": 0,
+        "UR067 p21": 22,
+        "UR067 p24": 2,
+        "UR067 p26": 13,
+        "UR067 p28": 3,
+        "UR068 p15": 4,
+        "UR068 p16": 2,
+        "UR068 p17": 0,
+        "UR068 p21": 2,
+        "UR068 p27": 6,
+        "UR068 p34": 15,
+        "UR068 p35": 0,
+        "UR068 p37": 0,
+        "UR068 p38": 11,
+        "UR068 p41": 0,
+        "UR068 p55": 0,
+        "UR068 p56": 0,
+        "UR068 p57": 0,
+        "UR068 p61": 0,
+        "UR068 p64": 6,
+        "UR068 p65": 1,
+        "UR068 p68": 3
+      },
+      "bound": 13,
+      "margin": -1,
+      "previous": 2,
+      "published": 15,
+      "shift": 4,
+      "shifted": 16
+    },
+    "margins": {
+      "0": 33,
+      "1": 8,
+      "2968": -8,
+      "9": 2
+    },
+    "tie_or_worse": {
+      "assignment": {
+        "UR066 p14": 0,
+        "UR066 p16": 1,
+        "UR066 p20": 0,
+        "UR066 p29": 2904,
+        "UR066 p31": 13,
+        "UR067 p13": 6,
+        "UR067 p14": 0,
+        "UR067 p16": 1,
+        "UR067 p20": 0,
+        "UR067 p21": 22,
+        "UR067 p24": 2,
+        "UR067 p26": 13,
+        "UR067 p28": 3,
+        "UR068 p15": 4,
+        "UR068 p16": 2,
+        "UR068 p17": 0,
+        "UR068 p21": 2,
+        "UR068 p27": 6,
+        "UR068 p34": 15,
+        "UR068 p35": 0,
+        "UR068 p37": 0,
+        "UR068 p38": 11,
+        "UR068 p41": 0,
+        "UR068 p55": 0,
+        "UR068 p56": 0,
+        "UR068 p57": 0,
+        "UR068 p61": 0,
+        "UR068 p64": 6,
+        "UR068 p65": 1,
+        "UR068 p68": 3
+      },
+      "bound": 13,
+      "margin": -1,
+      "previous": 2,
+      "published": 15,
+      "shift": 4,
+      "shifted": 16
+    }
+  },
+  "forecast_met": true,
+  "free": {
+    "loss": {
+      "assignment": {
+        "UR066 p14": 0,
+        "UR066 p16": 1,
+        "UR066 p20": 0,
+        "UR066 p29": 2904,
+        "UR066 p31": 13,
+        "UR067 p13": 0,
+        "UR067 p14": 0,
+        "UR067 p16": 1,
+        "UR067 p20": 0,
+        "UR067 p21": 22,
+        "UR067 p24": 2,
+        "UR067 p26": 13,
+        "UR067 p28": 3,
+        "UR068 p15": 4,
+        "UR068 p16": 2,
+        "UR068 p17": 0,
+        "UR068 p21": 2,
+        "UR068 p27": 6,
+        "UR068 p34": 15,
+        "UR068 p35": 0,
+        "UR068 p37": 0,
+        "UR068 p38": 11,
+        "UR068 p41": 0,
+        "UR068 p55": 0,
+        "UR068 p56": 0,
+        "UR068 p57": 0,
+        "UR068 p61": 0,
+        "UR068 p64": 6,
+        "UR068 p65": 1,
+        "UR068 p68": 3
+      },
+      "bound": 13,
+      "margin": -1,
+      "previous": 2,
+      "published": 15,
+      "shift": 4,
+      "shifted": 16
+    },
+    "margins": {
+      "0": 32,
+      "1": 8,
+      "2968": -9,
+      "9": 2
+    },
+    "tie_or_worse": {
+      "assignment": {
+        "UR066 p14": 0,
+        "UR066 p16": 1,
+        "UR066 p20": 0,
+        "UR066 p29": 2904,
+        "UR066 p31": 13,
+        "UR067 p13": 0,
+        "UR067 p14": 0,
+        "UR067 p16": 1,
+        "UR067 p20": 0,
+        "UR067 p21": 22,
+        "UR067 p24": 2,
+        "UR067 p26": 13,
+        "UR067 p28": 3,
+        "UR068 p15": 4,
+        "UR068 p16": 2,
+        "UR068 p17": 0,
+        "UR068 p21": 2,
+        "UR068 p27": 6,
+        "UR068 p34": 15,
+        "UR068 p35": 0,
+        "UR068 p37": 0,
+        "UR068 p38": 11,
+        "UR068 p41": 0,
+        "UR068 p55": 0,
+        "UR068 p56": 0,
+        "UR068 p57": 0,
+        "UR068 p61": 0,
+        "UR068 p64": 6,
+        "UR068 p65": 1,
+        "UR068 p68": 3
+      },
+      "bound": 13,
+      "margin": -1,
+      "previous": 2,
+      "published": 15,
+      "shift": 4,
+      "shifted": 16
+    }
+  },
+  "inspection": {
+    "bound": 13,
+    "protected": 244,
+    "shortest": [
+      [
+        "UR068 p34"
+      ],
+      [
+        "UR068 p38"
+      ],
+      [
+        "UR068 p64"
+      ],
+      [
+        "UR068 p68"
+      ]
+    ],
+    "singles": {
+      "UR066 p29": -1,
+      "UR067 p21": -1,
+      "UR067 p26": -1,
+      "UR068 p27": 0,
+      "UR068 p34": 3,
+      "UR068 p38": 2,
+      "UR068 p64": 3,
+      "UR068 p68": 1
+    }
+  },
+  "uncertain": {
+    "UR066 p14": {
+      "end": "K",
+      "recorded": null,
+      "zero_knots": 0
+    },
+    "UR066 p16": {
+      "end": "K",
+      "recorded": null,
+      "zero_knots": 0
+    },
+    "UR066 p20": {
+      "end": "K",
+      "recorded": null,
+      "zero_knots": 0
+    },
+    "UR066 p29": {
+      "end": "U",
+      "recorded": 2904,
+      "zero_knots": 0
+    },
+    "UR066 p31": {
+      "end": "B",
+      "recorded": null,
+      "zero_knots": 0
+    },
+    "UR067 p13": {
+      "end": "K",
+      "recorded": 0,
+      "zero_knots": 2
+    },
+    "UR067 p14": {
+      "end": "K",
+      "recorded": null,
+      "zero_knots": 0
+    },
+    "UR067 p16": {
+      "end": "K",
+      "recorded": null,
+      "zero_knots": 0
+    },
+    "UR067 p20": {
+      "end": "K",
+      "recorded": null,
+      "zero_knots": 0
+    },
+    "UR067 p21": {
+      "end": "R",
+      "recorded": 22,
+      "zero_knots": 0
+    },
+    "UR067 p24": {
+      "end": "B",
+      "recorded": 2,
+      "zero_knots": 0
+    },
+    "UR067 p26": {
+      "end": "R",
+      "recorded": 13,
+      "zero_knots": 0
+    },
+    "UR067 p28": {
+      "end": "B",
+      "recorded": null,
+      "zero_knots": 0
+    },
+    "UR068 p15": {
+      "end": "K",
+      "recorded": null,
+      "zero_knots": 0
+    },
+    "UR068 p16": {
+      "end": "K",
+      "recorded": null,
+      "zero_knots": 0
+    },
+    "UR068 p17": {
+      "end": "K",
+      "recorded": null,
+      "zero_knots": 0
+    },
+    "UR068 p21": {
+      "end": "K",
+      "recorded": null,
+      "zero_knots": 0
+    },
+    "UR068 p27": {
+      "end": "R",
+      "recorded": 5,
+      "zero_knots": 0
+    },
+    "UR068 p34": {
+      "end": "R",
+      "recorded": 2,
+      "zero_knots": 0
+    },
+    "UR068 p35": {
+      "end": "R",
+      "recorded": null,
+      "zero_knots": 0
+    },
+    "UR068 p37": {
+      "end": "K",
+      "recorded": null,
+      "zero_knots": 0
+    },
+    "UR068 p38": {
+      "end": "R",
+      "recorded": 8,
+      "zero_knots": 0
+    },
+    "UR068 p41": {
+      "end": "K",
+      "recorded": null,
+      "zero_knots": 0
+    },
+    "UR068 p55": {
+      "end": "K",
+      "recorded": null,
+      "zero_knots": 0
+    },
+    "UR068 p56": {
+      "end": "R",
+      "recorded": null,
+      "zero_knots": 0
+    },
+    "UR068 p57": {
+      "end": "K",
+      "recorded": null,
+      "zero_knots": 0
+    },
+    "UR068 p61": {
+      "end": "K",
+      "recorded": null,
+      "zero_knots": 0
+    },
+    "UR068 p64": {
+      "end": "R",
+      "recorded": 3,
+      "zero_knots": 0
+    },
+    "UR068 p65": {
+      "end": "B",
+      "recorded": null,
+      "zero_knots": 0
+    },
+    "UR068 p68": {
+      "end": "R",
+      "recorded": 2,
+      "zero_knots": 0
+    }
+  },
+  "unrestricted": {
+    "22": 7,
+    "30": -11
+  }
+}

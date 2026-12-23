@@ -52,6 +52,10 @@ Five same-object primary-cord matches and two knot-cluster count discrepancies d
 
 [E12](experiments/E12.md) resolves the shared-assignment question in [E09](experiments/E09.md). The worst lead over the four shifts is +7 with 22 free pendants and −11 with 30. Releasing three additional readings suffices for a loss, meeting the forecast. The example changes UR068 p27 from 5 to 125 and ignores the later reading of UR067 p13. Treat this as a counterexample under broad numerical assumptions. New physical readings could rule it out. Retain E09's separate bounds and the exclusion of Puruchuco from blind testing.
 
+## 2026-12-23 · E14, Puruchuco
+
+[E14](experiments/E14.md) kept existing positive contributions and reproduced [E12](experiments/E12.md) before testing bounded additions. The forecast passed with a worst lead of two at nine units per uncertain cord. The first strict loss occurs at 13 with either treatment of p13. At exactly that cap, fixing any one of UR068 p34, p38, p64 or p68 to its recorded reading protects the lead in the corrected model. Keep the broader four-confirmation result for E12. No evidence yet establishes a physical cap or a new correction.
+
 ## When evidence changes
 
 Record four distinct events separately. First, a pattern is observed. Next, a rule specified in advance succeeds on hidden answers. It then transfers to independent families. Finally, external evidence rules out the leading alternative. A second calculation on the same transcription verifies the computation.
