@@ -1,0 +1,57 @@
+{
+  "id": "E08",
+  "title": "How often can we locate 50 of 53 Santa Valley rows?",
+  "outcome": "positive",
+  "sources": ["S01"],
+  "baseline": "Compare clean lists under exact and one-disagreement rules with the same lists after adding one branch.",
+  "limitation": "Synthetic omissions on one known object. No fresh reading of the handwritten inventory or physical cord identities.",
+  "plan": "experiments/E08-plan.md",
+  "forecast": "experiments/E08-forecast.csv",
+  "implementation": "scripts/santa_alignment.py",
+  "mode": "run",
+  "verification": "experiments/check_santa_alignment.py",
+  "reports": ["reports/santa_alignment.json", "reports/santa_alignment.csv"],
+  "metrics": {
+    "Maps per list": "candidates",
+    "Altered lists": "added.cases",
+    "Lists fixing at least 50 rows": "added.at_least_50",
+    "Lists improving under the same error allowance": "added.improved",
+    "Omissions fixing at least 50 rows for every edit": "omissions_at_least_50.added_min",
+    "Fewest fixed rows": "worst.fixed"
+  },
+  "charts": [
+    {
+      "title": "Rows with a unique address when pendant 8 is omitted",
+      "scale": "count",
+      "total": 53,
+      "values": {
+        "Clean, one disagreement allowed": "example.clean_one.fixed",
+        "Extra branch at row 23, one allowed": "example.added.fixed",
+        "Clean, exact matches only": "example.clean_exact.fixed"
+      },
+      "note": "The added branch uses up the one allowed disagreement. Four maps remain, just as when the clean counts must match exactly."
+    },
+    {
+      "title": "Change in the number of fixed rows after adding one branch",
+      "scale": "count",
+      "total": "added.cases",
+      "values": {
+        "More fixed rows": "added.improved",
+        "Same number": "added.tied",
+        "Fewer fixed rows": "added.worse"
+      },
+      "note": "Both lists allow one disagreement. Each of 54 omissions is paired with each of the 53 possible edited rows."
+    },
+    {
+      "title": "Omissions that keep at least 50 rows fixed",
+      "scale": "count",
+      "total": "parents",
+      "values": {
+        "Clean, one disagreement allowed": "omissions_at_least_50.clean_one",
+        "All 53 edits, one allowed": "omissions_at_least_50.added_min",
+        "Clean, exact matches only": "omissions_at_least_50.clean_exact"
+      },
+      "note": "Each omission counts once. The middle bar requires every single-row edit to pass the threshold, even at the most ambiguous position."
+    }
+  ]
+}
