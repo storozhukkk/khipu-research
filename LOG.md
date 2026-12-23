@@ -18,6 +18,7 @@
 | E04 | [Exploratory recount](experiments/E04.md) | 2026-12-22 · Extending G866, the forecast matched 23/24 pairs, with one abstention. Skipping a marker after scoring gave 729. A second implementation verified the strict result. |
 | E08 | [Sensitivity test](experiments/E08.md) | At least 50 addresses agreed in 2,330/2,862 synthetic lists. Check the handwritten rows and trace the identity of row 6 independently. |
 | E06 | [Exploratory reproduction](experiments/E06.md) | The same AS143 and AS149 groups match in recorded and sorted order. Resolve AS149's museum number and seek a blind rereading. |
+| E12 | [Paired alignment test](experiments/E12.md) | With 22 uncertain readings the lead is at least seven. Recheck UR068 p38, p64, p68 and either p27 or p34. |
 
 ## Updates
 
@@ -38,5 +39,7 @@
 **2026-12-22** · [E06](experiments/E06.md) compared the Ica sum in [issue #7](https://github.com/storozhukkk/khipu-research/issues/7) with A17. Of 74,501 group equations, 34 balanced in total and one matched all five positions. A separate calculation confirmed the counts. This adds no new objects to the blind test.
 
 **2026-12-22** · [E03](experiments/E03.md) extended A12 and OKR issue #7. The 330 absent color IDs and 124 absent knot IDs were disjoint. All rotations scored zero. An independent SQL recount agreed. We left the records and milestones unchanged.
+
+**2026-12-23** · [E12](experiments/E12.md) extends E09. A shared assignment permits a tie for two of 28 pairs of extra unknowns and a strict loss for 22 of 56 triples. Both calculations agree on 1,024 margins. No independent archive or inspection.
 
 Codex assisted with the review, software and checks. Each experiment has a separate verification script using the same source material. The project has yet to receive external review.

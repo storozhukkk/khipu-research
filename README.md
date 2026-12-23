@@ -73,6 +73,8 @@ One excluded position matched and one did not. The two remaining discrepancies a
 
 **How much depends on the gaps?** In [E09](experiments/E09.md), we let 22 uncertain pendants take any nonnegative integer in the Open Khipu Repository transcription. The published alignment still guaranteed 24 of 40 matches across both targets. Four shifts reached at most 18. Treating eight more readings as unknown left the comparison unresolved.
 
+[E12](experiments/E12.md) used the same readings to score both alignments. The minimum lead with 22 unknowns is seven matches. Two more uncertain readings can allow a tie and three can allow a loss. The study identifies four UR068 positions to recheck and gives an alternative for one of them.
+
 ## What we want to learn
 
 - **T01 · Predict a correction.** Given the same number of museum inspections, does evidence from related khipus improve on arithmetic within a single object? Both methods must name the cord and predict its value in advance.
