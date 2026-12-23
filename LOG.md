@@ -1,6 +1,6 @@
 # Research log
 
-| ID | Status on 2026-12-22 | Evidence and next step |
+| ID | Status on 2026-12-23 | Evidence and next step |
 | --- | --- | --- |
 | E05 | [Negative result](experiments/E05.md) | In 79 records, neighboring colors matched 1,594/3,159 times. No site cleared both five-point margins. Check group boundaries without using color. |
 | R00 | Literature review | [35 computational entries](docs/ai.md), [50 numerical claims](docs/numbers.md) and [43 claims about meaning and use](docs/meaning.md). Add primary sources and counterexamples. |
@@ -12,6 +12,7 @@
 | E02 | [Negative result](experiments/E02.md) | Dictionary 68/129, position 88/129. The dictionary trailed by 11.63 percentage points with equal weight per family. |
 | T03 | [Open](theories/current/README.md) | Check the UR006 loop at p179 and the roles of p23–24 and p68–69 against field drawings. |
 | E04 | [Exploratory recount](experiments/E04.md) | 2026-12-22 · Extending G866, the forecast matched 23/24 pairs, with one abstention. Skipping a marker after scoring gave 729. A second implementation verified the strict result. |
+| E08 | [Sensitivity test](experiments/E08.md) | At least 50 addresses agreed in 2,330/2,862 synthetic lists. Check the handwritten rows and trace the identity of row 6 independently. |
 | E06 | [Exploratory reproduction](experiments/E06.md) | The same AS143 and AS149 groups match in recorded and sorted order. Resolve AS149's museum number and seek a blind rereading. |
 
 ## Updates
@@ -19,6 +20,8 @@
 **2026-12-22** · [E05](experiments/E05.md) reproduced Clay's 9,624/19,233 self-transitions. On repeated pendant groups, exact match rates averaged 50.72% against a 49.31% group-palette expectation, balancing sites and records. A second Codex agent checked the main counts and gains separately. The observations are shared with prior work.
 
 **2026-12-22** · [E02](experiments/E02.md) tested a first-block color mapping on later groups. Six of eight pairs supplied scorable positions across four families. A separate S01 calculation agreed. These reused records leave the blind-test milestone unchanged.
+
+**2026-12-23** · [E08](experiments/E08.md) extended [Aguiar's Santa Valley example](https://arxiv.org/html/2612.31802v1) in [issue #9](https://github.com/storozhukkk/khipu-research/issues/9). Only 17/54 omissions fixed at least 50 addresses for every single added branch. Two calculations agreed on the same record. No new archive or inspection.
 
 **2026-12-22** · Initial release with a [milestone table](README.md#progress), offline catalogue and reproducible E01 example. The next question is whether independent observations are available for T01. [How to update progress](CONTRIBUTING.md).
 

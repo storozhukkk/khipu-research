@@ -42,7 +42,7 @@ If you lack GitHub write access, save a patch and the PR text locally.
 ![Research milestones represented by knots. The table below explains each stage and links to the evidence.](assets/progress.svg)
 
 <!-- progress:start -->
-**Updated 2026-12-22**
+**Updated 2026-12-23**
 
 | Milestone | Status | Evidence or next step |
 | --- | --- | --- |
@@ -79,6 +79,8 @@ One excluded position matched and one did not. The two remaining discrepancies a
 - **T03 · Revisit a calendar claim.** Check whether the proposed period on UR006 survives alternative ways of classifying loops and pendant cords.
 
 In [our UR006 recount](experiments/E04.md), 23 of 24 pairs matched the forecast. The rule abstained at a marker. Skipping it after scoring gave 729 pendants. The eighth loop needs a physical check.
+
+In [our Santa Valley test](experiments/E08.md), we omitted one pendant and changed one branch count on a single catalogue record. At least 50 of 53 rows had a unique address in 2,330 of 2,862 synthetic lists. The historical inventory still needs an independent reading.
 
 In [our Ica comparison](experiments/E06.md), one of 74,501 candidate equations matched at all five positions. Sorting each group by magnitude recovered the same known pair. A blind reading of the two objects would test whether the transcribed sums survive physical inspection.
 

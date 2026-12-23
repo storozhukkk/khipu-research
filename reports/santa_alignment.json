@@ -1,0 +1,105 @@
+{
+  "added": {
+    "at_least_50": 2330,
+    "cases": 2862,
+    "improved": 2831,
+    "tied": 16,
+    "worse": 15
+  },
+  "candidates": 5724,
+  "example": {
+    "added": {
+      "fixed": 50,
+      "gaps": [
+        5,
+        6,
+        7,
+        8
+      ],
+      "maps": 4,
+      "uncertain": [
+        5,
+        6,
+        7
+      ]
+    },
+    "clean_exact": {
+      "fixed": 50,
+      "gaps": [
+        5,
+        6,
+        7,
+        8
+      ],
+      "maps": 4,
+      "uncertain": [
+        5,
+        6,
+        7
+      ]
+    },
+    "clean_one": {
+      "fixed": 47,
+      "gaps": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "maps": 7,
+      "uncertain": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    }
+  },
+  "forecast_matches": {
+    "improvement": true,
+    "paper": true,
+    "threshold": true
+  },
+  "omissions_at_least_50": {
+    "added_min": 17,
+    "clean_exact": 45,
+    "clean_one": 11
+  },
+  "parents": 54,
+  "worst": {
+    "added_at": 2,
+    "fixed": 43,
+    "gaps": [
+      1,
+      2,
+      3,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54
+    ],
+    "maps": 11,
+    "omitted": 3,
+    "uncertain": [
+      1,
+      2,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53
+    ]
+  }
+}
