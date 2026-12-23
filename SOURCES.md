@@ -36,6 +36,10 @@ Gary Urton describes the paired groups in [2001, pp. 135–140](https://doi.org/
 - 2026-12-22 · [E04](experiments/E04.md) uses [S01 and S02 under MIT](THIRD_PARTY_NOTICES.md) for one object recorded by Urton, with credit to the Open Khipu Repository Team, Medrano and Khosla. S05 G866, G867, G872 and G877 informed the forecast from S10. Only derived counts, positions and analyses accompany the code.
 - The [catalogue](catalog/README.md) lists further sources and the strength of the evidence for each entry. Links point to the publications themselves. We do not store local copies of the papers.
 
+### E15 · Global score cutoffs
+
+- 2026-12-23 · [E15](experiments/E15.md) uses the Open Khipu Repository Team’s S01 revision `4039ca5` under the [MIT notice and credits](THIRD_PARTY_NOTICES.md). [E11](experiments/E11.md) supplies rankings from S01 on wil-pe’s S09 candidate pairs. [E13](experiments/E13.md) supplies the comparison, alert budget and retention target. S05 G712 and G750 provide context for the limits of synthetic changes. Only our aggregate results are distributed.
+
 ### E13 · Withholding proposals
 
 - 2026-12-23 · [E13](experiments/E13.md) uses the Open Khipu Repository Team's S01 revision `4039ca5` under the [MIT notice and credits](THIRD_PARTY_NOTICES.md). [E11](experiments/E11.md) supplies the exact sampling, ranks and controls. Wil-pe's S09 §2 supplied the candidate pairs. Vladimir Muravev's S05 G712 and G750 discuss revisions and arithmetic. [Geifman and El-Yaniv, NeurIPS 2017](https://papers.nips.cc/paper_files/paper/2017/hash/4a8423d5e91fda00bb7e46540e2b0cf1-Abstract.html) supply background on selective prediction. We designed a separate alert cutoff. No outside text, code or data files are bundled.
