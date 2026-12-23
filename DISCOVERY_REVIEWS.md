@@ -12,6 +12,10 @@
 
 [E20](experiments/E20.md) missed both [forecast criteria](experiments/E20-plan.md). Color gained 0.72 percentage points of mean recall over layout and 67 of 99 group shuffles did at least as well. Keeping one instance per total per record reversed the gain. Exact color cells had training support for just 1,372 of 7,365 positions. Retain the negative result for this rule. Test transfer again only with documented families and report coverage before scoring.
 
+## 2026-12-23 · E21, T02
+
+[E21](experiments/E21.md) missed its [forecast](experiments/E21-plan.md) for exact triples. The mean across 27 families was 24.67%, only 0.35 percentage points above a control preserving every adjacent-pair count per slot. All four- and five-cord matches that met the support threshold repeated a single color. Test equality patterns against controls for their small vocabulary before attributing shared order to them.
+
 ## 2026-12-23 · E19, T02
 
 [E19](experiments/E19.md) repeated the E18 task with entire families withheld. The combined rule trailed copying by 34.95 percentage points within sites and 29.48 when transferring between sites. Missing training lengths explain only part of the deficit. The [registered exclusions](experiments/E19-plan.md) and a second calculation from S01 left the decision unchanged. Preserve E18 as evidence about familiar objects. Use copying as a control on future records.

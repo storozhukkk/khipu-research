@@ -7,6 +7,7 @@
 | E05 | [Negative result](experiments/E05.md) | In 79 records, neighboring colors matched 1,594/3,159 times. No site cleared both five-point margins. Check group boundaries without using color. |
 | E18 | [Below the forecast](experiments/E18.md) | Slot and previous color gained 7.96 points over slot alone and 2.87 over the strongest baseline. Repeat with independently established boundaries. |
 | E19 | [Negative transfer test](experiments/E19.md) | Holding out families gave 15.77% against 50.72% for copying. Check code compatibility and independent grouping before using new records. |
+| E21 | [Negative result](experiments/E21.md) | Exact triples gained 0.35 points over the adjacent-pair control. Test how often a small set of abstract patterns repeats by chance. |
 | R00 | Literature review | [35 computational entries](docs/ai.md), [50 numerical claims](docs/numbers.md) and [43 claims about meaning and use](docs/meaning.md). Add primary sources and counterexamples. |
 | D00 | Database built | [S01–S05](SOURCES.md), nine files. [E03](experiments/E03.md) checked the 526 unmatched knot rows and 416 unmatched color rows. Their origins remain unresolved. |
 | E01 | [Exploratory reproduction](experiments/E01.md) | A known relationship is sensitive to transcription and damage. Exclude Puruchuco from independent testing. |
@@ -43,6 +44,8 @@
 **2026-12-23** · [E18](experiments/E18.md) addressed [issue #29](https://github.com/storozhukkk/khipu-research/issues/29). The combined rule predicted 2,277 of 3,159 full color codes in E05's groups. With equal weights for records within sites and for sites overall, it scored 62.13% against 59.26% for transition. SQL reproduced the forecast and report on these same observations.
 
 **2026-12-23** · [E19](experiments/E19.md) addressed [issue #37](https://github.com/storozhukkk/khipu-research/issues/37). Slot and previous color predicted 334 of 3,159 targets from other families at the same site and 402 from other sites. Copying got 1,594 right. The combined rule lost even on targets with matching group lengths in training. A raw SQL check reproduced all 13 forecast sets.
+
+**2026-12-23** · [E21](experiments/E21.md) addressed [issue #39](https://github.com/storozhukkk/khipu-research/issues/39). Of 587 distinct combinations of family and three-cord sequence, 39 recurred in at least two other families. Equal family weights gave 24.67% against 24.32% preserving adjacent pairs. A second S01 calculation verified all 1,497 shuffles.
 
 **2026-12-22** · [E02](experiments/E02.md) tested a first-block color mapping on later groups. Six of eight pairs supplied scorable positions across four families. A separate S01 calculation agreed. These reused records leave the blind-test milestone unchanged.
 

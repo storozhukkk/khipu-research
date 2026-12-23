@@ -1,0 +1,613 @@
+{
+  "controls": {
+    "pair": {
+      "changed_positions": 314923,
+      "lengths": {
+        "2": {
+          "adjusted": 1,
+          "changed_draws": 0,
+          "gain_pp": 0.0,
+          "lower": 0.38529915,
+          "mean": 0.38529915,
+          "p": 1.0,
+          "ties_or_above": 499,
+          "upper": 0.38529915
+        },
+        "3": {
+          "adjusted": 1,
+          "changed_draws": 499,
+          "gain_pp": 0.35022052,
+          "lower": 0.23883173,
+          "mean": 0.24322116,
+          "p": 0.2,
+          "ties_or_above": 99,
+          "upper": 0.25231668
+        },
+        "4": {
+          "adjusted": 1,
+          "changed_draws": 499,
+          "gain_pp": -0.42943597,
+          "lower": 0.20787572,
+          "mean": 0.20823685,
+          "p": 0.992,
+          "ties_or_above": 495,
+          "upper": 0.20877135
+        },
+        "5": {
+          "adjusted": 0.024,
+          "changed_draws": 499,
+          "gain_pp": 0.11552581,
+          "lower": 0.14286374,
+          "mean": 0.14321045,
+          "p": 0.002,
+          "ties_or_above": 0,
+          "upper": 0.14366046
+        }
+      },
+      "max_changed": 718,
+      "min_changed": 541,
+      "movable": 180,
+      "pools": 1236
+    },
+    "palette": {
+      "changed_positions": 794903,
+      "lengths": {
+        "2": {
+          "adjusted": 1,
+          "changed_draws": 499,
+          "gain_pp": -0.22901631,
+          "lower": 0.35027696,
+          "mean": 0.38758932,
+          "p": 0.558,
+          "ties_or_above": 278,
+          "upper": 0.42129481
+        },
+        "3": {
+          "adjusted": 1,
+          "changed_draws": 499,
+          "gain_pp": 1.52142543,
+          "lower": 0.21239527,
+          "mean": 0.23150911,
+          "p": 0.086,
+          "ties_or_above": 42,
+          "upper": 0.25228832
+        },
+        "4": {
+          "adjusted": 0.048,
+          "changed_draws": 499,
+          "gain_pp": 2.69408406,
+          "lower": 0.15535654,
+          "mean": 0.17700165,
+          "p": 0.004,
+          "ties_or_above": 1,
+          "upper": 0.19794435
+        },
+        "5": {
+          "adjusted": 0.288,
+          "changed_draws": 499,
+          "gain_pp": 0.4110458,
+          "lower": 0.13861816,
+          "mean": 0.14025525,
+          "p": 0.024,
+          "ties_or_above": 11,
+          "upper": 0.14424677
+        }
+      },
+      "max_changed": 1657,
+      "min_changed": 1522,
+      "movable": 500,
+      "pools": 662
+    },
+    "slot": {
+      "changed_positions": 629924,
+      "lengths": {
+        "2": {
+          "adjusted": 1,
+          "changed_draws": 499,
+          "gain_pp": 0.76306679,
+          "lower": 0.35700572,
+          "mean": 0.37766849,
+          "p": 0.182,
+          "ties_or_above": 90,
+          "upper": 0.39851523
+        },
+        "3": {
+          "adjusted": 0.024,
+          "changed_draws": 499,
+          "gain_pp": 3.68994752,
+          "lower": 0.18451924,
+          "mean": 0.20982389,
+          "p": 0.002,
+          "ties_or_above": 0,
+          "upper": 0.23322255
+        },
+        "4": {
+          "adjusted": 0.024,
+          "changed_draws": 499,
+          "gain_pp": 7.95666612,
+          "lower": 0.10014297,
+          "mean": 0.12437583,
+          "p": 0.002,
+          "ties_or_above": 0,
+          "upper": 0.15803659
+        },
+        "5": {
+          "adjusted": 0.024,
+          "changed_draws": 499,
+          "gain_pp": 8.23331357,
+          "lower": 0.0520949,
+          "mean": 0.06203257,
+          "p": 0.002,
+          "ties_or_above": 0,
+          "upper": 0.08710834
+        }
+      },
+      "max_changed": 1329,
+      "min_changed": 1191,
+      "movable": 434,
+      "pools": 764
+    }
+  },
+  "coverage": {
+    "excluded": {
+      "blank_or_unknown": 3,
+      "broken_or_cut": 926,
+      "irregular_slots": 5,
+      "missing_or_multiple": 63,
+      "short_or_no_cluster": 602,
+      "size_seen_once": 184
+    },
+    "groups": 2445,
+    "records": 213
+  },
+  "draws_per_control": 499,
+  "forecast_sha256": "1debf34a37142b82c0c268227b476cefc40c6683b5015f688044b64c88f85940",
+  "hardest": {
+    "distinct": 6,
+    "families": 1,
+    "family": "KH0437",
+    "hits": 0,
+    "rate": 0.0,
+    "windows": 6
+  },
+  "joined_L": {
+    "2": {
+      "distinct": 479,
+      "families": 26,
+      "hits": 77,
+      "rate": 0.36165681,
+      "windows": 3159
+    },
+    "3": {
+      "distinct": 586,
+      "families": 26,
+      "hits": 38,
+      "rate": 0.21775119,
+      "windows": 2497
+    },
+    "4": {
+      "distinct": 551,
+      "families": 23,
+      "hits": 20,
+      "rate": 0.16933129,
+      "windows": 1835
+    },
+    "5": {
+      "distinct": 485,
+      "families": 19,
+      "hits": 12,
+      "rate": 0.09933232,
+      "windows": 1405
+    }
+  },
+  "largest": {
+    "family": "L",
+    "windows": 846,
+    "without": {
+      "2": {
+        "distinct": 317,
+        "families": 26,
+        "hits": 62,
+        "rate": 0.38328988,
+        "windows": 2200
+      },
+      "3": {
+        "distinct": 327,
+        "families": 26,
+        "hits": 21,
+        "rate": 0.21428532,
+        "windows": 1651
+      },
+      "4": {
+        "distinct": 262,
+        "families": 23,
+        "hits": 16,
+        "rate": 0.18337427,
+        "windows": 1102
+      },
+      "5": {
+        "distinct": 196,
+        "families": 19,
+        "hits": 11,
+        "rate": 0.15160092,
+        "windows": 770
+      }
+    }
+  },
+  "mixed": {
+    "2": {
+      "distinct": 393,
+      "families": 22,
+      "hits": 40,
+      "rate": 0.19046996,
+      "windows": 1565
+    },
+    "3": {
+      "distinct": 527,
+      "families": 22,
+      "hits": 16,
+      "rate": 0.03779671,
+      "windows": 1413
+    },
+    "4": {
+      "distinct": 498,
+      "families": 20,
+      "hits": 0,
+      "rate": 0.0,
+      "windows": 1049
+    },
+    "5": {
+      "distinct": 442,
+      "families": 17,
+      "hits": 0,
+      "rate": 0.0,
+      "windows": 819
+    }
+  },
+  "omit_triple_rates": {
+    "I": 0.2554278,
+    "J": 0.25346548,
+    "KH0042": 0.24522372,
+    "KH0088": 0.24980247,
+    "KH0109": 0.23698196,
+    "KH0258": 0.21775119,
+    "KH0407": 0.23683403,
+    "KH0432": 0.23683403,
+    "KH0437": 0.25621273,
+    "KH0446": 0.24852042,
+    "KH0460": 0.21775119,
+    "KH0463": 0.25621273,
+    "KH0483": 0.21775119,
+    "KH0499": 0.24484685,
+    "KH0500": 0.23757641,
+    "KH0508": 0.25071822,
+    "KH0537": 0.25621273,
+    "KH0546": 0.25621273,
+    "KH0549": 0.25621273,
+    "KH0555": 0.25621273,
+    "KH0557": 0.25621273,
+    "KH0563": 0.25621273,
+    "KH0564": 0.21775119,
+    "L": 0.21428532,
+    "P": 0.25099587,
+    "U": 0.24333693,
+    "VA": 0.2530076
+  },
+  "outcome": "negative",
+  "positions": 3821,
+  "primary": {
+    "2": {
+      "distinct": 480,
+      "families": 27,
+      "hits": 78,
+      "rate": 0.38529915,
+      "windows": 3159
+    },
+    "3": {
+      "distinct": 587,
+      "families": 27,
+      "hits": 39,
+      "rate": 0.24672337,
+      "windows": 2497
+    },
+    "4": {
+      "distinct": 552,
+      "families": 24,
+      "hits": 21,
+      "rate": 0.20394249,
+      "windows": 1835
+    },
+    "5": {
+      "distinct": 486,
+      "families": 20,
+      "hits": 13,
+      "rate": 0.1443657,
+      "windows": 1405
+    }
+  },
+  "shape": {
+    "2": {
+      "distinct": 40,
+      "families": 27,
+      "hits": 40,
+      "rate": 1.0,
+      "windows": 3159
+    },
+    "3": {
+      "distinct": 64,
+      "families": 27,
+      "hits": 64,
+      "rate": 1.0,
+      "windows": 2497
+    },
+    "4": {
+      "distinct": 98,
+      "families": 24,
+      "hits": 98,
+      "rate": 1.0,
+      "windows": 1835
+    },
+    "5": {
+      "distinct": 150,
+      "families": 20,
+      "hits": 109,
+      "rate": 0.94291928,
+      "windows": 1405
+    }
+  },
+  "sites": {
+    "Ica": {
+      "family": {
+        "2": {
+          "distinct": 114,
+          "families": 5,
+          "hits": 13,
+          "rate": 0.43975799,
+          "windows": 798
+        },
+        "3": {
+          "distinct": 125,
+          "families": 5,
+          "hits": 7,
+          "rate": 0.31658163,
+          "windows": 645
+        },
+        "4": {
+          "distinct": 116,
+          "families": 5,
+          "hits": 7,
+          "rate": 0.3489899,
+          "windows": 492
+        },
+        "5": {
+          "distinct": 95,
+          "families": 4,
+          "hits": 4,
+          "rate": 0.26751208,
+          "windows": 364
+        }
+      },
+      "withheld": {
+        "2": {
+          "distinct": 114,
+          "families": 5,
+          "hits": 13,
+          "rate": 0.43975799,
+          "windows": 798
+        },
+        "3": {
+          "distinct": 125,
+          "families": 5,
+          "hits": 5,
+          "rate": 0.21658163,
+          "windows": 645
+        },
+        "4": {
+          "distinct": 116,
+          "families": 5,
+          "hits": 5,
+          "rate": 0.21565657,
+          "windows": 492
+        },
+        "5": {
+          "distinct": 95,
+          "families": 4,
+          "hits": 4,
+          "rate": 0.26751208,
+          "windows": 364
+        }
+      }
+    },
+    "Incahuasi": {
+      "family": {
+        "2": {
+          "distinct": 86,
+          "families": 5,
+          "hits": 24,
+          "rate": 0.29706349,
+          "windows": 482
+        },
+        "3": {
+          "distinct": 89,
+          "families": 5,
+          "hits": 11,
+          "rate": 0.15674603,
+          "windows": 338
+        },
+        "4": {
+          "distinct": 53,
+          "families": 4,
+          "hits": 4,
+          "rate": 0.07633929,
+          "windows": 194
+        },
+        "5": {
+          "distinct": 29,
+          "families": 4,
+          "hits": 2,
+          "rate": 0.02777778,
+          "windows": 139
+        }
+      },
+      "withheld": {
+        "2": {
+          "distinct": 86,
+          "families": 5,
+          "hits": 15,
+          "rate": 0.17630952,
+          "windows": 482
+        },
+        "3": {
+          "distinct": 89,
+          "families": 5,
+          "hits": 7,
+          "rate": 0.06137566,
+          "windows": 338
+        },
+        "4": {
+          "distinct": 53,
+          "families": 4,
+          "hits": 2,
+          "rate": 0.015625,
+          "windows": 194
+        },
+        "5": {
+          "distinct": 29,
+          "families": 4,
+          "hits": 2,
+          "rate": 0.02777778,
+          "windows": 139
+        }
+      }
+    },
+    "Leymebamba": {
+      "family": {
+        "2": {
+          "distinct": 164,
+          "families": 2,
+          "hits": 11,
+          "rate": 0.53067485,
+          "windows": 983
+        },
+        "3": {
+          "distinct": 261,
+          "families": 2,
+          "hits": 9,
+          "rate": 0.51538462,
+          "windows": 867
+        },
+        "4": {
+          "distinct": 291,
+          "families": 2,
+          "hits": 4,
+          "rate": 0.50517241,
+          "windows": 751
+        },
+        "5": {
+          "distinct": 291,
+          "families": 2,
+          "hits": 3,
+          "rate": 0.50344828,
+          "windows": 650
+        }
+      },
+      "withheld": {
+        "2": {
+          "distinct": 164,
+          "families": 2,
+          "hits": 11,
+          "rate": 0.53067485,
+          "windows": 983
+        },
+        "3": {
+          "distinct": 261,
+          "families": 2,
+          "hits": 9,
+          "rate": 0.51538462,
+          "windows": 867
+        },
+        "4": {
+          "distinct": 291,
+          "families": 2,
+          "hits": 4,
+          "rate": 0.50517241,
+          "windows": 751
+        },
+        "5": {
+          "distinct": 291,
+          "families": 2,
+          "hits": 3,
+          "rate": 0.50344828,
+          "windows": 650
+        }
+      }
+    },
+    "Pachacamac": {
+      "family": {
+        "2": {
+          "distinct": 120,
+          "families": 16,
+          "hits": 31,
+          "rate": 0.36584821,
+          "windows": 896
+        },
+        "3": {
+          "distinct": 115,
+          "families": 16,
+          "hits": 13,
+          "rate": 0.21406926,
+          "windows": 647
+        },
+        "4": {
+          "distinct": 94,
+          "families": 14,
+          "hits": 6,
+          "rate": 0.13718821,
+          "windows": 398
+        },
+        "5": {
+          "distinct": 72,
+          "families": 11,
+          "hits": 4,
+          "rate": 0.0758658,
+          "windows": 252
+        }
+      },
+      "withheld": {
+        "2": {
+          "distinct": 120,
+          "families": 16,
+          "hits": 24,
+          "rate": 0.30855655,
+          "windows": 896
+        },
+        "3": {
+          "distinct": 115,
+          "families": 16,
+          "hits": 13,
+          "rate": 0.21406926,
+          "windows": 647
+        },
+        "4": {
+          "distinct": 94,
+          "families": 14,
+          "hits": 6,
+          "rate": 0.13718821,
+          "windows": 398
+        },
+        "5": {
+          "distinct": 72,
+          "families": 11,
+          "hits": 4,
+          "rate": 0.0758658,
+          "windows": 252
+        }
+      }
+    }
+  },
+  "triple_families": {
+    "all_hits": 4,
+    "no_hits": 8,
+    "single_type_hits": 3
+  }
+}
