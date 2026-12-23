@@ -26,6 +26,8 @@
 
 ## Updates
 
+**2026-12-23** · [UR068 source review](docs/ur068-review.md) for [issue #26](https://github.com/storozhukkk/khipu-research/issues/26). All four E14 positions can be located in the catalogues. None could be traced to both the end and knot area in independent evidence we could inspect. Check the Puruchuco sampling photographs for museum object T-3467 if access becomes available.
+
 **2026-12-23** · [E09](experiments/E09.md) follows [issue #6](https://github.com/storozhukkk/khipu-research/issues/6). The published Puruchuco alignment retained a lower bound of 24/40. The highest shifted upper bound was 18/40. Requiring knotted ends for all fixed readings produced overlapping ranges.
 
 **2026-12-23** · [E07](experiments/E07.md) addresses [issue #5](https://github.com/storozhukkk/khipu-research/issues/5). The same 3,978 distinct readings yield C/W of 0.709 pooled and 0.908 with equal accession weights. Direct SQL confirmed the result. The blind test still needs independent material.

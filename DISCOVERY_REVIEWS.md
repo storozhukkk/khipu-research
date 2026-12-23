@@ -72,6 +72,10 @@ Five same-object primary-cord matches and two knot-cluster count discrepancies d
 
 [E16](experiments/E16.md) rejected the forecast that a reversal at E14's 13-unit cap would require changing a majority of 29 adjustable cords. Eleven changes can tie and twelve can win by one. At most ten preserve a strict lead. The same thresholds hold with UR067 p13 adjustable. The raw recount agrees. This counts simultaneous hypothetical changes across one family. E14's inspection options and the exclusion from blind testing stand.
 
+## 2026-12-23 · E14, independent sources for UR068
+
+The [source review](docs/ur068-review.md) established the museum identity and four catalogue addresses. No inspected independent source established the counting direction, attachment and condition of both relevant areas for any of the four. The [observation sheet](experiments/E14-inspection.md) stays blank. Reassess each position separately if a documented firsthand description or an authorized sequence of views establishes that correspondence.
+
 ## When evidence changes
 
 Record four distinct events separately. First, a pattern is observed. Next, a rule specified in advance succeeds on hidden answers. It then transfers to independent families. Finally, external evidence rules out the leading alternative. A second calculation on the same transcription verifies the computation.
