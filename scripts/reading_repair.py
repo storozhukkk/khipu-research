@@ -135,15 +135,15 @@ def candidates(seq, partner):
                 continue
             f = (freq[y] + 1) / freq[v]
             d = sums[i, y - v]
-            t, l = support(home, left, v, right, y, exclude=1)
+            t, local_sides = support(home, left, v, right, y, exclude=1)
             p, q = support(forward, left, v, right, y)
             r, s = support(backward, left, v, right, y)
             yield i + 1, v, y, {
                 "frequency": (0, 0, f),
                 "arithmetic": (d, 0, f),
-                "local": (d + t, l, f),
-                "paired": (d + t + p, l + q, f),
-                "reversed": (d + t + r, l + s, f),
+                "local": (d + t, local_sides, f),
+                "paired": (d + t + p, local_sides + q, f),
+                "reversed": (d + t + r, local_sides + s, f),
             }
 
 
