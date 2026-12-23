@@ -1,0 +1,702 @@
+{
+  "coverage": {
+    "excluded": {
+      "blank_or_unknown": 3,
+      "broken_or_cut": 926,
+      "irregular_slots": 5,
+      "missing_or_multiple": 63,
+      "short_or_no_cluster": 602,
+      "size_seen_once": 184
+    },
+    "groups": 2445,
+    "records": 213
+  },
+  "family": {
+    "balanced": {
+      "best": "copy",
+      "combined": 0.15767519,
+      "combined_fallback": 0.29216885,
+      "copy": 0.50721526,
+      "frequency": 0.13458453,
+      "gain_pp": -34.95400632,
+      "slot": 0.11428767,
+      "supported": 0.53776379,
+      "transition": 0.15635639,
+      "transition_fallback": 0.22759581
+    },
+    "counterexample": {
+      "best": "copy",
+      "combined": 0.0,
+      "combined_fallback": 0.93333333,
+      "copy": 1.0,
+      "counts": {
+        "combined": 0,
+        "combined_fallback": 14,
+        "copy": 15,
+        "frequency": 0,
+        "groups": 3,
+        "positions": 15,
+        "slot": 0,
+        "supported": 15,
+        "transition": 0,
+        "transition_fallback": 10
+      },
+      "frequency": 0.0,
+      "gain_pp": -100.0,
+      "kh": "KH0109",
+      "site": "Pachacamac",
+      "slot": 0.0,
+      "supported": 1.0,
+      "transition": 0.0,
+      "transition_fallback": 0.66666667
+    },
+    "counts": {
+      "combined": 334,
+      "combined_fallback": 641,
+      "copy": 1594,
+      "frequency": 343,
+      "groups": 662,
+      "positions": 3159,
+      "slot": 288,
+      "supported": 1189,
+      "transition": 286,
+      "transition_fallback": 497
+    },
+    "omit_gain_pp": {
+      "Ica": -30.5122169,
+      "Incahuasi": -37.10789734,
+      "Leymebamba": -33.46723866,
+      "Pachacamac": -38.72867238
+    },
+    "passes": false,
+    "post_hoc_label_ceiling": {
+      "balanced": 0.32149636,
+      "positions": 689
+    },
+    "records": 79,
+    "sensitivity": {
+      "joined_L": {
+        "balanced": {
+          "best": "copy",
+          "combined": 0.15767519,
+          "combined_fallback": 0.26842854,
+          "copy": 0.50721526,
+          "frequency": 0.13458453,
+          "gain_pp": -34.95400632,
+          "slot": 0.11428767,
+          "supported": 0.51402348,
+          "transition": 0.15635639,
+          "transition_fallback": 0.2038555
+        },
+        "counts": {
+          "combined": 334,
+          "combined_fallback": 593,
+          "copy": 1594,
+          "frequency": 343,
+          "groups": 662,
+          "positions": 3159,
+          "slot": 288,
+          "supported": 1141,
+          "transition": 286,
+          "transition_fallback": 449
+        },
+        "records": 79
+      },
+      "without_I": {
+        "balanced": {
+          "best": "copy",
+          "combined": 0.11293119,
+          "combined_fallback": 0.24753027,
+          "copy": 0.5581762,
+          "frequency": 0.1291379,
+          "gain_pp": -44.52450151,
+          "slot": 0.10884105,
+          "supported": 0.4411372,
+          "transition": 0.10494027,
+          "transition_fallback": 0.18608904
+        },
+        "counts": {
+          "combined": 297,
+          "combined_fallback": 545,
+          "copy": 1232,
+          "frequency": 336,
+          "groups": 529,
+          "positions": 2489,
+          "slot": 282,
+          "supported": 1051,
+          "transition": 244,
+          "transition_fallback": 403
+        },
+        "records": 65
+      },
+      "without_L": {
+        "balanced": {
+          "best": "copy",
+          "combined": 0.15767519,
+          "combined_fallback": 0.26842854,
+          "copy": 0.65867948,
+          "frequency": 0.13458453,
+          "gain_pp": -50.100429,
+          "slot": 0.11428767,
+          "supported": 0.51402348,
+          "transition": 0.15635639,
+          "transition_fallback": 0.2038555
+        },
+        "counts": {
+          "combined": 334,
+          "combined_fallback": 593,
+          "copy": 1148,
+          "frequency": 343,
+          "groups": 549,
+          "positions": 2200,
+          "slot": 288,
+          "supported": 1141,
+          "transition": 286,
+          "transition_fallback": 449
+        },
+        "records": 68
+      },
+      "without_P": {
+        "balanced": {
+          "best": "copy",
+          "combined": 0.14633296,
+          "combined_fallback": 0.32038714,
+          "copy": 0.48894811,
+          "frequency": 0.11292976,
+          "gain_pp": -34.26151449,
+          "slot": 0.11114078,
+          "supported": 0.55584122,
+          "transition": 0.14729341,
+          "transition_fallback": 0.23967447
+        },
+        "counts": {
+          "combined": 181,
+          "combined_fallback": 488,
+          "copy": 1414,
+          "frequency": 139,
+          "groups": 496,
+          "positions": 2588,
+          "slot": 139,
+          "supported": 758,
+          "transition": 186,
+          "transition_fallback": 390
+        },
+        "records": 65
+      },
+      "without_U": {
+        "balanced": {
+          "best": "copy",
+          "combined": 0.10081225,
+          "combined_fallback": 0.24866593,
+          "copy": 0.49584226,
+          "frequency": 0.07661775,
+          "gain_pp": -39.50300092,
+          "slot": 0.05958266,
+          "supported": 0.43292169,
+          "transition": 0.10799678,
+          "transition_fallback": 0.20702818
+        },
+        "counts": {
+          "combined": 244,
+          "combined_fallback": 475,
+          "copy": 1329,
+          "frequency": 252,
+          "groups": 544,
+          "positions": 2766,
+          "slot": 199,
+          "supported": 921,
+          "transition": 197,
+          "transition_fallback": 376
+        },
+        "records": 65
+      },
+      "without_kh0237": {
+        "balanced": {
+          "best": "copy",
+          "combined": 0.15767519,
+          "combined_fallback": 0.29432706,
+          "copy": 0.49745648,
+          "frequency": 0.13458453,
+          "gain_pp": -33.97812832,
+          "slot": 0.11428767,
+          "supported": 0.539922,
+          "transition": 0.15635639,
+          "transition_fallback": 0.22975402
+        },
+        "counts": {
+          "combined": 334,
+          "combined_fallback": 641,
+          "copy": 1510,
+          "frequency": 343,
+          "groups": 655,
+          "positions": 3057,
+          "slot": 288,
+          "supported": 1189,
+          "transition": 286,
+          "transition_fallback": 497
+        },
+        "records": 78
+      }
+    },
+    "sites": {
+      "Ica": {
+        "best": "copy",
+        "combined": 0.17897603,
+        "combined_fallback": 0.17855429,
+        "copy": 0.66176978,
+        "counts": {
+          "combined": 37,
+          "combined_fallback": 96,
+          "copy": 474,
+          "frequency": 7,
+          "groups": 153,
+          "positions": 798,
+          "slot": 6,
+          "supported": 138,
+          "transition": 42,
+          "transition_fallback": 94
+        },
+        "frequency": 0.02178649,
+        "gain_pp": -48.27937457,
+        "records": 18,
+        "slot": 0.02178649,
+        "supported": 0.38650636,
+        "transition": 0.20566449,
+        "transition_fallback": 0.16602705
+      },
+      "Incahuasi": {
+        "best": "copy",
+        "combined": 0.23459462,
+        "combined_fallback": 0.52001165,
+        "copy": 0.51951795,
+        "counts": {
+          "combined": 91,
+          "combined_fallback": 193,
+          "copy": 303,
+          "frequency": 91,
+          "groups": 144,
+          "positions": 482,
+          "slot": 90,
+          "supported": 300,
+          "transition": 94,
+          "transition_fallback": 141
+        },
+        "frequency": 0.23186708,
+        "gain_pp": -28.49233327,
+        "records": 19,
+        "slot": 0.2259629,
+        "supported": 0.80451128,
+        "transition": 0.23258128,
+        "transition_fallback": 0.37484195
+      },
+      "Leymebamba": {
+        "best": "copy",
+        "combined": 0.0,
+        "combined_fallback": 0.09496124,
+        "copy": 0.39414309,
+        "counts": {
+          "combined": 0,
+          "combined_fallback": 48,
+          "copy": 470,
+          "frequency": 0,
+          "groups": 116,
+          "positions": 983,
+          "slot": 0,
+          "supported": 48,
+          "transition": 0,
+          "transition_fallback": 48
+        },
+        "frequency": 0.0,
+        "gain_pp": -39.4143093,
+        "records": 12,
+        "slot": 0.0,
+        "supported": 0.09496124,
+        "transition": 0.0,
+        "transition_fallback": 0.09496124
+      },
+      "Pachacamac": {
+        "best": "copy",
+        "combined": 0.21713012,
+        "combined_fallback": 0.37514821,
+        "copy": 0.4534302,
+        "counts": {
+          "combined": 206,
+          "combined_fallback": 304,
+          "copy": 347,
+          "frequency": 245,
+          "groups": 249,
+          "positions": 896,
+          "slot": 192,
+          "supported": 703,
+          "transition": 150,
+          "transition_fallback": 214
+        },
+        "frequency": 0.28468452,
+        "gain_pp": -23.63000814,
+        "records": 30,
+        "slot": 0.2094013,
+        "supported": 0.86507629,
+        "transition": 0.18717979,
+        "transition_fallback": 0.27455298
+      }
+    },
+    "supported_only": {
+      "balanced": {
+        "best": "copy",
+        "combined": 0.21386212,
+        "combined_fallback": 0.67857543,
+        "copy": 0.55462996,
+        "frequency": 0.1604286,
+        "gain_pp": -34.07678375,
+        "slot": 0.13776379,
+        "supported": 1.0,
+        "transition": 0.22161774,
+        "transition_fallback": 0.59525615
+      },
+      "counts": {
+        "combined": 334,
+        "combined_fallback": 641,
+        "copy": 449,
+        "frequency": 343,
+        "groups": 392,
+        "positions": 1189,
+        "slot": 288,
+        "supported": 1189,
+        "transition": 286,
+        "transition_fallback": 497
+      },
+      "records": 55
+    }
+  },
+  "forecast_sha256": "6a12478627f10acadd3cf9f7340b7329361edfa8a3eb124d2b6ac45ff5590140",
+  "site": {
+    "balanced": {
+      "best": "copy",
+      "combined": 0.21238339,
+      "combined_fallback": 0.41073637,
+      "copy": 0.50721526,
+      "frequency": 0.14709138,
+      "gain_pp": -29.48318687,
+      "slot": 0.07664215,
+      "supported": 0.96281336,
+      "transition": 0.25049091,
+      "transition_fallback": 0.33874179
+    },
+    "counterexample": {
+      "best": "copy",
+      "combined": 0.0,
+      "combined_fallback": 1.0,
+      "copy": 1.0,
+      "counts": {
+        "combined": 0,
+        "combined_fallback": 54,
+        "copy": 54,
+        "frequency": 0,
+        "groups": 6,
+        "positions": 54,
+        "slot": 0,
+        "supported": 54,
+        "transition": 0,
+        "transition_fallback": 54
+      },
+      "frequency": 0.0,
+      "gain_pp": -100.0,
+      "kh": "KH0137",
+      "site": "Ica",
+      "slot": 0.0,
+      "supported": 1.0,
+      "transition": 0.0,
+      "transition_fallback": 1.0
+    },
+    "counts": {
+      "combined": 402,
+      "combined_fallback": 1586,
+      "copy": 1594,
+      "frequency": 260,
+      "groups": 662,
+      "positions": 3159,
+      "slot": 151,
+      "supported": 2763,
+      "transition": 433,
+      "transition_fallback": 1196
+    },
+    "omit_gain_pp": {
+      "Ica": -24.7480055,
+      "Incahuasi": -28.70776408,
+      "Leymebamba": -32.32207836,
+      "Pachacamac": -32.15489956
+    },
+    "passes": false,
+    "post_hoc_label_ceiling": {
+      "balanced": 0.62286234,
+      "positions": 1504
+    },
+    "records": 79,
+    "sensitivity": {
+      "without_I": {
+        "balanced": {
+          "best": "copy",
+          "combined": 0.19629927,
+          "combined_fallback": 0.35502555,
+          "copy": 0.5581762,
+          "frequency": 0.11167201,
+          "gain_pp": -36.18769288,
+          "slot": 0.07681849,
+          "supported": 0.93460534,
+          "transition": 0.2711368,
+          "transition_fallback": 0.2863202
+        },
+        "counts": {
+          "combined": 294,
+          "combined_fallback": 1084,
+          "copy": 1232,
+          "frequency": 204,
+          "groups": 529,
+          "positions": 2489,
+          "slot": 138,
+          "supported": 2019,
+          "transition": 287,
+          "transition_fallback": 857
+        },
+        "records": 65
+      },
+      "without_L": {
+        "balanced": {
+          "best": "copy",
+          "combined": 0.41587044,
+          "combined_fallback": 0.36826712,
+          "copy": 0.65867948,
+          "frequency": 0.31343171,
+          "gain_pp": -24.28090398,
+          "slot": 0.2940389,
+          "supported": 0.97349518,
+          "transition": 0.41389374,
+          "transition_fallback": 0.30945314
+        },
+        "counts": {
+          "combined": 322,
+          "combined_fallback": 1199,
+          "copy": 1148,
+          "frequency": 209,
+          "groups": 549,
+          "positions": 2200,
+          "slot": 143,
+          "supported": 2034,
+          "transition": 370,
+          "transition_fallback": 976
+        },
+        "records": 68
+      },
+      "without_P": {
+        "balanced": {
+          "best": "copy",
+          "combined": 0.20419022,
+          "combined_fallback": 0.41921355,
+          "copy": 0.48894811,
+          "frequency": 0.15969131,
+          "gain_pp": -28.47578926,
+          "slot": 0.08274358,
+          "supported": 0.95387202,
+          "transition": 0.25817493,
+          "transition_fallback": 0.35337588
+        },
+        "counts": {
+          "combined": 321,
+          "combined_fallback": 1213,
+          "copy": 1414,
+          "frequency": 218,
+          "groups": 496,
+          "positions": 2588,
+          "slot": 126,
+          "supported": 1992,
+          "transition": 396,
+          "transition_fallback": 972
+        },
+        "records": 65
+      },
+      "without_U": {
+        "balanced": {
+          "best": "copy",
+          "combined": 0.16233014,
+          "combined_fallback": 0.4972003,
+          "copy": 0.49584226,
+          "frequency": 0.10880226,
+          "gain_pp": -33.35121229,
+          "slot": 0.05235993,
+          "supported": 0.96281336,
+          "transition": 0.22060259,
+          "transition_fallback": 0.42324611
+        },
+        "counts": {
+          "combined": 253,
+          "combined_fallback": 1502,
+          "copy": 1329,
+          "frequency": 151,
+          "groups": 544,
+          "positions": 2766,
+          "slot": 101,
+          "supported": 2370,
+          "transition": 326,
+          "transition_fallback": 1171
+        },
+        "records": 65
+      },
+      "without_kh0237": {
+        "balanced": {
+          "best": "copy",
+          "combined": 0.21657607,
+          "combined_fallback": 0.41724646,
+          "copy": 0.49745648,
+          "frequency": 0.15038123,
+          "gain_pp": -28.08804077,
+          "slot": 0.07955169,
+          "supported": 0.98216003,
+          "transition": 0.25477286,
+          "transition_fallback": 0.34351896
+        },
+        "counts": {
+          "combined": 402,
+          "combined_fallback": 1586,
+          "copy": 1510,
+          "frequency": 260,
+          "groups": 655,
+          "positions": 3057,
+          "slot": 151,
+          "supported": 2763,
+          "transition": 433,
+          "transition_fallback": 1196
+        },
+        "records": 78
+      }
+    },
+    "sites": {
+      "Ica": {
+        "best": "copy",
+        "combined": 0.22488247,
+        "combined_fallback": 0.56229791,
+        "copy": 0.66176978,
+        "counts": {
+          "combined": 68,
+          "combined_fallback": 660,
+          "copy": 474,
+          "frequency": 59,
+          "groups": 153,
+          "positions": 798,
+          "slot": 43,
+          "supported": 798,
+          "transition": 111,
+          "transition_fallback": 575
+        },
+        "frequency": 0.23878395,
+        "gain_pp": -43.68873101,
+        "records": 18,
+        "slot": 0.10738519,
+        "supported": 1.0,
+        "transition": 0.37217908,
+        "transition_fallback": 0.50902278
+      },
+      "Incahuasi": {
+        "best": "copy",
+        "combined": 0.2014234,
+        "combined_fallback": 0.40881628,
+        "copy": 0.51951795,
+        "counts": {
+          "combined": 134,
+          "combined_fallback": 182,
+          "copy": 303,
+          "frequency": 100,
+          "groups": 144,
+          "positions": 482,
+          "slot": 30,
+          "supported": 482,
+          "transition": 130,
+          "transition_fallback": 113
+        },
+        "frequency": 0.13744864,
+        "gain_pp": -31.80945525,
+        "records": 19,
+        "slot": 0.0464589,
+        "supported": 1.0,
+        "transition": 0.18812814,
+        "transition_fallback": 0.31236227
+      },
+      "Leymebamba": {
+        "best": "copy",
+        "combined": 0.18447797,
+        "combined_fallback": 0.28644409,
+        "copy": 0.39414309,
+        "counts": {
+          "combined": 87,
+          "combined_fallback": 342,
+          "copy": 470,
+          "frequency": 66,
+          "groups": 116,
+          "positions": 983,
+          "slot": 61,
+          "supported": 587,
+          "transition": 59,
+          "transition_fallback": 205
+        },
+        "frequency": 0.1447537,
+        "gain_pp": -20.96651241,
+        "records": 12,
+        "slot": 0.12801959,
+        "supported": 0.85125345,
+        "transition": 0.18840609,
+        "transition_fallback": 0.21019556
+      },
+      "Pachacamac": {
+        "best": "copy",
+        "combined": 0.23874971,
+        "combined_fallback": 0.38538719,
+        "copy": 0.4534302,
+        "counts": {
+          "combined": 113,
+          "combined_fallback": 402,
+          "copy": 347,
+          "frequency": 35,
+          "groups": 249,
+          "positions": 896,
+          "slot": 17,
+          "supported": 896,
+          "transition": 133,
+          "transition_fallback": 303
+        },
+        "frequency": 0.06737922,
+        "gain_pp": -21.46804883,
+        "records": 30,
+        "slot": 0.02470492,
+        "supported": 1.0,
+        "transition": 0.25325031,
+        "transition_fallback": 0.32338656
+      }
+    },
+    "supported_only": {
+      "balanced": {
+        "best": "copy",
+        "combined": 0.21839759,
+        "combined_fallback": 0.42991822,
+        "copy": 0.49263552,
+        "frequency": 0.15193188,
+        "gain_pp": -27.42379288,
+        "slot": 0.08098747,
+        "supported": 1.0,
+        "transition": 0.25520129,
+        "transition_fallback": 0.35025349
+      },
+      "counts": {
+        "combined": 402,
+        "combined_fallback": 1586,
+        "copy": 1324,
+        "frequency": 260,
+        "groups": 641,
+        "positions": 2763,
+        "slot": 151,
+        "supported": 2763,
+        "transition": 433,
+        "transition_fallback": 1196
+      },
+      "records": 78
+    }
+  }
+}

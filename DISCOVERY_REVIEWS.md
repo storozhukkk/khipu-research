@@ -12,6 +12,10 @@
 
 [E20](experiments/E20.md) missed both [forecast criteria](experiments/E20-plan.md). Color gained 0.72 percentage points of mean recall over layout and 67 of 99 group shuffles did at least as well. Keeping one instance per total per record reversed the gain. Exact color cells had training support for just 1,372 of 7,365 positions. Retain the negative result for this rule. Test transfer again only with documented families and report coverage before scoring.
 
+## 2026-12-23 · E19, T02
+
+[E19](experiments/E19.md) repeated the E18 task with entire families withheld. The combined rule trailed copying by 34.95 percentage points within sites and 29.48 when transferring between sites. Missing training lengths explain only part of the deficit. The [registered exclusions](experiments/E19-plan.md) and a second calculation from S01 left the decision unchanged. Preserve E18 as evidence about familiar objects. Use copying as a control on future records.
+
 ## 2026-12-23 · E18, T02
 
 [E18](experiments/E18.md) held out whole groups in E05's 79 records. Knowing the previous color improved balanced accuracy by 7.96 percentage points over slot alone. The gain over the strongest baseline was 2.87 points, below the [five-point forecast](experiments/E18-plan.md). Omitting one site at a time or excluding KH0237 left that decision unchanged. SQL recovered all five sets of predictions. Retain the within-record comparison and keep transfer to new objects open.
