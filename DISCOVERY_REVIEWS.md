@@ -28,6 +28,10 @@ The direct S01 calculation agreed. Hiding all later target color rows preserved 
 
 Five same-object primary-cord matches and two knot-cluster count discrepancies deserve source checks. We made no reassignment. E03 adds a constraint on joining this edition. It supplies no new objects for the blind-test milestone.
 
+## 2026-12-23 · E10, object keys and Open Quipu
+
+[E10](experiments/E10.md) recovered recorded object keys on 265/330 unmatched color IDs with 65 abstentions. The rule met the two frozen margins only in the full comparison and some sensitivity checks. Removing KH0083 left fewer than half covered. The six candidate objects from knots fall outside the seven with issued color predictions. Open Quipu Large inherits the main OKR file. Its object mappings supply no independent knot labels. Keep [E03](experiments/E03.md) and both cluster discrepancies open for a dated export and physical checks.
+
 ## 2026-12-23 · E08, Santa Valley No. 1
 
 [E08](experiments/E08.md) finds the four maps and 50 fixed addresses in [Aguiar's preprint](https://arxiv.org/html/2612.31802v1) conditional on the published reconstruction. Adding one branch fixes more rows in 2,831/2,862 synthetic trials under a one-disagreement allowance. Every exact map of the unaltered list still fits. This limits the gain to the ambiguity introduced by that allowance. A new reading of the handwritten counts could overturn the reconstruction. The experiment supplies no independent object or physical identification.

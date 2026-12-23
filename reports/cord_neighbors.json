@@ -1,0 +1,92 @@
+{
+  "color_objects": 7,
+  "colors": {
+    "agreement": {
+      "abstained": 65,
+      "correct": 265,
+      "errors": 0,
+      "issued": 265
+    },
+    "nearest": {
+      "abstained": 0,
+      "correct": 286,
+      "errors": 44,
+      "issued": 330
+    },
+    "passed": true,
+    "total": 330
+  },
+  "drop": {
+    "archive": {
+      "agreement": {
+        "abstained": 0,
+        "correct": 16,
+        "errors": 0,
+        "issued": 16
+      },
+      "nearest": {
+        "abstained": 0,
+        "correct": 16,
+        "errors": 0,
+        "issued": 16
+      },
+      "passed": true,
+      "removed": 0,
+      "total": 16
+    },
+    "gap": {
+      "agreement": {
+        "abstained": 28,
+        "correct": 265,
+        "errors": 0,
+        "issued": 265
+      },
+      "nearest": {
+        "abstained": 0,
+        "correct": 267,
+        "errors": 26,
+        "issued": 293
+      },
+      "passed": true,
+      "removed": [
+        3022752,
+        3022792
+      ],
+      "total": 293
+    },
+    "object": {
+      "agreement": {
+        "abstained": 26,
+        "correct": 21,
+        "errors": 0,
+        "issued": 21
+      },
+      "nearest": {
+        "abstained": 0,
+        "correct": 21,
+        "errors": 26,
+        "issued": 47
+      },
+      "passed": false,
+      "removed": 1000279,
+      "total": 47
+    }
+  },
+  "forecast_sha256": "7a2d161812c7cb88533b04aa7f2dd0ba7f391e852973358c42b588fa9c8acafd",
+  "knots": {
+    "abstained": 67,
+    "issued": 57,
+    "leads": {
+      "KH0049": 27,
+      "KH0058": 8,
+      "KH0491": 17,
+      "KH0506": 1,
+      "KH0517": 2,
+      "KH0577": 2
+    },
+    "overlap_objects": 0,
+    "total": 124
+  },
+  "missing_object": 17,
+  "unlabelled": 0
+}
