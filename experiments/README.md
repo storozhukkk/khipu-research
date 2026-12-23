@@ -10,6 +10,7 @@
 | [E04](E04.md) | Does one loop account for the shortfall on UR006? | Fixed test failed, conditional match after a marker skip | [Plan](E04-plan.md), [map](../reports/ur006.csv), [main calculation](../scripts/ur006.py) and [SQL recount](check_ur006.py) |
 | [E08](E08.md) | How often can we locate 50 of 53 Santa Valley rows? | 2,330/2,862 synthetic lists on one record | [Plan](E08-plan.md), [forecast](E08-forecast.csv), [calculation](../scripts/santa_alignment.py), [report](../reports/santa_alignment.json) and [raw recount](check_santa_alignment.py) |
 | [E06](E06.md) | Does pendant order distinguish the Ica sum? | Reproduced the one known match. Sorting recovers it too. | [Plan](E06-plan.md), [forecast](E06-forecast.csv), [search](../scripts/ica_sum.py), [report](../reports/ica_sum.json) and [raw recount](check_ica_sum.py) |
+| [E12](E12.md) | Which uncertain readings determine Puruchuco's lead? | Two extra unknowns permit a tie and three permit a loss. | [Plan](E12-plan.md), [forecast](E12-forecast.csv), [calculation](../scripts/puruchuco_alignment.py), [examples](../reports/puruchuco_alignment.json) and [raw recount](check_puruchuco_alignment.py) |
 
 [Plan template](PLAN.md) · [Open questions](../theories/current/README.md)
 

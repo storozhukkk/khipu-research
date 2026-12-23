@@ -59,6 +59,10 @@ Gary Urton describes the paired groups in [2001, pp. 135–140](https://doi.org/
 - David Bonilla, [Ica working paper](https://doi.org/10.5281/zenodo.25274104), [version 1.0 with annex](https://doi.org/10.5281/zenodo.25274105), 16 December 2026. The text carries CC BY 4.0. The source datasets retain their own terms. We used the question, published values and search definitions for comparison. This repository includes no copy of the paper or annex.
 - Ethnologisches Museum, Staatliche Museen zu Berlin, [V A 47096](https://id.smb.museum/object/43953) and [V A 44866 a](https://id.smb.museum/object/41723). We checked catalogue metadata via [KH0159](https://www.khipufieldguide.com/catalog/KH0159.html) and [KH0165](https://www.khipufieldguide.com/catalog/KH0165.html) on 22 December 2026. Links only. No images redistributed.
 
+### E12 · Puruchuco alignment
+
+2026-12-23 · [E12](experiments/E12.md) uses the Open Khipu Repository Team's S01 revision `4039ca5` under the [MIT notice and credits](THIRD_PARTY_NOTICES.md). Urton and Brezine's [2005 article](https://doi.org/10.1126/science.1113426) and Khosla's [§3.3](https://www.khipufieldguide.com/notebook/appendix/notebooks/12%20-%20Replicating%20Purucucho.html) provide context for the E01 windows. S05 G481 discusses potential duplicate descriptions of UR068. We retain a single transcription. E09 supplies the preservation rules and controls. Only derived results and hypothetical assignments are included.
+
 ## When a source changes
 
 The downloader leaves files with a different checksum untouched. Even a GitHub ZIP can change if the service repackages it. Preserve the old version and review the new contents, change log, terms and checksums separately. Give the new snapshot its own version in the manifest, document the differences and rerun the tests. If the original bytes are unavailable, mark the earlier result as awaiting reproduction.
