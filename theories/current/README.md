@@ -30,6 +30,8 @@ The [first source review](../../docs/t01-evidence.md) examined ten leads. It est
 
 **2026-12-23 · [E20](../../experiments/E20.md).** With color visible and numerical ranges hidden, adding color to site and layout gained 0.72 points of mean recall across 12 withheld blocks. Group shuffles matched or beat the gain in 67 of 99 trials. For new families, measure overlap in layouts and colors before opening totals.
 
+**2026-12-23 · [E21](../../experiments/E21.md).** Exact triples covered 24.67% of distinct types on average across families, against 24.32% after preserving adjacent pairs. No mixed four- or five-cord sequence occurred in three families. Test whether abstract equality patterns add information beyond the small number of possible shapes and local copying.
+
 **2026-12-23 · [E19](../../experiments/E19.md).** With whole families held out, the combined E18 rule scored 15.77% against 50.72% for copying the previous code. Among positions with a matching group length in training, copying still led by 34.08 points. Test whether a new rule can choose between copying and changing color on independently grouped records. Check full-code compatibility and keep related parts together before reading the answers.
 
 **2026-12-23 · [E18](../../experiments/E18.md).** In held-out groups on familiar records, slot and previous color beat slot alone by 7.96 points. The gain over the strongest baseline was 2.87 points. This fell short of the five-point forecast. In a future transfer test, include transitions learned within the target object among the controls whenever the previous target color is available.
