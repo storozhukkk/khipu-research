@@ -1,0 +1,56 @@
+name: Research proposal
+description: Suggest one distinct question, missing source, replication or material correction.
+title: "[Proposal] "
+labels: ["proposal"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Check the [roadmap](https://storozhukkk.github.io/khipu-research/#roadmap), [research log](https://github.com/storozhukkk/khipu-research/blob/main/LOG.md) and open and closed issues and PRs first. Keep unpublished readings, predictions, private correspondence and restricted materials out of this public form. A maintainer will assess the proposal before work begins.
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Contribution
+      options:
+        - New observation or source review
+        - Correction or counterexample
+        - Reproduction of a calculation
+        - Replication on independent evidence
+        - New research question
+    validations:
+      required: true
+  - type: textarea
+    id: gap
+    attributes:
+      label: What remains unresolved?
+      description: Link the closest prior result and explain precisely what it cannot tell us. Include an existing direction ID if available.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: What would this add?
+      description: Give the source, access conditions, known overlap and approximate independent sample, or a new control or error with an affected conclusion. Metadata only.
+    validations:
+      required: true
+  - type: textarea
+    id: decision
+    attributes:
+      label: Which decision could change?
+      description: Describe two explanations or outcomes, a check to distinguish them and how each result would affect the next step.
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: When would you stop?
+      description: Bound the search. Say what would justify returning if the evidence falls short.
+    validations:
+      required: true
+  - type: checkboxes
+    id: prior
+    attributes:
+      label: Before submitting
+      options:
+        - label: I checked related work and kept sensitive information and hidden answers out of this proposal.
+          required: true

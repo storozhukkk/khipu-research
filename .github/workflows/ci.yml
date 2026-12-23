@@ -3,7 +3,7 @@ name: Research checks
 on:
   pull_request:
     branches: [main]
-    types: [opened, synchronize, reopened, ready_for_review]
+    types: [opened, synchronize, reopened, ready_for_review, edited]
   push:
     branches: [main]
   schedule:
@@ -32,6 +32,10 @@ jobs:
     name: Repository and research records
     runs-on: ubuntu-24.04
     timeout-minutes: 8
+    permissions:
+      contents: read
+      issues: read
+      pull-requests: read
     env:
       PAGES_ARTIFACT: github-pages-${{ github.run_attempt }}
     outputs:
@@ -46,6 +50,24 @@ jobs:
       - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
         with:
           python-version: '3.11'
+      - name: Verify live approval for new experiments
+        if: github.event_name == 'pull_request' && github.repository == 'storozhukkk/khipu-research'
+        env:
+          BASE: ${{ github.event.pull_request.base.sha }}
+          HEAD: ${{ github.event.pull_request.head.sha }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          # A policy-only rollout needs no checker on the previous base. New studies do.
+          added=$(git diff --no-renames --name-only --diff-filter=A "$BASE...$HEAD" -- 'experiments/E*.json')
+          if [[ -n "$added" ]]; then
+            policy=$(mktemp -d)
+            mkdir -p "$policy/scripts/ci"
+            for script in history coordination approval; do
+              git show "$BASE:scripts/ci/$script.py" > "$policy/scripts/ci/$script.py"
+            done
+            # Only base code can import modules while the read token is present.
+            python -I "$policy/scripts/ci/approval.py"
+          fi
       - name: Check tracked files and generated pages
         run: |
           python scripts/ci/check_files.py
@@ -77,8 +99,9 @@ jobs:
       - name: Build and check the dashboard
         run: |
           node --check site/app.js
+          node --check site/locale.js
           python -m scripts.pages
-          for file in dist/pages/{index.html,style.css,app.js,mark.svg,data.json}; do
+          for file in dist/pages/{index.html,style.css,app.js,locale.js,mark.svg,data.json,i18n.json,cleveland.jpg,dallas.jpg,social-card.jpg}; do
             test -s "$file" || { echo "::error::Missing or empty file $file"; exit 1; }
           done
       - name: Upload the dashboard for GitHub Pages

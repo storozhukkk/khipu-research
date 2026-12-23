@@ -12,7 +12,10 @@ from scripts.charts import study_data
 from scripts.ci.validate import validate
 
 ROOT = Path(__file__).resolve().parents[1]
-ASSETS = ("index.html", "style.css", "app.js", "mark.svg")
+ASSETS = ("index.html", "style.css", "locale.js", "app.js", "mark.svg",
+          "cleveland.jpg", "dallas.jpg", "social-card.jpg")
+DICTIONARIES = ("interface", "welcome", "about", "roadmap", "studies", "numbers", "meaning", "ai")
+OUTPUTS = (*ASSETS, "data.json", "i18n.json")
 FIELDS = ("id", "title", "outcome", "sources", "baseline", "limitation",
           "implementation", "verification", "reports", "plan", "forecast")
 
@@ -28,9 +31,81 @@ def read_json(root, name):
     return json.loads(public_file(root, name).read_text(encoding="utf8"))
 
 
+def translations(root):
+    """Only publish the named dictionaries. Keys are the original English text."""
+    messages = {}
+    for name in DICTIONARIES:
+        for source, pair in read_json(root, f"site/i18n/{name}.json").items():
+            if (not source.strip() or not isinstance(pair, list) or len(pair) != 3
+                    or not all(isinstance(s, str) and s.strip() for s in pair)):
+                raise ValueError(f"Expected Russian, Ukrainian and Spanish translations for {source!r}")
+            slots = sorted(re.findall(r"{\w+}", source))
+            if any(sorted(re.findall(r"{\w+}", text)) != slots for text in pair):
+                raise ValueError(f"Changed translation placeholders for {source!r}")
+            if messages.setdefault(source, pair) != pair:
+                raise ValueError(f"Conflicting translations for {source!r}")
+    return messages
+
+
 def rows(root, name):
     with public_file(root, name).open(encoding="utf-8-sig", newline="") as stream:
         yield from csv.DictReader(stream, strict=True)
+
+
+def roadmap(root):
+    """Publish reviewed questions and task links. Check availability on GitHub."""
+    register = read_json(root, "research/directions.json")
+
+    def fields(row, names):
+        if not isinstance(row, dict) or set(row) != set(names.split()):
+            raise ValueError(f"Expected roadmap fields {names}")
+
+    def text(row, key):
+        if not isinstance(row[key], str) or not row[key].strip():
+            raise ValueError(f"Missing roadmap {key}")
+        return row[key]
+
+    fields(register, "directions tasks")
+    if (not isinstance(register["directions"], list) or not register["directions"]
+            or not isinstance(register["tasks"], list)):
+        raise ValueError("Expected roadmap directions and tasks")
+    tasks, linked, ids = set(), set(), set()
+    for task in register["tasks"]:
+        fields(task, "number title type")
+        text(task, "title")
+        number = task["number"]
+        if type(number) is not int or number <= 0 or number in tasks or task["type"] not in ("source", "experiment"):
+            raise ValueError(f"Invalid or duplicate roadmap task {number}")
+        tasks.add(number)
+    for entry in register["directions"]:
+        fields(entry, "id question status finding next evidence issues")
+        code = text(entry, "id")
+        if not re.fullmatch("[A-Z][0-9]+", code) or code in ids:
+            raise ValueError(f"Invalid or duplicate direction {code}")
+        ids.add(code)
+        for key in ("question", "finding", "next"):
+            text(entry, key)
+        if entry["status"] not in ("open", "needs-data", "blocked", "exhausted", "resolved"):
+            raise ValueError(f"Invalid direction status for {code}")
+        issues = entry["issues"]
+        if (not isinstance(issues, list) or any(type(n) is not int or n not in tasks for n in issues)
+                or len(issues) != len(set(issues))):
+            raise ValueError(f"Invalid task reference for {code}")
+        linked.update(issues)
+        if not isinstance(entry["evidence"], list) or not entry["evidence"]:
+            raise ValueError(f"Missing roadmap evidence for {code}")
+        for item in entry["evidence"]:
+            fields(item, "path level")
+            path = text(item, "path")
+            if not re.fullmatch(r"experiments/E[0-9]+\.md|docs/[a-z0-9_-]+\.md|theories/(current|failed)/README\.md|"
+                                r"catalog/(numbers|meaning|ai)\.csv|SOURCES\.md|DISCOVERY_REVIEWS\.md", path):
+                raise ValueError(f"Invalid public evidence path for {code}")
+            public_file(root, path)
+            if item["level"] not in ("proposal", "candidate", "exploratory", "tested", "replicated", "withdrawn"):
+                raise ValueError(f"Invalid evidence level for {code}")
+    if tasks != linked:
+        raise ValueError(f"Unlinked roadmap tasks {sorted(tasks - linked)}")
+    return register
 
 
 def studies(root):
@@ -89,6 +164,7 @@ def dashboard(root, revision="local", updated=None, run_id=""):
         "runId": run_id,
         "inventory": read_json(root, "reports/inventory.json"),
         "progress": progress,
+        "roadmap": roadmap(root),
         "studies": list(studies(root)),
         "catalog": list(catalog(root)),
         "puruchuco": [
@@ -106,12 +182,13 @@ def build(root, revision="local", updated=None, run_id=""):
         raise ValueError("Refusing to publish through a dist link")
     output.mkdir(parents=True, exist_ok=True)
     for path in output.iterdir():
-        if (path.name not in (*ASSETS, "data.json") or path.is_symlink()
+        if (path.name not in OUTPUTS or path.is_symlink()
                 or not path.is_file() or path.stat().st_nlink != 1):
             raise ValueError(f"Unexpected file in dist/pages: {path.name}")
     files = {name: public_file(root, f"site/{name}").read_bytes() for name in ASSETS}
     data = dashboard(root, revision, updated, run_id)
     files["data.json"] = json.dumps(data, ensure_ascii=False, allow_nan=False).encode("utf8")
+    files["i18n.json"] = json.dumps(translations(root), ensure_ascii=False).encode("utf8")
     for name, content in files.items():
         (output / name).write_bytes(content)
 

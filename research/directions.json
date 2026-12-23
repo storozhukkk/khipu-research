@@ -1,0 +1,178 @@
+{
+  "directions": [
+    {
+      "id": "T01",
+      "question": "Can we predict which cord needs a correction and what number it should show?",
+      "status": "needs-data",
+      "finding": "We checked ten leads in the literature. We found no family of khipus with documented independent checks of both a corrected reading and an unchanged one.",
+      "next": "Look for evidence of a second examination among 17 records from 2012. Keep the readings hidden from anyone making predictions.",
+      "evidence": [
+        {
+          "path": "docs/t01-evidence.md",
+          "level": "tested"
+        },
+        {
+          "path": "theories/current/README.md",
+          "level": "proposal"
+        }
+      ],
+      "issues": [
+        47
+      ]
+    },
+    {
+      "id": "E23",
+      "question": "Can a cord’s color predict whether a catalogue lists another cord hanging from it?",
+      "status": "needs-data",
+      "finding": "Color alone did better than four features together. We still need to test color on a separate set of khipus.",
+      "next": "Check the identities behind 54 unmatched catalogue labels before comparing colors. Different labels may describe the same object.",
+      "evidence": [
+        {
+          "path": "experiments/E23.md",
+          "level": "tested"
+        }
+      ],
+      "issues": [
+        48
+      ]
+    },
+    {
+      "id": "E06",
+      "question": "Which Berlin khipu does the record AS149 describe?",
+      "status": "open",
+      "finding": "One catalogue gives VA44866C. Another points to the museum entry V A 44866 a.",
+      "next": "Find a dated inventory linking AS149 to a museum number. Check the counts of cords and groups and record any remaining conflicts.",
+      "evidence": [
+        {
+          "path": "experiments/E06.md",
+          "level": "exploratory"
+        }
+      ],
+      "issues": [
+        27
+      ]
+    },
+    {
+      "id": "E07",
+      "question": "Why do so many numbers on cords end in zero?",
+      "status": "open",
+      "finding": "We counted each number from 23 to 992 at most once per catalogue entry. Across 321 entries, the share ending in zero averaged 24.92%.",
+      "next": "Identify cords likely to carry totals without looking at their numbers. Repeat the comparison without those cords.",
+      "evidence": [
+        {
+          "path": "experiments/E07.md",
+          "level": "tested"
+        }
+      ],
+      "issues": [
+        40
+      ]
+    },
+    {
+      "id": "E17",
+      "question": "When should we leave a Santa Valley inventory row unmatched?",
+      "status": "open",
+      "finding": "We changed two rows in a simulated list for one khipu but allowed for just one error. In some cases all the possible matches pointed to the same wrong cord.",
+      "next": "Try a warning rule on new simulated changes. Count both wrong matches avoided and correct matches kept.",
+      "evidence": [
+        {
+          "path": "experiments/E17.md",
+          "level": "tested"
+        }
+      ],
+      "issues": [
+        42
+      ]
+    },
+    {
+      "id": "N28",
+      "question": "Can one khipu predict a row of numbers on another?",
+      "status": "open",
+      "finding": "Researchers have proposed how rows on two Lluta Valley khipus might match. Some columns may simply have large shares in most rows.",
+      "next": "Keep the published boundaries fixed. Compare the proposed pairing with every way to reorder the six rows.",
+      "evidence": [
+        {
+          "path": "catalog/numbers.csv",
+          "level": "proposal"
+        }
+      ],
+      "issues": [
+        49
+      ]
+    },
+    {
+      "id": "E15",
+      "question": "Can one cutoff halve false alarms and keep 90% of the original recovery rate?",
+      "status": "exhausted",
+      "finding": "To keep 90% of their recovery rate, both methods needed at least 22 of 24 alerts on unchanged records. Our simulation allowed only 12.",
+      "next": "The table covers every limit for these two rankings. Reopen if new evidence changes the ranking or a new rule accounts for record size.",
+      "evidence": [
+        {
+          "path": "experiments/E15.md",
+          "level": "tested"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "id": "E21",
+      "question": "Do colors on three consecutive cords repeat across families of khipus?",
+      "status": "needs-data",
+      "finding": "After shuffling cords while preserving neighboring pairs, the average share of repeated triples changed by just 0.35 percentage points. We had set a five-point threshold.",
+      "next": "On independent families with documented groups, test whether a pattern like “same, same, different” occurs more often than local repetition predicts.",
+      "evidence": [
+        {
+          "path": "experiments/E21.md",
+          "level": "tested"
+        }
+      ],
+      "issues": []
+    },
+    {
+      "id": "E01",
+      "question": "Why did a zero at Puruchuco become a six in a later catalogue?",
+      "status": "resolved",
+      "finding": "Karen Thompson used a published drawing to correct the reading for cord 13 on UR067. The six matches the sum 3 + 2 + 1 on another khipu.",
+      "next": "Use this known example to check calculations. A blind test needs a different family with readings kept hidden until predictions are recorded.",
+      "evidence": [
+        {
+          "path": "experiments/E01.md",
+          "level": "exploratory"
+        }
+      ],
+      "issues": []
+    }
+  ],
+  "tasks": [
+    {
+      "number": 47,
+      "title": "Check 17 archival records for repeat examinations",
+      "type": "source"
+    },
+    {
+      "number": 48,
+      "title": "Trace 54 unmatched catalogue labels",
+      "type": "source"
+    },
+    {
+      "number": 27,
+      "title": "Compare the Berlin inventory records",
+      "type": "source"
+    },
+    {
+      "number": 40,
+      "title": "Test explanations for the extra zeros",
+      "type": "experiment"
+    },
+    {
+      "number": 42,
+      "title": "Flag unreliable matches between rows and cords",
+      "type": "experiment"
+    },
+    {
+      "number": 49,
+      "title": "Compare the six rows of KH0082 and KH0083",
+      "type": "experiment"
+    }
+  ]
+}

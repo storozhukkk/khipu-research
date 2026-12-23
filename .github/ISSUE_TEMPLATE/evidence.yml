@@ -1,0 +1,51 @@
+name: Public source or collection lead
+description: Point to an existing record or describe a potential independent check without disclosing outcomes.
+title: "[Evidence] "
+labels: ["proposal"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Everyone can read this form after submission, including its title and history.**
+        Share only metadata cleared for public release by the institution and community.
+        Do not attach files or disclose unpublished readings, private locations, correspondence or personal contact details.
+        If even the existence of a record is sensitive, do not submit.
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Type of lead
+      options:
+        - Public photograph
+        - Archive or catalogue reference
+        - Repeat examination (no outcomes)
+        - Correction to a published record
+    validations:
+      required: true
+  - type: input
+    id: reference
+    attributes:
+      label: Public citation, stable link or general description
+      description: For a blind test describe only the general scope and method, without identifying individual cases.
+    validations:
+      required: true
+  - type: input
+    id: relevance
+    attributes:
+      label: Which question could this help resolve?
+      description: For a public correction, include edition and page or row. Check existing issues for overlap first.
+    validations:
+      required: true
+  - type: input
+    id: credit
+    attributes:
+      label: Public credit, reuse terms and restrictions
+      description: Write unknown if uncertain. Sharing a reference does not grant permission to copy a record.
+    validations:
+      required: true
+  - type: checkboxes
+    id: public
+    attributes:
+      label: Permission
+      options:
+        - label: I can share this metadata publicly. I have omitted all private material and unpublished outcomes.
+          required: true

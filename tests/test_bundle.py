@@ -7,6 +7,7 @@ import tempfile
 import unittest
 from zipfile import ZipFile
 
+from scripts import pages
 from scripts.ci import bundle
 from scripts.ci.validate import validate
 
@@ -31,8 +32,9 @@ class Bundle(unittest.TestCase):
         self.addCleanup(temp.cleanup)
         self.root = Path(temp.name).resolve()
         self.git("init", "-q", "-b", "main")
-        names = {"scripts/build.py", "tests/test_project.py", "docs/numbers.md",
-                 "reports/inventory.json", *bundle.PUBLIC}
+        names = {"scripts/build.py", "tests/test_project.py", "docs/numbers.md", "reports/inventory.json", *bundle.PUBLIC}
+        for direction in pages.roadmap(ROOT)["directions"]:
+            names.update(item["path"] for item in direction["evidence"])
         for spec in validate(ROOT):
             names.update(spec["reports"])
             names.update(spec[key] for key in ("implementation", "verification", "plan", "forecast") if key in spec)
@@ -42,7 +44,7 @@ class Bundle(unittest.TestCase):
         self.write("CITATION.cff", b'{"version":"0.2.0"}')
         excluded = {"private/notes.md", "data/raw/records.csv", "data/derived/corpus.sqlite",
                     "scripts/ci/private/extra.py", "catalog/extra.csv", "experiments/unlisted.csv",
-                    "dist/previous.zip", "dist/pages/data.json", "site/local.js"}
+                    "dist/previous.zip", "dist/pages/data.json", "site/local.js", "site/i18n/private.json"}
         for name in excluded:
             self.write(name, b"unpublished-sentinel")
         self.git("add", "-f", "--", *sorted(names | excluded))
@@ -72,8 +74,16 @@ class Bundle(unittest.TestCase):
                      "data/manifest.json", "catalog/index.html", ".agents/skills/autoresearch/SKILL.md"):
             self.assertEqual(files[path], (self.root / path).read_bytes())
         data = json.loads(files["dashboard/data.json"])
+        self.assertEqual(data["roadmap"], json.loads(files["research/directions.json"]))
+        for direction in data["roadmap"]["directions"]:
+            for item in direction["evidence"]:
+                self.assertIn(item["path"], files)
         self.assertEqual((data["revision"], data["runId"]), (self.sha, "123"))
-        self.assertEqual(files["dashboard/app.js"], files["site/app.js"])
+        for name in ("app.js", "locale.js", "cleveland.jpg", "dallas.jpg", "social-card.jpg"):
+            self.assertEqual(files[f"dashboard/{name}"], files[f"site/{name}"])
+        self.assertNotIn("dashboard/social-card.html", files)
+        translations = json.loads(files["dashboard/i18n.json"])
+        self.assertEqual(translations["About the project"], ["О проекте", "Про проєкт", "Sobre el proyecto"])
         self.assertEqual(files["RELEASE_NOTES.md"], b"Test notes\n")
         report = files["REPRODUCIBILITY.md"]
         self.assertEqual(report, assets["REPRODUCIBILITY.md"])

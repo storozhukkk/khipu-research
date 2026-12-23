@@ -1,0 +1,872 @@
+{
+  "Roadmap": [
+    "План",
+    "План",
+    "Hoja de ruta"
+  ],
+  "Research roadmap": [
+    "План исследований",
+    "План досліджень",
+    "Plan de investigación"
+  ],
+  "What we know, what we can test and where we need new observations.": [
+    "Что мы уже знаем, что можно проверить и где нужны новые наблюдения.",
+    "Що ми вже знаємо, що можна перевірити й де потрібні нові спостереження.",
+    "Lo que sabemos, lo que podemos comprobar y dónde hacen falta nuevas observaciones."
+  ],
+  "How to help": [
+    "Как помочь",
+    "Як допомогти",
+    "Cómo colaborar"
+  ],
+  "You can trace a source without writing code. Check GitHub for current openings and reserve one approved task before starting.": [
+    "Для проверки источников не нужно уметь программировать. Посмотрите, какие задачи свободны на GitHub, и закрепите за собой одну из одобренных задач.",
+    "Щоб перевіряти джерела, не обов’язково вміти програмувати. Перегляньте вільні завдання на GitHub і закріпіть за собою одне зі схвалених завдань.",
+    "Puedes rastrear una fuente sin programar. Consulta las tareas disponibles en GitHub y reserva una que ya esté aprobada antes de empezar."
+  ],
+  "Find available tasks ↗": [
+    "Свободные задачи ↗",
+    "Вільні завдання ↗",
+    "Ver tareas disponibles ↗"
+  ],
+  "Filter questions": [
+    "Фильтр вопросов",
+    "Фільтр запитань",
+    "Filtrar preguntas"
+  ],
+  "All questions": [
+    "Все вопросы",
+    "Усі запитання",
+    "Todas las preguntas"
+  ],
+  "Ready to investigate": [
+    "Можно проверить",
+    "Можна перевірити",
+    "Se puede investigar"
+  ],
+  "Needs evidence": [
+    "Нужны данные",
+    "Потрібні дані",
+    "Faltan datos"
+  ],
+  "Blocked": [
+    "Приостановлено",
+    "Призупинено",
+    "En pausa"
+  ],
+  "Approach exhausted": [
+    "Предел метода",
+    "Межа методу",
+    "Límite del método"
+  ],
+  "Answered": [
+    "Есть ответ",
+    "Є відповідь",
+    "Resuelta"
+  ],
+  "Questions shown: {count}": [
+    "Показано вопросов: {count}",
+    "Показано запитань: {count}",
+    "Preguntas visibles: {count}"
+  ],
+  "When to revisit": [
+    "Когда вернуться к вопросу",
+    "Коли повернутися до питання",
+    "Cuándo retomarla"
+  ],
+  "What this tells us": [
+    "Как использовать результат",
+    "Як використати результат",
+    "Qué aprendimos"
+  ],
+  "Next check": [
+    "Что проверить дальше",
+    "Що перевірити далі",
+    "Siguiente paso"
+  ],
+  "Proposal": [
+    "Гипотеза",
+    "Гіпотеза",
+    "Propuesta"
+  ],
+  "Candidate source": [
+    "Возможный источник",
+    "Можливе джерело",
+    "Posible fuente"
+  ],
+  "Exploratory": [
+    "Предварительный анализ",
+    "Попередній аналіз",
+    "Análisis exploratorio"
+  ],
+  "Tested": [
+    "Результаты проверки",
+    "Результати перевірки",
+    "Prueba realizada"
+  ],
+  "Independently replicated": [
+    "Независимое подтверждение",
+    "Незалежне підтвердження",
+    "Replicación independiente"
+  ],
+  "Withdrawn": [
+    "Результат отозван",
+    "Результат відкликано",
+    "Resultado retirado"
+  ],
+  "Source review": [
+    "Проверка источников",
+    "Перевірка джерел",
+    "Revisión de fuentes"
+  ],
+  "Experiment": [
+    "Эксперимент",
+    "Експеримент",
+    "Experimento"
+  ],
+  "How we assess evidence": [
+    "Как мы оцениваем данные",
+    "Як ми оцінюємо дані",
+    "Cómo evaluamos la evidencia"
+  ],
+  "How to reserve a task": [
+    "Как взять задачу",
+    "Як узяти завдання",
+    "Cómo reservar una tarea"
+  ],
+  "Propose a question ↗": [
+    "Предложить вопрос ↗",
+    "Запропонувати запитання ↗",
+    "Proponer una pregunta ↗"
+  ],
+  "About": [
+    "О проекте",
+    "Про проєкт",
+    "Proyecto"
+  ],
+  "Explore numerical relationships on Andean khipus, compare cord readings and inspect the evidence for each experiment.": [
+    "Изучайте числа на кипу из Анд, сравнивайте прочтения шнуров и проверяйте результаты экспериментов.",
+    "Вивчайте числа на кіпу з Анд, порівнюйте прочитання шнурів і перевіряйте результати експериментів.",
+    "Explora las relaciones numéricas en los khipus andinos, compara lecturas de cuerdas y consulta la evidencia de cada experimento."
+  ],
+  "Skip to research": [
+    "Перейти к содержанию",
+    "Перейти до вмісту",
+    "Ir al contenido"
+  ],
+  "Main": [
+    "Основное меню",
+    "Головне меню",
+    "Principal"
+  ],
+  "Language": [
+    "Язык",
+    "Мова",
+    "Idioma"
+  ],
+  "Overview": [
+    "Обзор",
+    "Огляд",
+    "Resumen"
+  ],
+  "Experiments": [
+    "Эксперименты",
+    "Експерименти",
+    "Experimentos"
+  ],
+  "Catalogue": [
+    "Каталог",
+    "Каталог",
+    "Catálogo"
+  ],
+  "Methods": [
+    "Методы",
+    "Методи",
+    "Métodos"
+  ],
+  "Loading research records…": [
+    "Загружаем данные…",
+    "Завантажуємо дані…",
+    "Cargando registros…"
+  ],
+  "Cord explorer": [
+    "Сравнение шнуров",
+    "Порівняння шнурів",
+    "Explorador de cuerdas"
+  ],
+  "Target khipu": [
+    "Какое кипу сравнить",
+    "Яке кіпу порівняти",
+    "Khipu de destino"
+  ],
+  "Catalogue edition": [
+    "Издание каталога",
+    "Видання каталогу",
+    "Edición del catálogo"
+  ],
+  "Counting rule": [
+    "Правило подсчёта",
+    "Правило підрахунку",
+    "Regla de conteo"
+  ],
+  "Fixed rule": [
+    "Исходное правило",
+    "Початкове правило",
+    "Regla fija"
+  ],
+  "Skip marker": [
+    "Пропустить маркер",
+    "Пропустити маркер",
+    "Omitir marcador"
+  ],
+  "Previous position": [
+    "Предыдущая позиция",
+    "Попередня позиція",
+    "Posición anterior"
+  ],
+  "Next position": [
+    "Следующая позиция",
+    "Наступна позиція",
+    "Posición siguiente"
+  ],
+  "Select a position with the arrow keys or pointer": [
+    "Выберите позицию стрелками или указателем",
+    "Виберіть позицію стрілками або вказівником",
+    "Selecciona una posición con las flechas o el puntero"
+  ],
+  "How to read the cords": [
+    "Как читать эту схему",
+    "Як читати цю схему",
+    "Cómo leer las cuerdas"
+  ],
+  "Research milestones": [
+    "Этапы исследования",
+    "Етапи дослідження",
+    "Hitos de la investigación"
+  ],
+  "Research log": [
+    "Журнал исследований",
+    "Журнал досліджень",
+    "Bitácora de investigación"
+  ],
+  "Search records": [
+    "Поиск по записям",
+    "Пошук у записах",
+    "Buscar registros"
+  ],
+  "Topic": [
+    "Тема",
+    "Тема",
+    "Tema"
+  ],
+  "Status": [
+    "Статус",
+    "Статус",
+    "Estado"
+  ],
+  "Reset": [
+    "Сбросить",
+    "Скинути",
+    "Restablecer"
+  ],
+  "Show more": [
+    "Показать ещё",
+    "Показати ще",
+    "Mostrar más"
+  ],
+  "Open research on Andean khipus": [
+    "Открытое исследование кипу из Анд",
+    "Відкрите дослідження кіпу з Анд",
+    "Investigación abierta sobre los khipus andinos"
+  ],
+  "Reproduction": [
+    "Воспроизведение",
+    "Відтворення",
+    "Reproducción"
+  ],
+  "Negative": [
+    "Отрицательный",
+    "Негативний",
+    "Negativo"
+  ],
+  "Positive": [
+    "Положительный",
+    "Позитивний",
+    "Positivo"
+  ],
+  "Inconclusive": [
+    "Недостаточно данных",
+    "Недостатньо даних",
+    "No concluyente"
+  ],
+  "Numbers": [
+    "Числа",
+    "Числа",
+    "Números"
+  ],
+  "Meaning": [
+    "Значение",
+    "Значення",
+    "Significado"
+  ],
+  "AI & computation": [
+    "ИИ и вычисления",
+    "ШІ та обчислення",
+    "IA y computación"
+  ],
+  "Documented": [
+    "Документировано",
+    "Задокументовано",
+    "Documentado"
+  ],
+  "Supported": [
+    "Есть подтверждения",
+    "Є підтвердження",
+    "Con respaldo"
+  ],
+  "Open question": [
+    "Открытый вопрос",
+    "Відкрите питання",
+    "Pregunta abierta"
+  ],
+  "Contested": [
+    "Спорно",
+    "Спірно",
+    "En debate"
+  ],
+  "Evidence against": [
+    "Есть возражения",
+    "Є заперечення",
+    "Evidencia en contra"
+  ],
+  "Reported by authors": [
+    "По данным авторов",
+    "За даними авторів",
+    "Según los autores"
+  ],
+  "Yes": [
+    "Да",
+    "Так",
+    "Sí"
+  ],
+  "No": [
+    "Нет",
+    "Ні",
+    "No"
+  ],
+  "Unavailable": [
+    "Нет данных",
+    "Немає даних",
+    "Sin datos"
+  ],
+  "Khipu records": [
+    "Записи о кипу",
+    "Записи про кіпу",
+    "Registros de khipus"
+  ],
+  "Cords": [
+    "Шнуры",
+    "Шнури",
+    "Cuerdas"
+  ],
+  "Knots": [
+    "Узлы",
+    "Вузли",
+    "Nudos"
+  ],
+  "Catalogue entries": [
+    "Записи в каталоге",
+    "Записи в каталозі",
+    "Entradas del catálogo"
+  ],
+  "Complete": [
+    "Готово",
+    "Готово",
+    "Completado"
+  ],
+  "In progress": [
+    "В работе",
+    "У роботі",
+    "En curso"
+  ],
+  "Planned": [
+    "В планах",
+    "У планах",
+    "Previsto"
+  ],
+  "Read more": [
+    "Подробнее",
+    "Докладніше",
+    "Leer más"
+  ],
+  "Corpus": [
+    "Сбор данных",
+    "Збір даних",
+    "Corpus"
+  ],
+  "Built the local database from nine files and verified their checksums.": [
+    "Собрали базу из девяти файлов и проверили их контрольные суммы.",
+    "Зібрали базу з дев’яти файлів і перевірили їхні контрольні суми.",
+    "Construimos la base de datos local con nueve archivos y verificamos sus sumas de comprobación."
+  ],
+  "Two scripts reproduced the Puruchuco comparison from the same records.": [
+    "Две программы воспроизвели сравнение кипу из Пуручуко на одних и тех же данных.",
+    "Дві програми відтворили порівняння кіпу з Пуручуко на тих самих даних.",
+    "Dos programas reprodujeron la comparación de Puruchuco a partir de los mismos registros."
+  ],
+  "Blind test": [
+    "Слепая проверка",
+    "Сліпа перевірка",
+    "Prueba a ciegas"
+  ],
+  "Identify cords with independent checks, including unchanged readings.": [
+    "Ищем шнуры, которые изучили повторно и независимо. Важны и случаи, когда первое прочтение подтвердилось.",
+    "Шукаємо шнури, які дослідили повторно й незалежно. Важливі й випадки, коли перше прочитання підтвердилося.",
+    "Identificar cuerdas con verificaciones independientes, incluidas aquellas cuya lectura se confirmó sin cambios."
+  ],
+  "New archive": [
+    "Другой архив",
+    "Інший архів",
+    "Nuevo archivo"
+  ],
+  "Test the same prediction rules and thresholds on a separate archive.": [
+    "Проверить те же правила прогноза и пороги на данных другого архива.",
+    "Перевірити ті самі правила прогнозування й порогові значення на даних іншого архіву.",
+    "Probar las mismas reglas de predicción y los mismos umbrales en otro archivo."
+  ],
+  "Inspection": [
+    "Осмотр кипу",
+    "Огляд кіпу",
+    "Inspección"
+  ],
+  "Compare predictions recorded in advance with a new physical examination.": [
+    "Сопоставить заранее записанные прогнозы с результатами нового осмотра кипу.",
+    "Зіставити заздалегідь записані прогнози з результатами нового огляду кіпу.",
+    "Comparar las predicciones registradas de antemano con un nuevo examen físico."
+  ],
+  "Metric": [
+    "Показатель",
+    "Показник",
+    "Indicador"
+  ],
+  "Fraction": [
+    "Доля",
+    "Частка",
+    "Fracción"
+  ],
+  "Value": [
+    "Значение",
+    "Значення",
+    "Valor"
+  ],
+  "Total": [
+    "Всего",
+    "Усього",
+    "Total"
+  ],
+  "Comparison for {id}": [
+    "Сравнение для {id}",
+    "Порівняння для {id}",
+    "Comparación de {id}"
+  ],
+  "Table": [
+    "Таблица",
+    "Таблиця",
+    "Tabla"
+  ],
+  "Chart": [
+    "График",
+    "Графік",
+    "Gráfico"
+  ],
+  "Show {id} chart": [
+    "Показать график {id}",
+    "Показати графік {id}",
+    "Ver gráfico de {id}"
+  ],
+  "Show {id} data table": [
+    "Показать таблицу {id}",
+    "Показати таблицю {id}",
+    "Ver tabla de datos de {id}"
+  ],
+  "Study details": [
+    "Об исследовании",
+    "Про дослідження",
+    "Detalles del estudio"
+  ],
+  "Study": [
+    "Исследование",
+    "Дослідження",
+    "Estudio"
+  ],
+  "Plan": [
+    "План",
+    "План",
+    "Plan"
+  ],
+  "Forecast": [
+    "Прогноз",
+    "Прогноз",
+    "Predicción"
+  ],
+  "Code": [
+    "Код",
+    "Код",
+    "Código"
+  ],
+  "Verification": [
+    "Проверка",
+    "Перевірка",
+    "Verificación"
+  ],
+  "Report": [
+    "Отчёт",
+    "Звіт",
+    "Informe"
+  ],
+  "Open experiment →": [
+    "Открыть эксперимент →",
+    "Відкрити експеримент →",
+    "Abrir experimento →"
+  ],
+  "Baseline": [
+    "С чем сравнивали",
+    "З чим порівнювали",
+    "Referencia"
+  ],
+  "Limitation": [
+    "Ограничения",
+    "Обмеження",
+    "Limitación"
+  ],
+  "Source": [
+    "Источник",
+    "Джерело",
+    "Fuente"
+  ],
+  "Supporting evidence": [
+    "Доводы в пользу",
+    "Свідчення на користь",
+    "Evidencia a favor"
+  ],
+  "Limitations and objections": [
+    "Ограничения и возражения",
+    "Обмеження та заперечення",
+    "Limitaciones y objeciones"
+  ],
+  "How to test it": [
+    "Как проверить",
+    "Як перевірити",
+    "Cómo ponerlo a prueba"
+  ],
+  "Method": [
+    "Метод",
+    "Метод",
+    "Método"
+  ],
+  "Reported findings": [
+    "Результаты по данным авторов",
+    "Результати за даними авторів",
+    "Resultados publicados"
+  ],
+  "Limitations": [
+    "Ограничения",
+    "Обмеження",
+    "Limitaciones"
+  ],
+  "Showing {count} of {total} results": [
+    "Показано {count} из {total}",
+    "Показано {count} з {total}",
+    "Se muestran {count} de {total} resultados"
+  ],
+  "No results. Try a different search or reset the filters.": [
+    "Ничего не найдено. Измените запрос или сбросьте фильтры.",
+    "Нічого не знайдено. Змініть запит або скиньте фільтри.",
+    "Sin resultados. Prueba otra búsqueda o restablece los filtros."
+  ],
+  "Recent experiments": [
+    "Последние эксперименты",
+    "Останні експерименти",
+    "Experimentos recientes"
+  ],
+  "All experiments ({count}) →": [
+    "Все эксперименты ({count}) →",
+    "Усі експерименти ({count}) →",
+    "Todos los experimentos ({count}) →"
+  ],
+  "← All experiments": [
+    "← Все эксперименты",
+    "← Усі експерименти",
+    "← Todos los experimentos"
+  ],
+  "Search claims, studies or authors": [
+    "Поиск по гипотезам, работам и авторам",
+    "Пошук за гіпотезами, працями й авторами",
+    "Buscar afirmaciones, estudios o autores"
+  ],
+  "Search experiments or metrics": [
+    "Поиск по экспериментам и показателям",
+    "Пошук за експериментами й показниками",
+    "Buscar experimentos o indicadores"
+  ],
+  "All topics": [
+    "Все темы",
+    "Усі теми",
+    "Todos los temas"
+  ],
+  "All statuses": [
+    "Все статусы",
+    "Усі статуси",
+    "Todos los estados"
+  ],
+  "All outcomes": [
+    "Все результаты",
+    "Усі результати",
+    "Todos los resultados"
+  ],
+  "What the counts include": [
+    "Что входит в подсчёт",
+    "Що входить до підрахунку",
+    "Qué incluyen las cifras"
+  ],
+  "The Open Khipu Repository (OKR) lists {objects} records. {withCords} have cord rows. Knots and cords are counted as recorded, including {missing} knot rows without a matching cord. Related records and editions can describe the same object.": [
+    "В Open Khipu Repository (OKR) хранится {objects} записей. В {withCords} есть данные о шнурах. Мы учитываем все шнуры и узлы по каталогу, включая {missing} записей об узлах без соответствующего шнура. Разные записи и издания могут описывать одно и то же кипу.",
+    "В Open Khipu Repository (OKR) є {objects} записів. У {withCords} є дані про шнури. Ми враховуємо всі шнури й вузли за каталогом, зокрема {missing} записів про вузли без відповідного шнура. Різні записи та видання можуть описувати те саме кіпу.",
+    "El Open Khipu Repository (OKR) contiene {objects} registros. De ellos, {withCords} tienen datos de cuerdas. Contamos las cuerdas y los nudos tal como figuran en el catálogo, incluidas {missing} filas de nudos sin cuerda correspondiente. Varias ediciones y registros relacionados pueden describir el mismo objeto."
+  ],
+  "A broken cord, an unrecorded knot and a recorded zero have different meanings. The Khipu Field Guide (KFG) editions let us trace changes in readings.": [
+    "Обрыв шнура, отсутствие записи об узле и записанный ноль означают разные вещи. Издания Khipu Field Guide (KFG) позволяют проследить, как менялись прочтения.",
+    "Обрив шнура, відсутність запису про вузол і записаний нуль означають різні речі. Видання Khipu Field Guide (KFG) дають змогу простежити, як змінювалися прочитання.",
+    "Una cuerda rota, una lectura ausente y un cero registrado tienen significados distintos. Las ediciones de la Khipu Field Guide (KFG) permiten rastrear los cambios de lectura."
+  ],
+  "Source ledger": [
+    "Список источников",
+    "Перелік джерел",
+    "Registro de fuentes"
+  ],
+  "Inventory": [
+    "Состав базы",
+    "Склад бази",
+    "Inventario"
+  ],
+  "What the evidence supports": [
+    "О чём говорят данные",
+    "Про що свідчать дані",
+    "Qué respalda la evidencia"
+  ],
+  "Can one khipu predict a reading on another? We compare proposed rules with simpler alternatives, keep related objects together and report counterexamples.": [
+    "Можно ли по одному кипу предсказать, что мы прочтём на другом? Мы сравниваем правила с более простыми способами, объединяем связанные предметы в группы и публикуем контрпримеры.",
+    "Чи можна за одним кіпу передбачити, що ми прочитаємо на іншому? Ми порівнюємо правила з простішими способами, об’єднуємо пов’язані предмети в групи й публікуємо контрприклади.",
+    "¿Podemos predecir la lectura de un khipu a partir de otro? Comparamos las reglas propuestas con alternativas sencillas, agrupamos los objetos relacionados y presentamos los contraejemplos."
+  ],
+  "CI reproduces the arithmetic on the same data. A new physical observation is a stronger test. A numerical match alone cannot establish word meanings or the direction of information flow.": [
+    "Автоматические проверки повторяют расчёты на тех же данных. Новый осмотр кипу даёт более веские доказательства. Одно числовое совпадение не раскрывает значения слов и не показывает, кто кому передавал сведения.",
+    "Автоматичні перевірки повторюють обчислення на тих самих даних. Новий огляд кіпу дає вагоміші докази. Сам числовий збіг не розкриває значення слів і не показує, хто кому передавав відомості.",
+    "La integración continua reproduce los cálculos con los mismos datos. Una nueva observación física aporta una prueba más sólida. Una coincidencia numérica por sí sola no permite determinar significados ni la dirección en que circuló la información."
+  ],
+  "Review history": [
+    "История проверок",
+    "Історія перевірок",
+    "Historial de revisiones"
+  ],
+  "Open questions": [
+    "Открытые вопросы",
+    "Відкриті питання",
+    "Preguntas abiertas"
+  ],
+  "Join the research": [
+    "Как присоединиться",
+    "Як долучитися",
+    "Participa en la investigación"
+  ],
+  "Start with the roadmap. You can check a source, correct a record or test an approved question. If the evidence runs out, explain what would let the work resume.": [
+    "Начните с плана исследований. Можно проверить источник, исправить запись или провести согласованный эксперимент. Если данных не хватает, объясните, что позволит продолжить работу.",
+    "Почніть із плану досліджень. Можна перевірити джерело, виправити запис або провести погоджений експеримент. Якщо даних бракує, поясніть, що дасть змогу продовжити роботу.",
+    "Empieza por la hoja de ruta. Puedes verificar una fuente, corregir un registro o investigar una pregunta aprobada. Si faltan datos, explica qué permitiría retomar el trabajo."
+  ],
+  "Copy the AI agent prompt ↗": [
+    "Скопировать задание для ИИ-агента ↗",
+    "Скопіювати завдання для ШІ-агента ↗",
+    "Copiar las instrucciones para un agente de IA ↗"
+  ],
+  "Contributor guide": [
+    "Руководство для участников",
+    "Інструкція для учасників",
+    "Guía de colaboración"
+  ],
+  "Excluded": [
+    "Исключено",
+    "Виключено",
+    "Excluido"
+  ],
+  "Pair {n}": [
+    "Пара {n}",
+    "Пара {n}",
+    "Par {n}"
+  ],
+  "Position {n}": [
+    "Позиция {n}",
+    "Позиція {n}",
+    "Posición {n}"
+  ],
+  "{label} of {count}": [
+    "{label} из {count}",
+    "{label} з {count}",
+    "{label} de {count}"
+  ],
+  "Figure 8": [
+    "Рисунок 8",
+    "Рисунок 8",
+    "Figura 8"
+  ],
+  "UR068 sum": [
+    "Сумма UR068",
+    "Сума UR068",
+    "Suma de UR068"
+  ],
+  "Loop count": [
+    "На петле",
+    "На петлі",
+    "Número de bucles"
+  ],
+  "Abstain": [
+    "Нет оценки",
+    "Без оцінки",
+    "Abstenerse"
+  ],
+  "Difference": [
+    "Разница",
+    "Різниця",
+    "Diferencia"
+  ],
+  "Laguna de los Cóndores · Figure 8 vs. loop counts": [
+    "Лагуна-де-лос-Кондорес · Рисунок 8 и число шнуров на петлях",
+    "Лагуна-де-лос-Кондорес · Рисунок 8 і кількість шнурів на петлях",
+    "Laguna de los Cóndores · Figura 8 y conteo de bucles"
+  ],
+  " (post hoc)": [
+    " (после анализа)",
+    " (після аналізу)",
+    " (a posteriori)"
+  ],
+  "Puruchuco · UR068 sums vs. {target} readings": [
+    "Пуручуко · Суммы UR068 и значения {target}",
+    "Пуручуко · Суми UR068 і значення {target}",
+    "Puruchuco · Sumas de UR068 y lecturas de {target}"
+  ],
+  "Match": [
+    "Совпадение",
+    "Збіг",
+    "Coincide"
+  ],
+  "Mismatch": [
+    "Расхождение",
+    "Розбіжність",
+    "No coincide"
+  ],
+  "Abstention": [
+    "Нет оценки",
+    "Без оцінки",
+    "Abstención"
+  ],
+  "Broken or cut": [
+    "Обрыв или срез",
+    "Обрив або зріз",
+    "Rota o cortada"
+  ],
+  "{first} versus {second}": [
+    "{first} и {second}",
+    "{first} і {second}",
+    "{first} frente a {second}"
+  ],
+  "unobserved": [
+    "нет данных",
+    "немає даних",
+    "sin observar"
+  ],
+  "Each position compares the loop count in Urton’s Figure 8 with the number of immediate children on an OKR carrier. The fixed rule abstains at pair 3. Skipping the marker is a post hoc change. The forecast differs from the figure at pair 8.": [
+    "Для каждой петли сравниваем число шнуров на рисунке 8 Уртона с числом шнуров, прикреплённых к ней напрямую по данным OKR. Исходное правило не даёт оценки для пары 3. Пропускать маркер решили уже после анализа. В паре 8 прогноз отличается от рисунка.",
+    "Для кожної петлі порівнюємо кількість шнурів на рисунку 8 Уртона з кількістю шнурів, прикріплених до неї безпосередньо за даними OKR. Початкове правило не дає оцінки для пари 3. Пропускати маркер вирішили вже після аналізу. У парі 8 прогноз відрізняється від рисунка.",
+    "En cada posición comparamos los bucles de la figura 8 de Urton con las cuerdas que dependen directamente de una cuerda de soporte en el OKR. La regla fija se abstiene en el par 3. Omitir el marcador es un cambio a posteriori. En el par 8 la predicción difiere de la figura."
+  ],
+  "Each position compares a sum across three UR068 blocks with a pendant on the target. We exclude a position if any of its four cords is marked broken or cut. A recorded zero on a damaged cord does not establish its original value.": [
+    "Для каждой позиции складываем три значения из разных блоков UR068 и сравниваем с подвесным шнуром выбранного кипу. Мы исключаем позицию, если хотя бы один из четырёх шнуров оборван или срезан. Ноль в описании повреждённого шнура не говорит о его исходном значении.",
+    "Для кожної позиції додаємо три значення з різних блоків UR068 і порівнюємо з підвісним шнуром вибраного кіпу. Ми виключаємо позицію, якщо хоча б один із чотирьох шнурів обірваний чи зрізаний. Нуль в описі пошкодженого шнура не свідчить про його початкове значення.",
+    "En cada posición comparamos la suma de tres bloques de UR068 con una cuerda colgante del khipu de destino. Excluimos la posición si alguna de las cuatro cuerdas figura como rota o cortada. Un cero registrado en una cuerda dañada no demuestra que ese fuera su valor original."
+  ],
+  "Length uses a log scale for the first value. Difference subtracts the second from the first. The knots are illustrative.": [
+    "Длина шнура показывает первое значение в логарифмическом масштабе. Для расчёта разницы из первого значения вычитаем второе. Узлы показаны условно.",
+    "Довжина шнура показує перше значення в логарифмічному масштабі. Щоб обчислити різницю, від першого значення віднімаємо друге. Вузли показано умовно.",
+    "La longitud representa el primer valor en escala logarítmica. La diferencia se calcula restando el segundo valor al primero. Los nudos son ilustrativos."
+  ],
+  "Research overview": [
+    "Обзор исследований",
+    "Огляд досліджень",
+    "Resumen de la investigación"
+  ],
+  "Explore the numbers and patterns recorded on Andean knotted cords.": [
+    "Изучайте числа и закономерности в узелковых записях Анд.",
+    "Досліджуйте числа й закономірності у вузликових записах Анд.",
+    "Explora los números y patrones registrados en las cuerdas anudadas de los Andes."
+  ],
+  "Switch comparisons, inspect the underlying values and open study details for methods and limitations.": [
+    "Сравнивайте графики и исходные значения. В описании каждой работы есть методы и ограничения.",
+    "Порівнюйте графіки й початкові значення. В описі кожної роботи є методи й обмеження.",
+    "Cambia de comparación, consulta los valores y abre los detalles de cada estudio para conocer sus métodos y limitaciones."
+  ],
+  "Evidence catalogue": [
+    "Каталог исследований",
+    "Каталог досліджень",
+    "Catálogo de evidencias"
+  ],
+  "Search claims about khipus and published computational work. Expand an entry to inspect its sources.": [
+    "Ищите гипотезы о кипу и работы по анализу данных. Раскройте запись, чтобы увидеть источники.",
+    "Шукайте гіпотези про кіпу й праці з аналізу даних. Розгорніть запис, щоб переглянути джерела.",
+    "Busca afirmaciones sobre los khipus y estudios computacionales publicados. Despliega cada entrada para ver sus fuentes."
+  ],
+  "How we count records, test predictions and evaluate new evidence.": [
+    "Как мы считаем записи, проверяем прогнозы и оцениваем новые данные.",
+    "Як ми рахуємо записи, перевіряємо прогнози й оцінюємо нові дані.",
+    "Cómo contamos registros, comprobamos predicciones y evaluamos nuevas evidencias."
+  ],
+  "CI passed": [
+    "Проверки пройдены",
+    "Перевірки пройдено",
+    "Verificación superada"
+  ],
+  "Local preview": [
+    "Локальный просмотр",
+    "Локальний перегляд",
+    "Vista previa local"
+  ],
+  "What is a khipu? →": [
+    "Что такое кипу? →",
+    "Що таке кіпу? →",
+    "¿Qué es un khipu? →"
+  ],
+  "Updated {date}": [
+    "Обновлено {date}",
+    "Оновлено {date}",
+    "Actualizado el {date}"
+  ],
+  "Dashboard data ↓": [
+    "Данные дашборда ↓",
+    "Дані панелі ↓",
+    "Datos del panel ↓"
+  ],
+  "Sources": [
+    "Источники",
+    "Джерела",
+    "Fuentes"
+  ],
+  "Could not load the dashboard. Refresh the page or ": [
+    "Не удалось загрузить данные. Обновите страницу или ",
+    "Не вдалося завантажити дані. Оновіть сторінку або ",
+    "No se pudo cargar el panel. Actualiza la página o "
+  ],
+  "read the research on GitHub": [
+    "откройте исследования на GitHub",
+    "відкрийте дослідження на GitHub",
+    "lee los informes en GitHub"
+  ]
+}

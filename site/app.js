@@ -2,7 +2,7 @@
 
 const repo = "https://github.com/storozhukkk/khipu-research";
 const $ = selector => document.querySelector(selector);
-const number = new Intl.NumberFormat("en-US", {maximumSignificantDigits: 6});
+let number;
 const outcomes = {reproduction: "Reproduction", negative: "Negative", positive: "Positive", inconclusive: "Inconclusive"};
 const topics = {numbers: "Numbers", meaning: "Meaning", ai: "AI & computation"};
 const statuses = {
@@ -15,7 +15,7 @@ let data, page, limit;
 function el(tag, className, ...children) {
   const node = document.createElement(tag);
   if (className) node.className = className;
-  node.append(...children);
+  node.append(...children.map(child => typeof child === "string" ? t(child) : child));
   return node;
 }
 
@@ -30,7 +30,7 @@ function file(path) {
 }
 
 function external(text, path) {
-  return link(text + " ↗", file(path));
+  return link(t(text) + " ↗", file(path));
 }
 
 function format(value) {
@@ -69,6 +69,10 @@ function inventory() {
 
 function milestones() {
   const states = {done: "Complete", preparing: "In progress", planned: "Planned"};
+  const current = data.progress.stages.find(item => item.status === "preparing")
+    || data.progress.stages.find(item => item.status === "planned") || data.progress.stages.at(-1);
+  if (current) $("#latest").replaceChildren(el("span", "eyebrow", states[current.status]),
+    el("h3", "", current.title), el("p", "", current.note), link("Research roadmap", "#roadmap"));
   for (const item of data.progress.stages) {
     const stage = el("details", item.status);
     stage.name = "stages";
@@ -126,9 +130,9 @@ function axisLabels({max, signed}, chart) {
 }
 
 function chartValue(value, scale) {
-  if (scale !== "fraction") return Number.isInteger(value) ? value.toLocaleString("en-US") : format(value);
-  if (value < 1 && value > 0.9999) return ">99.99%";
-  return value.toLocaleString("en-US", {style: "percent", maximumSignificantDigits: 4});
+  if (scale !== "fraction") return Number.isInteger(value) ? value.toLocaleString(language) : format(value);
+  if (value < 1 && value > 0.9999) return ">" + chartValue(0.9999, scale);
+  return value.toLocaleString(language, {style: "percent", maximumSignificantDigits: 4});
 }
 
 function plotValues(chart) {
@@ -143,7 +147,7 @@ function plotValues(chart) {
       const track = el("div", "measure", bar(value, bounds, chart.total));
       if (profile) track.append(axisLabels(bounds, chart));
       const score = el("strong", "score", chartValue(value, chart.scale));
-      if (chart.total) score.append(el("span", "", " / " + chart.total.toLocaleString("en-US")));
+      if (chart.total) score.append(el("span", "", " / " + chart.total.toLocaleString(language)));
       row.append(track, score);
     } else {
       row.append(el("strong", "reading-text", format(value)));
@@ -172,16 +176,16 @@ function chartTable(chart) {
 function figure(item) {
   const charts = item.charts;
   const selector = el("select", "view-select");
-  selector.setAttribute("aria-label", item.id + " comparison");
-  charts.forEach((chart, index) => selector.add(new Option(chart.title, String(index))));
+  selector.setAttribute("aria-label", t("Comparison for {id}", {id: item.id}));
+  charts.forEach((chart, index) => selector.add(new Option(t(chart.title), String(index))));
   const toggle = el("button", "table-toggle", "Table");
   const content = el("div", "chart-content");
   content.setAttribute("aria-live", "polite");
   let tabular = false;
   function refresh() {
     const chart = charts[selector.selectedIndex];
-    toggle.textContent = tabular ? "Chart" : "Table";
-    toggle.setAttribute("aria-label", "Show " + item.id + (tabular ? " chart" : " data table"));
+    toggle.textContent = t(tabular ? "Chart" : "Table");
+    toggle.setAttribute("aria-label", t(tabular ? "Show {id} chart" : "Show {id} data table", {id: item.id}));
     content.replaceChildren(tabular ? chartTable(chart) : plotValues(chart),
       el("p", "chart-note", chart.note));
   }
@@ -192,11 +196,14 @@ function figure(item) {
   selector.onchange = refresh;
   refresh();
   const controls = charts.length > 1 ? selector : el("strong", "one-title", charts[0].title);
-  return el("figure", "chart", el("figcaption", "", controls, toggle), content);
+  const element = el("figure", "chart", el("figcaption", "", controls, toggle), content);
+  element.dataset.study = item.id;
+  return element;
 }
 
 function studyCard(item, single) {
   const details = el("details", "study-details", el("summary", "", "Study details"), studyBody(item));
+  details.dataset.id = item.id;
   details.open = single;
   const href = "#experiments/" + item.id;
   const header = el("div", "row", link(item.id + " ↗", href, "id"),
@@ -230,7 +237,7 @@ function studyBody(item) {
 function claimBody(item) {
   const body = el("div", "body", el("p", "scope", item.scope));
   for (const [label, text] of item.parts) body.append(el("h3", "", label), el("p", "", text));
-  body.append(el("div", "links", ...item.links.map(([label, url]) => link(label + " ↗", url))));
+  body.append(el("div", "links", ...item.links.map(([label, url]) => link((label.startsWith("Source ") ? t("Source") + label.slice(6) : t(label)) + " ↗", url))));
   return body;
 }
 
@@ -239,6 +246,7 @@ function record(item) {
   const summary = el("summary", "", el("span", "id", item.id), el("span", "title", item.title),
     el("span", "badge " + status, statuses[status] || outcomes[status]));
   const result = el("details", "", summary);
+  result.dataset.id = item.id;
   result.addEventListener("toggle", () => {
     if (result.open && result.childElementCount === 1) {
       result.append(item.topic ? claimBody(item) : studyBody(item));
@@ -247,7 +255,12 @@ function record(item) {
   return result;
 }
 
-function filter(append = false, single = null) {
+function matches(text, query) {
+  const variants = Object.hasOwn(translations, text) ? translations[text] : [];
+  return [text, ...variants].some(value => value.toLowerCase().includes(query));
+}
+
+function filter(append = false, single = null, minimum = 0) {
   const catalogue = page === "catalogue";
   const rows = catalogue ? data.catalog : single ? [single] : [...data.studies].reverse();
   const query = $("#search").value.trim().toLowerCase();
@@ -258,51 +271,54 @@ function filter(append = false, single = null) {
     && (!query || [item.id, item.title, item.scope, item.baseline, item.limitation,
       ...Object.values(item.metrics || {}), ...Object.keys(item.metrics || {}),
       ...(item.charts || []).flatMap(c => [c.title, c.note, ...c.rows.map(r => r.label)]),
-      ...(item.parts || []).flat()].join(" ").toLowerCase().includes(query)));
+      ...(item.parts || []).flat()].some(value => value != null && matches(String(value), query))));
   if (!append) {
     limit = 0;
     $("#results").replaceChildren();
   }
-  const next = subset.slice(limit, limit + (page === "overview" ? 4 : 20))
+  const next = subset.slice(limit, limit + (page === "overview" ? 4 : Math.max(20, minimum)))
     .map(item => page === "experiments" ? studyCard(item, Boolean(single)) : record(item));
   limit += next.length;
   $("#results").append(...next);
   $("#results").hidden = !limit;
   $("#total").hidden = page === "overview" || Boolean(single);
-  $("#total").textContent = limit ? "Showing " + limit + " of " + subset.length + " results" : "No results. Try a different search or reset the filters.";
+  $("#total").textContent = limit ? t("Showing {count} of {total} results", {count: limit, total: subset.length}) : t("No results. Try a different search or reset the filters.");
   $("#more").hidden = page === "overview" || limit === subset.length;
   if (append && next.length) next[0].querySelector("summary, a").focus();
 }
 
 function options(selector, label, items) {
-  $(selector).replaceChildren(new Option(label, ""),
-    ...Object.entries(items).map(([value, name]) => new Option(name, value)));
+  $(selector).replaceChildren(new Option(t(label), ""),
+    ...Object.entries(items).map(([value, name]) => new Option(t(name), value)));
 }
 
-function renderRecords(single) {
+function renderRecords(single, saved) {
   const catalogue = page === "catalogue";
   const home = page === "overview";
   $("#section-heading").hidden = !home && !single;
   $("#section-heading").replaceChildren(el("h2", "", "Recent experiments"),
-    link("All experiments (" + data.studies.length + ") →", "#experiments"));
+    link(t("All experiments ({count}) →", {count: data.studies.length}), "#experiments"));
   if (single) $("#section-heading").replaceChildren(link("← All experiments", "#experiments"));
   $("#results").className = page === "experiments" ? single ? "gallery single" : "gallery" : "box";
   $(".filters").hidden = home || Boolean(single);
-  $("#search").value = "";
-  $("#search").placeholder = catalogue ? "Search claims, studies or authors" : "Search experiments or metrics";
+  $("#search").value = saved?.search || "";
+  $("#search").placeholder = t(catalogue ? "Search claims, studies or authors" : "Search experiments or metrics");
   $("#topic").hidden = !catalogue;
   options("#topic", "All topics", topics);
   options("#status", catalogue ? "All statuses" : "All outcomes", catalogue ? statuses : outcomes);
-  filter(false, single);
+  if (saved) {
+    $("#topic").value = saved.topic;
+    $("#status").value = saved.status;
+  }
+  filter(false, single, saved?.limit);
 }
 
 function methods() {
   const inv = data.inventory;
-  $("#about").append(
+  $("#method-cards").replaceChildren(
     el("section", "box", el("h2", "", "What the counts include"),
-      el("p", "", "The Open Khipu Repository (OKR) lists " + format(inv.objects) + " records. " +
-        format(inv.objects_with_cords) + " have cord rows. Knots and cords are counted as recorded, including " +
-        format(inv.unmatched_knots) + " knot rows without a matching cord. Related records and editions can describe the same object."),
+      el("p", "", t("The Open Khipu Repository (OKR) lists {objects} records. {withCords} have cord rows. Knots and cords are counted as recorded, including {missing} knot rows without a matching cord. Related records and editions can describe the same object.",
+        {objects: format(inv.objects), withCords: format(inv.objects_with_cords), missing: format(inv.unmatched_knots)})),
       el("p", "", "A broken cord, an unrecorded knot and a recorded zero have different meanings. The Khipu Field Guide (KFG) editions let us trace changes in readings."),
       el("div", "links", external("Source ledger", "SOURCES.md"), external("Inventory", "reports/inventory.json"))),
     el("section", "box", el("h2", "", "What the evidence supports"),
@@ -310,9 +326,10 @@ function methods() {
       el("p", "", "CI reproduces the arithmetic on the same data. A new physical observation is a stronger test. A numerical match alone cannot establish word meanings or the direction of information flow."),
       el("div", "links", external("Review history", "DISCOVERY_REVIEWS.md"), external("Open questions", "theories/current/README.md"))),
     el("section", "box", el("h2", "", "Join the research"),
-      el("p", "", "Choose a question, record the plan before scoring and submit a reproducible experiment. Negative and inconclusive results are welcome."),
-      el("div", "links", link("Copy the AI agent prompt ↗", repo + "#join-the-research-with-your-ai-agent"),
-        external("Contributor guide", "CONTRIBUTING.md"), external("Research log", "LOG.md"))));
+      el("p", "", "Start with the roadmap. You can check a source, correct a record or test an approved question. If the evidence runs out, explain what would let the work resume."),
+      el("div", "links", link("Research roadmap", "#roadmap"), link("Copy the AI agent prompt ↗", repo + "#join-the-research-with-your-ai-agent"),
+        link("Contribute evidence →", "#contribute"), external("Contributor guide", "CONTRIBUTING.md"),
+        external("Research log", "LOG.md"))));
 }
 
 // Draw a twisted thread along a sampled centreline. The coils are illustrative.
@@ -348,7 +365,7 @@ function thread(ctx, points, width, [shadow, mid, light]) {
 }
 
 function draw() {
-  const canvas = $("canvas");
+  const canvas = $("#plot canvas");
   const w = canvas.clientWidth;
   const h = canvas.clientHeight;
   if (!w || !rows.length) return;
@@ -415,9 +432,9 @@ function pick(index, moveFocus = false, reveal = true) {
   }
   const loop = $("#target").value === "UR006";
   const diff = row.source - row.value;
-  const delta = row.kind === "excluded" ? "Excluded" : (diff > 0 ? "+" : "") + format(diff);
-  const label = (loop ? "Pair " : "Position ") + row.index;
-  $("#selection").textContent = label + " of " + rows.length;
+  const delta = row.kind === "excluded" ? t("Excluded") : (diff > 0 ? "+" : "") + format(diff);
+  const label = t(loop ? "Pair {n}" : "Position {n}", {n: row.index});
+  $("#selection").textContent = t("{label} of {count}", {label, count: rows.length});
   $("#previous").disabled = index === 0;
   $("#next").disabled = index === rows.length - 1;
   $("#reading").replaceChildren(metric(label, "p" + row.cord),
@@ -439,20 +456,21 @@ function compare(reset = false) {
       index: row.pair, source: row.figure_loop, cord: skip ? row.post_carrier : row.carrier,
       value: skip ? row.post_loop : row.abstained ? null : row.loop
     }));
-    $("#context").textContent = "Laguna de los Cóndores · Figure 8 vs. loop counts" + (skip ? " (post hoc)" : "");
+    $("#context").textContent = t("Laguna de los Cóndores · Figure 8 vs. loop counts") + (skip ? t(" (post hoc)") : "");
   } else {
     rows = data.puruchuco.filter(row => row.edition === $("#edition").value).map(row => ({
       index: row.index, source: row.sum_068, cord: row.index + 12, value: row[target.toLowerCase()],
       damaged: row["broken_" + target.slice(2)] === 1
     }));
-    $("#context").textContent = "Puruchuco · UR068 sums vs. " + target + " readings";
+    $("#context").textContent = t("Puruchuco · UR068 sums vs. {target} readings", {target});
   }
   const labels = {match: "Match", difference: "Mismatch", excluded: loop ? "Abstention" : "Broken or cut"};
   const buttons = rows.map((row, i) => {
     row.kind = row.damaged || row.value === null ? "excluded" : row.value === row.source ? "match" : "difference";
     const button = el("button", row.kind, el("span", "", String(row.index)));
-    button.setAttribute("aria-label", (loop ? "Pair " : "Position ") + row.index + ", p" + row.cord +
-      ", " + labels[row.kind] + ", " + row.source + " versus " + (row.value ?? "unobserved"));
+    button.setAttribute("aria-label", t(loop ? "Pair {n}" : "Position {n}", {n: row.index}) +
+      ", p" + row.cord + ", " + t(labels[row.kind]) + ", " +
+      t("{first} versus {second}", {first: row.source, second: row.value ?? t("unobserved")}));
     button.addEventListener("click", () => pick(i));
     button.addEventListener("pointermove", event => {
       if (event.pointerType === "mouse" && i !== selected && !$("#positions").contains(document.activeElement)) {
@@ -464,11 +482,11 @@ function compare(reset = false) {
   });
   $("#positions").replaceChildren(...buttons);
   $("#legend").replaceChildren(...Object.entries(labels).map(([key, label]) =>
-    el("span", key, label + " ", el("b", "", format(rows.filter(row => row.kind === key).length)))));
+    el("span", key, t(label) + " ", el("b", "", format(rows.filter(row => row.kind === key).length)))));
   const explanation = loop
     ? "Each position compares the loop count in Urton’s Figure 8 with the number of immediate children on an OKR carrier. The fixed rule abstains at pair 3. Skipping the marker is a post hoc change. The forecast differs from the figure at pair 8."
     : "Each position compares a sum across three UR068 blocks with a pendant on the target. We exclude a position if any of its four cords is marked broken or cut. A recorded zero on a damaged cord does not establish its original value.";
-  $("#explanation").replaceChildren(explanation + " Length uses a log scale for the first value. Difference subtracts the second from the first. The knots are illustrative. ", external(loop ? "E04" : "E01", loop ? "experiments/E04.md" : "experiments/E01.md"));
+  $("#explanation").replaceChildren(t(explanation) + " " + t("Length uses a log scale for the first value. Difference subtracts the second from the first. The knots are illustrative.") + " ", external(loop ? "E04" : "E01", loop ? "experiments/E04.md" : "experiments/E01.md"));
   pick(selected);
   draw();
 }
@@ -485,7 +503,7 @@ function bindExplorer() {
   $("#next").onclick = () => pick(selected + 1);
   $("#edition").onchange = $("#rule").onchange = () => compare();
   new ResizeObserver(() => {
-    if (!$("#home").hidden) {
+    if (!$("#dashboard").hidden) {
       $("#stepper").hidden = $("#scroll").scrollWidth <= $("#scroll").clientWidth;
       draw();
       pick(selected);
@@ -493,47 +511,213 @@ function bindExplorer() {
   }).observe($("#scroll"));
 }
 
+// The register describes scientific decisions. Check live availability on GitHub.
+const directions = {
+  open: "Ready to investigate", "needs-data": "Needs evidence", blocked: "Blocked",
+  exhausted: "Approach exhausted", resolved: "Answered"
+};
+const levels = {
+  proposal: "Proposal", candidate: "Candidate source", exploratory: "Exploratory",
+  tested: "Tested", replicated: "Independently replicated", withdrawn: "Withdrawn"
+};
+
+function questionCard(entry, tasks) {
+  const card = el("article", "box direction");
+  card.dataset.status = entry.status;
+  card.append(el("div", "direction-state", el("span", "", directions[entry.status]),
+    el("span", "reference", entry.id)), el("h2", "", entry.question),
+    el("p", "", entry.finding));
+  const step = entry.status === "exhausted" || entry.status === "blocked" ? "When to revisit" :
+    entry.status === "resolved" ? "What this tells us" : "Next check";
+  card.append(el("div", "next-check", el("h3", "", step), el("p", "", entry.next)));
+  const refs = el("div", "evidence-links");
+  for (const item of entry.evidence) {
+    const study = /^experiments\/(E\d+)\.md$/.exec(item.path);
+    const title = t(levels[item.level]);
+    refs.append(study ? link(title + " · " + study[1] + " →", "#experiments/" + study[1]) :
+      external(title, item.path));
+  }
+  card.append(refs);
+  for (const id of entry.issues) {
+    const task = tasks.get(id);
+    const type = task.type === "source" ? "Source review" : "Experiment";
+    card.append(link(el("span", "", el("small", "", t(type) + " · #" + id), task.title),
+      repo + "/issues/" + id, "task-link"));
+  }
+  return card;
+}
+
+function renderRoadmap() {
+  const root = $("#research-map");
+  const entries = data.roadmap.directions;
+  const tasks = new Map(data.roadmap.tasks.map(task => [task.number, task]));
+  const welcome = el("div", "road-intro",
+    el("div", "", el("h2", "", "How to help"),
+      el("p", "", "You can trace a source without writing code. Check GitHub for current openings and reserve one approved task before starting."),
+      link("Contribute evidence →", "#contribute")),
+    link("Find available tasks ↗", "https://github.com/storozhukkk/khipu-research/issues?q=is%3Aissue+is%3Aopen+label%3Aready+-label%3A%22in+progress%22+-label%3Ablocked+-label%3A%22needs+data%22+-label%3Aproposal+no%3Aassignee", "available"));
+  const filters = el("div", "road-filters");
+  filters.setAttribute("role", "group");
+  filters.setAttribute("aria-label", t("Filter questions"));
+  const cards = el("div", "questions");
+  const summary = el("span", "sr-only");
+  summary.setAttribute("role", "status");
+  function show(key) {
+    root.dataset.filter = key;
+    for (const button of filters.children) button.setAttribute("aria-pressed", String(button.value === key));
+    const rows = entries.filter(item => key === "all" || item.status === key);
+    cards.replaceChildren(...rows.map(entry => questionCard(entry, tasks)));
+    summary.textContent = t("Questions shown: {count}", {count: rows.length});
+  }
+  for (const [key, label] of Object.entries({all: "All questions", ...directions})) {
+    const count = key === "all" ? entries.length : entries.filter(item => item.status === key).length;
+    if (!count) continue;
+    const button = el("button", "", label, el("span", "", String(count)));
+    button.type = "button";
+    button.value = key;
+    button.onclick = () => show(key);
+    filters.append(button);
+  }
+  const more = el("div", "links road-links", external("How we assess evidence", "docs/directions.md"),
+    external("How to reserve a task", "docs/coordination.md"),
+    link("Propose a question ↗", repo + "/issues/new?template=research.yml"));
+  root.replaceChildren(welcome, filters, summary, cards, more);
+  show(root.dataset.filter || "all");
+}
+
+function showEdition(edition) {
+  const record = data.puruchuco.find(row => row.index === 1 && row.edition === edition);
+  for (const button of document.querySelectorAll(".switch button")) {
+    button.setAttribute("aria-pressed", String(button.value === edition));
+  }
+  const label = edition === "2024" ? "Earlier entry" : "Corrected entry";
+  $("#entry").replaceChildren(String(record.ur067), el("small", "", label));
+}
+
 const sections = {
+  home: ["Home", ""],
+  contribute: ["Contribute evidence", "A guide for museums, archives, Andean communities and anyone checking a catalogue."],
   overview: ["Research overview", "Explore the numbers and patterns recorded on Andean knotted cords."],
   experiments: ["Experiments", "Switch comparisons, inspect the underlying values and open study details for methods and limitations."],
   catalogue: ["Evidence catalogue", "Search claims about khipus and published computational work. Expand an entry to inspect its sources."],
+  about: ["About the project", ""],
+  roadmap: ["Research roadmap", "What we know, what we can test and where we need new observations."],
   methods: ["Methods", "How we count records, test predictions and evaluate new evidence."]
 };
 
-function navigate() {
-  const hash = location.hash.slice(1);
-  if (hash === "content" && page) return;
+function navigate(saved) {
+  const hash = location.hash === "#content" && saved ? page : location.hash.slice(1);
+  if (hash === "content" && page && !saved) return;
   const single = data.studies.find(item => hash === "experiments/" + item.id);
-  page = single ? "experiments" : Object.hasOwn(sections, hash) ? hash : "overview";
+  page = single ? "experiments" : Object.hasOwn(sections, hash) ? hash : "home";
   const [title, subtitle] = sections[page];
-  document.title = (single ? single.title : title) + " · Khipu Research";
+  document.title = t(single ? single.title : title) + " · Khipu Research";
   for (const a of document.querySelectorAll("nav a")) {
-    if (a.hash === "#" + page) a.setAttribute("aria-current", "page");
+    const parent = {experiments: "overview", contribute: "roadmap"}[page] || page;
+    if (a.hash === "#" + parent) a.setAttribute("aria-current", "page");
     else a.removeAttribute("aria-current");
   }
-  const date = new Date(data.updated + "T00:00:00Z").toLocaleDateString("en-GB",
+  const date = new Date(data.updated + "T00:00:00Z").toLocaleDateString(language === "en" ? "en-GB" : language,
     {day: "numeric", month: "short", year: "numeric", timeZone: "UTC"});
   const meta = data.runId
     ? link("CI passed", repo + "/actions/runs/" + data.runId, "verified")
     : el("span", "", "Local preview");
-  $("#heading").replaceChildren(el("div", "", el("h1", "", title), el("p", "", subtitle)),
-    el("div", "meta", meta, el("span", "", "Updated " + date)));
-  $("#home").hidden = page !== "overview";
-  $("#about").hidden = page !== "methods";
-  $("#records").hidden = page === "methods";
-  if (page !== "methods") renderRecords(single);
+  const intro = el("div", "", el("h1", "", title), el("p", "", subtitle));
+  if (page === "overview") intro.lastChild.append(" ", link("What is a khipu? →", "#about"));
+  $("#heading").replaceChildren(intro, el("div", "meta", meta,
+    el("span", "", t("Updated {date}", {date}))));
+  $("#heading").hidden = page === "about" || page === "home";
+  $("#welcome").hidden = page !== "home";
+  $("#evidence").hidden = page !== "contribute";
+  if (page === "home" || page === "about") {
+    // Share the diagram and its selected example without duplicating SVG IDs.
+    const container = page === "home" ? $("#worked-example") : $("#story .intro");
+    if ($("#lesson").parentElement !== container) container.append($("#lesson"));
+    if (page === "home") showEdition($('.switch [aria-pressed="true"]').value);
+  }
+  $("#story").hidden = page !== "about";
+  $("#dashboard").hidden = page !== "overview";
+  $("#method-cards").hidden = page !== "methods";
+  $("#research-map").hidden = page !== "roadmap";
+  if (page === "roadmap") renderRoadmap();
+  $("#records").hidden = !["overview", "experiments", "catalogue"].includes(page);
+  if (!$("#records").hidden) renderRecords(single, saved);
   if (page === "overview") compare();
-  window.scrollTo(0, 0);
+  if (!saved) window.scrollTo(0, 0);
+}
+
+function renderLanguage(value, preserve = false) {
+  const saved = preserve && page && {
+    search: $("#search").value, status: $("#status").value, topic: $("#topic").value, limit,
+    stage: [...$("#stages").children].findIndex(node => node.open),
+    open: new Set([...document.querySelectorAll("#results details[open]")].map(d => d.dataset.id)),
+    charts: new Map([...document.querySelectorAll("#results figure")].map(f => [f.dataset.study, {
+      index: f.querySelector("select")?.selectedIndex, table: Boolean(f.querySelector("table"))
+    }]))
+  };
+  localizePage(value);
+  selectExample($("#lesson").dataset.example);
+  number = new Intl.NumberFormat(value, {maximumSignificantDigits: 6});
+  $("#counts").replaceChildren();
+  $("#stages").replaceChildren();
+  inventory();
+  milestones();
+  methods();
+  $("#provenance").replaceChildren();
+  if (data.runId) $("#provenance").append(link(data.revision.slice(0, 7), repo + "/commit/" + data.revision), " · ");
+  $("#provenance").append(link("Dashboard data ↓", "./data.json"), " · ", external("Sources", "SOURCES.md"));
+  navigate(saved);
+  if (!saved) return;
+  [...$("#stages").children].forEach((node, i) => { node.open = i === saved.stage; });
+  if ($("#records").hidden) return;
+  for (const node of document.querySelectorAll("#results details")) {
+    node.open = saved.open.has(node.dataset.id);
+    if (node.open && node.childElementCount === 1) node.dispatchEvent(new Event("toggle"));
+  }
+  for (const figure of document.querySelectorAll("#results figure")) {
+    const state = saved.charts.get(figure.dataset.study);
+    const selector = figure.querySelector("select");
+    if (selector && state?.index) {
+      selector.selectedIndex = state.index;
+      selector.dispatchEvent(new Event("change"));
+    }
+    if (state?.table) figure.querySelector("button").click();
+  }
+}
+
+// Keep the question below the diagram in sync with the selected example.
+const question = [...document.querySelectorAll("#story .question [data-i18n]")]
+  .map(node => [node, node.textContent]);
+
+function selectExample(value) {
+  $("#lesson").dataset.example = value;
+  for (const option of $("#examples").children) {
+    option.setAttribute("aria-pressed", String(option.value === value));
+  }
+  for (const [node, source] of question) node.textContent = t(source).replace("123", value);
+}
+
+async function loadFile(name) {
+  const response = await fetch("./" + name, {cache: "no-cache"});
+  if (!response.ok) throw new Error(name + " HTTP " + response.status);
+  return response.json();
 }
 
 async function init() {
   try {
-    const response = await fetch("./data.json", {cache: "no-cache"});
-    if (!response.ok) throw new Error("HTTP " + response.status);
-    data = await response.json();
-    inventory();
-    milestones();
-    methods();
+    // The core dataset remains usable if the translation asset is unavailable.
+    const [records, messages] = await Promise.all([
+      loadFile("data.json"), loadFile("i18n.json").catch(() => null)
+    ]);
+    data = records;
+    translations = messages || {};
+    let current = location.href;
+    $("#language").disabled = !messages;
+    $("#language").onchange = event => {
+      rememberLanguage(event.target.value);
+      current = location.href;
+      renderLanguage(event.target.value, true);
+    };
     bindExplorer();
     $("#search").oninput = $("#topic").onchange = $("#status").onchange = () => filter();
     $("#clear").onclick = () => {
@@ -541,14 +725,41 @@ async function init() {
       $("#search").focus();
     };
     $("#more").onclick = () => filter(true);
-    if (data.runId) $("#provenance").append(link(data.revision.slice(0, 7), repo + "/commit/" + data.revision), " · ");
-    $("#provenance").append(link("Dashboard data ↓", "./data.json"), " · ", external("Sources", "SOURCES.md"));
-    navigate();
-    window.addEventListener("hashchange", navigate);
+    $(".skip").onclick = event => {
+      event.preventDefault();
+      $("#content").focus();
+    };
+    for (const button of $("#examples").children) button.onclick = () => selectExample(button.value);
+    for (const button of document.querySelectorAll(".switch button")) button.onclick = () => showEdition(button.value);
+    const photo = $("#photo");
+    for (const button of document.querySelectorAll(".photographs button")) {
+      button.onclick = () => {
+        const source = button.querySelector("img");
+        const enlarged = photo.querySelector("img");
+        enlarged.src = source.src;
+        enlarged.alt = source.alt;
+        photo.showModal();
+        const frame = enlarged.parentElement;
+        frame.scrollLeft = (frame.scrollWidth - frame.clientWidth) / 2;
+      };
+    }
+    photo.onclick = () => photo.close();
+    renderLanguage(messages ? initialLanguage() : "en");
+    // A history entry may restore both the language query and the route.
+    function followLink() {
+      if (current === location.href) return;
+      if (photo.open) photo.close();
+      current = location.href;
+      const next = messages ? initialLanguage() : "en";
+      if (language !== next) renderLanguage(next);
+      else navigate();
+    }
+    window.addEventListener("popstate", followLink);
+    window.addEventListener("hashchange", followLink);
     $("#message").hidden = true;
   } catch (error) {
     console.error(error);
-    $("#message").replaceChildren("Could not load the dashboard. Refresh the page or ", link("read the research on GitHub", repo), ".");
+    $("#message").replaceChildren(t("Could not load the dashboard. Refresh the page or "), link("read the research on GitHub", repo), ".");
   }
 }
 

@@ -1,5 +1,6 @@
 """Offline checks for the public GitHub Pages artifact."""
 import csv
+from html.parser import HTMLParser
 import json
 from pathlib import Path
 import shutil
@@ -12,10 +13,106 @@ from scripts.charts import study_data
 from scripts.ci.validate import validate
 
 ROOT = Path(__file__).resolve().parents[1]
-ASSETS = {"index.html", "app.js", "style.css", "mark.svg"}
+ASSETS = {"index.html", "locale.js", "app.js", "style.css", "mark.svg",
+          "cleveland.jpg", "dallas.jpg", "social-card.jpg"}
 
 
 class Pages(unittest.TestCase):
+    def test_static_preview_and_photographs(self):
+        meta, images = {}, {}
+
+        class Page(HTMLParser):
+            def handle_starttag(self, tag, attrs):
+                values = dict(attrs)
+                if tag == "meta" and "content" in values:
+                    meta[values.get("property") or values.get("name")] = values["content"]
+                if tag == "img" and "src" in values:
+                    images[values["src"]] = values["alt"]
+
+        Page().feed((ROOT / "site/index.html").read_text(encoding="utf8"))
+        base = "https://storozhukkk.github.io/khipu-research/"
+        self.assertEqual(meta["og:url"], base)
+        self.assertEqual(meta["twitter:card"], "summary_large_image")
+        self.assertEqual((meta["og:image:width"], meta["og:image:height"]), ("1200", "630"))
+        for prefix in ("og", "twitter"):
+            self.assertEqual(meta[f"{prefix}:image"], base + "social-card.jpg")
+            for key in ("image:alt", "title", "description"):
+                self.assertTrue(meta[f"{prefix}:{key}"])
+        messages = pages.translations(ROOT)
+        for name in ("cleveland.jpg", "dallas.jpg"):
+            self.assertIn(images["./" + name], messages)
+        for name in ("cleveland.jpg", "dallas.jpg", "social-card.jpg"):
+            self.assertTrue((ROOT / "site" / name).read_bytes().startswith(b"\xff\xd8\xff"))
+
+    def test_about_and_language_assets(self):
+        messages = pages.translations(ROOT)
+        self.assertEqual(messages["About the project"], ["О проекте", "Про проєкт", "Sobre el proyecto"])
+        self.assertEqual(messages["Units"], ["Единицы", "Одиниці", "Unidades"])
+        html = (ROOT / "site/index.html").read_text(encoding="utf8")
+        self.assertIn('href="#about"', html)
+        for lang in ("en", "ru", "uk", "es"):
+            self.assertIn(f'lang="{lang}" value="{lang}"', html)
+        for source in pages.read_json(ROOT, "site/i18n/about.json"):
+            self.assertIn(source, html)
+
+    def test_home_uses_the_published_correction_and_links_the_evidence_form(self):
+        data = pages.dashboard(ROOT)
+        readings = {row["edition"]: (row["sum_068"], row["ur067"])
+                    for row in data["puruchuco"] if row["index"] == 1}
+        self.assertEqual(readings["2024"], (6, 0))
+        self.assertEqual(readings["2026"], (6, 6))
+        html = (ROOT / "site/index.html").read_text(encoding="utf8")
+        script = (ROOT / "site/app.js").read_text(encoding="utf8")
+        for source in pages.read_json(ROOT, "site/i18n/welcome.json"):
+            self.assertIn(source, html + script)
+        for link in ("#home", "#overview", "#contribute", "#experiments/E01", "#roadmap"):
+            self.assertIn(f'href="{link}"', html)
+        self.assertIn("issues/new?template=evidence.yml", html)
+        self.assertTrue((ROOT / ".github/ISSUE_TEMPLATE/evidence.yml").is_file())
+
+    def test_roadmap_is_curated_linked_and_translated(self):
+        public = pages.dashboard(ROOT)["roadmap"]
+        dictionary = pages.translations(ROOT)
+        tasks = {task["number"] for task in public["tasks"]}
+        self.assertEqual(tasks, {n for entry in public["directions"] for n in entry["issues"]})
+        for task in public["tasks"]:
+            self.assertIn(task["title"], dictionary)
+        for entry in public["directions"]:
+            for key in ("question", "finding", "next"):
+                self.assertIn(entry[key], dictionary)
+            for item in entry["evidence"]:
+                self.assertTrue((ROOT / item["path"]).is_file())
+        self.assertIn("Roadmap", dictionary)
+        self.assertIn('href="#roadmap"', (ROOT / "site/index.html").read_text(encoding="utf8"))
+
+    def test_roadmap_rejects_unreviewed_fields_and_dangling_links(self):
+        task = {"number": 22, "type": "source", "title": "Audit a published claim"}
+        evidence = {"path": "experiments/E01.md", "level": "exploratory"}
+        entry = {"id": "T01", "status": "needs-data", "question": "How many?",
+                 "finding": "Unknown", "next": "Check identities", "evidence": [evidence], "issues": [22]}
+        register = {"directions": [entry], "tasks": [task]}
+        with patch.object(pages, "read_json", return_value=register):
+            self.assertEqual(pages.roadmap(ROOT), register)
+        for invalid in (dict(entry, status="ready"), dict(entry, issues=[23]), dict(entry, issues=[]),
+                        dict(entry, next=" "), dict(entry, private="secret"),
+                        dict(entry, evidence=[dict(evidence, level="positive")]),
+                        dict(entry, evidence=[dict(evidence, path="docs/../AGENTS.md")]),
+                        dict(entry, evidence=[dict(evidence, path="docs/does-not-exist.md")])):
+            with self.subTest(invalid=invalid), patch.object(pages, "read_json",
+                    return_value=dict(register, directions=[invalid])), self.assertRaises(ValueError):
+                pages.roadmap(ROOT)
+
+    def test_invalid_translations_and_unlisted_files(self):
+        root = self.public_checkout()
+        folder = root / "site/i18n"
+        (folder / "other.json").write_text('{"unpublished-sentinel":[]}', encoding="utf8")
+        self.assertNotIn("unpublished-sentinel", pages.translations(root))
+        for pair in (["a"], ["a", "b"], ["a", "b", ""], ["a", "b", "c {n}"], ["a", "b", 0], ["a", "b", "c"]):
+            # A valid list with a different translation also fails on a conflicting key.
+            (folder / "ai.json").write_text(json.dumps({"About the project": pair}), encoding="utf8")
+            with self.subTest(pair=pair), self.assertRaises(ValueError):
+                pages.translations(root)
+
     def test_live_reports_and_links(self):
         data = pages.dashboard(ROOT)
         for key, name in (("inventory", "reports/inventory.json"), ("progress", "assets/progress.json")):
@@ -80,7 +177,10 @@ class Pages(unittest.TestCase):
         root = Path(temp.name).resolve()
         names = {"data/manifest.json", "LOG.md", "SOURCES.md", "DISCOVERY_REVIEWS.md",
                  "experiments/README.md", "reports/inventory.json", "assets/progress.json",
-                 "catalog/ai.csv", "catalog/numbers.csv", "catalog/meaning.csv"}
+                 "catalog/ai.csv", "catalog/numbers.csv", "catalog/meaning.csv",
+                 "research/directions.json", "theories/current/README.md"}
+        for direction in pages.roadmap(ROOT)["directions"]:
+            names.update(item["path"] for item in direction["evidence"])
         for spec in validate(ROOT):
             names.update(spec["reports"])
             names.update(spec[k] for k in ("implementation", "verification", "plan", "forecast") if k in spec)
@@ -91,6 +191,9 @@ class Pages(unittest.TestCase):
         (root / "site").mkdir()
         for name in ASSETS:
             (root / "site" / name).write_text(name, encoding="utf8")
+        (root / "site/i18n").mkdir()
+        for name in pages.DICTIONARIES:
+            shutil.copyfile(ROOT / f"site/i18n/{name}.json", root / f"site/i18n/{name}.json")
         return root
 
     def test_build_publishes_only_dashboard_files_and_rejects_leftovers(self):
@@ -113,7 +216,8 @@ class Pages(unittest.TestCase):
               patch("subprocess.check_output", return_value=f"{sha} 1767225600\n") as git):
             pages.main()
             self.assertIn(sha, git.call_args.args[0])
-        self.assertEqual({p.name for p in output.iterdir()}, ASSETS | {"data.json"})
+        self.assertEqual({p.name for p in output.iterdir()}, ASSETS | {"data.json", "i18n.json"})
+        self.assertEqual(json.loads((output / "i18n.json").read_bytes()), pages.translations(ROOT))
         self.assertEqual(archive.read_bytes(), b"unpublished-sentinel")
         for path in output.iterdir():
             self.assertNotIn(b"unpublished-sentinel", path.read_bytes())
@@ -143,6 +247,7 @@ class Pages(unittest.TestCase):
             (root / spec["reports"][0]).write_text(json.dumps(report), encoding="utf8")
         data = pages.dashboard(root)
         self.assertEqual([item["id"] for item in data["studies"][-2:]], ["E900", "E1000"])
+        self.assertEqual(data["roadmap"], pages.roadmap(ROOT))
         item = data["studies"][-1]
         self.assertEqual(item["metrics"], {"New metric": -1.25, "Passed": False,
                                            "Reason": "Insufficient data", "Ways": "9007199254740993"})

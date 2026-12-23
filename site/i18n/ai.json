@@ -1,0 +1,847 @@
+{
+  "Knot Language": [
+    "Язык узлов",
+    "Мова вузлів",
+    "El lenguaje de los nudos"
+  ],
+  "MIT Khipu Research Group · 2007 · Project": [
+    "MIT Khipu Research Group · 2007 · Проект",
+    "MIT Khipu Research Group · 2007 · Проєкт",
+    "MIT Khipu Research Group · 2007 · Proyecto"
+  ],
+  "Computational methods, linguistics and reconstruction of sample khipus": [
+    "Вычислительные методы, лингвистика и реконструкция образцов кипу",
+    "Обчислювальні методи, лінгвістика й реконструкція зразків кіпу",
+    "Métodos computacionales, lingüística y reconstrucción de khipus de muestra"
+  ],
+  "The research group formed after a course in January 2007.": [
+    "Исследовательская группа возникла после учебного курса в январе 2007 года.",
+    "Дослідницька група виникла після навчального курсу в січні 2007 року.",
+    "El grupo de investigación se formó tras un curso en enero de 2007."
+  ],
+  "The project page gives no evaluation of a translation model.": [
+    "На странице проекта нет оценки качества модели перевода.",
+    "На сторінці проєкту немає оцінки якості моделі перекладу.",
+    "La página del proyecto no presenta ninguna evaluación de un modelo de traducción."
+  ],
+  "How Can Data Science Contribute to Understanding the Khipu Code?": [
+    "Как наука о данных может помочь понять код кипу?",
+    "Як наука про дані може допомогти зрозуміти код кіпу?",
+    "¿Cómo puede la ciencia de datos ayudarnos a entender el código de los khipus?"
+  ],
+  "Manuel Medrano, Ashok Khosla · 2024 · Journal article": [
+    "Manuel Medrano, Ashok Khosla · 2024 · Статья в журнале",
+    "Manuel Medrano, Ashok Khosla · 2024 · Стаття в журналі",
+    "Manuel Medrano, Ashok Khosla · 2024 · Artículo científico"
+  ],
+  "Search for the Aschers’ arithmetic relations in 650 Khipu Field Guide (KFG) records": [
+    "Поиск арифметических связей, описанных Ашерами, в 650 записях Khipu Field Guide (KFG)",
+    "Пошук арифметичних зв’язків, які описали Ашери, у 650 записах Khipu Field Guide (KFG)",
+    "Búsqueda de las relaciones aritméticas descritas por los Ascher en 650 registros de Khipu Field Guide (KFG)"
+  ],
+  "The authors found these relations in at least 74% of the sample, matched two fragments and proposed that white cords mark the boundaries of groups of sum cords.": [
+    "Авторы нашли такие связи как минимум в 74% выборки, сопоставили два фрагмента и предположили, что белые шнуры отмечают границы групп итоговых шнуров.",
+    "Автори виявили такі зв’язки щонайменше у 74% вибірки, зіставили два фрагменти й припустили, що білі шнури позначають межі груп підсумкових шнурів.",
+    "Los autores hallaron estas relaciones en al menos el 74% de la muestra, vincularon dos fragmentos y propusieron que las cuerdas blancas delimitan grupos de cuerdas de suma."
+  ],
+  "The detection rate alone cannot tell us how many sums were intentional. See A16.": [
+    "По одной частоте совпадений нельзя судить, сколько сумм записали намеренно. См. A16.",
+    "За самою частотою збігів не можна судити, скільки сум записали навмисно. Див. A16.",
+    "La tasa de detección por sí sola no indica cuántas sumas fueron intencionales. Véase A16."
+  ],
+  "Khipu Field Guide — Analytical Overview": [
+    "Khipu Field Guide — аналитический обзор",
+    "Khipu Field Guide — аналітичний огляд",
+    "Khipu Field Guide — Panorama del análisis"
+  ],
+  "Ashok Khosla · 2026 · Online notebooks": [
+    "Ashok Khosla · 2026 · Онлайн-блокноты",
+    "Ashok Khosla · 2026 · Онлайн-нотатники",
+    "Ashok Khosla · 2026 · Cuadernos en línea"
+  ],
+  "Clustering textual representations, similarity measures and images of khipu diagrams": [
+    "Группировка по текстовым описаниям, мерам сходства и изображениям схем кипу",
+    "Групування за текстовими описами, мірами подібності й зображеннями схем кіпу",
+    "Agrupamiento de representaciones textuales, medidas de similitud e imágenes de diagramas de khipus"
+  ],
+  "Some objects grouped together, including possible calendars. Hierarchical clustering gave poor results.": [
+    "Некоторые предметы образовали группы, в том числе предполагаемые календари. Иерархическая кластеризация дала слабые результаты.",
+    "Деякі предмети утворили групи, зокрема ймовірні календарі. Ієрархічна кластеризація дала слабкі результати.",
+    "Algunos objetos se agruparon, entre ellos posibles calendarios. El agrupamiento jerárquico dio malos resultados."
+  ],
+  "Dimensions and recurring shapes may determine clusters regardless of the objects’ function.": [
+    "Группировку могут определять размеры и повторяющиеся формы независимо от назначения предметов.",
+    "Групування можуть визначати розміри й повторювані форми незалежно від призначення предметів.",
+    "El tamaño y las formas recurrentes pueden determinar los grupos independientemente de la función de los objetos."
+  ],
+  "Colorful Insights from an AI Khipukamayuq": [
+    "Что искусственный кипукамайок узнал о цвете",
+    "Що штучний кіпукамайок дізнався про колір",
+    "Lo que un khipukamayuq de IA revela sobre el color"
+  ],
+  "Jon Clindaniel · 2024 · Preprint, in press": [
+    "Jon Clindaniel · 2024 · Препринт, в печати",
+    "Jon Clindaniel · 2024 · Препринт, у друці",
+    "Jon Clindaniel · 2024 · Prepublicación, en prensa"
+  ],
+  "BERT trained to predict masked cord colors in Open Khipu Repository (OKR) 2.0.0 sequences and produce contextual embeddings": [
+    "Модель BERT обучили предсказывать скрытые цвета шнуров в последовательностях Open Khipu Repository (OKR) 2.0.0 и строить векторные представления с учётом контекста",
+    "Модель BERT навчили передбачати приховані кольори шнурів у послідовностях Open Khipu Repository (OKR) 2.0.0 і будувати векторні представлення з урахуванням контексту",
+    "Modelo BERT entrenado para predecir los colores ocultos de las cuerdas en secuencias de Open Khipu Repository (OKR) 2.0.0 y generar representaciones vectoriales contextuales"
+  ],
+  "The author interprets nearby vectors as evidence of shared semantic domains and suggests that some colors have multiple meanings.": [
+    "Автор связывает близость векторов с общими областями значений и допускает, что некоторые цвета многозначны.",
+    "Автор пов’язує близькість векторів зі спільними сферами значень і припускає, що деякі кольори багатозначні.",
+    "El autor interpreta la proximidad de los vectores como indicio de campos semánticos compartidos y sugiere que algunos colores tienen varios significados."
+  ],
+  "Similar patterns emerge without training. See A05.": [
+    "Сходные закономерности возникают и без обучения. См. A05.",
+    "Подібні закономірності виникають і без навчання. Див. A05.",
+    "Sin entrenamiento aparecen patrones similares. Véase A05."
+  ],
+  "Study 03 — Color BERT random init control": [
+    "Исследование 03 — контрольный тест Color BERT со случайными начальными весами",
+    "Дослідження 03 — контрольний тест Color BERT із випадковими початковими вагами",
+    "Estudio 03 — Control con inicialización aleatoria de Color BERT"
+  ],
+  "takzen · 2026 · GitHub audit": [
+    "takzen · 2026 · Проверка на GitHub",
+    "takzen · 2026 · Перевірка на GitHub",
+    "takzen · 2026 · Auditoría en GitHub"
+  ],
+  "Random weights, color frequency controls and training on shuffled colors": [
+    "Случайные веса, контроль частоты цветов и обучение на перемешанных цветах",
+    "Випадкові ваги, контроль частоти кольорів і навчання на перемішаних кольорах",
+    "Pesos aleatorios, controles de frecuencia de los colores y entrenamiento con colores mezclados al azar"
+  ],
+  "Even after shuffling, the matrix of similarities between colors correlated with the original model’s matrix at about 0.85.": [
+    "Даже после перемешивания корреляция между матрицей сходства цветов и матрицей исходной модели составила около 0,85.",
+    "Навіть після перемішування кореляція між матрицею подібності кольорів і матрицею початкової моделі становила близько 0,85.",
+    "Incluso tras mezclar los colores, la matriz de similitudes entre colores mostró una correlación de aproximadamente 0,85 con la del modelo original."
+  ],
+  "The released checkpoint failed to reproduce the published embeddings for the four colors tested. The audit assesses the method.": [
+    "С помощью опубликованной версии модели не удалось воспроизвести векторы четырёх проверенных цветов. Проверка оценивает метод.",
+    "За допомогою опублікованої версії моделі не вдалося відтворити вектори чотирьох перевірених кольорів. Перевірка оцінює метод.",
+    "La versión publicada del modelo no permitió reproducir las representaciones vectoriales que se habían divulgado para los cuatro colores evaluados. La auditoría evalúa el método."
+  ],
+  "Structural Pattern Mining in Inka Khipus — OKR v1": [
+    "Поиск структурных закономерностей в кипу инков — OKR v1",
+    "Пошук структурних закономірностей у кіпу інків — OKR v1",
+    "Búsqueda de patrones estructurales en los khipus incas — OKR v1"
+  ],
+  "Maria Contreras · 2026 · Preprint, superseded by v2": [
+    "Maria Contreras · 2026 · Препринт, заменён версией v2",
+    "Maria Contreras · 2026 · Препринт, замінений версією v2",
+    "Maria Contreras · 2026 · Prepublicación, sustituida por la v2"
+  ],
+  "UMAP, HDBSCAN and XGBoost applied to 619 objects with 27 features": [
+    "Методы UMAP, HDBSCAN и XGBoost применили к 619 предметам с 27 признаками",
+    "Методи UMAP, HDBSCAN і XGBoost застосували до 619 предметів із 27 ознаками",
+    "UMAP, HDBSCAN y XGBoost aplicados a 619 objetos con 27 características"
+  ],
+  "The first version reported three clusters and an F1 score of 0.86 for the Late Horizon class.": [
+    "В первой версии сообщалось о трёх кластерах и оценке F1, равной 0,86, для класса «Поздний горизонт».",
+    "У першій версії повідомлялося про три кластери й оцінку F1 на рівні 0,86 для класу «Пізній горизонт».",
+    "La primera versión informó de tres grupos y una puntuación F1 de 0,86 para la categoría Horizonte Tardío."
+  ],
+  "The author withdrew the imperial style interpretation. See A07 and A08.": [
+    "Автор отказалась от вывода о существовании имперского стиля. См. A07 и A08.",
+    "Авторка відмовилася від висновку про існування імперського стилю. Див. A07 і A08.",
+    "La autora retiró la interpretación basada en un estilo imperial. Véanse A07 y A08."
+  ],
+  "Verification of Khipu-ML": [
+    "Проверка Khipu-ML",
+    "Перевірка Khipu-ML",
+    "Verificación de Khipu-ML"
+  ],
+  "Steven Fazzio · 2026 · GitHub audit": [
+    "Steven Fazzio · 2026 · Проверка на GitHub",
+    "Steven Fazzio · 2026 · Перевірка на GitHub",
+    "Steven Fazzio · 2026 · Auditoría en GitHub"
+  ],
+  "Repeated the analysis and examined cord twist codes, museum affiliations and empty records": [
+    "Повторный анализ с проверкой кодов скрутки шнуров, музейной принадлежности и пустых записей",
+    "Повторний аналіз із перевіркою кодів скручування шнурів, музейної належності й порожніх записів",
+    "Se repitió el análisis y se examinaron los códigos de torsión de las cuerdas, los museos de procedencia y los registros vacíos"
+  ],
+  "The audit found systematic differences between cataloging practices.": [
+    "Проверка выявила систематические различия в том, как составлялись каталоги.",
+    "Перевірка виявила систематичні відмінності в тому, як укладали каталоги.",
+    "La auditoría detectó diferencias sistemáticas entre las prácticas de catalogación."
+  ],
+  "Provenance metadata and documentation quality are confounded.": [
+    "Влияние сведений о происхождении трудно отделить от влияния качества документации.",
+    "Вплив відомостей про походження важко відокремити від впливу якості документації.",
+    "Los efectos de los metadatos de procedencia y de la calidad de la documentación se confunden entre sí."
+  ],
+  "Structural Pattern Mining in Inka Khipus — An Audit, v2": [
+    "Поиск структурных закономерностей в кипу инков — проверка, v2",
+    "Пошук структурних закономірностей у кіпу інків — перевірка, v2",
+    "Búsqueda de patrones estructurales en los khipus incas — Auditoría, v2"
+  ],
+  "Maria Contreras · 2026 · Preprint": [
+    "Maria Contreras · 2026 · Препринт",
+    "Maria Contreras · 2026 · Препринт",
+    "Maria Contreras · 2026 · Prepublicación"
+  ],
+  "Tests in the original feature space, sequential exclusions and cross-validation grouped by institution": [
+    "Проверки в исходном пространстве признаков, последовательные исключения и перекрёстная проверка с группировкой по учреждениям",
+    "Перевірки у вихідному просторі ознак, послідовні виключення й перехресна перевірка з групуванням за установами",
+    "Pruebas en el espacio original de características, exclusiones sucesivas y validación cruzada por institución"
+  ],
+  "The silhouette score was 0.82 in the UMAP projection and 0.06 in the original space. Documentation features predicted cluster membership with 91.4% accuracy against a 71.6% baseline.": [
+    "Коэффициент силуэта составил 0,82 в проекции UMAP и 0,06 в исходном пространстве. По признакам документации удалось предсказать принадлежность к кластеру с точностью 91,4% при базовом уровне 71,6%.",
+    "Коефіцієнт силуету становив 0,82 у проєкції UMAP і 0,06 у вихідному просторі. За ознаками документації вдалося передбачити належність до кластера з точністю 91,4% за базового рівня 71,6%.",
+    "El coeficiente de silueta fue de 0,82 en la proyección UMAP y de 0,06 en el espacio original. Las características de la documentación permitieron predecir a qué grupo pertenecía cada objeto con un 91,4% de aciertos, frente al 71,6% de referencia."
+  ],
+  "Recounting the six Santa Valley khipus from the same transcriptions cannot independently verify their meaning.": [
+    "Пересчёт по тем же транскрипциям шести кипу из долины Санта не даёт независимой проверки их смысла.",
+    "Перерахунок за тими самими транскрипціями шести кіпу з долини Санта не дає незалежної перевірки їхнього змісту.",
+    "Volver a contar los seis khipus del valle del Santa a partir de las mismas transcripciones no permite verificar su significado de manera independiente."
+  ],
+  "Structural Pattern Mining in Inka Khipus — A KFG Re-Analysis": [
+    "Поиск структурных закономерностей в кипу инков — повторный анализ KFG",
+    "Пошук структурних закономірностей у кіпу інків — повторний аналіз KFG",
+    "Búsqueda de patrones estructurales en los khipus incas — Nuevo análisis con KFG"
+  ],
+  "Analysis of 650 objects with size and cataloger controls, null models and a search for spatial blocks of S/Z knots": [
+    "Анализ 650 предметов с учётом размера и автора описания, нулевые модели и поиск пространственных групп S- и Z-узлов",
+    "Аналіз 650 предметів з урахуванням розміру й автора опису, нульові моделі й пошук просторових груп S- і Z-вузлів",
+    "Análisis de 650 objetos con controles por tamaño y catalogador, modelos nulos y búsqueda de bloques espaciales de nudos S/Z"
+  ],
+  "Size explained 42–70% of the variance in several structural counts. The search recovered 8 of 10 known calendar candidates and proposed 34 more.": [
+    "Размер объяснил 42–70% разброса нескольких структурных показателей. Поиск выявил 8 из 10 известных возможных календарей и ещё 34 кандидата.",
+    "Розмір пояснив 42–70% розкиду кількох структурних показників. Пошук виявив 8 із 10 відомих імовірних календарів і ще 34 кандидатів.",
+    "El tamaño explicó entre el 42 y el 70% de la varianza de varios recuentos estructurales. La búsqueda identificó 8 de los 10 posibles calendarios conocidos y propuso otros 34."
+  ],
+  "Clustering across the full corpus did no better than two null models. The candidates’ function remains open.": [
+    "Кластеризация по всему корпусу не превзошла две нулевые модели. Назначение кандидатов остаётся открытым вопросом.",
+    "Кластеризація за всім корпусом не перевершила двох нульових моделей. Призначення кандидатів залишається відкритим питанням.",
+    "El agrupamiento del corpus completo no superó a dos modelos nulos. La función de los candidatos sigue sin resolverse."
+  ],
+  "Parallel Ledgers and Damaged Signs in a Digital Khipu Corpus": [
+    "Параллельные учётные записи и повреждённые знаки в цифровом корпусе кипу",
+    "Паралельні облікові записи й пошкоджені знаки в цифровому корпусі кіпу",
+    "Registros contables paralelos y signos dañados en un corpus digital de khipus"
+  ],
+  "Smith–Waterman local alignment of 9,114 pairs drawn from 405 eligible objects, calibrated against 1,000 null corpora": [
+    "Локальное выравнивание по Смиту — Ватерману для 9 114 пар из 405 подходящих предметов с калибровкой по 1 000 корпусов нулевой модели",
+    "Локальне вирівнювання за Смітом — Ватерманом для 9 114 пар із 405 придатних предметів із калібруванням за 1 000 корпусами нульової моделі",
+    "Alineamiento local de Smith–Waterman de 9 114 pares de 405 objetos que cumplían los criterios, calibrado con 1 000 corpus nulos"
+  ],
+  "The study reported 18 hits in 12 families. Among 36,992 pendants, the breakage rate for dark brown cords was 24.35 percentage points higher.": [
+    "В исследовании отмечено 18 совпадений в 12 семействах. Среди 36 992 подвесных шнуров доля обрывов у тёмно-коричневых была на 24,35 процентного пункта выше.",
+    "У дослідженні зафіксовано 18 збігів у 12 родинах. Серед 36 992 підвісних шнурів частка обривів у темно-коричневих була на 24,35 відсоткового пункту вищою.",
+    "El estudio informó de 18 coincidencias en 12 familias. Entre 36 992 cuerdas colgantes, la tasa de rotura de las de color marrón oscuro fue 24,35 puntos porcentuales mayor."
+  ],
+  "The Berlin and Paris–Lima cases need checks for distinct physical objects and earlier reports. The cause of breakage remains uncertain.": [
+    "Для примеров из Берлина и пары Париж — Лима нужно проверить, различны ли сами предметы и были ли эти случаи описаны ранее. Причины обрывов неясны.",
+    "Для прикладів із Берліна й пари Париж — Ліма потрібно перевірити, чи це різні предмети й чи описували ці випадки раніше. Причини обривів неясні.",
+    "En los casos de Berlín y París–Lima hay que verificar si se trata de objetos físicos distintos y si existen informes previos. Se desconoce la causa de las roturas."
+  ],
+  "Within-khipu structural grammar": [
+    "Структурная грамматика отдельного кипу",
+    "Структурна граматика окремого кіпу",
+    "Gramática estructural interna de los khipus"
+  ],
+  "Maria Contreras · 2026 · Code and report": [
+    "Maria Contreras · 2026 · Код и отчёт",
+    "Maria Contreras · 2026 · Код і звіт",
+    "Maria Contreras · 2026 · Código e informe"
+  ],
+  "Within-khipu permutations and circular shifts on 512 objects": [
+    "Перестановки и циклические сдвиги внутри каждого из 512 кипу",
+    "Перестановки й циклічні зсуви в межах кожного з 512 кіпу",
+    "Permutaciones y desplazamientos circulares dentro de cada khipu en una muestra de 512 objetos"
+  ],
+  "After Benjamini–Hochberg correction, colors repeated by position in 133 of 299 khipus and numerical patterns in 133 of 326.": [
+    "После поправки Бенджамини — Хохберга повторение цветов на одинаковых позициях обнаружили у 133 из 299 кипу, а числовых узоров — у 133 из 326.",
+    "Після поправки Бенджаміні — Гохберга повторення кольорів на однакових позиціях виявили у 133 з 299 кіпу, а числових візерунків — у 133 з 326.",
+    "Tras la corrección de Benjamini–Hochberg, los colores se repetían según la posición en 133 de 299 khipus y los patrones numéricos en 133 de 326."
+  ],
+  "The test requires groups of equal size, which limits generalization.": [
+    "Для проверки нужны группы одинакового размера, поэтому выводы трудно обобщить.",
+    "Для перевірки потрібні групи однакового розміру, тому висновки важко узагальнити.",
+    "La prueba exige grupos del mismo tamaño, lo que limita la generalización de los resultados."
+  ],
+  "Structural Graphs of Andean Khipus": [
+    "Графы структуры андских кипу",
+    "Графи структури андських кіпу",
+    "Grafos estructurales de los khipus andinos"
+  ],
+  "Directed graphs of parent and subsidiary cords with controls for preservation": [
+    "Ориентированные графы связей между родительскими и дочерними шнурами с учётом сохранности",
+    "Орієнтовані графи зв’язків між батьківськими й дочірніми шнурами з урахуванням збереженості",
+    "Grafos dirigidos de cuerdas madre y subsidiarias con controles por estado de conservación"
+  ],
+  "Across 172 khipus, parent and subsidiary cords agreed on the presence or absence of knots 20.7 percentage points more often than expected under the null model.": [
+    "В выборке из 172 кипу доля совпадений по наличию или отсутствию узлов у родительских и дочерних шнуров была на 20,7 процентного пункта выше ожидаемой по нулевой модели.",
+    "У вибірці зі 172 кіпу частка збігів за наявністю чи відсутністю вузлів у батьківських і дочірніх шнурів була на 20,7 відсоткового пункту вищою за очікувану за нульовою моделлю.",
+    "En 172 khipus, la frecuencia con que las cuerdas madre y subsidiarias coincidían en la presencia o ausencia de nudos superó en 20,7 puntos porcentuales lo esperado según el modelo nulo."
+  ],
+  "This relationship does not specify how a subsidiary cord enters a calculation.": [
+    "Эта связь не показывает, как учитывать дочерний шнур в расчётах.",
+    "Цей зв’язок не показує, як враховувати дочірній шнур в обчисленнях.",
+    "Esta relación no indica cómo interviene una cuerda subsidiaria en un cálculo."
+  ],
+  "Cross-Repository Concordance & Schema Audit": [
+    "Проверка согласованности записей и схем разных баз данных",
+    "Перевірка узгодженості записів і схем різних баз даних",
+    "Concordancia entre repositorios y auditoría de esquemas"
+  ],
+  "Comparison of OKR 2.1.0 with the January 2024 KFG snapshot across 611 one-to-one matches": [
+    "Сравнение OKR 2.1.0 с версией KFG за январь 2024 года по 611 однозначно сопоставленным парам записей",
+    "Порівняння OKR 2.1.0 з версією KFG за січень 2024 року за 611 однозначно зіставленими парами записів",
+    "Comparación de OKR 2.1.0 con la versión de KFG de enero de 2024 a partir de 611 correspondencias uno a uno"
+  ],
+  "Twist (S/Z) and attachment (R/V) agreed wherever both sources recorded them. Numerical values agreed in 93.66% of the subset with clear decimal readings.": [
+    "Скрутка (S/Z) и крепление (R/V) совпали везде, где их указали оба источника. При однозначном чтении десятичных разрядов числовые значения совпали в 93,66% случаев.",
+    "Скручування (S/Z) і кріплення (R/V) збіглися всюди, де їх зазначили обидва джерела. За однозначного прочитання десяткових розрядів числові значення збіглися в 93,66% випадків.",
+    "La torsión (S/Z) y la forma de sujeción (R/V) coincidieron en todos los casos en que ambas fuentes las registraron. Los valores numéricos coincidieron en el 93,66% del subconjunto con lecturas decimales claras."
+  ],
+  "The databases share source material. Disagreements may reflect different readings of empty place values or errors in summary tables.": [
+    "Базы опираются на общие источники. Расхождения могут объясняться разным прочтением пустых разрядов или ошибками в сводных таблицах.",
+    "Бази спираються на спільні джерела. Розбіжності можуть пояснюватися різним прочитанням порожніх розрядів або помилками у зведених таблицях.",
+    "Las bases de datos comparten fuentes. Las discrepancias pueden deberse a distintas lecturas de posiciones decimales vacías o a errores en las tablas de resumen."
+  ],
+  "A Categorical Framework for Khipu Analysis": [
+    "Категориальный подход к анализу кипу",
+    "Категоріальний підхід до аналізу кіпу",
+    "Un marco categórico para el análisis de khipus"
+  ],
+  "Juan J. Segura · 2026 · Code archive": [
+    "Juan J. Segura · 2026 · Архив кода",
+    "Juan J. Segura · 2026 · Архів коду",
+    "Juan J. Segura · 2026 · Archivo de código"
+  ],
+  "Structural features, principal component analysis and reconstruction of missing values using sums and repeated patterns": [
+    "Структурные признаки, анализ главных компонент и восстановление пропусков по суммам и повторяющимся узорам",
+    "Структурні ознаки, аналіз головних компонент і відновлення пропущених значень за сумами й повторюваними візерунками",
+    "Características estructurales, análisis de componentes principales y reconstrucción de valores faltantes mediante sumas y patrones repetidos"
+  ],
+  "The author reports implementations for OKR and the KFG export with several ways of inferring cord groups.": [
+    "Автор сообщает о реализациях для OKR и выгрузки KFG с несколькими способами выделения групп шнуров.",
+    "Автор повідомляє про реалізації для OKR та експорту KFG із кількома способами виділення груп шнурів.",
+    "El autor describe implementaciones para OKR y la exportación de KFG con varios métodos para inferir grupos de cuerdas."
+  ],
+  "The method covers selected types of relationships. Ambiguity in decimal place values can remain.": [
+    "Метод охватывает отдельные виды связей. Чтение десятичных разрядов может остаться неоднозначным.",
+    "Метод охоплює окремі види зв’язків. Прочитання десяткових розрядів може лишитися неоднозначним.",
+    "El método abarca ciertos tipos de relaciones. Pueden persistir ambigüedades en el valor posicional de las cifras decimales."
+  ],
+  "Metrological Domain Profiling III–IV": [
+    "Характеристики областей измерения, III–IV",
+    "Характеристики сфер вимірювання, III–IV",
+    "Caracterización de dominios metrológicos III–IV"
+  ],
+  "Adrian Sharman · 2026 · Author publications": [
+    "Adrian Sharman · 2026 · Публикации автора",
+    "Adrian Sharman · 2026 · Публікації автора",
+    "Adrian Sharman · 2026 · Publicaciones del autor"
+  ],
+  "Tree depth, fiber type and the entropy of color combinations": [
+    "Глубина дерева, вид волокна и энтропия цветовых сочетаний",
+    "Глибина дерева, вид волокна й ентропія колірних поєднань",
+    "Profundidad del árbol, tipo de fibra y entropía de las combinaciones de colores"
+  ],
+  "In paper IV, the author reports a 27% loss of color information when simplifying codes across 39,172 pendants.": [
+    "В статье IV автор оценивает потери информации о цвете в 27% при упрощении кодов для 39 172 подвесных шнуров.",
+    "У статті IV автор оцінює втрати інформації про колір у 27% у разі спрощення кодів для 39 172 підвісних шнурів.",
+    "En el artículo IV, el autor informa de una pérdida del 27% de la información de color al simplificar los códigos de 39 172 cuerdas colgantes."
+  ],
+  "Reduced diversity establishes neither the meaning of the signs nor an imperial standard.": [
+    "Сокращение разнообразия не раскрывает смысла знаков и не доказывает существования имперского стандарта.",
+    "Зменшення різноманітності не розкриває змісту знаків і не доводить існування імперського стандарту.",
+    "La menor diversidad no permite determinar el significado de los signos ni establecer la existencia de una norma imperial."
+  ],
+  "Khipus — a computational analysis of the digital corpus": [
+    "Кипу — вычислительный анализ цифрового корпуса",
+    "Кіпу — обчислювальний аналіз цифрового корпусу",
+    "Khipus — Análisis computacional del corpus digital"
+  ],
+  "Dario Morales · 2026 · Code and report": [
+    "Dario Morales · 2026 · Код и отчёт",
+    "Dario Morales · 2026 · Код і звіт",
+    "Dario Morales · 2026 · Código e informe"
+  ],
+  "KFG and an expanded corpus, null models and selected tests on 39 held-out objects": [
+    "KFG и расширенный корпус, нулевые модели и отдельные тесты на 39 отложенных предметах",
+    "KFG і розширений корпус, нульові моделі й окремі тести на 39 відкладених предметах",
+    "KFG y un corpus ampliado, modelos nulos y pruebas seleccionadas en 39 objetos reservados para la evaluación"
+  ],
+  "Adding a pendant’s value to that of its first subsidiary links UR270 to UR278. Test C27 reproduces the Puruchuco hierarchy.": [
+    "Сложение значений подвесного шнура и его первого дочернего шнура выявляет связь UR270 с UR278. Тест C27 воспроизводит иерархию Пуручуко.",
+    "Додавання значень підвісного шнура та його першого дочірнього шнура виявляє зв’язок UR270 з UR278. Тест C27 відтворює ієрархію Пуручуко.",
+    "Sumar el valor de una cuerda colgante al de su primera subsidiaria permite vincular UR270 con UR278. La prueba C27 reproduce la jerarquía de Puruchuco."
+  ],
+  "C01 estimates about 24% power for the prevalence test. The critique of the 74% figure leaves the accounting interpretation open.": [
+    "По оценке C01, мощность теста на распространённость составляет около 24%. Критика показателя 74% оставляет вопрос об учётной функции открытым.",
+    "За оцінкою C01, потужність тесту на поширеність становить близько 24%. Критика показника 74% залишає питання про облікову функцію відкритим.",
+    "C01 estima una potencia de alrededor del 24% para la prueba de prevalencia. La crítica a la cifra del 74% deja abierta la interpretación contable."
+  ],
+  "khipu-links": [
+    "khipu-links",
+    "khipu-links",
+    "khipu-links"
+  ],
+  "Vladimir Muravev · 2026 · Code and author preprint": [
+    "Vladimir Muravev · 2026 · Код и авторский препринт",
+    "Vladimir Muravev · 2026 · Код і авторський препринт",
+    "Vladimir Muravev · 2026 · Código y prepublicación del autor"
+  ],
+  "Claude-assisted search for copies, vector sums and hierarchies in OKR and KFG using offsets and permutations of groups": [
+    "Поиск копий, векторных сумм и иерархий в OKR и KFG с помощью Claude, сдвигов и перестановок групп",
+    "Пошук копій, векторних сум та ієрархій в OKR і KFG за допомогою Claude, зсувів і перестановок груп",
+    "Búsqueda de copias, sumas vectoriales y jerarquías en OKR y KFG con ayuda de Claude, mediante desplazamientos y permutaciones de grupos"
+  ],
+  "The author reports that all five entries of group 4 in AS143 equal the corresponding sums of groups 1 and 2 in AS149. The log includes negative results.": [
+    "По данным автора, все пять значений группы 4 в AS143 равны соответствующим суммам групп 1 и 2 в AS149. В журнале есть и отрицательные результаты.",
+    "За даними автора, усі п’ять значень групи 4 в AS143 дорівнюють відповідним сумам груп 1 і 2 в AS149. У журналі є й негативні результати.",
+    "El autor informa que las cinco entradas del grupo 4 de AS143 equivalen a las sumas correspondientes de los grupos 1 y 2 de AS149. La bitácora incluye resultados negativos."
+  ],
+  "The proposed links need provenance checks, correction for multiple searches and comparison with field records.": [
+    "Для предложенных связей нужны проверка происхождения предметов, поправка на множественный поиск и сравнение с полевыми записями.",
+    "Для запропонованих зв’язків потрібні перевірка походження предметів, поправка на множинний пошук і порівняння з польовими записами.",
+    "Los vínculos propuestos requieren verificar la procedencia, corregir por búsquedas múltiples y comparar con los registros de campo."
+  ],
+  "Quipus de l’Open Khipu Repository et transcriptions coloniales": [
+    "Кипу из Open Khipu Repository и транскрипции колониального периода",
+    "Кіпу з Open Khipu Repository і транскрипції колоніального періоду",
+    "Khipus de Open Khipu Repository y transcripciones coloniales"
+  ],
+  "wil-pe · 2026 · Code and report": [
+    "wil-pe · 2026 · Код и отчёт",
+    "wil-pe · 2026 · Код і звіт",
+    "wil-pe · 2026 · Código e informe"
+  ],
+  "Prespecified protocols, shifts, partner substitution and controls for matching numerical values": [
+    "Заранее заданные протоколы, сдвиги, замена парного предмета и контроль совпадения числовых значений",
+    "Заздалегідь визначені протоколи, зсуви, заміна парного предмета й контроль збігу числових значень",
+    "Protocolos definidos de antemano, desplazamientos, sustitución de uno de los integrantes de cada par y controles de coincidencia de valores numéricos"
+  ],
+  "The study found no reliable match to a colonial document. Some aspects of color organization persisted across copies in a sample of 14 pairs from 10 families.": [
+    "Надёжного совпадения с колониальным документом не найдено. В выборке из 14 пар из 10 семейств копии сохраняли некоторые особенности расположения цветов.",
+    "Надійного збігу з колоніальним документом не знайдено. У вибірці з 14 пар із 10 родин копії зберігали деякі особливості розташування кольорів.",
+    "El estudio no encontró ninguna coincidencia fiable con un documento colonial. En una muestra de 14 pares de 10 familias, algunos aspectos de la organización de los colores persistieron entre copias."
+  ],
+  "Only four families were informative for exact color codes. The report identifies tests that the author revised.": [
+    "Точные коды цветов удалось проверить лишь на четырёх семействах. В отчёте указано, какие тесты автор пересмотрел.",
+    "Точні коди кольорів вдалося перевірити лише на чотирьох родинах. У звіті зазначено, які тести автор переглянув.",
+    "Solo cuatro familias aportaron información sobre los códigos de color exactos. El informe identifica las pruebas que el autor modificó."
+  ],
+  "Hidden Ledgers in the Open Khipu Repository": [
+    "Скрытые учётные записи в Open Khipu Repository",
+    "Приховані облікові записи в Open Khipu Repository",
+    "Registros contables ocultos en Open Khipu Repository"
+  ],
+  "Alim Maasoglu · 2026 · AI-assisted author report": [
+    "Alim Maasoglu · 2026 · Авторский отчёт при участии ИИ",
+    "Alim Maasoglu · 2026 · Авторський звіт за участю ШІ",
+    "Alim Maasoglu · 2026 · Informe del autor con ayuda de IA"
+  ],
+  "Exhaustive search across ordered pairs and comparison with 3,722 representations of colonial documents": [
+    "Полный перебор упорядоченных пар и сравнение с 3 722 вариантами представления колониальных документов",
+    "Повний перебір упорядкованих пар і порівняння з 3 722 варіантами представлення колоніальних документів",
+    "Búsqueda exhaustiva en pares ordenados y comparación con 3 722 representaciones de documentos coloniales"
+  ],
+  "The author rechecked the Berlin pair and accounting levels at Inkawasi. No new census matches survived correction.": [
+    "Автор перепроверил берлинскую пару и уровни учёта в Инкауаси. После поправки новых совпадений с переписями не осталось.",
+    "Автор перевірив повторно берлінську пару й рівні обліку в Інкауасі. Після поправки нових збігів з переписами не залишилося.",
+    "El autor volvió a examinar el par de Berlín y los niveles contables de Inkawasi. Ninguna coincidencia nueva con censos se mantuvo tras la corrección."
+  ],
+  "Representations of a common document are dependent. The report credits earlier work on several findings.": [
+    "Варианты одного документа зависят друг от друга. Для ряда находок в отчёте указаны предшествующие работы.",
+    "Варіанти одного документа залежать один від одного. Щодо низки знахідок у звіті зазначено попередні праці.",
+    "Las representaciones de un mismo documento son dependientes entre sí. El informe reconoce trabajos previos en varios hallazgos."
+  ],
+  "Repeated runs of cord values in six pairs of khipus": [
+    "Повторяющиеся ряды значений шнуров в шести парах кипу",
+    "Повторювані ряди значень шнурів у шести парах кіпу",
+    "Secuencias de valores de cuerdas que se repiten en seis pares de khipus"
+  ],
+  "Salvador Farfán, Ezequiel Koile · 2026 · Tables and code": [
+    "Salvador Farfán, Ezequiel Koile · 2026 · Таблицы и код",
+    "Salvador Farfán, Ezequiel Koile · 2026 · Таблиці й код",
+    "Salvador Farfán, Ezequiel Koile · 2026 · Tablas y código"
+  ],
+  "Search for long runs of matching numbers and comparison of OKR and KFG": [
+    "Поиск длинных последовательностей совпадающих чисел и сравнение OKR с KFG",
+    "Пошук довгих послідовностей однакових чисел і порівняння OKR із KFG",
+    "Búsqueda de secuencias largas de números coincidentes y comparación de OKR y KFG"
+  ],
+  "The authors published tables for six previously known pairs, including KH0303 and KH0304.": [
+    "Авторы опубликовали таблицы для шести ранее известных пар, в том числе KH0303 и KH0304.",
+    "Автори опублікували таблиці для шести раніше відомих пар, зокрема KH0303 і KH0304.",
+    "Los autores publicaron tablas de seis pares ya conocidos, entre ellos el de KH0303 y KH0304."
+  ],
+  "Agreement between tables provides no independent measurement of the objects.": [
+    "Совпадение таблиц не даёт независимых измерений самих предметов.",
+    "Збіг таблиць не дає незалежних вимірювань самих предметів.",
+    "La concordancia entre tablas no constituye una medición independiente de los objetos."
+  ],
+  "Khipu colours and numbers": [
+    "Цвета и числа в кипу",
+    "Кольори й числа в кіпу",
+    "Colores y números de los khipus"
+  ],
+  "Crafter Research · 2026 · Code and report": [
+    "Crafter Research · 2026 · Код и отчёт",
+    "Crafter Research · 2026 · Код і звіт",
+    "Crafter Research · 2026 · Código e informe"
+  ],
+  "Estimate of how much color reveals about numerical magnitude after controlling for layout, using permutations within groups": [
+    "Оценка того, сколько цвет сообщает о величине числа с учётом расположения шнуров. Для проверки использованы перестановки внутри групп.",
+    "Оцінка того, скільки колір повідомляє про величину числа з урахуванням розташування шнурів. Для перевірки використано перестановки всередині груп.",
+    "Estimación de cuánta información aporta el color sobre la magnitud numérica al controlar por la disposición de las cuerdas, mediante permutaciones dentro de cada grupo"
+  ],
+  "The estimate of 0.016 bits per cord held across two cataloging traditions.": [
+    "Оценка в 0,016 бита на шнур сохранилась при двух разных подходах к составлению каталогов.",
+    "Оцінка в 0,016 біта на шнур збереглася за двох різних підходів до укладання каталогів.",
+    "La estimación de 0,016 bits por cuerda se mantuvo en dos tradiciones de catalogación."
+  ],
+  "The estimate fell below the authors’ threshold of 0.02 bits for inferring a color key.": [
+    "Оценка ниже порога в 0,02 бита, который авторы задали для вывода о наличии цветового кода.",
+    "Оцінка нижча за поріг у 0,02 біта, який автори визначили для висновку про наявність колірного коду.",
+    "La estimación quedó por debajo del umbral de 0,02 bits que los autores fijaron para inferir una clave de colores."
+  ],
+  "khipu-null": [
+    "khipu-null",
+    "khipu-null",
+    "khipu-null"
+  ],
+  "Crafter Research · 2026 · Tool": [
+    "Crafter Research · 2026 · Инструмент",
+    "Crafter Research · 2026 · Інструмент",
+    "Crafter Research · 2026 · Herramienta"
+  ],
+  "Comparison with a reference pattern by shuffling the target field while keeping groups and positions fixed": [
+    "Сравнение с контрольным образцом посредством перемешивания изучаемого признака при фиксированных группах и позициях",
+    "Порівняння з контрольним зразком за допомогою перемішування досліджуваної ознаки за фіксованих груп і позицій",
+    "Comparación con un patrón de referencia al reordenar al azar el campo de interés sin modificar los grupos ni las posiciones"
+  ],
+  "The tool offers reproducible tests of the ranking and of individual candidates.": [
+    "Инструмент позволяет воспроизводимо проверить как весь рейтинг, так и отдельных кандидатов.",
+    "Інструмент забезпечує відтворювану перевірку як усього рейтингу, так і окремих кандидатів.",
+    "La herramienta ofrece pruebas reproducibles del orden de los candidatos y de cada candidato por separado."
+  ],
+  "The appropriate null model depends on the relationship under study.": [
+    "Выбор нулевой модели зависит от того, какую связь исследуют.",
+    "Вибір нульової моделі залежить від того, який зв’язок досліджують.",
+    "El modelo nulo adecuado depende de la relación que se estudia."
+  ],
+  "ALBA — KhipuReader": [
+    "ALBA — KhipuReader",
+    "ALBA — KhipuReader",
+    "ALBA — KhipuReader"
+  ],
+  "Julien Sivan · 2026 · Author hypothesis and code": [
+    "Julien Sivan · 2026 · Авторская гипотеза и код",
+    "Julien Sivan · 2026 · Авторська гіпотеза й код",
+    "Julien Sivan · 2026 · Hipótesis del autor y código"
+  ],
+  "Mapping knot types to syllables and searching a Quechua dictionary for words": [
+    "Сопоставление типов узлов со слогами и поиск слов в словаре кечуа",
+    "Зіставлення типів вузлів зі складами й пошук слів у словнику кечуа",
+    "Asignación de sílabas a los tipos de nudos y búsqueda de palabras en un diccionario de quechua"
+  ],
+  "The author proposes readings for some sequences and provides tools for fitting and testing the mapping.": [
+    "Автор предлагает чтения некоторых последовательностей и инструменты для подбора и проверки соответствий.",
+    "Автор пропонує прочитання деяких послідовностей та інструменти для добору й перевірки відповідностей.",
+    "El autor propone lecturas de algunas secuencias y ofrece herramientas para ajustar y poner a prueba las correspondencias."
+  ],
+  "No independent parallel text verifies the proposed translation. See A24.": [
+    "Нет независимого параллельного текста, подтверждающего предложенный перевод. См. A24.",
+    "Немає незалежного паралельного тексту, який підтверджував би запропонований переклад. Див. A24.",
+    "Ningún texto paralelo independiente confirma la traducción propuesta. Véase A24."
+  ],
+  "Study 02 — ALBA syllabary null test": [
+    "Исследование 02 — проверка слогового письма ALBA на случайные совпадения",
+    "Дослідження 02 — перевірка складового письма ALBA на випадкові збіги",
+    "Estudio 02 — Prueba del silabario de ALBA con un modelo nulo"
+  ],
+  "Tests of the calibration method using random dictionaries, Swahili and reverse reading order": [
+    "Проверки метода калибровки со случайными словарями, языком суахили и обратным порядком чтения",
+    "Перевірки методу калібрування з випадковими словниками, мовою суахілі та зворотним порядком читання",
+    "Pruebas del método de calibración con diccionarios aleatorios, suajili y lectura en orden inverso"
+  ],
+  "The search can produce high scores for an unrelated language and artificial dictionaries.": [
+    "Поиск может давать высокие оценки для неродственного языка и искусственных словарей.",
+    "Пошук може давати високі оцінки для неспорідненої мови та штучних словників.",
+    "La búsqueda puede dar puntuaciones altas para una lengua sin parentesco y para diccionarios artificiales."
+  ],
+  "The audit tested how well the method distinguishes alternatives. It did not rescore ALBA’s exact dictionary and final mapping.": [
+    "Проверяли, насколько хорошо метод различает альтернативы. Точный словарь и итоговую схему соответствий ALBA заново не оценивали.",
+    "Перевіряли, наскільки добре метод розрізняє альтернативи. Точний словник і підсумкову схему відповідностей ALBA повторно не оцінювали.",
+    "La auditoría evaluó la capacidad del método para distinguir alternativas. No volvió a calcular las puntuaciones con el diccionario exacto y las correspondencias finales de ALBA."
+  ],
+  "K-CAT": [
+    "K-CAT",
+    "K-CAT",
+    "K-CAT"
+  ],
+  "adafieno · 2026 · Tool": [
+    "adafieno · 2026 · Инструмент",
+    "adafieno · 2026 · Інструмент",
+    "adafieno · 2026 · Herramienta"
+  ],
+  "Nine sum detectors, classification and geographical analysis of 709 KFG objects": [
+    "Девять алгоритмов поиска сумм, классификация и географический анализ 709 предметов из KFG",
+    "Дев’ять алгоритмів пошуку сум, класифікація й географічний аналіз 709 предметів із KFG",
+    "Nueve detectores de sumas, clasificación y análisis geográfico de 709 objetos de KFG"
+  ],
+  "The report identifies at least one pattern in 72.6% of the sample.": [
+    "Согласно отчёту, хотя бы одна закономерность обнаружена в 72,6% выборки.",
+    "За даними звіту, принаймні одну закономірність виявлено в 72,6% вибірки.",
+    "El informe identifica al menos un patrón en el 72,6% de la muestra."
+  ],
+  "The sample and procedures differ from A02. Estimating false positives is a prerequisite for interpreting this rate.": [
+    "Выборка и процедуры отличаются от A02. Для интерпретации этой доли сначала нужно оценить частоту ложных срабатываний.",
+    "Вибірка й процедури відрізняються від A02. Для тлумачення цієї частки спершу треба оцінити частоту хибних спрацьовувань.",
+    "La muestra y los procedimientos difieren de los de A02. Para interpretar esta tasa, primero hay que estimar los falsos positivos."
+  ],
+  "Khipu — KDB Recovery Record and Document Specification": [
+    "Khipu — отчёт о восстановлении KDB и спецификация документов",
+    "Khipu — звіт про відновлення KDB і специфікація документів",
+    "Khipu — Registro de recuperación de KDB y especificación de documentos"
+  ],
+  "Fibinachi · 2026 · Code and report": [
+    "Fibinachi · 2026 · Код и отчёт",
+    "Fibinachi · 2026 · Код і звіт",
+    "Fibinachi · 2026 · Código e informe"
+  ],
+  "Comparison of archival field sheets and a structural specification for administrative records": [
+    "Сравнение архивных полевых листов и описание структуры административных записей",
+    "Порівняння архівних польових аркушів і опис структури адміністративних записів",
+    "Comparación de fichas de campo de archivo y especificación estructural de registros administrativos"
+  ],
+  "In section 10, the author reports 99.99% numerical agreement across 66 sheets containing 6,686 rows.": [
+    "В разделе 10 автор сообщает о совпадении числовых значений в 99,99% случаев на 66 листах с 6 686 строками.",
+    "У розділі 10 автор повідомляє про збіг числових значень у 99,99% випадків на 66 аркушах із 6 686 рядками.",
+    "En la sección 10, el autor informa de una concordancia numérica del 99,99% en 66 fichas con 6 686 filas."
+  ],
+  "The records may share a source. The agreement rate cannot be generalized to other museums or types of khipu.": [
+    "У записей может быть общий источник. Долю совпадений нельзя переносить на другие музеи или виды кипу.",
+    "Записи можуть мати спільне джерело. Частку збігів не можна переносити на інші музеї чи види кіпу.",
+    "Los registros podrían compartir una fuente. La tasa de concordancia no se puede generalizar a otros museos o tipos de khipus."
+  ],
+  "Corpus-Scale Analysis of Binary Attachment Encoding": [
+    "Анализ двоичного кодирования способом крепления на уровне корпуса",
+    "Аналіз двійкового кодування способом кріплення на рівні корпусу",
+    "Análisis de la codificación binaria de la forma de sujeción en todo el corpus"
+  ],
+  "khipu-anon-review · 2026 · Anonymous code package": [
+    "khipu-anon-review · 2026 · Анонимная публикация кода",
+    "khipu-anon-review · 2026 · Анонімна публікація коду",
+    "khipu-anon-review · 2026 · Paquete de código anónimo"
+  ],
+  "Permutation test on 27 of 380 khipus with recto/verso (R/V) attachment data": [
+    "Перестановочный тест на 27 из 380 кипу с данными о креплениях recto/verso (R/V)",
+    "Перестановочний тест на 27 із 380 кіпу з даними про кріплення recto/verso (R/V)",
+    "Prueba de permutación en 27 de los 380 khipus con datos de sujeción recto/verso (R/V)"
+  ],
+  "Nine objects passed the threshold in both implementations. For KH0257 the p-value changed from 0.048 to about 0.052.": [
+    "Девять предметов прошли порог в обеих реализациях. Для KH0257 значение p изменилось с 0,048 до примерно 0,052.",
+    "Дев’ять предметів пройшли поріг в обох реалізаціях. Для KH0257 значення p змінилося з 0,048 до приблизно 0,052.",
+    "Nueve objetos superaron el umbral en ambas implementaciones. En KH0257, el valor p pasó de 0,048 a aproximadamente 0,052."
+  ],
+  "The outcome depends on the random number generator and sample selection. The test does not address the meaning of the signs.": [
+    "Результат зависит от генератора случайных чисел и отбора образцов. Проверка не затрагивает смысл знаков.",
+    "Результат залежить від генератора випадкових чисел і добору зразків. Перевірка не стосується значення знаків.",
+    "El resultado depende del generador de números aleatorios y de la selección de la muestra. La prueba no aborda el significado de los signos."
+  ],
+  "Huánuco — Chiqaq": [
+    "Huánuco — Chiqaq",
+    "Huánuco — Chiqaq",
+    "Huánuco — Chiqaq"
+  ],
+  "Chiqaq · 2026 · Hackathon project": [
+    "Chiqaq · 2026 · Проект хакатона",
+    "Chiqaq · 2026 · Проєкт хакатону",
+    "Chiqaq · 2026 · Proyecto del hackatón"
+  ],
+  "Two specifications, positive control QU1001 and Benjamini–Hochberg correction": [
+    "Два варианта модели, положительный контроль QU1001 и поправка Бенджамини — Хохберга",
+    "Два варіанти моделі, позитивний контроль QU1001 і поправка Бенджаміні — Гохберга",
+    "Dos especificaciones, control positivo QU1001 y corrección de Benjamini–Hochberg"
+  ],
+  "None of the 605 OKR records met the project’s compatibility rule. The positive control passed.": [
+    "Ни одна из 605 записей OKR не прошла проверку на совместимость по правилу проекта. Положительный контроль прошёл.",
+    "Жоден із 605 записів OKR не пройшов перевірки на сумісність за правилом проєкту. Позитивний контроль пройшов.",
+    "Ninguno de los 605 registros de OKR cumplió el criterio de compatibilidad del proyecto. El control positivo sí lo cumplió."
+  ],
+  "The rule may miss partial matches and damaged examples.": [
+    "Правило может пропускать частичные совпадения и повреждённые образцы.",
+    "Правило може пропускати часткові збіги й пошкоджені зразки.",
+    "El criterio puede pasar por alto coincidencias parciales y ejemplares dañados."
+  ],
+  "QuipuBLAST": [
+    "QuipuBLAST",
+    "QuipuBLAST",
+    "QuipuBLAST"
+  ],
+  "KnotZero · 2026 · Hackathon project": [
+    "KnotZero · 2026 · Проект хакатона",
+    "KnotZero · 2026 · Проєкт хакатону",
+    "KnotZero · 2026 · Proyecto del hackatón"
+  ],
+  "Local search for the Huánuco structure using permutations of cords and groups and decoy templates": [
+    "Локальный поиск структуры Уануко с перестановками шнуров и групп и подставными шаблонами",
+    "Локальний пошук структури Уануко з перестановками шнурів і груп та підставними шаблонами",
+    "Búsqueda local de la estructura de Huánuco mediante permutaciones de cuerdas y grupos y plantillas señuelo"
+  ],
+  "Of 587 records, three were strong candidates and seven others were compatible. The team could not assess 216 records.": [
+    "Из 587 записей три оказались сильными кандидатами, ещё семь — совместимыми. Команда не смогла оценить 216 записей.",
+    "Зі 587 записів три виявилися сильними кандидатами, ще сім — сумісними. Команда не змогла оцінити 216 записів.",
+    "De 587 registros, tres resultaron candidatos sólidos y otros siete fueron compatibles. El equipo no pudo evaluar 216 registros."
+  ],
+  "Different thresholds, data and scoring scales preclude a direct comparison with A28.": [
+    "Из-за разных порогов, данных и шкал оценки прямое сравнение с A28 невозможно.",
+    "Через різні пороги, дані й шкали оцінювання пряме порівняння з A28 неможливе.",
+    "Las diferencias de umbrales, datos y escalas de puntuación impiden comparar directamente los resultados con A28."
+  ],
+  "Leer la forma del quipu": [
+    "Читая форму кипу",
+    "Читаючи форму кіпу",
+    "Leer la forma del quipu"
+  ],
+  "Equipo Kiwicha · 2026 · Hackathon project": [
+    "Equipo Kiwicha · 2026 · Проект хакатона",
+    "Equipo Kiwicha · 2026 · Проєкт хакатону",
+    "Equipo Kiwicha · 2026 · Proyecto del hackatón"
+  ],
+  "Huánuco model kept separate from 600 records, colors treated as codes and shuffled within objects": [
+    "Модель Уануко сохраняли отдельно от 600 записей. Цвета рассматривали как коды и перемешивали в пределах каждого предмета.",
+    "Модель Уануко зберігали окремо від 600 записів. Кольори розглядали як коди й перемішували в межах кожного предмета.",
+    "Se mantuvo el modelo de Huánuco separado de los 600 registros y se trataron los colores como códigos que se reordenaron al azar dentro de cada objeto"
+  ],
+  "Color patterns repeated by position in 109 of 226 cases. None of 29 color pairs retained a consistent ordering by magnitude after correction.": [
+    "Цветовые узоры повторялись на одних и тех же позициях в 109 из 226 случаев. После поправки ни у одной из 29 пар цветов не сохранился устойчивый порядок по величине чисел.",
+    "Колірні візерунки повторювалися на тих самих позиціях у 109 із 226 випадків. Після поправки в жодної з 29 пар кольорів не зберігся сталий порядок за величиною чисел.",
+    "Los patrones de color se repetían según la posición en 109 de 226 casos. Tras la corrección, ninguno de los 29 pares de colores conservó un orden consistente por magnitud."
+  ],
+  "Positional consistency and a universal color key require separate tests.": [
+    "Постоянство позиций и наличие универсального цветового кода нужно проверять отдельно.",
+    "Сталість позицій і наявність універсального колірного коду треба перевіряти окремо.",
+    "La regularidad por posición y la existencia de una clave universal de colores requieren pruebas distintas."
+  ],
+  "Ch’eqaq Yupay": [
+    "Ch’eqaq Yupay",
+    "Ch’eqaq Yupay",
+    "Ch’eqaq Yupay"
+  ],
+  "Daniel Castiblanco, John Fallas · 2026 · Hackathon project": [
+    "Daniel Castiblanco, John Fallas · 2026 · Проект хакатона",
+    "Daniel Castiblanco, John Fallas · 2026 · Проєкт хакатону",
+    "Daniel Castiblanco, John Fallas · 2026 · Proyecto del hackatón"
+  ],
+  "Comparison of the Huánuco structure at the level of individual cords and blocks": [
+    "Сравнение структуры Уануко на уровне отдельных шнуров и блоков",
+    "Порівняння структури Уануко на рівні окремих шнурів і блоків",
+    "Comparación de la estructura de Huánuco por cuerdas individuales y por bloques"
+  ],
+  "Five attempts yielded no full alignment. The authors noted an excess of sums in the Inkawasi subgroup.": [
+    "За пять попыток полного совмещения не получили. Авторы отметили избыток сумм в подгруппе Инкауаси.",
+    "За п’ять спроб повного суміщення не отримали. Автори відзначили надлишок сум у підгрупі Інкауасі.",
+    "En cinco intentos no se logró ningún alineamiento completo. Los autores observaron un exceso de sumas en el subgrupo de Inkawasi."
+  ],
+  "The subgroup finding needs a separate test.": [
+    "Вывод по этой подгруппе требует отдельной проверки.",
+    "Висновок щодо цієї підгрупи потребує окремої перевірки.",
+    "El hallazgo en el subgrupo requiere una prueba aparte."
+  ],
+  "Hackatón Global del Quipu — Quipu Brothers": [
+    "Всемирный хакатон по кипу — Quipu Brothers",
+    "Всесвітній хакатон із кіпу — Quipu Brothers",
+    "Hackatón Global del Quipu — Quipu Brothers"
+  ],
+  "Quipu Brothers · 2026 · Hackathon project": [
+    "Quipu Brothers · 2026 · Проект хакатона",
+    "Quipu Brothers · 2026 · Проєкт хакатону",
+    "Quipu Brothers · 2026 · Proyecto del hackatón"
+  ],
+  "Classification and comparison of the medium and large data editions": [
+    "Классификация и сравнение средней и большой версий набора данных",
+    "Класифікація та порівняння середньої і великої версій набору даних",
+    "Clasificación y comparación de las ediciones mediana y grande del conjunto de datos"
+  ],
+  "The team reported nine false detections of multiples of 10 linked to damage or disputed numerical readings.": [
+    "Команда сообщила о девяти ложных обнаружениях чисел, кратных 10, из-за повреждений или спорных чтений.",
+    "Команда повідомила про дев’ять хибних виявлень чисел, кратних 10, через пошкодження або спірні прочитання.",
+    "El equipo informó de nueve detecciones falsas de múltiplos de 10 asociadas con daños o lecturas numéricas discutidas."
+  ],
+  "Individual cases need checking against the original records.": [
+    "Отдельные случаи нужно сверить с исходными записями.",
+    "Окремі випадки потрібно звірити з початковими записами.",
+    "Hay que cotejar cada caso con los registros originales."
+  ],
+  "Quipus tipo Huánuco": [
+    "Кипу типа Уануко",
+    "Кіпу типу Уануко",
+    "Quipus tipo Huánuco"
+  ],
+  "Tomioka1809 · 2026 · Hackathon project": [
+    "Tomioka1809 · 2026 · Проект хакатона",
+    "Tomioka1809 · 2026 · Проєкт хакатону",
+    "Tomioka1809 · 2026 · Proyecto del hackatón"
+  ],
+  "Ranking similar objects and planting synthetic patterns in 60 real examples": [
+    "Ранжирование похожих предметов и добавление искусственных узоров в 60 реальных примеров",
+    "Ранжування схожих предметів і додавання штучних візерунків до 60 реальних прикладів",
+    "Ordenamiento de objetos por similitud e inserción de patrones sintéticos en 60 ejemplos reales"
+  ],
+  "QU0118 ranked first. The authors report recovering 78–100% of the planted patterns.": [
+    "На первом месте оказался QU0118. По данным авторов, удалось найти 78–100% добавленных узоров.",
+    "На першому місці опинився QU0118. За даними авторів, вдалося знайти 78–100% доданих візерунків.",
+    "QU0118 ocupó el primer lugar. Los autores informan que recuperaron entre el 78 y el 100% de los patrones insertados."
+  ],
+  "The experiment measures sensitivity to synthetic examples.": [
+    "Эксперимент измеряет чувствительность к искусственным примерам.",
+    "Експеримент вимірює чутливість до штучних прикладів.",
+    "El experimento mide la sensibilidad a ejemplos sintéticos."
+  ],
+  "Semantic alignment — colonial schema tests": [
+    "Смысловое соответствие — проверка схем колониальных документов",
+    "Змістова відповідність — перевірка схем колоніальних документів",
+    "Alineamiento semántico — Pruebas con esquemas coloniales"
+  ],
+  "Comparison of 86 objects with five schemas from Textos Andinos": [
+    "Сравнение 86 предметов с пятью схемами из Textos Andinos",
+    "Порівняння 86 предметів із п’ятьма схемами з Textos Andinos",
+    "Comparación de 86 objetos con cinco esquemas de Textos Andinos"
+  ],
+  "After Benjamini–Hochberg correction, no matches survived among 30 comparisons with equal column counts or 70 with a one-column difference.": [
+    "После поправки Бенджамини — Хохберга совпадений не осталось ни в 30 сравнениях с одинаковым числом столбцов, ни в 70 с разницей в один столбец.",
+    "Після поправки Бенджаміні — Гохберга збігів не залишилося ні в 30 порівняннях з однаковою кількістю стовпців, ні в 70 із різницею в один стовпець.",
+    "Tras la corrección de Benjamini–Hochberg, no se mantuvo ninguna coincidencia en las 30 comparaciones con igual número de columnas ni en las 70 con una columna de diferencia."
+  ],
+  "For an isolated effect with six columns, one test has zero power because the possible p-values are discrete.": [
+    "Для отдельного эффекта с шестью столбцами мощность одного теста равна нулю из-за дискретности возможных значений p.",
+    "Для окремого ефекту з шістьма стовпцями потужність одного тесту дорівнює нулю через дискретність можливих значень p.",
+    "Para un efecto aislado con seis columnas, una de las pruebas tiene potencia nula porque los valores p posibles son discretos."
+  ],
+  "Khipu Record Linkage": [
+    "Сопоставление записей кипу",
+    "Зіставлення записів кіпу",
+    "Vinculación de registros de khipus"
+  ],
+  "adminuser-bit · 2026 · Draft protocol": [
+    "adminuser-bit · 2026 · Черновик протокола",
+    "adminuser-bit · 2026 · Чернетка протоколу",
+    "adminuser-bit · 2026 · Borrador de protocolo"
+  ],
+  "Record linkage and prediction of attributes before their disclosure": [
+    "Связывание записей и прогнозирование признаков до их раскрытия",
+    "Зв’язування записів і прогнозування ознак до їх розкриття",
+    "Vinculación de registros y predicción de atributos antes de que se den a conocer"
+  ],
+  "The project outlines preliminary review procedures.": [
+    "Проект описывает предварительные процедуры проверки.",
+    "Проєкт описує попередні процедури перевірки.",
+    "El proyecto describe procedimientos preliminares de revisión."
+  ],
+  "At the time of review, the authors listed PHASE-0-DRAFT and reported no final tests.": [
+    "На момент обзора авторы указали статус PHASE-0-DRAFT и не сообщили об итоговых тестах.",
+    "На час огляду автори вказали статус PHASE-0-DRAFT і не повідомили про підсумкові тести.",
+    "En el momento de la revisión, los autores indicaban el estado PHASE-0-DRAFT y no informaban de pruebas finales."
+  ]
+}
