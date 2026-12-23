@@ -42,7 +42,7 @@ If you lack GitHub write access, save a patch and the PR text locally.
 ![Research milestones represented by knots. The table below explains each stage and links to the evidence.](assets/progress.svg)
 
 <!-- progress:start -->
-**Updated 2026-12-22**
+**Updated 2026-12-23**
 
 | Milestone | Status | Evidence or next step |
 | --- | --- | --- |
@@ -83,6 +83,8 @@ In [our UR006 recount](experiments/E04.md), 23 of 24 pairs matched the forecast.
 In [our Ica comparison](experiments/E06.md), one of 74,501 candidate equations matched at all five positions. Sorting each group by magnitude recovered the same known pair. A blind reading of the two objects would test whether the transcribed sums survive physical inspection.
 
 [Study designs and failure criteria](theories/current/README.md) · [Claims we reconsidered](theories/failed/README.md)
+
+**How much does the size of a khipu matter?** In [E07](experiments/E07.md), the apparent shortage of final nines weakened when each of 321 museum accessions received equal weight. Final zeros remained frequent, averaging 24.92% against a 7.65% local baseline. Accession numbers only approximate physical objects.
 
 <a id="start"></a>
 ## Explore the catalogue

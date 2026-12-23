@@ -1,0 +1,47 @@
+{
+  "id": "E07",
+  "title": "Do rare final nines and frequent zeros survive equal weights?",
+  "outcome": "negative",
+  "sources": ["S01", "S05"],
+  "baseline": "Compare the 9-to-1 ratio across decades with 4-to-6 within decades. Compare zeros with the mean of 8 and 2.",
+  "limitation": "Unique museum numbers approximate objects. Small records, archive coverage and reading conventions affect the contrast.",
+  "plan": "experiments/E07-plan.md",
+  "forecast": "experiments/E07-forecast.csv",
+  "implementation": "scripts/final_digits.py",
+  "mode": "run",
+  "verification": "experiments/check_final_digits.py",
+  "reports": ["reports/final_digits.json"],
+  "metrics": {
+    "Scored accessions": "primary.records",
+    "Distinct readings within accessions": "primary.readings",
+    "C/W with equal weights": "primary.cw",
+    "C/W pooled": "pooled_distinct.cw",
+    "Excess zero share": "primary.excess",
+    "Nine threshold met": "primary.nine_pass",
+    "Zero threshold met": "primary.zero_pass"
+  },
+  "charts": [
+    {
+      "title": "Last digits with equal weight per accession",
+      "scale": "fraction",
+      "values": {
+        "9": "primary.shares.9",
+        "1": "primary.shares.1",
+        "4": "primary.shares.4",
+        "6": "primary.shares.6",
+        "0": "primary.shares.0",
+        "Mean of 8 and 2": "primary.flanks"
+      },
+      "note": "With equal weight per accession, the mean share of nines slightly exceeds the share of ones. Only the adjustment for the 4-to-6 ratio puts C/W below one."
+    },
+    {
+      "title": "How weighting changes the adjusted ratio C/W",
+      "scale": "number",
+      "values": {
+        "Pooled": "pooled_distinct.cw",
+        "Equal accessions": "primary.cw"
+      },
+      "note": "The same 3,978 readings enter both calculations. A lower ratio means relatively fewer nines. Only the pooled calculation clears 0.85."
+    }
+  ]
+}
