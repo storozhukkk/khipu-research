@@ -1,0 +1,49 @@
+{
+  "id": "E16",
+  "title": "How many Puruchuco cords must change together to overturn the alignment?",
+  "outcome": "negative",
+  "sources": ["S01", "S03"],
+  "baseline": "With E14's cap of 13 units and no limit on changed cords, a four-position shift can win by one match. We limit how many cords may rise above their lower bounds.",
+  "limitation": "The changes are hypothetical. Empty positions have no recorded knots. The comparison reuses one family and gives no probability of actual losses.",
+  "plan": "experiments/E16-plan.md",
+  "forecast": "experiments/E16-forecast.csv",
+  "implementation": "scripts/puruchuco_budgets.py",
+  "mode": "run",
+  "verification": "experiments/check_puruchuco_budgets.py",
+  "reports": ["reports/puruchuco_budgets.json", "reports/puruchuco_budgets.csv"],
+  "metrics": {
+    "First tie or worse, cords": "corrected.tie_or_worse.budget",
+    "First strict loss, cords": "corrected.loss.budget",
+    "First strict loss with p13 adjustable, cords": "free.loss.budget",
+    "Worst lead with up to 14 changes": "corrected.worst.14",
+    "Majority forecast met": "forecast_met"
+  },
+  "charts": [
+    {
+      "title": "Worst lead as more cords may change",
+      "scale": "number",
+      "values": {
+        "Up to 8": "corrected.worst.8",
+        "Up to 9": "corrected.worst.9",
+        "Up to 10": "corrected.worst.10",
+        "Up to 11": "corrected.worst.11",
+        "Up to 12": "corrected.worst.12",
+        "Up to 14 (forecast)": "corrected.worst.14",
+        "All 29 allowed": "corrected.worst.29"
+      },
+      "note": "Published minus shifted hits out of 40. Each adjustable cord can gain up to 13 units. UR067 p13 stays at six. Zero permits a tie and a negative lead permits a loss."
+    },
+    {
+      "title": "Matches at the first tie and first loss",
+      "scale": "count",
+      "total": 40,
+      "values": {
+        "11 changes · published": "corrected.tie_or_worse.published",
+        "11 changes · shift by four": "corrected.tie_or_worse.shifted",
+        "12 changes · published": "corrected.loss.published",
+        "12 changes · shift by four": "corrected.loss.shifted"
+      },
+      "note": "Each pair of scores uses one common assignment. The loss example adds seven positive values at gaps and raises five recorded totals."
+    }
+  ]
+}

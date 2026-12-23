@@ -15,6 +15,7 @@
 | [E06](E06.md) | Does pendant order distinguish the Ica sum? | Reproduced the one known match. Sorting recovers it too. | [Plan](E06-plan.md), [forecast](E06-forecast.csv), [search](../scripts/ica_sum.py), [report](../reports/ica_sum.json) and [raw recount](check_ica_sum.py) |
 | [E12](E12.md) | Which uncertain readings determine Puruchuco's lead? | Two extra unknowns permit a tie and three permit a loss. | [Plan](E12-plan.md), [forecast](E12-forecast.csv), [calculation](../scripts/puruchuco_alignment.py), [examples](../reports/puruchuco_alignment.json) and [raw recount](check_puruchuco_alignment.py) |
 | [E14](E14.md) | How much missing value would overturn the Puruchuco alignment? | A loss first becomes possible at 13 units per cord with either treatment of p13. | [Plan](E14-plan.md), [forecast](E14-forecast.csv), [calculation](../scripts/puruchuco_additions.py), [report](../reports/puruchuco_additions.json) and [raw recount](check_puruchuco_additions.py) |
+| [E16](E16.md) | How many cords must change together at Puruchuco? | At the 13-unit cap, 11 changes can tie and 12 can reverse the lead. The majority forecast failed. | [Plan](E16-plan.md), [forecast](E16-forecast.csv), [calculation](../scripts/puruchuco_budgets.py), [report](../reports/puruchuco_budgets.json) and [raw recount](check_puruchuco_budgets.py) |
 
 [Plan template](PLAN.md) · [Open questions](../theories/current/README.md)
 

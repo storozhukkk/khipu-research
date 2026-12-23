@@ -77,6 +77,8 @@ One excluded position matched and one did not. The two remaining discrepancies a
 
 [E14](experiments/E14.md) kept the recorded positive contributions and limited additions to each doubtful cord. Up to 12 units per cord, the published alignment leads by at least two matches. At 13 a shift can win 16 to 15. The threshold is the same with or without the later correction to p13. The physical amount missing remains unknown.
 
+[E16](experiments/E16.md) counted how many cords would have to change together at that 13-unit cap. Ten changes still preserve the lead. Eleven can produce a tie and twelve can reverse it. One reversal fills seven gaps and increases five recorded totals.
+
 ## What we want to learn
 
 - **T01 · Predict a correction.** Given the same number of museum inspections, does evidence from related khipus improve on arithmetic within a single object? Both methods must name the cord and predict its value in advance.

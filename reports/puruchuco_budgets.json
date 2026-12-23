@@ -1,0 +1,349 @@
+{
+  "cap": 13,
+  "corrected": {
+    "adjustable": 29,
+    "controls": {
+      "12": {
+        "12": 2,
+        "16": 6,
+        "4": 2,
+        "8": 4
+      },
+      "13": {
+        "12": 2,
+        "16": 6,
+        "4": -1,
+        "8": 3
+      }
+    },
+    "loss": {
+      "budget": 12,
+      "changed_to": {
+        "UR066 p16": 1,
+        "UR066 p31": 13,
+        "UR067 p16": 1,
+        "UR068 p27": 6,
+        "UR068 p34": 15,
+        "UR068 p38": 11,
+        "UR068 p55": 4,
+        "UR068 p56": 2,
+        "UR068 p61": 2,
+        "UR068 p64": 6,
+        "UR068 p65": 3,
+        "UR068 p68": 3
+      },
+      "fills": 7,
+      "increases": 5,
+      "margin": -1,
+      "previous": 0,
+      "published": 15,
+      "shift": 4,
+      "shifted": 16
+    },
+    "tie_or_worse": {
+      "budget": 11,
+      "changed_to": {
+        "UR066 p31": 13,
+        "UR067 p16": 1,
+        "UR068 p27": 6,
+        "UR068 p34": 15,
+        "UR068 p38": 11,
+        "UR068 p55": 4,
+        "UR068 p56": 2,
+        "UR068 p61": 2,
+        "UR068 p64": 6,
+        "UR068 p65": 3,
+        "UR068 p68": 3
+      },
+      "fills": 6,
+      "increases": 5,
+      "margin": 0,
+      "previous": 1,
+      "published": 16,
+      "shift": 4,
+      "shifted": 16
+    },
+    "worst": [
+      33,
+      29,
+      25,
+      21,
+      17,
+      13,
+      9,
+      6,
+      4,
+      2,
+      1,
+      0,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1
+    ]
+  },
+  "forecast_met": false,
+  "free": {
+    "adjustable": 30,
+    "controls": {
+      "12": {
+        "12": 2,
+        "16": 6,
+        "4": 2,
+        "8": 4
+      },
+      "13": {
+        "12": 2,
+        "16": 6,
+        "4": -1,
+        "8": 3
+      }
+    },
+    "loss": {
+      "budget": 12,
+      "changed_to": {
+        "UR066 p16": 1,
+        "UR066 p31": 13,
+        "UR067 p16": 1,
+        "UR068 p27": 6,
+        "UR068 p34": 15,
+        "UR068 p38": 11,
+        "UR068 p55": 4,
+        "UR068 p56": 2,
+        "UR068 p61": 2,
+        "UR068 p64": 6,
+        "UR068 p65": 3,
+        "UR068 p68": 3
+      },
+      "fills": 7,
+      "increases": 5,
+      "margin": -1,
+      "previous": 0,
+      "published": 15,
+      "shift": 4,
+      "shifted": 16
+    },
+    "tie_or_worse": {
+      "budget": 11,
+      "changed_to": {
+        "UR066 p31": 13,
+        "UR067 p16": 1,
+        "UR068 p27": 6,
+        "UR068 p34": 15,
+        "UR068 p38": 11,
+        "UR068 p55": 4,
+        "UR068 p56": 2,
+        "UR068 p61": 2,
+        "UR068 p64": 6,
+        "UR068 p65": 3,
+        "UR068 p68": 3
+      },
+      "fills": 6,
+      "increases": 5,
+      "margin": 0,
+      "previous": 1,
+      "published": 16,
+      "shift": 4,
+      "shifted": 16
+    },
+    "worst": [
+      32,
+      28,
+      24,
+      20,
+      16,
+      12,
+      9,
+      6,
+      4,
+      2,
+      1,
+      0,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1,
+      -1
+    ]
+  },
+  "uncertain": {
+    "UR066 p14": {
+      "end": "K",
+      "recorded": null,
+      "zero_knots": 0
+    },
+    "UR066 p16": {
+      "end": "K",
+      "recorded": null,
+      "zero_knots": 0
+    },
+    "UR066 p20": {
+      "end": "K",
+      "recorded": null,
+      "zero_knots": 0
+    },
+    "UR066 p29": {
+      "end": "U",
+      "recorded": 2904,
+      "zero_knots": 0
+    },
+    "UR066 p31": {
+      "end": "B",
+      "recorded": null,
+      "zero_knots": 0
+    },
+    "UR067 p13": {
+      "end": "K",
+      "recorded": 0,
+      "zero_knots": 2
+    },
+    "UR067 p14": {
+      "end": "K",
+      "recorded": null,
+      "zero_knots": 0
+    },
+    "UR067 p16": {
+      "end": "K",
+      "recorded": null,
+      "zero_knots": 0
+    },
+    "UR067 p20": {
+      "end": "K",
+      "recorded": null,
+      "zero_knots": 0
+    },
+    "UR067 p21": {
+      "end": "R",
+      "recorded": 22,
+      "zero_knots": 0
+    },
+    "UR067 p24": {
+      "end": "B",
+      "recorded": 2,
+      "zero_knots": 0
+    },
+    "UR067 p26": {
+      "end": "R",
+      "recorded": 13,
+      "zero_knots": 0
+    },
+    "UR067 p28": {
+      "end": "B",
+      "recorded": null,
+      "zero_knots": 0
+    },
+    "UR068 p15": {
+      "end": "K",
+      "recorded": null,
+      "zero_knots": 0
+    },
+    "UR068 p16": {
+      "end": "K",
+      "recorded": null,
+      "zero_knots": 0
+    },
+    "UR068 p17": {
+      "end": "K",
+      "recorded": null,
+      "zero_knots": 0
+    },
+    "UR068 p21": {
+      "end": "K",
+      "recorded": null,
+      "zero_knots": 0
+    },
+    "UR068 p27": {
+      "end": "R",
+      "recorded": 5,
+      "zero_knots": 0
+    },
+    "UR068 p34": {
+      "end": "R",
+      "recorded": 2,
+      "zero_knots": 0
+    },
+    "UR068 p35": {
+      "end": "R",
+      "recorded": null,
+      "zero_knots": 0
+    },
+    "UR068 p37": {
+      "end": "K",
+      "recorded": null,
+      "zero_knots": 0
+    },
+    "UR068 p38": {
+      "end": "R",
+      "recorded": 8,
+      "zero_knots": 0
+    },
+    "UR068 p41": {
+      "end": "K",
+      "recorded": null,
+      "zero_knots": 0
+    },
+    "UR068 p55": {
+      "end": "K",
+      "recorded": null,
+      "zero_knots": 0
+    },
+    "UR068 p56": {
+      "end": "R",
+      "recorded": null,
+      "zero_knots": 0
+    },
+    "UR068 p57": {
+      "end": "K",
+      "recorded": null,
+      "zero_knots": 0
+    },
+    "UR068 p61": {
+      "end": "K",
+      "recorded": null,
+      "zero_knots": 0
+    },
+    "UR068 p64": {
+      "end": "R",
+      "recorded": 3,
+      "zero_knots": 0
+    },
+    "UR068 p65": {
+      "end": "B",
+      "recorded": null,
+      "zero_knots": 0
+    },
+    "UR068 p68": {
+      "end": "R",
+      "recorded": 2,
+      "zero_knots": 0
+    }
+  }
+}
