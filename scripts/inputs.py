@@ -11,6 +11,7 @@ ROOT = Path(__file__).resolve().parents[1]
 RAW = ROOT / "data/raw"
 DERIVED = ROOT / "data/derived"
 LOCK = json.loads((ROOT / "data/manifest.json").read_text(encoding="utf8"))
+KFG_INTERVAL = 10
 
 
 def verify(path, entry):
@@ -23,20 +24,24 @@ def verify(path, entry):
 
 def require(*ids, download=False):
     RAW.mkdir(parents=True, exist_ok=True)
-    last_request = 0
+    fetched_kfg = False
     for entry in LOCK:
         if ids and entry["source"] not in ids:
             continue
         path = RAW / entry["name"]
         if download and not path.exists():
+            options = []
             if entry["source"] == "S03":
-                time.sleep(max(0, 10 - (time.monotonic() - last_request)))
-                last_request = time.monotonic()
+                # Allow a full pause after curl returns, including after a successful retry.
+                options = ["--connect-timeout", "15", "--retry-delay", str(KFG_INTERVAL)]
+                if fetched_kfg:
+                    time.sleep(KFG_INTERVAL)
+                fetched_kfg = True
             print("Fetching", path.name, flush=True)
             with tempfile.TemporaryDirectory(dir=RAW) as tmp:
                 target = Path(tmp) / path.name
                 subprocess.run(["curl", "-q", "-fsSL", "--proto", "=https", "--retry", "2",
-                                "--max-time", "240", "-o", str(target), entry["url"]], check=True)
+                                "--max-time", "240", *options, "-o", str(target), entry["url"]], check=True)
                 verify(target, entry)
                 if not path.exists():
                     target.rename(path)

@@ -111,6 +111,10 @@ Commit the study before running the history check. It checks ancestry and cannot
 
 Only PRs changing Markdown exclusively outside `experiments/` skip the full replay. All other PRs, pushes to `main`, manual runs and the Monday 05:27 UTC source audit rebuild from verified inputs. The runner starts without published results, compares every regenerated file byte for byte, runs each verifier and rejects skipped tests. Open the Actions run summary to compare submitted and reproduced metrics. If a source changes, follow the [source review procedure](SOURCES.md#when-a-source-changes). A successful run checks reproducibility on the same data. Scientific interpretation still requires review.
 
+The runner caches only the three [Khipu Field Guide workbooks](SOURCES.md) in S03 (`KH0303.xlsx` through `KH0305.xlsx`). The key includes a hash of `data/manifest.json`. Pull requests can read the cache. Pushes to `main`, scheduled audits and manual runs can save verified workbooks in their own Git ref. The downloader fetches missing files and verifies every SHA-256, including restored files. A checksum mismatch stops the run. The database and reports are rebuilt each time.
+
+Monday audits always download all nine files directly. For the same check on demand, select **Research checks → Run workflow → Download all pinned inputs directly from their sources**. If an audit passes but a cached workbook fails verification, remove that cache entry in **Actions → Caches** and rerun. Keep the manifest unchanged until you have reviewed any source differences. The run summary identifies a cache hit, miss or fresh audit.
+
 Inspect `git status --short --untracked-files=all`, `git diff --check`, `git diff --cached --check` and the files selected for publication. Keep the local SQLite database, third-party bibliographic records and private materials out of the PR. You can also use the [PR template](.github/pull_request_template.md) for a local report.
 
 ### Research dashboard

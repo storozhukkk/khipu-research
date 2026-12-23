@@ -9,6 +9,11 @@ on:
   schedule:
     - cron: '27 5 * * 1'
   workflow_dispatch:
+    inputs:
+      fresh_sources:
+        description: Download all pinned inputs directly from their sources
+        type: boolean
+        default: false
 
 permissions:
   contents: read
@@ -108,6 +113,13 @@ jobs:
     if: needs.repository.outputs.full == 'true'
     runs-on: ubuntu-24.04
     timeout-minutes: 25
+    env:
+      # S03 workbooks include their own notices. Keep other inputs out of this cache.
+      KFG_FILES: |
+        data/raw/KH0303.xlsx
+        data/raw/KH0304.xlsx
+        data/raw/KH0305.xlsx
+      FRESH_SOURCES: ${{ github.event_name == 'schedule' || inputs.fresh_sources == true }}
     outputs:
       summary: ${{ steps.replay.outputs.summary }}
     steps:
@@ -117,8 +129,36 @@ jobs:
       - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
         with:
           python-version: '3.11'
-      - name: Fetch and verify pinned sources without a cache
-        run: python scripts/inputs.py --fetch
+      - name: Look up Khipu Field Guide workbooks
+        id: kfg
+        uses: actions/cache/restore@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: ${{ env.KFG_FILES }}
+          key: kfg-s03-v1-${{ hashFiles('data/manifest.json') }}
+          # A fresh audit can seed an evicted cache but must never read its files.
+          lookup-only: ${{ env.FRESH_SOURCES }}
+      - name: Fetch missing inputs and verify every SHA-256
+        env:
+          CACHE_HIT: ${{ steps.kfg.outputs.cache-hit }}
+        run: |
+          python scripts/inputs.py --fetch
+          if [[ "$FRESH_SOURCES" == true ]]; then
+            mode="fresh source audit"
+          elif [[ "$CACHE_HIT" == true ]]; then
+            mode="cache hit"
+          else
+            mode="cache miss"
+          fi
+          echo "Khipu Field Guide (S03) · $mode · all input hashes verified" >> "$GITHUB_STEP_SUMMARY"
+      - name: Save verified Khipu Field Guide workbooks
+        if: >-
+          (github.event_name == 'push' || github.event_name == 'schedule' || github.event_name == 'workflow_dispatch') &&
+          steps.kfg.outputs.cache-hit != 'true' &&
+          steps.kfg.outputs.cache-primary-key != ''
+        uses: actions/cache/save@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: ${{ env.KFG_FILES }}
+          key: ${{ steps.kfg.outputs.cache-primary-key }}
       - name: Rebuild, compare reports, verify independently and summarize
         id: replay
         run: |
