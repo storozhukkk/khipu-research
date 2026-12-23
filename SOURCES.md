@@ -83,6 +83,10 @@ Gary Urton describes the paired groups in [2001, pp. 135–140](https://doi.org/
 
 2026-12-23 · [E16](experiments/E16.md) uses [E14's sources](experiments/E14.md) and selection. The Open Khipu Repository Team's S01 revision `4039ca5` supplies knot and termination records. S03 KH0304 supplies Karen Thompson's p13 correction. Credit Ashok Khosla, Gary Urton and Carrie Brezine. Both sources have [MIT notices](THIRD_PARTY_NOTICES.md). S06–S07 provide context for these same objects. The change budgets and hypothetical assignments are our calculations.
 
+### E14 · Independent documentation of UR068
+
+2026-12-23 · The [source review](docs/ur068-review.md) checks S01–S07 against the Peruvian museum register and Alvarez Vera's 2025 sampling report. Both connect Puruchuco T-3467 to registration 147550. The report also identifies KH0305 and UR68. For photographs, the 2020 volume edited by Pancorvo Salicetti and Salas García's 2025 publication share Yutaka Yoshii's images. The review provides page references and credits. We link to publications without redistributing images or archive access links.
+
 ## When a source changes
 
 The downloader leaves files with a different checksum untouched. Even a GitHub ZIP can change if the service repackages it. Preserve the old version and review the new contents, change log, terms and checksums separately. Give the new snapshot its own version in the manifest, document the differences and rerun the tests. If the original bytes are unavailable, mark the earlier result as awaiting reproduction.
