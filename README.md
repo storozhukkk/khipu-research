@@ -76,6 +76,7 @@ One excluded position matched and one did not. The two remaining discrepancies a
 ## What we want to learn
 
 - **T01 · Predict a correction.** Given the same number of museum inspections, does evidence from related khipus improve on arithmetic within a single object? Both methods must name the cord and predict its value in advance.
+  In [E11](experiments/E11.md), the paired rule reversed 300 of 2,206 synthetic changes. Target frequency alone reversed 354. All eight untouched blocks also drew three alerts each. Independent checks are still needed.
 - **T02 · Test color correspondences.** In [E02](experiments/E02.md), a color mapping predicted 68 of 129 later codes correctly. Position within the target group predicted 88. These four families had been studied before. Transfer to new families remains open.
   In [E05](experiments/E05.md), identical colors on neighboring pendants exceeded the expectation from group palettes by 1.41 percentage points on average, balancing sites and records. None of four sites reached the five-point margin.
 - **T03 · Revisit a calendar claim.** Check whether the proposed period on UR006 survives alternative ways of classifying loops and pendant cords.

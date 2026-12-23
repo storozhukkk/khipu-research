@@ -36,6 +36,10 @@ Gary Urton describes the paired groups in [2001, pp. 135–140](https://doi.org/
 - 2026-12-22 · [E04](experiments/E04.md) uses [S01 and S02 under MIT](THIRD_PARTY_NOTICES.md) for one object recorded by Urton, with credit to the Open Khipu Repository Team, Medrano and Khosla. S05 G866, G867, G872 and G877 informed the forecast from S10. Only derived counts, positions and analyses accompany the code.
 - The [catalogue](catalog/README.md) lists further sources and the strength of the evidence for each entry. Links point to the publications themselves. We do not store local copies of the papers.
 
+### E11 · Synthetic corrections
+
+- 2026-12-23 · [E11](experiments/E11.md) uses S01 revision `4039ca5` alone for observations. Credit the Open Khipu Repository Team and [contributors](https://github.com/khipulab/open-khipu-repository/blob/4039ca51f4de661d80d0160596309c983a62a9c7/contributors) under the [MIT notice](THIRD_PARTY_NOTICES.md), including Marcia and Robert Ascher, Gary Urton, Hugo Pereyra and collaborators. [Urton (2005), N22](https://doi.org/10.2307/30042809) describes partial numerical matches. Vladimir Muravev's S05 G712 and G750 motivate the damage caveat and arithmetic comparison. Wil-pe's S09 §2 supplies prior pair choices and directions. We cite those works and share our own calculations and aggregate results only.
+
 ### E03 prior work
 
 - 2026-12-22 · [E03](experiments/E03.md) uses only S01 observations, including the raw primary cord and knot cluster tables. Credit the Open Khipu Repository Team and its [contributors](https://github.com/khipulab/open-khipu-repository/blob/4039ca51f4de661d80d0160596309c983a62a9c7/contributors) under the [MIT notice](THIRD_PARTY_NOTICES.md). We did not infer field attribution from entry accounts.

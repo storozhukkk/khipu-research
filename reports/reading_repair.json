@@ -1,0 +1,591 @@
+{
+  "blocks": {
+    "HP055": {
+      "trials": 312,
+      "methods": {
+        "frequency": {
+          "exact": 137,
+          "located": 146,
+          "issued": 936,
+          "abstentions": 0,
+          "sham_alerts": 3
+        },
+        "arithmetic": {
+          "exact": 0,
+          "located": 1,
+          "issued": 936,
+          "abstentions": 0,
+          "sham_alerts": 3
+        },
+        "local": {
+          "exact": 71,
+          "located": 71,
+          "issued": 936,
+          "abstentions": 0,
+          "sham_alerts": 3
+        },
+        "paired": {
+          "exact": 71,
+          "located": 71,
+          "issued": 936,
+          "abstentions": 0,
+          "sham_alerts": 3
+        },
+        "reversed": {
+          "exact": 73,
+          "located": 73,
+          "issued": 936,
+          "abstentions": 0,
+          "sham_alerts": 3
+        }
+      }
+    },
+    "Huacho": {
+      "trials": 325,
+      "methods": {
+        "frequency": {
+          "exact": 20,
+          "located": 21,
+          "issued": 975,
+          "abstentions": 0,
+          "sham_alerts": 3
+        },
+        "arithmetic": {
+          "exact": 18,
+          "located": 22,
+          "issued": 975,
+          "abstentions": 0,
+          "sham_alerts": 3
+        },
+        "local": {
+          "exact": 0,
+          "located": 0,
+          "issued": 975,
+          "abstentions": 0,
+          "sham_alerts": 3
+        },
+        "paired": {
+          "exact": 31,
+          "located": 31,
+          "issued": 975,
+          "abstentions": 0,
+          "sham_alerts": 3
+        },
+        "reversed": {
+          "exact": 0,
+          "located": 0,
+          "issued": 975,
+          "abstentions": 0,
+          "sham_alerts": 3
+        }
+      }
+    },
+    "Nazca": {
+      "trials": 247,
+      "methods": {
+        "frequency": {
+          "exact": 3,
+          "located": 3,
+          "issued": 741,
+          "abstentions": 0,
+          "sham_alerts": 3
+        },
+        "arithmetic": {
+          "exact": 3,
+          "located": 3,
+          "issued": 741,
+          "abstentions": 0,
+          "sham_alerts": 3
+        },
+        "local": {
+          "exact": 3,
+          "located": 3,
+          "issued": 741,
+          "abstentions": 0,
+          "sham_alerts": 3
+        },
+        "paired": {
+          "exact": 13,
+          "located": 13,
+          "issued": 741,
+          "abstentions": 0,
+          "sham_alerts": 3
+        },
+        "reversed": {
+          "exact": 3,
+          "located": 3,
+          "issued": 741,
+          "abstentions": 0,
+          "sham_alerts": 3
+        }
+      }
+    },
+    "Inkawasi": {
+      "trials": 468,
+      "methods": {
+        "frequency": {
+          "exact": 136,
+          "located": 137,
+          "issued": 1404,
+          "abstentions": 0,
+          "sham_alerts": 3
+        },
+        "arithmetic": {
+          "exact": 99,
+          "located": 101,
+          "issued": 1404,
+          "abstentions": 0,
+          "sham_alerts": 3
+        },
+        "local": {
+          "exact": 98,
+          "located": 100,
+          "issued": 1404,
+          "abstentions": 0,
+          "sham_alerts": 3
+        },
+        "paired": {
+          "exact": 106,
+          "located": 108,
+          "issued": 1404,
+          "abstentions": 0,
+          "sham_alerts": 3
+        },
+        "reversed": {
+          "exact": 105,
+          "located": 107,
+          "issued": 1404,
+          "abstentions": 0,
+          "sham_alerts": 3
+        }
+      }
+    },
+    "Leymebamba": {
+      "trials": 492,
+      "methods": {
+        "frequency": {
+          "exact": 0,
+          "located": 0,
+          "issued": 1476,
+          "abstentions": 0,
+          "sham_alerts": 3
+        },
+        "arithmetic": {
+          "exact": 1,
+          "located": 1,
+          "issued": 1476,
+          "abstentions": 0,
+          "sham_alerts": 3
+        },
+        "local": {
+          "exact": 6,
+          "located": 6,
+          "issued": 1476,
+          "abstentions": 0,
+          "sham_alerts": 3
+        },
+        "paired": {
+          "exact": 6,
+          "located": 6,
+          "issued": 1476,
+          "abstentions": 0,
+          "sham_alerts": 3
+        },
+        "reversed": {
+          "exact": 6,
+          "located": 6,
+          "issued": 1476,
+          "abstentions": 0,
+          "sham_alerts": 3
+        }
+      }
+    },
+    "UR053": {
+      "trials": 122,
+      "methods": {
+        "frequency": {
+          "exact": 5,
+          "located": 5,
+          "issued": 366,
+          "abstentions": 0,
+          "sham_alerts": 3
+        },
+        "arithmetic": {
+          "exact": 3,
+          "located": 7,
+          "issued": 366,
+          "abstentions": 0,
+          "sham_alerts": 3
+        },
+        "local": {
+          "exact": 3,
+          "located": 11,
+          "issued": 366,
+          "abstentions": 0,
+          "sham_alerts": 3
+        },
+        "paired": {
+          "exact": 9,
+          "located": 19,
+          "issued": 366,
+          "abstentions": 0,
+          "sham_alerts": 3
+        },
+        "reversed": {
+          "exact": 3,
+          "located": 10,
+          "issued": 366,
+          "abstentions": 0,
+          "sham_alerts": 3
+        }
+      }
+    },
+    "Ica": {
+      "trials": 116,
+      "methods": {
+        "frequency": {
+          "exact": 16,
+          "located": 18,
+          "issued": 348,
+          "abstentions": 0,
+          "sham_alerts": 3
+        },
+        "arithmetic": {
+          "exact": 20,
+          "located": 22,
+          "issued": 348,
+          "abstentions": 0,
+          "sham_alerts": 3
+        },
+        "local": {
+          "exact": 21,
+          "located": 23,
+          "issued": 348,
+          "abstentions": 0,
+          "sham_alerts": 3
+        },
+        "paired": {
+          "exact": 48,
+          "located": 51,
+          "issued": 340,
+          "abstentions": 8,
+          "sham_alerts": 3
+        },
+        "reversed": {
+          "exact": 8,
+          "located": 8,
+          "issued": 348,
+          "abstentions": 0,
+          "sham_alerts": 3
+        }
+      }
+    },
+    "Pachacamac": {
+      "trials": 124,
+      "methods": {
+        "frequency": {
+          "exact": 37,
+          "located": 49,
+          "issued": 372,
+          "abstentions": 0,
+          "sham_alerts": 3
+        },
+        "arithmetic": {
+          "exact": 9,
+          "located": 10,
+          "issued": 372,
+          "abstentions": 0,
+          "sham_alerts": 3
+        },
+        "local": {
+          "exact": 10,
+          "located": 12,
+          "issued": 372,
+          "abstentions": 0,
+          "sham_alerts": 3
+        },
+        "paired": {
+          "exact": 16,
+          "located": 18,
+          "issued": 372,
+          "abstentions": 0,
+          "sham_alerts": 3
+        },
+        "reversed": {
+          "exact": 10,
+          "located": 12,
+          "issued": 372,
+          "abstentions": 0,
+          "sham_alerts": 3
+        }
+      }
+    }
+  },
+  "shams": 8,
+  "pooled": {
+    "trials": 2206,
+    "methods": {
+      "frequency": {
+        "exact": 354,
+        "located": 379,
+        "issued": 6618,
+        "abstentions": 0,
+        "sham_alerts": 24
+      },
+      "arithmetic": {
+        "exact": 153,
+        "located": 167,
+        "issued": 6618,
+        "abstentions": 0,
+        "sham_alerts": 24
+      },
+      "local": {
+        "exact": 212,
+        "located": 226,
+        "issued": 6618,
+        "abstentions": 0,
+        "sham_alerts": 24
+      },
+      "paired": {
+        "exact": 300,
+        "located": 317,
+        "issued": 6610,
+        "abstentions": 8,
+        "sham_alerts": 24
+      },
+      "reversed": {
+        "exact": 208,
+        "located": 219,
+        "issued": 6618,
+        "abstentions": 0,
+        "sham_alerts": 24
+      }
+    }
+  },
+  "joint": {
+    "frequency": {
+      "both": 126,
+      "paired_only": 174,
+      "other_only": 228,
+      "neither": 1678
+    },
+    "arithmetic": {
+      "both": 140,
+      "paired_only": 160,
+      "other_only": 13,
+      "neither": 1893
+    },
+    "local": {
+      "both": 205,
+      "paired_only": 95,
+      "other_only": 7,
+      "neither": 1899
+    },
+    "reversed": {
+      "both": 193,
+      "paired_only": 107,
+      "other_only": 15,
+      "neither": 1891
+    }
+  },
+  "best_target_only": "frequency",
+  "mean": {
+    "frequency": 0.16008585038018747,
+    "arithmetic": 0.06883574355441241,
+    "local": 0.0934470613610319,
+    "paired": 0.15385837483238787,
+    "reversed": 0.0821093808423169
+  },
+  "gain": -0.006227475547799581,
+  "omit_gain": {
+    "HP055": 0.02310266530800927,
+    "Huacho": -0.011952279746935785,
+    "Nazca": -0.012900804905987261,
+    "Inkawasi": 0.002040394245738207,
+    "Leymebamba": -0.008859275190516595,
+    "UR053": -0.01180095566118547,
+    "Ica": -0.04652598190684484,
+    "Pachacamac": 0.017076433475325822
+  },
+  "omit_huacho_pachacamac_gain": 0.01428148008018782,
+  "passed": false,
+  "inventory": {
+    "KH0097-KH0586": {
+      "partner": {
+        "gap": 0,
+        "eligible": 241,
+        "broken_cut": 52,
+        "no_knots": 26
+      },
+      "target": {
+        "gap": 0,
+        "eligible": 156,
+        "broken_cut": 16,
+        "no_knots": 17,
+        "eligible_U": 3
+      }
+    },
+    "KH0192-KH0469": {
+      "partner": {
+        "gap": 0,
+        "eligible": 69,
+        "no_knots": 20,
+        "broken_cut": 7,
+        "eligible_U": 2
+      },
+      "target": {
+        "gap": 0,
+        "broken_cut": 22,
+        "no_knots": 28,
+        "eligible": 75
+      }
+    },
+    "KH0192-KH0470": {
+      "partner": {
+        "gap": 0,
+        "eligible": 89,
+        "no_knots": 15
+      },
+      "target": {
+        "gap": 0,
+        "eligible": 89,
+        "broken_cut": 6,
+        "no_knots": 31
+      }
+    },
+    "KH0362-KH0049": {
+      "partner": {
+        "gap": 0,
+        "eligible": 31,
+        "broken_cut": 41,
+        "eligible_U": 3
+      },
+      "target": {
+        "gap": 0,
+        "eligible": 102,
+        "broken_cut": 5,
+        "no_knots": 1,
+        "eligible_U": 1
+      }
+    },
+    "KH0143-KH0591": {
+      "partner": {
+        "gap": 0,
+        "no_knots": 111,
+        "broken_cut": 55,
+        "eligible": 103
+      },
+      "target": {
+        "gap": 0,
+        "eligible": 22,
+        "zero_knot": 5,
+        "no_knots": 9,
+        "broken_cut": 3
+      }
+    },
+    "KH0491-KH0503": {
+      "partner": {
+        "gap": 0,
+        "eligible": 58,
+        "no_knots": 16,
+        "broken_cut": 12,
+        "eligible_R": 3
+      },
+      "target": {
+        "gap": 0,
+        "eligible": 67,
+        "broken_cut": 11,
+        "eligible_R": 14,
+        "no_knots": 4
+      }
+    },
+    "KH0492-KH0504": {
+      "partner": {
+        "gap": 0,
+        "eligible": 89,
+        "no_knots": 15,
+        "broken_cut": 14,
+        "eligible_R": 3
+      },
+      "target": {
+        "gap": 0,
+        "broken_cut": 22,
+        "eligible": 77,
+        "eligible_R": 7,
+        "no_knots": 4
+      }
+    },
+    "KH0502-KH0514": {
+      "partner": {
+        "gap": 0,
+        "no_knots": 16,
+        "eligible": 77,
+        "broken_cut": 39,
+        "eligible_R": 8
+      },
+      "target": {
+        "gap": 0,
+        "eligible": 90,
+        "broken_cut": 19,
+        "eligible_R": 10,
+        "no_knots": 3
+      }
+    },
+    "KH0245-KH0242": {
+      "partner": {
+        "gap": 0,
+        "no_knots": 58,
+        "eligible": 91,
+        "eligible_U": 35
+      },
+      "target": {
+        "gap": 1,
+        "no_knots": 262,
+        "eligible": 306,
+        "eligible_U": 7,
+        "broken_cut": 1,
+        "zero_knot": 1
+      }
+    },
+    "KH0284-KH0285": {
+      "partner": {
+        "gap": 0,
+        "eligible": 36,
+        "eligible_R": 4,
+        "eligible_U": 1
+      },
+      "target": {
+        "gap": 0,
+        "eligible": 61,
+        "eligible_R": 11
+      }
+    },
+    "KH0128-KH0137": {
+      "partner": {
+        "gap": 0,
+        "no_knots": 177,
+        "eligible": 150,
+        "broken_cut": 12,
+        "eligible_U": 1
+      },
+      "target": {
+        "gap": 0,
+        "no_knots": 12,
+        "eligible": 58
+      }
+    },
+    "KH0132-KH0456": {
+      "partner": {
+        "gap": 0,
+        "no_knots": 1,
+        "eligible": 9,
+        "broken_cut": 5
+      },
+      "target": {
+        "gap": 0,
+        "eligible": 62
+      }
+    }
+  },
+  "forecast_sha256": "4cdbfa74f85a3727d48358049d3f6bd1efd486f6e19f7ad4258cd0c7d05a5b99"
+}

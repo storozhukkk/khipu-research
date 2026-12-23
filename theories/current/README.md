@@ -8,6 +8,8 @@ All three proposals remain open. Our assessment of novelty depends on the scope 
 
 The [cross-catalog audit](https://github.com/Disentangle-Lab/khipu-okr-kfg-concordance) measures discrepancies between two catalogs. [G712](https://github.com/VladimirMoor/khipu-links/blob/7a5e8393cf1f630aff8b1b5484c1f7bb425048f2/docs/project_log_ru.md#L3583) examines how often corrections occur. [G750](https://github.com/VladimirMoor/khipu-links/blob/7a5e8393cf1f630aff8b1b5484c1f7bb425048f2/docs/project_log_ru.md#L3736) asks whether known corrections improve agreement between sums within an object. [A35](https://github.com/adminuser-bit/khipu-linkage-protocol) proposes predicting hidden attributes when linking records. Our proposed test uses a second object to predict **both the cord that needs correction and its exact replacement value** within a fixed inspection budget. The test also distinguishes the evidence behind each correction. We have yet to establish priority.
 
+[E11](../../experiments/E11.md) tested a synthetic version on twelve familiar pairs. The paired rule scored 15.39% against 16.01% for frequency with equal block weights. It filled all 24 slots on unchanged trials. This [failed forecast](../failed/README.md) motivates testing when to abstain. The blind test still requires independent readings.
+
 ### Draft protocol awaiting preregistration
 
 1. **Fix the inputs.** Use S02 and build a graph of relationships between objects from publications available before a specified cutoff. Group multiple descriptions of the same physical object, aliases, suspected duplicates and related families together. Exclude self-matches. Reserve Puruchuco, all answers already seen in S05 and all demonstration cases for development.

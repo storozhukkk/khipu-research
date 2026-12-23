@@ -1,0 +1,62 @@
+{
+  "id": "E11",
+  "title": "Can a second khipu locate and reverse an injected error?",
+  "outcome": "negative",
+  "sources": ["S01"],
+  "baseline": "The strongest target-only rule ranked replacements by frequency. Two alternatives also used adjacent sums and local sequences.",
+  "limitation": "Each synthetic change was one unit. The pairs were selected for numerical similarity. All eight untouched blocks drew three alerts each.",
+  "plan": "experiments/E11-plan.md",
+  "forecast": "experiments/E11-forecast.sha256",
+  "implementation": "scripts/reading_repair.py",
+  "mode": "freeze-score",
+  "verification": "experiments/check_reading_repair.py",
+  "reports": ["reports/reading_repair.json"],
+  "metrics": {
+    "Injected changes": "pooled.trials",
+    "Exact paired repairs": "pooled.methods.paired.exact",
+    "Exact frequency repairs": "pooled.methods.frequency.exact",
+    "Equal-block gain over best baseline": "gain",
+    "Paired alerts on unchanged blocks": "pooled.methods.paired.sham_alerts",
+    "Forecast passed": "passed"
+  },
+  "charts": [
+    {
+      "title": "Exact repairs with equal weight per block",
+      "scale": "fraction",
+      "values": {
+        "Paired context": "mean.paired",
+        "Target frequency": "mean.frequency",
+        "Target arithmetic": "mean.arithmetic",
+        "Target context": "mean.local",
+        "Reversed partner": "mean.reversed"
+      },
+      "note": "Average the eight block rates. The second record improved on target context but fell 0.62 percentage points below frequency."
+    },
+    {
+      "title": "Exact repairs across all synthetic changes",
+      "scale": "count",
+      "total": "pooled.trials",
+      "values": {
+        "Paired context": "pooled.methods.paired.exact",
+        "Target frequency": "pooled.methods.frequency.exact",
+        "Target arithmetic": "pooled.methods.arithmetic.exact",
+        "Target context": "pooled.methods.local.exact",
+        "Reversed partner": "pooled.methods.reversed.exact"
+      },
+      "note": "Here each change counts once. A hit requires the right record, position and original number within three proposals."
+    },
+    {
+      "title": "False alerts on untouched records",
+      "scale": "count",
+      "total": 24,
+      "values": {
+        "Paired context": "pooled.methods.paired.sham_alerts",
+        "Target frequency": "pooled.methods.frequency.sham_alerts",
+        "Target arithmetic": "pooled.methods.arithmetic.sham_alerts",
+        "Target context": "pooled.methods.local.sham_alerts",
+        "Reversed partner": "pooled.methods.reversed.sham_alerts"
+      },
+      "note": "Each method used all three inspection slots in every unchanged block. Lower is better. Catalogue accuracy remains unknown."
+    }
+  ]
+}
