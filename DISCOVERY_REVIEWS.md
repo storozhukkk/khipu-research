@@ -16,6 +16,10 @@
 
 [E04](experiments/E04.md) tested whether the published one-cord difference could be localized using strict adjacency. The rule missed its 24/24 threshold because p68 carries no children. A later skip to p69 yields 729 and isolates the difference at p179, where the records show nine children and Urton's 2005 diagram shows ten. Retain the failed test alongside this conditional result. A second implementation verified the strict computation. The study reuses one object and previously published counts. No blind test, transfer or physical confirmation has occurred.
 
+## 2026-12-23 · E15, T01
+
+[E15](experiments/E15.md) answered [issue #23](https://github.com/storozhukkk/khipu-research/issues/23). Even choosing a single cutoff after seeing all eight blocks required at least 22 control alerts per method to keep 90% of original recovery. The raw recount agreed on all 50 budget rows. Retain E13’s separate held-out result. A common cutoff on these scores cannot meet both targets here. Other scores, family-specific rules and independently checked readings remain open.
+
 ## 2026-12-23 · E13, T01, F05
 
 [E13](experiments/E13.md) kept E11's rankings and fit a cutoff on other blocks' untouched displays. Paired context halved alerts but lost 162 of 300 exact repairs. Frequency retained 314 of 354 yet retained only 75.06% under equal block weights. Neither met both targets. A raw recount confirmed the [negative result](theories/failed/README.md). T01 still needs independent observations.

@@ -1,0 +1,57 @@
+{
+  "id": "E15",
+  "title": "Can one score cutoff halve alerts and keep 90% of exact recovery?",
+  "outcome": "negative",
+  "sources": [
+    "S01"
+  ],
+  "baseline": "Compare every global cutoff with each method’s unfiltered E11 ranking and with withholding all proposals. Report E13’s held-out results separately.",
+  "limitation": "We searched on eight familiar blocks of synthetic trials. These results cannot establish transfer or measure errors on physically verified cords.",
+  "plan": "experiments/E15-plan.md",
+  "forecast": "experiments/E15-forecast.csv",
+  "implementation": "scripts/score_cutoffs.py",
+  "mode": "run",
+  "verification": "experiments/check_score_cutoffs.py",
+  "reports": [
+    "reports/score_cutoffs.json",
+    "reports/score_cutoffs.csv"
+  ],
+  "metrics": {
+    "Frequency retention at budget 12": "frequency.at_12.retention",
+    "Paired retention at budget 12": "paired.at_12.retention",
+    "Frequency alerts needed for 90%": "frequency.min_alerts_for_90",
+    "Paired alerts needed for 90%": "paired.min_alerts_for_90",
+    "Either method meets both targets": "either_feasible"
+  },
+  "charts": [
+    {
+      "title": "Best share of original recovery retained with at most 12 alerts",
+      "scale": "fraction",
+      "values": {
+        "Frequency": "frequency.at_12.retention",
+        "Paired context": "paired.at_12.retention"
+      },
+      "note": "The target was 90% of each method’s unfiltered mean recovery, weighting eight blocks equally. Frequency issued 11 alerts and paired context issued 12."
+    },
+    {
+      "title": "Control alerts needed to retain at least 90%",
+      "scale": "count",
+      "total": "control_slots",
+      "values": {
+        "Frequency": "frequency.min_alerts_for_90",
+        "Paired context": "paired.min_alerts_for_90",
+        "Unfiltered, either method": "frequency.original.alerts"
+      },
+      "note": "Lower is better. We aimed for at most 12 alerts across eight untouched displays with three slots each."
+    },
+    {
+      "title": "E13 comparison on held-out blocks",
+      "scale": "fraction",
+      "values": {
+        "Frequency": "frequency.e13.retention",
+        "Paired context": "paired.e13.retention"
+      },
+      "note": "E13 learned each cutoff from the other seven blocks. Frequency used 13 alerts and paired context used 12. Each fraction divides equally weighted recovery by the method’s original mean."
+    }
+  ]
+}

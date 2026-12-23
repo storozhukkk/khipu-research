@@ -12,6 +12,8 @@ The [cross-catalog audit](https://github.com/Disentangle-Lab/khipu-okr-kfg-conco
 
 [E13](../../experiments/E13.md) halved paired alerts but retained only 44.97% of the original equal-block recovery rate. Frequency retained 75.06% and still issued 13 of 24 alerts. A threshold that transfers between records remains an open question.
 
+[E15](../../experiments/E15.md) found that any single cutoff retaining 90% on these trials requires at least 22 of the 24 alerts for either ranking. Test whether accounting for record size and repetition improves the scores before trying to transfer a cutoff.
+
 ### Draft protocol awaiting preregistration
 
 1. **Fix the inputs.** Use S02 and build a graph of relationships between objects from publications available before a specified cutoff. Group multiple descriptions of the same physical object, aliases, suspected duplicates and related families together. Exclude self-matches. Reserve Puruchuco, all answers already seen in S05 and all demonstration cases for development.
