@@ -10,6 +10,8 @@ The [cross-catalog audit](https://github.com/Disentangle-Lab/khipu-okr-kfg-conco
 
 [E11](../../experiments/E11.md) tested a synthetic version on twelve familiar pairs. The paired rule scored 15.39% against 16.01% for frequency with equal block weights. It filled all 24 slots on unchanged trials. This [failed forecast](../failed/README.md) motivates testing when to abstain. The blind test still requires independent readings.
 
+[E13](../../experiments/E13.md) halved paired alerts but retained only 44.97% of the original equal-block recovery rate. Frequency retained 75.06% and still issued 13 of 24 alerts. A threshold that transfers between records remains an open question.
+
 ### Draft protocol awaiting preregistration
 
 1. **Fix the inputs.** Use S02 and build a graph of relationships between objects from publications available before a specified cutoff. Group multiple descriptions of the same physical object, aliases, suspected duplicates and related families together. Exclude self-matches. Reserve Puruchuco, all answers already seen in S05 and all demonstration cases for development.

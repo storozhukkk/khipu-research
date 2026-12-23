@@ -12,6 +12,7 @@
 | E10 | [Object-key audit](experiments/E10.md) | Both neighbors agreed on 265/330 missing color cord IDs. Check the six knot-side leads against a dated register with a cord crosswalk. |
 | T01 | [Design](theories/current/README.md) | Count independent families with confirmed changes and confirmed unchanged readings. Separate the people preparing answers from those making predictions. |
 | E11 | [Negative pilot](experiments/E11.md) | Paired context restored 300/2,206 injected changes. Frequency restored 354. Check false alerts on verified unchanged readings. |
+| E13 | [Withholding proposals](experiments/E13.md) | Neither method halved sham alerts while retaining 90% of its equal-block recovery rate. The paired rule lost 162 exact repairs. |
 | T02 | [Exploratory test](experiments/E02.md) | Test whether a mapping adds information beyond position in new families with independently documented groups. |
 | E02 | [Negative result](experiments/E02.md) | Dictionary 68/129, position 88/129. The dictionary trailed by 11.63 percentage points with equal weight per family. |
 | T03 | [Open](theories/current/README.md) | Check the UR006 loop at p179 and the roles of p23–24 and p68–69 against field drawings. |
