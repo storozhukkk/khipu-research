@@ -1,0 +1,221 @@
+{
+  "trials": 2206,
+  "control_slots": 24,
+  "frequency": {
+    "score_levels": 30,
+    "original": {
+      "floor": [
+        0,
+        0,
+        2.0
+      ],
+      "alerts": 24,
+      "hits": 354,
+      "unused": 0,
+      "mean": 0.16008585038018747,
+      "retention": 1.0
+    },
+    "at_12": {
+      "floor": [
+        0,
+        0,
+        6.0
+      ],
+      "alerts": 11,
+      "hits": 309,
+      "unused": 3273,
+      "mean": 0.11503394678797904,
+      "retention": 0.7185766044580781
+    },
+    "crossing": {
+      "floor": [
+        0,
+        0,
+        5.0
+      ],
+      "alerts": 13,
+      "hits": 324,
+      "unused": 3016,
+      "mean": 0.13058515122277908,
+      "retention": 0.8157195087051902
+    },
+    "min_alerts_for_90": 22,
+    "feasible": false,
+    "e13": {
+      "alerts": 13,
+      "hits": 314,
+      "unused": 3055,
+      "mean": 0.12015689760765118,
+      "retention": 0.7505778763225537
+    },
+    "blocks": {
+      "HP055": {
+        "trials": 312,
+        "original": 137,
+        "kept": 137,
+        "lost": 0
+      },
+      "Huacho": {
+        "trials": 325,
+        "original": 20,
+        "kept": 20,
+        "lost": 0
+      },
+      "Nazca": {
+        "trials": 247,
+        "original": 3,
+        "kept": 0,
+        "lost": 3
+      },
+      "Inkawasi": {
+        "trials": 468,
+        "original": 136,
+        "kept": 136,
+        "lost": 0
+      },
+      "Leymebamba": {
+        "trials": 492,
+        "original": 0,
+        "kept": 0,
+        "lost": 0
+      },
+      "UR053": {
+        "trials": 122,
+        "original": 5,
+        "kept": 0,
+        "lost": 5
+      },
+      "Ica": {
+        "trials": 116,
+        "original": 16,
+        "kept": 0,
+        "lost": 16
+      },
+      "Pachacamac": {
+        "trials": 124,
+        "original": 37,
+        "kept": 16,
+        "lost": 21
+      }
+    },
+    "omit_retention": {
+      "HP055": 0.719569851311829,
+      "Huacho": 0.8064176563056262,
+      "Nazca": 0.7109033112965039,
+      "Inkawasi": 0.635976759443171,
+      "Leymebamba": 0.7041612623012805,
+      "UR053": 0.8096273415051329,
+      "Ica": 0.8053090604517282,
+      "Pachacamac": 0.8054968470325512
+    }
+  },
+  "paired": {
+    "score_levels": 247,
+    "original": {
+      "floor": [
+        0,
+        0,
+        2.0
+      ],
+      "alerts": 24,
+      "hits": 300,
+      "unused": 8,
+      "mean": 0.15385837483238787,
+      "retention": 1.0
+    },
+    "at_12": {
+      "floor": [
+        1,
+        0,
+        2.3333333333333335
+      ],
+      "alerts": 12,
+      "hits": 227,
+      "unused": 2708,
+      "mean": 0.10967378026157303,
+      "retention": 0.7128229476039298
+    },
+    "crossing": {
+      "floor": [
+        1,
+        0,
+        2.0
+      ],
+      "alerts": 13,
+      "hits": 229,
+      "unused": 2453,
+      "mean": 0.11101846048556359,
+      "retention": 0.7215626748073106
+    },
+    "min_alerts_for_90": 22,
+    "feasible": false,
+    "e13": {
+      "alerts": 12,
+      "hits": 138,
+      "unused": 2831,
+      "mean": 0.0691887449645714,
+      "retention": 0.44969112042126463
+    },
+    "blocks": {
+      "HP055": {
+        "trials": 312,
+        "original": 71,
+        "kept": 71,
+        "lost": 0
+      },
+      "Huacho": {
+        "trials": 325,
+        "original": 31,
+        "kept": 31,
+        "lost": 0
+      },
+      "Nazca": {
+        "trials": 247,
+        "original": 13,
+        "kept": 11,
+        "lost": 2
+      },
+      "Inkawasi": {
+        "trials": 468,
+        "original": 106,
+        "kept": 65,
+        "lost": 41
+      },
+      "Leymebamba": {
+        "trials": 492,
+        "original": 6,
+        "kept": 6,
+        "lost": 0
+      },
+      "UR053": {
+        "trials": 122,
+        "original": 9,
+        "kept": 7,
+        "lost": 2
+      },
+      "Ica": {
+        "trials": 116,
+        "original": 48,
+        "kept": 20,
+        "lost": 28
+      },
+      "Pachacamac": {
+        "trials": 124,
+        "original": 16,
+        "kept": 16,
+        "lost": 0
+      }
+    },
+    "omit_retention": {
+      "HP055": 0.6584089250529354,
+      "Huacho": 0.6981729352891717,
+      "Nazca": 0.4115860375399407,
+      "Inkawasi": 0.47835579875003886,
+      "Leymebamba": 0.7187763816291427,
+      "UR053": 0.40843644869826656,
+      "Ica": 0.5246147326583029,
+      "Pachacamac": 0.6889557915103934
+    }
+  },
+  "either_feasible": false
+}
