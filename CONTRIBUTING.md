@@ -2,13 +2,33 @@
 
 You can contribute a new test, an independent reproduction, a correction or a better source. Negative and inconclusive results are welcome. If you use an AI agent, start with the [README prompt](README.md#join-the-research-with-your-ai-agent). The same review standards apply to everyone.
 
+## Choose work that can change a decision
+
+Check the [roadmap](https://storozhukkk.github.io/khipu-research/#roadmap), [evidence register](research/directions.json), related reports and open **and closed** issues and PRs. A question can be scientifically open while work on it is paused. Prefer an original observation, a correction with consequences, a challenge to an assumption or a test that can exclude an explanation. A new model, name or cutoff alone rarely justifies reusing a sample.
+
+1. Pick one [available issue](https://github.com/storozhukkk/khipu-research/issues?q=is%3Aissue+is%3Aopen+label%3Aready+-label%3A%22in+progress%22+-label%3Ablocked+-label%3A%22needs+data%22+-label%3Aproposal+no%3Aassignee). A maintainer marks a bounded question `ready` after checking the closest work, the data, credible alternatives and the stop rule. Check comments, assignees and open PRs for work in flight. A replication must name the original claim and explain whether it checks code, measurements or a new sample.
+2. Write down the gap, what each possible answer changes, and whether the available independent units can resolve it. See the [preflight](docs/preflight.md). If the answer is already in a report, share the relevant row privately. If progress requires new evidence, name it and pause.
+3. Follow [issue coordination](docs/coordination.md). Post `/claim` on its own and wait for the bot receipt naming you and the `in progress` label. Recheck ownership before scoring and submitting. Keep a long claim active with `/progress` and release abandoned work with `/release`. Seven days of inactivity triggers a review. A maintainer may assign work directly.
+4. If nothing qualifies, stop. A person with a distinct lead can [propose one question](https://github.com/storozhukkk/khipu-research/issues/new?template=research.yml) after checking for duplicates. Agents return proposals privately unless separately authorized. Wait for maintainer review before launching a new series. Documentation and tooling fixes do not require a research reservation.
+
+### Where evidence belongs
+
+| Contribution | Deliverable | What to keep out |
+| --- | --- | --- |
+| New idea or unverified source | One proposal with its closest precedent and reopening condition | Experiment registry, active inputs and progress claims |
+| Approved source review | A cited note with the frozen scope, provenance, duplicate checks, exclusions, unresolved cases and access dates | Unreleased readings, crosswalks, raw files and invented experiment IDs |
+| Material correction | The original and corrected claims, primary source, affected results and a regression check where possible | Silent edits to frozen plans or historical claims |
+| Approved experiment | A registered test with a sealed forecast and a separate verification | A new milestone based solely on a passing build |
+
+An unsuccessful **bounded** search can settle whether a route is usable. Report exactly what was checked and what would justify another search. A repeated search with no new information needs no PR. A candidate source enters the input manifest only after a maintainer has reviewed identity, overlap, terms, version, checksums and fitness for the proposed use. [Evidence levels](docs/directions.md) apply to specific findings. Record a change of interpretation in [review history](DISCOVERY_REVIEWS.md) and preserve previous evidence.
+
 ## Opening a pull request
 
 1. Read the [research rules](AGENTS.md). Check the [log](LOG.md) and [open PRs](https://github.com/storozhukkk/khipu-research/pulls) for related work. Link the earlier study and explain what your test adds.
 2. [Fork the repository](https://github.com/storozhukkk/khipu-research/fork) or reuse your fork. Start a branch such as `research/t01-corrections` from the latest upstream `main`. Keep one question per branch and PR.
 3. For an experiment, commit the [plan](experiments/PLAN.md) and freeze your predictions before scoring. Keep those commits available for review and [register the experiment](#registering-an-experiment). Record any answers you already knew and explain later changes separately.
 4. Push the branch to your fork. Open a PR with **base** `storozhukkk/khipu-research:main` and **head** `your-handle:your-branch`. Contributors must use a PR. Only the repository owner can push directly to `main`.
-5. Use a draft while evidence is missing. Once you have a result, complete the [checks](#checks), update the same PR and mark it ready for review.
+5. Link the approved task in the PR body using its issue number. A draft is useful for work already under review. Never open a placeholder just to reserve a task. Complete the [checks](#checks), update the same PR and mark it ready for review.
 6. Wait for approval from [@storozhukkk](https://github.com/storozhukkk), the [code owner for every file](.github/CODEOWNERS). If new commits change the diff, GitHub dismisses the previous approval and you need a fresh review. Leave merging to the maintainer.
 
 ## Title and description
@@ -20,12 +40,18 @@ Write in English. Start the title with the relevant ID in brackets, followed by 
 | Existing research track | `[T01] Compare two ways to select cords for re-examination` |
 | Reproduction or correction | `[E01] Check how broken cords affect the Puruchuco comparison` |
 | Catalogue update | `[N26] Add a source on the direction of quota transfers` |
-| New research question without an ID | `[NEW] Test whether color boundaries predict group totals` |
+| Approved research question without a track ID | `[NEW] Test whether color boundaries predict group totals` |
 | Documentation or tooling | `[DOCS] Explain how to verify input files` or `[TOOLS] Check duplicate cord identifiers` |
 
 Fill in the [PR template](.github/pull_request_template.md). Lead with the result or the decision you need. Include your GitHub handle, credit collaborators and describe any AI assistance. For a proposed study, state what is still missing. For a documentation or tooling change, explain what changed and how you verified it. Omit irrelevant research fields.
 
 Reuse existing IDs. Record new tracks in the [log](LOG.md), new experiments in the [experiment index](experiments/README.md) and new sources in the [catalogue](catalog/README.md) or [source ledger](SOURCES.md) as appropriate.
+
+## Reviewing a contribution
+
+Check that the issue was approved, the earliest plan covers the claimed comparison, the independent units are adequate, and conclusions survive a credible alternative. Compare the actual sources and families to prior work. Review the value of a documented failure by the decision it settles. Return duplicates to their existing thread. Keep unverified leads out of the curated results. Require independent observations before promoting a claim to replicated. CI checks the form and history of new experiment plans, paths, source registrations and reproducibility. The maintainer judges approval, originality and evidential strength.
+
+Update [the directions](research/directions.json) when a decision changes. Cite the evidence, narrow the scope, and identify the next test or specific reopening condition. Link a new approved issue only if it offers a way forward. Retain the historical record after closing a task. Update milestones only when their meaning changes.
 
 ## Updating progress
 
@@ -35,14 +61,16 @@ Reuse existing IDs. Record new tracks in the [log](LOG.md), new experiments in t
 
 ## Registering an experiment
 
-1. Pick an unused ID such as `E05`. Commit `experiments/E05-plan.md` before opening the answers. Commit your forecast in the same commit or a later one. Use a shareable CSV or a SHA-256 digest of the local predictions. Preserve both the plan and the forecast unchanged. Record deviations in the study.
-2. In a later commit add `experiments/E05.md`, your calculation, a separate verifier and the generated reports. Mention the ID in `experiments/README.md`, `LOG.md`, `SOURCES.md` and `DISCOVERY_REVIEWS.md`. Keep raw data, private predictions and the local database out of Git.
-3. Add `experiments/E05.json`. If you copy the [E01 record](experiments/E01.json), replace its values, remove or adapt its optional [charts](#experiment-charts) and include the two additional fields below. E01 predates registration and is the only study exempt from the plan and forecast requirements.
+Use the experiment ID reserved for your new study in the approved issue. A reference to an existing study is a link to prior work. If no ID is reserved, check main, issues, claims and PRs. Announce a free ID with the first progress update and recheck before freezing. Substitute that ID for `E##` below.
+
+1. Commit `experiments/E##-plan.md` with the [research preflight](docs/preflight.md) before opening the answers. Commit your forecast in the same commit or a later one. Use a shareable CSV or a SHA-256 digest of the local predictions. Preserve both the plan and the forecast unchanged. Record deviations in the study.
+2. In a later commit add `experiments/E##.md`, your calculation, a separate verifier and the generated reports. Mention the ID in `experiments/README.md`, `LOG.md`, `SOURCES.md` and `DISCOVERY_REVIEWS.md`. Keep raw data, private predictions and the local database out of Git.
+3. Add `experiments/E##.json`. If you copy the [E01 record](experiments/E01.json), replace its values, remove or adapt its optional [charts](#experiment-charts) and include the two additional fields below. E01 predates registration and is the only study exempt from the plan and forecast requirements.
 
 ```json
 {
-  "plan": "experiments/E05-plan.md",
-  "forecast": "experiments/E05-forecast.sha256"
+  "plan": "experiments/E##-plan.md",
+  "forecast": "experiments/E##-forecast.sha256"
 }
 ```
 
@@ -85,6 +113,8 @@ Name the unit or weighting rule in the title or note. Show the strongest baselin
 
 ## Checks
 
+For a source note that changes only Markdown outside `experiments/`, check your references, permissions and counts. No corpus download is needed. If you cannot run local tooling, report that in the PR and check the CI results before requesting review.
+
 From the project root, using Python 3.11 or later, run
 
 ```sh
@@ -103,6 +133,11 @@ The [workflow](.github/workflows/ci.yml) checks tracked files, CSV and JSON stru
 python scripts/ci/check_files.py
 python scripts/ci/validate.py
 python scripts/ci/history.py --base origin/main --head HEAD
+```
+
+For changes requiring a full replay, also run
+
+```sh
 python scripts/inputs.py --fetch
 python -m scripts.ci.reproduce
 ```

@@ -1,0 +1,43 @@
+name: Research coordination
+
+on:
+  issue_comment:
+    types: [created]
+  schedule:
+    - cron: '17 6 * * *'
+  workflow_dispatch:
+    inputs:
+      operation:
+        description: Create missing labels, optionally mark the six reviewed tasks ready
+        type: choice
+        options: [setup, seed]
+        default: setup
+        required: true
+
+permissions:
+  contents: read
+  issues: write
+  pull-requests: read
+
+jobs:
+  coordinate:
+    if: >-
+      github.repository == 'storozhukkk/khipu-research' &&
+      github.ref == 'refs/heads/main' &&
+      (github.event_name != 'issue_comment' ||
+        (!github.event.issue.pull_request && github.event.comment.user.type == 'User' &&
+         contains(github.event.issue.labels.*.name, 'ready') &&
+         (github.event.comment.body == '/claim' || github.event.comment.body == '/release')))
+    concurrency:
+      group: research-coordination
+      queue: max
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Check live issue state and coordinate work
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 -m scripts.ci.coordination

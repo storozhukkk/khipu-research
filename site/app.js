@@ -322,8 +322,8 @@ function methods() {
       el("p", "", "CI reproduces the arithmetic on the same data. A new physical observation is a stronger test. A numerical match alone cannot establish word meanings or the direction of information flow."),
       el("div", "links", external("Review history", "DISCOVERY_REVIEWS.md"), external("Open questions", "theories/current/README.md"))),
     el("section", "box", el("h2", "", "Join the research"),
-      el("p", "", "Choose a question, record the plan before scoring and submit a reproducible experiment. Negative and inconclusive results are welcome."),
-      el("div", "links", link("Copy the AI agent prompt ↗", repo + "#join-the-research-with-your-ai-agent"),
+      el("p", "", "Start with the roadmap. You can check a source, correct a record or test an approved question. If the evidence runs out, explain what would let the work resume."),
+      el("div", "links", link("Research roadmap", "#roadmap"), link("Copy the AI agent prompt ↗", repo + "#join-the-research-with-your-ai-agent"),
         external("Contributor guide", "CONTRIBUTING.md"), external("Research log", "LOG.md"))));
 }
 
@@ -506,11 +506,85 @@ function bindExplorer() {
   }).observe($("#scroll"));
 }
 
+// The register describes scientific decisions. Check live availability on GitHub.
+const directions = {
+  open: "Ready to investigate", "needs-data": "Needs evidence", blocked: "Blocked",
+  exhausted: "Approach exhausted", resolved: "Answered"
+};
+const levels = {
+  proposal: "Proposal", candidate: "Candidate source", exploratory: "Exploratory",
+  tested: "Tested", replicated: "Independently replicated", withdrawn: "Withdrawn"
+};
+
+function questionCard(entry, tasks) {
+  const card = el("article", "box direction");
+  card.dataset.status = entry.status;
+  card.append(el("div", "direction-state", el("span", "", directions[entry.status]),
+    el("span", "reference", entry.id)), el("h2", "", entry.question),
+    el("p", "", entry.finding));
+  const step = entry.status === "exhausted" || entry.status === "blocked" ? "When to revisit" :
+    entry.status === "resolved" ? "What this tells us" : "Next check";
+  card.append(el("div", "next-check", el("h3", "", step), el("p", "", entry.next)));
+  const refs = el("div", "evidence-links");
+  for (const item of entry.evidence) {
+    const study = /^experiments\/(E\d+)\.md$/.exec(item.path);
+    const title = t(levels[item.level]);
+    refs.append(study ? link(title + " · " + study[1] + " →", "#experiments/" + study[1]) :
+      external(title, item.path));
+  }
+  card.append(refs);
+  for (const id of entry.issues) {
+    const task = tasks.get(id);
+    const type = task.type === "source" ? "Source review" : "Experiment";
+    card.append(link(el("span", "", el("small", "", t(type) + " · #" + id), task.title),
+      repo + "/issues/" + id, "task-link"));
+  }
+  return card;
+}
+
+function renderRoadmap() {
+  const root = $("#research-map");
+  const entries = data.roadmap.directions;
+  const tasks = new Map(data.roadmap.tasks.map(task => [task.number, task]));
+  const welcome = el("div", "road-intro",
+    el("div", "", el("h2", "", "How to help"),
+      el("p", "", "You can trace a source without writing code. Check GitHub for current openings and reserve one approved task before starting.")),
+    link("Find available tasks ↗", "https://github.com/storozhukkk/khipu-research/issues?q=is%3Aissue+is%3Aopen+label%3Aready+-label%3A%22in+progress%22+-label%3Ablocked+-label%3A%22needs+data%22+-label%3Aproposal+no%3Aassignee", "available"));
+  const filters = el("div", "road-filters");
+  filters.setAttribute("role", "group");
+  filters.setAttribute("aria-label", t("Filter questions"));
+  const cards = el("div", "questions");
+  const summary = el("span", "sr-only");
+  summary.setAttribute("role", "status");
+  function show(key) {
+    root.dataset.filter = key;
+    for (const button of filters.children) button.setAttribute("aria-pressed", String(button.value === key));
+    const rows = entries.filter(item => key === "all" || item.status === key);
+    cards.replaceChildren(...rows.map(entry => questionCard(entry, tasks)));
+    summary.textContent = t("Questions shown: {count}", {count: rows.length});
+  }
+  for (const [key, label] of Object.entries({all: "All questions", ...directions})) {
+    const count = key === "all" ? entries.length : entries.filter(item => item.status === key).length;
+    if (!count) continue;
+    const button = el("button", "", label, el("span", "", String(count)));
+    button.type = "button";
+    button.value = key;
+    button.onclick = () => show(key);
+    filters.append(button);
+  }
+  const more = el("div", "links road-links", external("How we assess evidence", "docs/directions.md"),
+    external("How to reserve a task", "docs/coordination.md"),
+    link("Propose a question ↗", repo + "/issues/new?template=research.yml"));
+  root.replaceChildren(welcome, filters, summary, cards, more);
+  show(root.dataset.filter || "all");
+}
+
 const sections = {
   overview: ["Research overview", "Explore the numbers and patterns recorded on Andean knotted cords."],
   experiments: ["Experiments", "Switch comparisons, inspect the underlying values and open study details for methods and limitations."],
   catalogue: ["Evidence catalogue", "Search claims about khipus and published computational work. Expand an entry to inspect its sources."],
   about: ["About the project", ""],
+  roadmap: ["Research roadmap", "What we know, what we can test and where we need new observations."],
   methods: ["Methods", "How we count records, test predictions and evaluate new evidence."]
 };
 
@@ -538,7 +612,9 @@ function navigate(saved) {
   $("#story").hidden = page !== "about";
   $("#home").hidden = page !== "overview";
   $("#method-cards").hidden = page !== "methods";
-  $("#records").hidden = page === "methods" || page === "about";
+  $("#research-map").hidden = page !== "roadmap";
+  if (page === "roadmap") renderRoadmap();
+  $("#records").hidden = !["overview", "experiments", "catalogue"].includes(page);
   if (!$("#records").hidden) renderRecords(single, saved);
   if (page === "overview") compare();
   if (!saved) window.scrollTo(0, 0);

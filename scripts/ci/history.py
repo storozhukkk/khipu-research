@@ -4,6 +4,14 @@ from collections import defaultdict
 import json
 import re
 import subprocess
+from urllib.parse import urlsplit
+
+
+PREFLIGHT = (
+    "Issue", "Closest work", "Gap", "Alternatives", "New evidence or control",
+    "Provenance and exposure", "Feasibility", "If supported", "If rejected",
+    "Stop when", "Reopen when",
+)
 
 
 def git(*args):
@@ -32,6 +40,35 @@ def changes(base, head):
     return touched
 
 
+def preflight(text, prior_files):
+    """Validate the declared decision, leaving scientific merit to the reviewer."""
+    sections = re.split(r"(?m)^## Research preflight[ \t]*$", text)
+    if len(sections) != 2:
+        raise ValueError("expected one '## Research preflight' section")
+    section = re.split(r"(?m)^#{1,6} ", sections[1], maxsplit=1)[0]
+    answers = {}
+    for field in PREFLIGHT:
+        values = re.findall(rf"(?m)^- \*\*{re.escape(field)}\*\*[ \t]*(.*)$", section)
+        if len(values) != 1:
+            raise ValueError(f"expected one answer for '{field}'")
+        answer = values[0].strip()
+        if (answer.casefold().strip(" .…") in {"", "-", "tbd", "todo", "n/a", "none"}
+                or (answer.startswith("<") and answer.endswith(">"))):
+            raise ValueError(f"complete '{field}' before freezing the plan")
+        answers[field] = answer
+
+    if not re.fullmatch(r"#[1-9][0-9]*", answers["Issue"]):
+        raise ValueError("identify the approved issue with a number such as #49")
+    reference = answers["Closest work"]
+    if reference not in prior_files:
+        url = urlsplit(reference)
+        if (url.scheme not in {"http", "https"} or not url.hostname or "." not in url.hostname
+                or url.username is not None or re.search(r"\s", reference)):
+            raise ValueError("cite a file in the target branch or an absolute HTTP(S) URL for 'Closest work'")
+    if answers["If supported"].casefold() == answers["If rejected"].casefold():
+        raise ValueError("state the distinct implications of support and rejection")
+
+
 def check(base, head):
     common = git("merge-base", base, head)
     previous, current = studies(common), studies(head)
@@ -41,8 +78,22 @@ def check(base, head):
             raise ValueError(f"{study}: keep the experiment record")
         for field in ("plan", "forecast"):
             path = original.get(field)
-            if current[study].get(field) != path or (path and touched[path]):
+            if current[study].get(field) != path or (path and touched.get(path)):
                 raise ValueError(f"{study}: preserve the original {field} at {path}")
+
+    # Use the target branch, not the PR's editable files. Historical comparisons
+    # against a base from before this policy retain their original order checks.
+    plans = [path for path in touched if re.fullmatch(r"experiments/E[0-9]+-plan\.md", path)]
+    if plans:
+        prior_files = set(git("ls-tree", "-r", "--name-only", base).splitlines())
+        if "docs/preflight.md" in prior_files:
+            for path in plans:
+                if len(touched[path]) != 1:
+                    raise ValueError(f"{path}: commit once and keep frozen")
+                try:
+                    preflight(git("show", f"{touched[path][0]}:{path}"), prior_files)
+                except ValueError as exc:
+                    raise ValueError(f"{path}: {exc}. See docs/preflight.md") from exc
 
     for study in sorted(current.keys() - previous.keys()):
         if study == "experiments/E01":  # Published before the registration workflow.

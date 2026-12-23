@@ -31,7 +31,7 @@ class Bundle(unittest.TestCase):
         self.addCleanup(temp.cleanup)
         self.root = Path(temp.name).resolve()
         self.git("init", "-q", "-b", "main")
-        names = {"scripts/build.py", "tests/test_project.py", "docs/numbers.md",
+        names = {"scripts/build.py", "tests/test_project.py", "docs/numbers.md", "docs/t01-evidence.md",
                  "reports/inventory.json", *bundle.PUBLIC}
         for spec in validate(ROOT):
             names.update(spec["reports"])
@@ -72,6 +72,7 @@ class Bundle(unittest.TestCase):
                      "data/manifest.json", "catalog/index.html", ".agents/skills/autoresearch/SKILL.md"):
             self.assertEqual(files[path], (self.root / path).read_bytes())
         data = json.loads(files["dashboard/data.json"])
+        self.assertEqual(data["roadmap"], json.loads(files["research/directions.json"]))
         self.assertEqual((data["revision"], data["runId"]), (self.sha, "123"))
         for name in ("app.js", "locale.js", "cleveland.jpg", "dallas.jpg", "social-card.jpg"):
             self.assertEqual(files[f"dashboard/{name}"], files[f"site/{name}"])

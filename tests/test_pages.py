@@ -55,6 +55,38 @@ class Pages(unittest.TestCase):
         for source in pages.read_json(ROOT, "site/i18n/about.json"):
             self.assertIn(source, html)
 
+    def test_roadmap_is_curated_linked_and_translated(self):
+        public = pages.dashboard(ROOT)["roadmap"]
+        dictionary = pages.translations(ROOT)
+        tasks = {task["number"] for task in public["tasks"]}
+        self.assertEqual(tasks, {n for entry in public["directions"] for n in entry["issues"]})
+        for task in public["tasks"]:
+            self.assertIn(task["title"], dictionary)
+        for entry in public["directions"]:
+            for key in ("question", "finding", "next"):
+                self.assertIn(entry[key], dictionary)
+            for item in entry["evidence"]:
+                self.assertTrue((ROOT / item["path"]).is_file())
+        self.assertIn("Roadmap", dictionary)
+        self.assertIn('href="#roadmap"', (ROOT / "site/index.html").read_text(encoding="utf8"))
+
+    def test_roadmap_rejects_unreviewed_fields_and_dangling_links(self):
+        task = {"number": 22, "type": "source", "title": "Audit a published claim"}
+        evidence = {"path": "experiments/E01.md", "level": "exploratory"}
+        entry = {"id": "T01", "status": "needs-data", "question": "How many?",
+                 "finding": "Unknown", "next": "Check identities", "evidence": [evidence], "issues": [22]}
+        register = {"directions": [entry], "tasks": [task]}
+        with patch.object(pages, "read_json", return_value=register):
+            self.assertEqual(pages.roadmap(ROOT), register)
+        for invalid in (dict(entry, status="ready"), dict(entry, issues=[23]), dict(entry, issues=[]),
+                        dict(entry, next=" "), dict(entry, private="secret"),
+                        dict(entry, evidence=[dict(evidence, level="positive")]),
+                        dict(entry, evidence=[dict(evidence, path="docs/../AGENTS.md")]),
+                        dict(entry, evidence=[dict(evidence, path="docs/does-not-exist.md")])):
+            with self.subTest(invalid=invalid), patch.object(pages, "read_json",
+                    return_value=dict(register, directions=[invalid])), self.assertRaises(ValueError):
+                pages.roadmap(ROOT)
+
     def test_invalid_translations_and_unlisted_files(self):
         root = self.public_checkout()
         folder = root / "site/i18n"
@@ -130,7 +162,8 @@ class Pages(unittest.TestCase):
         root = Path(temp.name).resolve()
         names = {"data/manifest.json", "LOG.md", "SOURCES.md", "DISCOVERY_REVIEWS.md",
                  "experiments/README.md", "reports/inventory.json", "assets/progress.json",
-                 "catalog/ai.csv", "catalog/numbers.csv", "catalog/meaning.csv"}
+                 "catalog/ai.csv", "catalog/numbers.csv", "catalog/meaning.csv",
+                 "research/directions.json", "theories/current/README.md", "docs/t01-evidence.md"}
         for spec in validate(ROOT):
             names.update(spec["reports"])
             names.update(spec[k] for k in ("implementation", "verification", "plan", "forecast") if k in spec)
@@ -197,6 +230,7 @@ class Pages(unittest.TestCase):
             (root / spec["reports"][0]).write_text(json.dumps(report), encoding="utf8")
         data = pages.dashboard(root)
         self.assertEqual([item["id"] for item in data["studies"][-2:]], ["E900", "E1000"])
+        self.assertEqual(data["roadmap"], pages.roadmap(ROOT))
         item = data["studies"][-1]
         self.assertEqual(item["metrics"], {"New metric": -1.25, "Passed": False,
                                            "Reason": "Insufficient data", "Ways": "9007199254740993"})
