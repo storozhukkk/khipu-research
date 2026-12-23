@@ -9,6 +9,7 @@
 | E01 | [Exploratory reproduction](experiments/E01.md) | A known relationship is sensitive to transcription and damage. Exclude Puruchuco from independent testing. |
 | E09 | [Sensitivity test](experiments/E09.md) | A six-match margin survives 22 unknown pendants. Check the eight further readings released by the knotted-end rule. |
 | E03 | [Source audit](experiments/E03.md) | No shared key, 0/324 predictions correct. Compare with an earlier export retaining parent cords. |
+| E10 | [Object-key audit](experiments/E10.md) | Both neighbors agreed on 265/330 missing color cord IDs. Check the six knot-side leads against a dated register with a cord crosswalk. |
 | T01 | [Design](theories/current/README.md) | Count independent families with confirmed changes and confirmed unchanged readings. Separate the people preparing answers from those making predictions. |
 | T02 | [Exploratory test](experiments/E02.md) | Test whether a mapping adds information beyond position in new families with independently documented groups. |
 | E02 | [Negative result](experiments/E02.md) | Dictionary 68/129, position 88/129. The dictionary trailed by 11.63 percentage points with equal weight per family. |
@@ -26,6 +27,8 @@
 **2026-12-22** · [E05](experiments/E05.md) reproduced Clay's 9,624/19,233 self-transitions. On repeated pendant groups, exact match rates averaged 50.72% against a 49.31% group-palette expectation, balancing sites and records. A second Codex agent checked the main counts and gains separately. The observations are shared with prior work.
 
 **2026-12-22** · [E02](experiments/E02.md) tested a first-block color mapping on later groups. Six of eight pairs supplied scorable positions across four families. A separate S01 calculation agreed. These reused records leave the blind-test milestone unchanged.
+
+**2026-12-23** · [E10](experiments/E10.md) checked [issue #8](https://github.com/storozhukkk/khipu-research/issues/8). All 265 issued predictions matched the recorded object key. Omitting KH0083 reduced coverage to 21/47. Open Quipu Large preserves the same unmatched source keys. No record was reassigned or milestone advanced.
 
 **2026-12-23** · [E08](experiments/E08.md) extended [Aguiar's Santa Valley example](https://arxiv.org/html/2612.31802v1) in [issue #9](https://github.com/storozhukkk/khipu-research/issues/9). Only 17/54 omissions fixed at least 50 addresses for every single added branch. Two calculations agreed on the same record. No new archive or inspection.
 

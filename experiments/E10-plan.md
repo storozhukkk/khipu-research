@@ -1,0 +1,19 @@
+# E10 · Can neighboring cord IDs recover a missing cord's object key?
+
+2026-12-23 UTC · Base `2b0b876` · @storozhukkk with OpenAI Codex. [Issue #8](https://github.com/storozhukkk/khipu-research/issues/8) follows [E03](E03.md). This is an exploratory audit of existing records, with no training or physical identification.
+
+## What we knew
+
+I read E03, A12–A13, N42 and [Rojas et al. v1.1](https://doi.org/10.5281/zenodo.25530160). E03 reports 416 unmatched non-primary colors on 330 cord IDs, 526 knots on 124 different IDs, six color keys outside the range, five collisions with the primary namespace, strong concentration on one object and discrepancies at clusters 1054184 and 1054193. One recorded object is itself absent. The paper's QU0001/KH0002 example, exclusions and the prior studies were visible. Open Quipu Large at `3c8745c` declares the same SHA-256 for its main input as S01. I inspected schema, provenance and published totals, without comparing the hidden color objects with neighbors or counting their QU assignments.
+
+## Forecast
+
+If batches retain object order across gaps, adjacent surviving cords from the same object should identify the object key on missing cords. If identifiers were reassigned or batches overlap, even a unanimous pair may point to the wrong record.
+
+1. Use only [S01](../SOURCES.md), OKR `4039ca5`, main SQLite file. Enumerate every distinct `CORD_ID` absent from `cord` among non-primary colors (`PCORD_FLAG=0`) and separately among knots. Retain rows with unknown, zero and damaged readings. Do not use values, archivists, notes, later editions, primary cords, color object keys or QU assignments as features.
+2. Predict a source `KHIPU_ID` only if the closest surviving cord IDs strictly below and above have the same object key. Otherwise abstain. The baseline always takes the nearest surviving cord, preferring the lower on ties. Compare attempts, correct predictions per all keys, errors and abstentions on the same population. On the agreement rule's issued subset both methods necessarily give the same answer.
+3. Freeze both lists and their SHA-256 before opening the color object column. Then score only colors. One cord ID gets one vote, even if its color repeats. Require exactly one recorded object key per ID to count a hit. A key absent from the object register can still be compared as a number. Report ambiguous or missing keys. Knot rows have no such label. Count coverage only for them.
+4. Predict that agreement issues on **at least half** of the 330 color keys and matches **at least 90%** of issued keys. Both criteria must hold. No issued keys fails coverage. Test once without tuning and retain failures. Show the largest error group and the results of dropping the largest true object, archive (pool unknown) and occupied gap separately. Break ties by the smallest key. Damage and recorder effects on missing cords are unresolved. Keys in a gap can share a single cause, so give exact census counts with no independent-trial interval or p-value.
+5. Separately compare [Open Quipu Large](https://github.com/open-quipu/quipus/tree/3c8745c0cf2ff827ee1140acff843e38a3c84fd2) with these IDs and test the hazard of matching numeric keys against the supplement. Distinguish direct recorded links from candidate links. Never transfer a guessed key to an inventory. This optional external check cannot change the S01 score. Stop if hashes fail. Withdraw the result on leakage or disagreement with a second calculation. Require a separately documented original inventory to validate any proposed physical connection.
+
+Run `python scripts/cord_neighbors.py freeze` for the local CSV, then after committing this plan and digest use `python scripts/cord_neighbors.py score` and `python experiments/check_cord_neighbors.py` for the aggregate report and independent SQL recount.

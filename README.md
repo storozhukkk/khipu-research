@@ -125,6 +125,8 @@ The first download is about 119 MB. The loader checks each file against the SHA-
 
 **Can unmatched colors help recover missing knot links?** In [E03](experiments/E03.md), the 330 missing cord IDs in color records shared no ID with the 124 in knot records. The two sets occupy different gaps in this edition. The cause remains unknown.
 
+**Can the numbers on either side of a gap help?** In [E10](experiments/E10.md), neighboring cord IDs pointed to the recorded object on 265 of 330 missing color IDs and abstained on the rest. One object supplied 244 matches. The knot records lack labels to check any of the 57 leads.
+
 ### Find an object or an earlier attempt
 
 ```sh

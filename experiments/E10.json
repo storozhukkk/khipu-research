@@ -1,0 +1,60 @@
+{
+  "id": "E10",
+  "title": "Can neighboring cord IDs identify the source object?",
+  "outcome": "positive",
+  "sources": ["S01"],
+  "baseline": "Always select the nearer surviving cord's object key. Prefer the lower cord ID on ties.",
+  "limitation": "One object accounts for 244 of 265 matches. Knot rows have no object labels to verify any transfer.",
+  "plan": "experiments/E10-plan.md",
+  "forecast": "experiments/E10-forecast.sha256",
+  "implementation": "scripts/cord_neighbors.py",
+  "mode": "freeze-score",
+  "verification": "experiments/check_cord_neighbors.py",
+  "reports": ["reports/cord_neighbors.json"],
+  "metrics": {
+    "Missing color cord IDs": "colors.total",
+    "Agreement matches": "colors.agreement.correct",
+    "Agreement abstentions": "colors.agreement.abstained",
+    "Nearest matches": "colors.nearest.correct",
+    "Nearest errors": "colors.nearest.errors",
+    "Matches without KH0083": "drop.object.agreement.correct",
+    "Unverified knot leads": "knots.issued"
+  },
+  "charts": [
+    {
+      "title": "Object-key predictions on missing color cord IDs",
+      "scale": "count",
+      "total": "colors.total",
+      "values": {
+        "Nearest · correct": "colors.nearest.correct",
+        "Nearest · errors": "colors.nearest.errors",
+        "Agreement · correct": "colors.agreement.correct",
+        "Agreement · errors": "colors.agreement.errors",
+        "Agreement · abstentions": "colors.agreement.abstained"
+      },
+      "note": "The nearest rule answers every time. Requiring both neighbors to agree gives up 21 correct answers and avoids 44 errors."
+    },
+    {
+      "title": "Object-key predictions after removing KH0083",
+      "scale": "count",
+      "total": "drop.object.total",
+      "values": {
+        "Nearest · correct": "drop.object.nearest.correct",
+        "Nearest · errors": "drop.object.nearest.errors",
+        "Agreement · correct": "drop.object.agreement.correct",
+        "Agreement · abstentions": "drop.object.agreement.abstained"
+      },
+      "note": "Only 21 of 47 keys receive a prediction under agreement. This misses the planned half-coverage threshold."
+    },
+    {
+      "title": "Missing knot cord IDs without object labels",
+      "scale": "count",
+      "total": "knots.total",
+      "values": {
+        "Candidate object only": "knots.issued",
+        "No agreement": "knots.abstained"
+      },
+      "note": "Neither method can be scored here. All six candidate objects fall outside the seven objects with issued color predictions."
+    }
+  ]
+}

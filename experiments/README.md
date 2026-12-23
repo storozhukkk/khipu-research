@@ -18,3 +18,4 @@
 | ID | Question | Status | Verification |
 | --- | --- | --- | --- |
 | [E03](E03.md) | Can unmatched colors locate unmatched knots in S01? | No shared IDs. All gap rotations also score zero. | [Plan](E03-plan.md), [forecast and score](../scripts/missing_cords.py), [second implementation](check_missing_cords.py) |
+| [E10](E10.md) | Can neighboring cord IDs identify the source object? | 265/265 issued color predictions matched. All 57 knot leads lack labels. | [Plan](E10-plan.md), [forecast](E10-forecast.sha256), [calculation](../scripts/cord_neighbors.py), [report](../reports/cord_neighbors.json) and [SQL recount](check_cord_neighbors.py) |
