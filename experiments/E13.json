@@ -1,0 +1,62 @@
+{
+  "id": "E13",
+  "title": "Can withholding low scores halve alerts and retain exact repairs?",
+  "outcome": "negative",
+  "sources": [
+    "S01"
+  ],
+  "baseline": "Compare each filtered rule with its original E11 ranking and with always withholding. Give paired and frequency rankings the same number of proposals in a separate comparison.",
+  "limitation": "Eight familiar blocks with synthetic changes. An untouched block can still contain catalogue errors.",
+  "plan": "experiments/E13-plan.md",
+  "forecast": "experiments/E13-forecast.sha256",
+  "implementation": "scripts/abstention.py",
+  "mode": "freeze-score",
+  "verification": "experiments/check_abstention.py",
+  "reports": [
+    "reports/abstention.json"
+  ],
+  "metrics": {
+    "Paired alerts on untouched inputs": "methods.paired.filtered.alerts",
+    "Paired retention": "methods.paired.filtered.retention",
+    "Frequency alerts on untouched inputs": "methods.frequency.filtered.alerts",
+    "Frequency retention": "methods.frequency.filtered.retention",
+    "Joint target met": "passed"
+  },
+  "charts": [
+    {
+      "title": "Alerts on eight untouched blocks",
+      "scale": "count",
+      "total": "sham_slots",
+      "values": {
+        "Paired, original": "methods.paired.original.alerts",
+        "Paired, filtered": "methods.paired.filtered.alerts",
+        "Frequency, original": "methods.frequency.original.alerts",
+        "Frequency, filtered": "methods.frequency.filtered.alerts",
+        "Always withhold": "methods.paired.silent.alerts"
+      },
+      "note": "Lower is better. The target was at most 12 alerts across 24 slots. These controls test synthetic changes only."
+    },
+    {
+      "title": "Share of each method’s original recovery rate retained",
+      "scale": "fraction",
+      "values": {
+        "Paired, original": "methods.paired.original.retention",
+        "Paired, filtered": "methods.paired.filtered.retention",
+        "Frequency, original": "methods.frequency.original.retention",
+        "Frequency, filtered": "methods.frequency.filtered.retention",
+        "Always withhold": "methods.paired.silent.retention"
+      },
+      "note": "Average exact recovery rates across eight blocks before dividing by each E11 baseline. The target was at least 90%."
+    },
+    {
+      "title": "Exact recoveries at equal inspection cost",
+      "scale": "count",
+      "total": "trials",
+      "values": {
+        "Paired ranking": "methods.paired.matched.exact",
+        "Frequency ranking": "methods.frequency.matched.exact"
+      },
+      "note": "Limit both rankings to the smaller accepted count on every display. Each issued 2,085 proposals across altered trials and seven alerts across untouched blocks. This is a separate diagnostic."
+    }
+  ]
+}
