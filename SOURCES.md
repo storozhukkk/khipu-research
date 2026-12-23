@@ -75,6 +75,10 @@ Gary Urton describes the paired groups in [2001, pp. 135–140](https://doi.org/
 
 2026-12-23 · [E14](experiments/E14.md) derives all pendant intervals from the Open Khipu Repository Team's S01 revision `4039ca5`. For UR067 p13 we also checked Karen Thompson's entry in the S03 [KH0304 workbook](https://www.khipufieldguide.com/databook/excel_khipus/KH0304.xlsx), ChangeLog row 4 and the Cords sheet. Credit Ashok Khosla and the original recorders, Gary Urton and Carrie Brezine. Both sources carry [MIT notices](THIRD_PARTY_NOTICES.md). S06–S07 and catalogue N25 supply context for these shared records. We retain E12's windows and publish calculations and hypothetical completions. The exact source hashes are in the [manifest](data/manifest.json).
 
+### E16 · Simultaneous changes
+
+2026-12-23 · [E16](experiments/E16.md) uses [E14's sources](experiments/E14.md) and selection. The Open Khipu Repository Team's S01 revision `4039ca5` supplies knot and termination records. S03 KH0304 supplies Karen Thompson's p13 correction. Credit Ashok Khosla, Gary Urton and Carrie Brezine. Both sources have [MIT notices](THIRD_PARTY_NOTICES.md). S06–S07 provide context for these same objects. The change budgets and hypothetical assignments are our calculations.
+
 ## When a source changes
 
 The downloader leaves files with a different checksum untouched. Even a GitHub ZIP can change if the service repackages it. Preserve the old version and review the new contents, change log, terms and checksums separately. Give the new snapshot its own version in the manifest, document the differences and rerun the tests. If the original bytes are unavailable, mark the earlier result as awaiting reproduction.

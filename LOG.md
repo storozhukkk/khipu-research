@@ -21,6 +21,7 @@
 | E06 | [Exploratory reproduction](experiments/E06.md) | The same AS143 and AS149 groups match in recorded and sorted order. Resolve AS149's museum number and seek a blind rereading. |
 | E12 | [Paired alignment test](experiments/E12.md) | With 22 uncertain readings the lead is at least seven. Recheck UR068 p38, p64, p68 and either p27 or p34. |
 | E14 | [Bounded additions](experiments/E14.md) | A shift first wins at a cap of 13 units per cord. At that cap, check any of four UR068 positions with the separate [observation sheet](experiments/E14-inspection.md). |
+| E16 | [Simultaneous changes](experiments/E16.md) | At that cap, a reversal needs at least 12 changes. The physical amount missing remains unknown. |
 
 ## Updates
 
@@ -45,5 +46,7 @@
 **2026-12-23** · [E12](experiments/E12.md) extends E09. A shared assignment permits a tie for two of 28 pairs of extra unknowns and a strict loss for 22 of 56 triples. Both calculations agree on 1,024 margins. No independent archive or inspection.
 
 **2026-12-23** · [E14](experiments/E14.md) addresses [issue #20](https://github.com/storozhukkk/khipu-research/issues/20). With recorded positive contributions retained, both treatments of UR067 p13 keep a minimum lead of two at D = 12 and allow a loss at D = 13. Independent calculations checked 1,148 margins on the same family. No artifact was reinspected.
+
+**2026-12-23** · [E16](experiments/E16.md) addresses [issue #24](https://github.com/storozhukkk/khipu-research/issues/24). At 13 units per cord, 11 changes permit a tie and 12 a loss in both p13 models. The forecast requiring a majority failed. A raw recount verified 244 budget margins and four examples on the same family.
 
 Codex assisted with the review, software and checks. Each experiment has a separate verification script using the same source material. The project has yet to receive external review.

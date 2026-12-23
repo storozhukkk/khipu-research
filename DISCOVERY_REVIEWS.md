@@ -60,6 +60,10 @@ Five same-object primary-cord matches and two knot-cluster count discrepancies d
 
 [E14](experiments/E14.md) kept existing positive contributions and reproduced [E12](experiments/E12.md) before testing bounded additions. The forecast passed with a worst lead of two at nine units per uncertain cord. The first strict loss occurs at 13 with either treatment of p13. At exactly that cap, fixing any one of UR068 p34, p38, p64 or p68 to its recorded reading protects the lead in the corrected model. Keep the broader four-confirmation result for E12. No evidence yet establishes a physical cap or a new correction.
 
+## 2026-12-23 · E16, Puruchuco
+
+[E16](experiments/E16.md) rejected the forecast that a reversal at E14's 13-unit cap would require changing a majority of 29 adjustable cords. Eleven changes can tie and twelve can win by one. At most ten preserve a strict lead. The same thresholds hold with UR067 p13 adjustable. The raw recount agrees. This counts simultaneous hypothetical changes across one family. E14's inspection options and the exclusion from blind testing stand.
+
 ## When evidence changes
 
 Record four distinct events separately. First, a pattern is observed. Next, a rule specified in advance succeeds on hidden answers. It then transfers to independent families. Finally, external evidence rules out the leading alternative. A second calculation on the same transcription verifies the computation.
