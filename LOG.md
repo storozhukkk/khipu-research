@@ -4,6 +4,7 @@
 | --- | --- | --- |
 | E07 | [Negative joint test](experiments/E07.md) | With equal weights across 321 accessions the adjusted nine ratio missed its threshold. The zero excess persisted. Resolve identities and reread units blind. |
 | E05 | [Negative result](experiments/E05.md) | In 79 records, neighboring colors matched 1,594/3,159 times. No site cleared both five-point margins. Check group boundaries without using color. |
+| E18 | [Below the forecast](experiments/E18.md) | Slot and previous color gained 7.96 points over slot alone and 2.87 over the strongest baseline. Repeat with independently established boundaries. |
 | R00 | Literature review | [35 computational entries](docs/ai.md), [50 numerical claims](docs/numbers.md) and [43 claims about meaning and use](docs/meaning.md). Add primary sources and counterexamples. |
 | D00 | Database built | [S01–S05](SOURCES.md), nine files. [E03](experiments/E03.md) checked the 526 unmatched knot rows and 416 unmatched color rows. Their origins remain unresolved. |
 | E01 | [Exploratory reproduction](experiments/E01.md) | A known relationship is sensitive to transcription and damage. Exclude Puruchuco from independent testing. |
@@ -34,6 +35,8 @@
 **2026-12-23** · [E07](experiments/E07.md) addresses [issue #5](https://github.com/storozhukkk/khipu-research/issues/5). The same 3,978 distinct readings yield C/W of 0.709 pooled and 0.908 with equal accession weights. Direct SQL confirmed the result. The blind test still needs independent material.
 
 **2026-12-22** · [E05](experiments/E05.md) reproduced Clay's 9,624/19,233 self-transitions. On repeated pendant groups, exact match rates averaged 50.72% against a 49.31% group-palette expectation, balancing sites and records. A second Codex agent checked the main counts and gains separately. The observations are shared with prior work.
+
+**2026-12-23** · [E18](experiments/E18.md) addressed [issue #29](https://github.com/storozhukkk/khipu-research/issues/29). The combined rule predicted 2,277 of 3,159 full color codes in E05's groups. With equal weights for records within sites and for sites overall, it scored 62.13% against 59.26% for transition. SQL reproduced the forecast and report on these same observations.
 
 **2026-12-22** · [E02](experiments/E02.md) tested a first-block color mapping on later groups. Six of eight pairs supplied scorable positions across four families. A separate S01 calculation agreed. These reused records leave the blind-test milestone unchanged.
 

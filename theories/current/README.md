@@ -28,6 +28,8 @@ The [first source review](../../docs/t01-evidence.md) examined ten leads. It est
 
 ## T02 · Does a color pattern carry over from one khipu to another?
 
+**2026-12-23 · [E18](../../experiments/E18.md).** In held-out groups on familiar records, slot and previous color beat slot alone by 7.96 points. The gain over the strongest baseline was 2.87 points. This fell short of the five-point forecast. In a future transfer test, include transitions learned within the target object among the controls whenever the previous target color is available.
+
 **2026-12-22 · [E02](../../experiments/E02.md).** A mapping trained on the first block predicted 68/129 exact codes in later groups. Position alone predicted 88/129. The mapping beat shuffled source colors but lost to position even after omitting the largest family. The [narrow claim failed](../failed/README.md) on reused records. Whether a mapping adds information in new families with independently established group boundaries remains open.
 
 [A04–A05](../../docs/ai.md), [A17](https://github.com/VladimirMoor/khipu-links) and [A18](https://github.com/wil-pe/khipu-okr-matching) investigate different effects. In a single sample of pairs chosen in advance, distinguish exact shade matches, repeated group boundaries and consistent substitutions of one color for another. Learn the mapping using the first block alone. Hide the colors in the second block, exclude single-color groups and predict the hidden colors. Compare predictions with baselines based on frequency, position within a group and cyclic repetition. Preserve cataloger, damage profile and palette in the controls. If removing one family erases the effect, avoid generalizing to the whole empire. Even a positive result cannot identify a commodity by name.
