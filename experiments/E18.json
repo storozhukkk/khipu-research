@@ -1,0 +1,62 @@
+{
+  "id": "E18",
+  "title": "Does the previous pendant’s color improve predictions beyond slot?",
+  "outcome": "negative",
+  "sources": ["S01"],
+  "baseline": "Compare slot and previous color with the strongest of frequency, slot, copying and transitions learned without slot.",
+  "limitation": "One-step prediction in familiar records. Group boundaries may reflect color. Transfer to new records remains untested.",
+  "plan": "experiments/E18-plan.md",
+  "forecast": "experiments/E18-forecast.sha256",
+  "implementation": "scripts/previous_color.py",
+  "mode": "freeze-score",
+  "verification": "experiments/check_previous_color.py",
+  "reports": ["reports/previous_color.json"],
+  "metrics": {
+    "Eligible records": "records",
+    "Held-out groups": "counts.groups",
+    "Positions": "counts.positions",
+    "Combined hits": "counts.combined",
+    "Best balanced baseline": "balanced.best",
+    "Gain over slot (pp)": "balanced.over_slot_pp",
+    "Gain over best baseline (pp)": "balanced.gain_pp",
+    "Reached five-point margin": "passes"
+  },
+  "charts": [
+    {
+      "title": "Exact full-color accuracy in held-out groups",
+      "scale": "fraction",
+      "values": {
+        "Frequency": "balanced.frequency",
+        "Slot": "balanced.slot",
+        "Copy previous color": "balanced.copy",
+        "Transition": "balanced.transition",
+        "Slot and previous color": "balanced.combined"
+      },
+      "note": "Equal weight per record within each site, then per site. The combined rule gained 7.96 points over slot and 2.87 over transition, below the five-point target against the best baseline."
+    },
+    {
+      "title": "Gain over each site’s strongest baseline",
+      "scale": "number",
+      "values": {
+        "Ica": "sites.Ica.gain_pp",
+        "Incahuasi": "sites.Incahuasi.gain_pp",
+        "Leymebamba": "sites.Leymebamba.gain_pp",
+        "Pachacamac": "sites.Pachacamac.gain_pp"
+      },
+      "note": "Percentage points, weighting records equally. Copying led the baselines at Ica, slot at Incahuasi and Leymebamba, and transition at Pachacamac."
+    },
+    {
+      "title": "Correct predictions across all positions",
+      "scale": "count",
+      "total": "counts.positions",
+      "values": {
+        "Frequency": "counts.frequency",
+        "Slot": "counts.slot",
+        "Copy previous color": "counts.copy",
+        "Transition": "counts.transition",
+        "Slot and previous color": "counts.combined"
+      },
+      "note": "Each target counts once here. Records with more eligible pendants contribute more hits to these totals."
+    }
+  ]
+}
