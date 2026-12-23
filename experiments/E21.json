@@ -1,0 +1,59 @@
+{
+  "id": "E21",
+  "title": "Do short color sequences recur across khipu families?",
+  "outcome": "negative",
+  "sources": ["S01"],
+  "baseline": "Repeat the entire family support search after shuffling within groups, within slots and conditional on adjacent pairs.",
+  "limitation": "Familiar records, provisional families and catalogued group boundaries. A one-type family has the same weight as a family with hundreds of types.",
+  "plan": "experiments/E21-plan.md",
+  "forecast": "experiments/E21-forecast.sha256",
+  "implementation": "scripts/color_sequences.py",
+  "mode": "freeze-score",
+  "verification": "experiments/check_color_sequences.py",
+  "reports": ["reports/color_sequences.json"],
+  "metrics": {
+    "Families with triples": "primary.3.families",
+    "Family–triple matches": "primary.3.hits",
+    "Distinct family–triple combinations": "primary.3.distinct",
+    "Family mean coverage": "primary.3.rate",
+    "Gain over a pair-preserving shuffle (pp)": "controls.pair.lengths.3.gain_pp",
+    "Adjusted p against the pair control": "controls.pair.lengths.3.adjusted",
+    "Draws per control": "draws_per_control",
+    "Forecast outcome": "outcome"
+  },
+  "charts": [
+    {
+      "title": "How often do exact triples recur in at least two other families?",
+      "scale": "fraction",
+      "values": {
+        "Observed": "primary.3.rate",
+        "Preserve group palettes": "controls.palette.lengths.3.mean",
+        "Preserve slot counts": "controls.slot.lengths.3.mean",
+        "Preserve adjacent pairs": "controls.pair.lengths.3.mean"
+      },
+      "note": "Average the fraction of distinct triples covered in each of 27 families. Each control repeats the search on 499 rearrangements. All three gains fell short of five points."
+    },
+    {
+      "title": "Coverage of exact sequences by window length",
+      "scale": "fraction",
+      "values": {
+        "2 cords": "primary.2.rate",
+        "3 cords": "primary.3.rate",
+        "4 cords": "primary.4.rate",
+        "5 cords": "primary.5.rate"
+      },
+      "note": "Every eligible family has equal weight. The four lengths include 27, 27, 24 and 20 families respectively. Single-color runs count."
+    },
+    {
+      "title": "Coverage after excluding single-color windows",
+      "scale": "fraction",
+      "values": {
+        "2 cords": "mixed.2.rate",
+        "3 cords": "mixed.3.rate",
+        "4 cords": "mixed.4.rate",
+        "5 cords": "mixed.5.rate"
+      },
+      "note": "Descriptive check with 22, 22, 20 and 17 eligible families respectively. Every four- or five-cord window reaching the support threshold in the full test repeated one color."
+    }
+  ]
+}
