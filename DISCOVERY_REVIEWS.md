@@ -1,5 +1,9 @@
 # Review history
 
+## 2026-12-23 · E09, Puruchuco
+
+[E09](experiments/E09.md) kept every E01 comparison on S01. With 22 uncertain pendants the original alignment guarantees six more matches than four phase-preserving shifts can attain. Releasing eight additional readings leaves the ordering unresolved. Both calculations used the same observations. A blind assessment of the ravelled and unfinished ends could change which values to trust. [F01](theories/failed/README.md) still applies.
+
 ## 2026-12-23 · E07, final digits
 
 [E07](experiments/E07.md) tested both margins from the [forecast](experiments/E07-forecast.csv). Equal accession weights give a 17.27 percentage point excess of final zeros, but the adjusted nine ratio of 0.908 misses the 0.85 threshold. Including damaged cords or ambiguous IDs moves it below that threshold. Retain the negative joint result and the pooled observation separately. The cause, record independence and generality across archives remain open.

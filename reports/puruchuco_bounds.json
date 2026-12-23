@@ -1,0 +1,202 @@
+{
+  "comparisons": 40,
+  "empty_zero": {
+    "gap": 25,
+    "shifted_max": 7,
+    "shifts": {
+      "0": {
+        "joint_max": 37,
+        "joint_min": 32,
+        "ur066_max": 19,
+        "ur066_min": 17,
+        "ur067_max": 18,
+        "ur067_min": 15
+      },
+      "12": {
+        "joint_max": 4,
+        "joint_min": 0,
+        "ur066_max": 1,
+        "ur066_min": 0,
+        "ur067_max": 3,
+        "ur067_min": 0
+      },
+      "16": {
+        "joint_max": 6,
+        "joint_min": 2,
+        "ur066_max": 2,
+        "ur066_min": 1,
+        "ur067_max": 4,
+        "ur067_min": 1
+      },
+      "4": {
+        "joint_max": 7,
+        "joint_min": 2,
+        "ur066_max": 3,
+        "ur066_min": 1,
+        "ur067_max": 4,
+        "ur067_min": 1
+      },
+      "8": {
+        "joint_max": 6,
+        "joint_min": 0,
+        "ur066_max": 2,
+        "ur066_min": 0,
+        "ur067_max": 4,
+        "ur067_min": 0
+      }
+    },
+    "strongest_shift": 4,
+    "unknown_cords": 5
+  },
+  "flags": {
+    "broken_cut": 4,
+    "empty": 20,
+    "zero_knot": 1
+  },
+  "forecast_met": true,
+  "knotted_end": {
+    "gap": -13,
+    "shifted_max": 27,
+    "shifts": {
+      "0": {
+        "joint_max": 38,
+        "joint_min": 14,
+        "ur066_max": 20,
+        "ur066_min": 8,
+        "ur067_max": 18,
+        "ur067_min": 6
+      },
+      "12": {
+        "joint_max": 22,
+        "joint_min": 0,
+        "ur066_max": 10,
+        "ur066_min": 0,
+        "ur067_max": 12,
+        "ur067_min": 0
+      },
+      "16": {
+        "joint_max": 19,
+        "joint_min": 0,
+        "ur066_max": 7,
+        "ur066_min": 0,
+        "ur067_max": 12,
+        "ur067_min": 0
+      },
+      "4": {
+        "joint_max": 27,
+        "joint_min": 0,
+        "ur066_max": 13,
+        "ur066_min": 0,
+        "ur067_max": 14,
+        "ur067_min": 0
+      },
+      "8": {
+        "joint_max": 25,
+        "joint_min": 0,
+        "ur066_max": 12,
+        "ur066_min": 0,
+        "ur067_max": 13,
+        "ur067_min": 0
+      }
+    },
+    "strongest_shift": 4,
+    "unknown_cords": 30
+  },
+  "pendants": 100,
+  "recorded": {
+    "gap": 32,
+    "shifted_max": 2,
+    "shifts": {
+      "0": {
+        "joint_max": 34,
+        "joint_min": 34,
+        "ur066_max": 18,
+        "ur066_min": 18,
+        "ur067_max": 16,
+        "ur067_min": 16
+      },
+      "12": {
+        "joint_max": 1,
+        "joint_min": 1,
+        "ur066_max": 0,
+        "ur066_min": 0,
+        "ur067_max": 1,
+        "ur067_min": 1
+      },
+      "16": {
+        "joint_max": 2,
+        "joint_min": 2,
+        "ur066_max": 1,
+        "ur066_min": 1,
+        "ur067_max": 1,
+        "ur067_min": 1
+      },
+      "4": {
+        "joint_max": 2,
+        "joint_min": 2,
+        "ur066_max": 1,
+        "ur066_min": 1,
+        "ur067_max": 1,
+        "ur067_min": 1
+      },
+      "8": {
+        "joint_max": 1,
+        "joint_min": 1,
+        "ur066_max": 0,
+        "ur066_min": 0,
+        "ur067_max": 1,
+        "ur067_min": 1
+      }
+    },
+    "strongest_shift": 4,
+    "unknown_cords": 0
+  },
+  "unknown": {
+    "gap": 6,
+    "shifted_max": 18,
+    "shifts": {
+      "0": {
+        "joint_max": 37,
+        "joint_min": 24,
+        "ur066_max": 19,
+        "ur066_min": 13,
+        "ur067_max": 18,
+        "ur067_min": 11
+      },
+      "12": {
+        "joint_max": 17,
+        "joint_min": 0,
+        "ur066_max": 8,
+        "ur066_min": 0,
+        "ur067_max": 9,
+        "ur067_min": 0
+      },
+      "16": {
+        "joint_max": 15,
+        "joint_min": 0,
+        "ur066_max": 6,
+        "ur066_min": 0,
+        "ur067_max": 9,
+        "ur067_min": 0
+      },
+      "4": {
+        "joint_max": 16,
+        "joint_min": 0,
+        "ur066_max": 8,
+        "ur066_min": 0,
+        "ur067_max": 8,
+        "ur067_min": 0
+      },
+      "8": {
+        "joint_max": 18,
+        "joint_min": 0,
+        "ur066_max": 9,
+        "ur066_min": 0,
+        "ur067_max": 9,
+        "ur067_min": 0
+      }
+    },
+    "strongest_shift": 8,
+    "unknown_cords": 22
+  }
+}
