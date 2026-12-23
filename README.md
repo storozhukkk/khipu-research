@@ -75,6 +75,8 @@ One excluded position matched and one did not. The two remaining discrepancies a
 
 [E12](experiments/E12.md) used the same readings to score both alignments. The minimum lead with 22 unknowns is seven matches. Two more uncertain readings can allow a tie and three can allow a loss. The study identifies four UR068 positions to recheck and gives an alternative for one of them.
 
+[E14](experiments/E14.md) kept the recorded positive contributions and limited additions to each doubtful cord. Up to 12 units per cord, the published alignment leads by at least two matches. At 13 a shift can win 16 to 15. The threshold is the same with or without the later correction to p13. The physical amount missing remains unknown.
+
 ## What we want to learn
 
 - **T01 · Predict a correction.** Given the same number of museum inspections, does evidence from related khipus improve on arithmetic within a single object? Both methods must name the cord and predict its value in advance.

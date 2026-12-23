@@ -1,0 +1,62 @@
+{
+  "id": "E14",
+  "title": "How much missing value would overturn the Puruchuco alignment?",
+  "outcome": "positive",
+  "sources": ["S01", "S03"],
+  "baseline": "E12 let 30 doubtful readings vary freely. Here each can only increase by up to D. Compare fixing UR067 p13 at six with allowing it to range from zero to D.",
+  "limitation": "One known family. The cap is a numerical assumption. No physical evidence establishes how much could be missing.",
+  "plan": "experiments/E14-plan.md",
+  "forecast": "experiments/E14-forecast.csv",
+  "implementation": "scripts/puruchuco_additions.py",
+  "mode": "run",
+  "verification": "experiments/check_puruchuco_additions.py",
+  "reports": ["reports/puruchuco_additions.json", "reports/puruchuco_additions.csv"],
+  "metrics": {
+    "Minimum lead at D = 9": "corrected.margins.9",
+    "First D allowing a tie or worse": "corrected.tie_or_worse.bound",
+    "First D allowing a loss": "corrected.loss.bound",
+    "First D allowing a loss with p13 free": "free.loss.bound",
+    "Previous minimum lead": "corrected.loss.previous",
+    "Protective sets out of 256 at first loss": "inspection.protected"
+  },
+  "charts": [
+    {
+      "title": "Smallest published lead as the permitted addition grows",
+      "scale": "number",
+      "values": {
+        "D = 0": "corrected.margins.0",
+        "D = 1": "corrected.margins.1",
+        "D = 9": "corrected.margins.9",
+        "D = 12": "corrected.loss.previous",
+        "D = 13": "corrected.loss.margin"
+      },
+      "note": "Published minus shifted matches out of 40, minimized over four shifts. Each uncertain pendant may gain up to D units, except UR067 p13 held at six. Negative means a shift can win."
+    },
+    {
+      "title": "First reversal on one common assignment at D = 13",
+      "scale": "count",
+      "total": 40,
+      "values": {
+        "Published alignment": "corrected.loss.published",
+        "Shift by four": "corrected.loss.shifted"
+      },
+      "note": "Both scores use the same 100 pendant readings. This is an extreme hypothetical completion, with no claim about the likelihood of those values."
+    },
+    {
+      "title": "Minimum lead if one more recorded reading is confirmed",
+      "scale": "number",
+      "values": {
+        "No check": "corrected.loss.margin",
+        "UR066 p29": "inspection.singles.UR066 p29",
+        "UR067 p21": "inspection.singles.UR067 p21",
+        "UR067 p26": "inspection.singles.UR067 p26",
+        "UR068 p27": "inspection.singles.UR068 p27",
+        "UR068 p34": "inspection.singles.UR068 p34",
+        "UR068 p38": "inspection.singles.UR068 p38",
+        "UR068 p64": "inspection.singles.UR068 p64",
+        "UR068 p68": "inspection.singles.UR068 p68"
+      },
+      "note": "At D = 13 with UR067 p13 fixed at six, each row tests one confirmation in isolation. A positive lead guarantees more matches than any of the four shifts under these assumptions."
+    }
+  ]
+}
