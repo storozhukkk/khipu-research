@@ -1,5 +1,9 @@
 # Review history
 
+## 2026-12-23 · E07, final digits
+
+[E07](experiments/E07.md) tested both margins from the [forecast](experiments/E07-forecast.csv). Equal accession weights give a 17.27 percentage point excess of final zeros, but the adjusted nine ratio of 0.908 misses the 0.85 threshold. Including damaged cords or ambiguous IDs moves it below that threshold. Retain the negative joint result and the pooled observation separately. The cause, record independence and generality across archives remain open.
+
 ## 2026-12-22 · E05, T02
 
 [E05](experiments/E05.md) confirmed Clay's published count of adjacent identical codes. Among 79 records with repeated group sizes, controlling for each group's palette left +1.41 percentage points on average, weighting sites and records equally at their respective levels. All four sites fell short of the [five-point forecast](experiments/E05-forecast.csv). Omitting KH0237 from both coding variants showed that the sign of the small residual depends on coding. SQL enumeration agreed. Retain the failed threshold and keep T02 open. These shared observations do not test transfer or decide Clay's mutual-information result.

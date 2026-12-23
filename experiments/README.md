@@ -2,6 +2,7 @@
 
 | ID | Question | Status | Verification |
 | --- | --- | --- | --- |
+| [E07](E07.md) | Do rare final nines and frequent zeros survive equal weights? | Zero excess passed. The adjusted nine ratio missed its margin. | [Plan](E07-plan.md), [forecast](E07-forecast.csv), [calculation](../scripts/final_digits.py), [report](../reports/final_digits.json) and [SQL recount](check_final_digits.py) |
 | [E05](E05.md) | Do adjacent pendant colors repeat beyond group and position controls? | Exploratory negative result | [Plan](E05-plan.md), [forecast](E05-forecast.csv), [calculation](../scripts/color_order.py) and [SQL recount](check_color_order.py) |
 | [E01](E01.md) | How does the relationship of UR068 to UR067 and UR066 change across editions? | Exploratory reproduction | [Main calculation](../scripts/puruchuco.py) and [second implementation](check_puruchuco.py) |
 | [E02](E02.md) | Can a color mapping learned on early groups beat position in later groups? | Exploratory negative result | [Plan](E02-plan.md), [forecast](../scripts/color_transfer.py), [scoring](../scripts/score_colors.py) and [second implementation](check_color_transfer.py) |

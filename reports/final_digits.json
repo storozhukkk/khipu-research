@@ -1,0 +1,310 @@
+{
+  "all_ids": {
+    "cw": 0.836056,
+    "excess": 0.15930635,
+    "readings": 5007,
+    "records": 427
+  },
+  "broken_or_cut": {
+    "counts": [
+      349,
+      25,
+      39,
+      49,
+      46,
+      46,
+      41,
+      30,
+      21,
+      17
+    ],
+    "cw": 0.98754121,
+    "excess": 0.52127007,
+    "flanks": 0.04038473,
+    "readings": 663,
+    "records": 160,
+    "shares": [
+      0.5616548,
+      0.02703338,
+      0.04752204,
+      0.06470612,
+      0.06160719,
+      0.06511759,
+      0.05749422,
+      0.05301086,
+      0.03324742,
+      0.02860638
+    ]
+  },
+  "by_prefix": {
+    "AS": {
+      "cw": 0.45218991,
+      "excess": 0.28310417,
+      "readings": 619,
+      "records": 68
+    },
+    "HP": {
+      "cw": 1.07337157,
+      "excess": 0.0808,
+      "readings": 402,
+      "records": 38
+    },
+    "JC": {
+      "cw": null,
+      "excess": -0.07708333,
+      "readings": 24,
+      "records": 8
+    },
+    "LL": {
+      "cw": 0.88888889,
+      "excess": 0.1,
+      "readings": 60,
+      "records": 1
+    },
+    "QU": {
+      "cw": 0.0,
+      "excess": 0.16666667,
+      "readings": 16,
+      "records": 2
+    },
+    "UR": {
+      "cw": 0.96948415,
+      "excess": 0.16319943,
+      "readings": 2857,
+      "records": 204
+    }
+  },
+  "counterexample": {
+    "counts": [
+      3,
+      0,
+      0,
+      4,
+      1,
+      0,
+      6,
+      2,
+      2,
+      3
+    ],
+    "cw": null,
+    "excess": 0.0952381,
+    "flanks": 0.04761905,
+    "kh": "KH0463",
+    "readings": 21,
+    "records": 1,
+    "shares": [
+      0.14285714,
+      0.0,
+      0.0,
+      0.19047619,
+      0.04761905,
+      0.0,
+      0.28571429,
+      0.0952381,
+      0.0952381,
+      0.14285714
+    ]
+  },
+  "equal_with_repeats": {
+    "cw": 0.8941267,
+    "excess": 0.1908055,
+    "readings": 5619,
+    "records": 321
+  },
+  "forecast_sha256": "9cab9ebd60dc7385944744d1b178a799131ecdebe4761f6adde4975dae69be87",
+  "identity": {
+    "no_digit": 31,
+    "shared": 123,
+    "unique": 464
+  },
+  "including_damage": {
+    "cw": 0.81124311,
+    "excess": 0.23444197,
+    "readings": 4490,
+    "records": 337
+  },
+  "including_mixed": {
+    "cw": 0.92096678,
+    "excess": 0.17282704,
+    "readings": 3983,
+    "records": 321
+  },
+  "omit_archive": {
+    "100": {
+      "cw": 0.91253992,
+      "excess": 0.17781918,
+      "readings": 3682,
+      "records": 305
+    },
+    "200": {
+      "cw": 0.93502933,
+      "excess": 0.16728058,
+      "readings": 3681,
+      "records": 294
+    },
+    "201": {
+      "cw": 0.90730048,
+      "excess": 0.1702113,
+      "readings": 3795,
+      "records": 313
+    },
+    "202": {
+      "cw": 0.91216487,
+      "excess": 0.17420331,
+      "readings": 3890,
+      "records": 316
+    },
+    "300": {
+      "cw": 0.89582525,
+      "excess": 0.16751931,
+      "readings": 3690,
+      "records": 300
+    },
+    "301": {
+      "cw": 0.84288209,
+      "excess": 0.17385639,
+      "readings": 3944,
+      "records": 315
+    },
+    "unknown": {
+      "cw": 1.09145779,
+      "excess": 0.1906594,
+      "readings": 1186,
+      "records": 83
+    }
+  },
+  "pooled_cords": {
+    "counts": [
+      1445,
+      398,
+      506,
+      613,
+      539,
+      541,
+      495,
+      420,
+      375,
+      287
+    ],
+    "cw": 0.66223977,
+    "excess": 0.17876846,
+    "flanks": 0.07839473,
+    "readings": 5619,
+    "records": 321,
+    "shares": [
+      0.2571632,
+      0.07083111,
+      0.09005161,
+      0.10909414,
+      0.09592454,
+      0.09628048,
+      0.08809397,
+      0.0747464,
+      0.06673785,
+      0.0510767
+    ]
+  },
+  "pooled_distinct": {
+    "cw": 0.70882881,
+    "excess": 0.11224233,
+    "readings": 3978,
+    "records": 321
+  },
+  "primary": {
+    "abstained": 143,
+    "counts": [
+      773,
+      319,
+      352,
+      414,
+      421,
+      423,
+      395,
+      339,
+      301,
+      241
+    ],
+    "cw": 0.90792456,
+    "excess": 0.17268173,
+    "flanks": 0.07647069,
+    "nine_pass": false,
+    "readings": 3978,
+    "records": 321,
+    "shares": [
+      0.24915242,
+      0.06308277,
+      0.07651699,
+      0.09505132,
+      0.10429088,
+      0.10003262,
+      0.09184277,
+      0.07856863,
+      0.0764244,
+      0.0650372
+    ],
+    "zero_pass": true
+  },
+  "ten_or_more": {
+    "cw": 0.60384693,
+    "excess": 0.12934054,
+    "readings": 3230,
+    "records": 118
+  },
+  "terminations": {
+    "B": {
+      "in_range": 791,
+      "mixed_in_range": 1,
+      "mixed_outside": 3,
+      "no_knot": 2649,
+      "outside": 1272,
+      "zero_sum": 12
+    },
+    "C": {
+      "outside": 1
+    },
+    "D": {
+      "no_knot": 4,
+      "zero_sum": 1
+    },
+    "K": {
+      "in_range": 5619,
+      "mixed_in_range": 6,
+      "mixed_outside": 13,
+      "no_knot": 4535,
+      "outside": 9798,
+      "zero_sum": 31
+    },
+    "R": {
+      "in_range": 233,
+      "mixed_outside": 2,
+      "no_knot": 213,
+      "outside": 612,
+      "zero_sum": 7
+    },
+    "TT": {
+      "in_range": 144,
+      "no_knot": 2,
+      "outside": 127
+    },
+    "U": {
+      "in_range": 348,
+      "mixed_outside": 1,
+      "no_knot": 592,
+      "outside": 755,
+      "zero_sum": 2
+    },
+    "unknown": {
+      "in_range": 18,
+      "no_knot": 1082,
+      "outside": 65,
+      "zero_sum": 4
+    }
+  },
+  "under_ten": {
+    "cw": 1.15436049,
+    "excess": 0.19787513,
+    "readings": 748,
+    "records": 203
+  }
+}
