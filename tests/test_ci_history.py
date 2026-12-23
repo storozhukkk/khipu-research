@@ -16,12 +16,17 @@ POLICY = "docs/preflight.md"
 DECISION = """## Research preflight
 
 - **Issue** #42
+- **Claim** 12345
 - **Closest work** experiments/E01.json
 - **Gap** Can a warning identify incorrect matches?
 - **Alternatives** Reliability varies with ambiguity or only with the number of rows.
 - **New evidence or control** Compare a warning with rejecting every case.
 - **Provenance and exposure** Reuse known examples as development data.
+- **Data use** development
+- **Independent units** 1 physical khipu with simulated changes.
+- **Minimum effect** One fewer wrong address without losing a correct address on the fixed cases.
 - **Feasibility** A finite synthetic test can distinguish the rules on one record.
+- **Additional units** 0 for this exhaustive comparison on a single known record.
 - **If supported** Evaluate the rule on a separate archive.
 - **If rejected** Retire the warning.
 - **Stop when** All specified cases have been tested.
@@ -147,9 +152,18 @@ class Preflight(unittest.TestCase):
     def test_external_reference(self):
         preflight(DECISION.replace("experiments/E01.json", "https://doi.org/10.1086/691682"), set())
 
+    def test_direct_assignment_can_report_unknown_sample_shortfall(self):
+        plan = DECISION.replace("12345", "assigned").replace("0 for this exhaustive comparison on a single known record.",
+                                                              "unknown until identity overlap is resolved.")
+        self.assertEqual(preflight(plan, {"experiments/E01.json"})["Claim"], "assigned")
+
     def test_invalid_fields(self):
         for original, change, error in (
             ("#42", "#0", "approved issue"),
+            ("12345", "pending", "Claim"),
+            ("**Data use** development", "**Data use** exhausted", "Data use"),
+            ("1 physical", "0 physical", "Independent units"),
+            ("0 for this", "-2 for this", "Additional units"),
             ("experiments/E01.json", "https:///missing", "Closest work"),
             ("experiments/E01.json", "file:///private", "Closest work"),
             ("- **Issue** #42", "- **Issue** #42\n- **Issue** #43", "'Issue'"),

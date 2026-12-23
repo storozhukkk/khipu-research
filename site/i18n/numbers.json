@@ -1,1002 +1,1252 @@
 {
   "Knot placement and type can encode decimal numbers": [
     "Тип и расположение узлов могут обозначать числа в десятичной системе",
-    "Тип і розташування вузлів можуть позначати числа в десятковій системі"
+    "Тип і розташування вузлів можуть позначати числа в десятковій системі",
+    "La posición y el tipo de nudo pueden codificar números decimales"
   ],
   "Some Inka-style accounting khipus": [
     "Некоторые учётные кипу инкского типа",
-    "Деякі облікові кіпу інкського типу"
+    "Деякі облікові кіпу інкського типу",
+    "Algunos khipus contables de estilo inca"
   ],
   "In Locke’s example from the American Museum of Natural History, this reading gives the top cord the same value as the sum of its attached pendants.": [
     "В примере Локка из Американского музея естественной истории при таком прочтении число на верхнем шнуре равно сумме чисел на прикреплённых к нему подвесных шнурах.",
-    "У прикладі Локка з Американського музею природознавства за такого прочитання число на верхньому шнурі дорівнює сумі чисел на прикріплених до нього підвісних шнурах."
+    "У прикладі Локка з Американського музею природознавства за такого прочитання число на верхньому шнурі дорівнює сумі чисел на прикріплених до нього підвісних шнурах.",
+    "En el ejemplar del Museo Americano de Historia Natural estudiado por Locke, esta lectura da a la cuerda superior el mismo valor que la suma de las cuerdas colgantes unidas a ella."
   ],
   "The units of measurement are unknown. Some knots have unusual forms, and other traditions use different conventions.": [
     "Единицы измерения неизвестны. Некоторые узлы имеют необычную форму. В других традициях правила записи иные.",
-    "Одиниці вимірювання невідомі. Деякі вузли мають незвичну форму. В інших традиціях правила запису інакші."
+    "Одиниці вимірювання невідомі. Деякі вузли мають незвичну форму. В інших традиціях правила запису інакші.",
+    "Se desconocen las unidades de medida. Algunos nudos tienen formas poco comunes y otras tradiciones usan convenciones distintas."
   ],
   "Read the knots independently and predict the value of the top cord before examining it.": [
     "Независимо прочитать узлы на подвесных шнурах и предсказать число на верхнем шнуре до его осмотра.",
-    "Незалежно прочитати вузли на підвісних шнурах і передбачити число на верхньому шнурі до його огляду."
+    "Незалежно прочитати вузли на підвісних шнурах і передбачити число на верхньому шнурі до його огляду.",
+    "Leer los nudos de forma independiente y predecir el valor de la cuerda superior antes de examinarla."
   ],
   "An empty place between known decimal positions represents zero": [
     "Пустое место между известными десятичными разрядами означает ноль",
-    "Пропуск між відомими десятковими розрядами означає нуль"
+    "Пропуск між відомими десятковими розрядами означає нуль",
+    "Un espacio vacío entre posiciones decimales conocidas representa un cero"
   ],
   "Intact decimal records": [
     "Сохранившиеся без повреждений десятичные записи",
-    "Неушкоджені десяткові записи"
+    "Неушкоджені десяткові записи",
+    "Registros decimales intactos"
   ],
   "This reading is consistent with totals that can be checked independently under a place-value system.": [
     "Такое прочтение согласуется с итогами, которые можно независимо проверить по правилам позиционной записи.",
-    "Таке прочитання узгоджується з підсумками, які можна незалежно перевірити за правилами позиційного запису."
+    "Таке прочитання узгоджується з підсумками, які можна незалежно перевірити за правилами позиційного запису.",
+    "Esta lectura es compatible con los totales que se pueden comprobar de forma independiente en un sistema de numeración posicional."
   ],
   "An empty decimal place, an intact unknotted cord, a broken cord and an unknown value are four different observations.": [
     "Пустой разряд, целый шнур без узлов, оборванный шнур и неизвестное значение — четыре разных случая.",
-    "Порожній розряд, цілий шнур без вузлів, обірваний шнур і невідоме значення — чотири різні випадки."
+    "Порожній розряд, цілий шнур без вузлів, обірваний шнур і невідоме значення — чотири різні випадки.",
+    "Una posición decimal vacía, una cuerda intacta sin nudos, una cuerda rota y un valor desconocido son cuatro observaciones distintas."
   ],
   "Hide one digit at a time and check it against an independent total. Exclude damaged sections from the control.": [
     "Поочерёдно скрывать по одной цифре и проверять её по независимо полученному итогу. В контрольную выборку включать только неповреждённые участки.",
-    "По черзі приховувати по одній цифрі й перевіряти її за незалежно отриманим підсумком. До контрольної вибірки включати лише неушкоджені ділянки."
+    "По черзі приховувати по одній цифрі й перевіряти її за незалежно отриманим підсумком. До контрольної вибірки включати лише неушкоджені ділянки.",
+    "Ocultar una cifra a la vez y contrastarla con un total independiente. Excluir del control los tramos dañados."
   ],
   "Visually distinct knots always belong to different types": [
     "Узлы, которые выглядят по-разному, всегда относятся к разным типам",
-    "Вузли, що мають різний вигляд, завжди належать до різних типів"
+    "Вузли, що мають різний вигляд, завжди належать до різних типів",
+    "Los nudos de aspecto distinto siempre corresponden a tipos diferentes"
   ],
   "Classifying knots in digital records": [
     "Классификация узлов в цифровых записях",
-    "Класифікація вузлів у цифрових записах"
+    "Класифікація вузлів у цифрових записах",
+    "Clasificación de los nudos en registros digitales"
   ],
   "Numerical readings rely on visual categories.": [
     "При чтении чисел учитывают внешний вид узлов.",
-    "Під час читання чисел зважають на вигляд вузлів."
+    "Під час читання чисел зважають на вигляд вузлів.",
+    "Las lecturas numéricas se basan en categorías visuales."
   ],
   "FitzPatrick shows that some knots can change shape without being untied.": [
     "Фицпатрик показывает, что некоторые узлы могут менять форму, не развязываясь.",
-    "Фіцпатрік показує, що деякі вузли можуть змінювати форму, не розв’язуючись."
+    "Фіцпатрік показує, що деякі вузли можуть змінювати форму, не розв’язуючись.",
+    "FitzPatrick demuestra que algunos nudos pueden cambiar de forma sin desatarse."
   ],
   "Compare independent descriptions and measure how often uncertainty about shape changes a numerical reading.": [
     "Сравнить независимые описания и выяснить, как часто сомнения в форме узла меняют прочтение числа.",
-    "Порівняти незалежні описи й з’ясувати, як часто сумніви щодо форми вузла змінюють прочитання числа."
+    "Порівняти незалежні описи й з’ясувати, як часто сумніви щодо форми вузла змінюють прочитання числа.",
+    "Comparar descripciones independientes y medir con qué frecuencia la incertidumbre sobre la forma cambia la lectura de un número."
   ],
   "Wari knot groups reflect counting in base five": [
     "Группы узлов у вари указывают на пятеричную систему счисления",
-    "Групи вузлів у варі вказують на п’ятіркову систему числення"
+    "Групи вузлів у варі вказують на п’ятіркову систему числення",
+    "Los grupos de nudos wari reflejan un conteo en base cinco"
   ],
   "Urton’s Middle Horizon sample": [
     "Выборка Уртона для периода Среднего горизонта",
-    "Вибірка Уртона для періоду Середнього горизонту"
+    "Вибірка Уртона для періоду Середнього горизонту",
+    "Muestra de Urton del Horizonte Medio"
   ],
   "Groups of five occur in the sample. Four early specimens have accelerator mass spectrometry (AMS) dates.": [
     "В выборке встречаются группы из пяти узлов. Четыре ранних образца датированы методом ускорительной масс-спектрометрии (AMS).",
-    "У вибірці трапляються групи з п’яти вузлів. Чотири ранні зразки датовано методом прискорювальної мас-спектрометрії (AMS)."
+    "У вибірці трапляються групи з п’яти вузлів. Чотири ранні зразки датовано методом прискорювальної мас-спектрометрії (AMS).",
+    "En la muestra hay grupos de cinco. Cuatro ejemplares tempranos cuentan con fechas obtenidas mediante espectrometría de masas con acelerador (AMS)."
   ],
   "Groups of five also occur in decimal systems. Dating cannot establish a number base.": [
     "Группы по пять встречаются и в десятичной системе. По возрасту находки нельзя установить основание системы счисления.",
-    "Групи по п’ять трапляються й у десятковій системі. За віком знахідки неможливо встановити основу системи числення."
+    "Групи по п’ять трапляються й у десятковій системі. За віком знахідки неможливо встановити основу системи числення.",
+    "Los grupos de cinco también aparecen en sistemas decimales. La datación no permite determinar la base de numeración."
   ],
   "Look for evidence of carrying between places in complete sequences and compare with models of grouping without place value.": [
     "В полных последовательностях искать признаки переноса из разряда в разряд. Сравнить с моделями, где узлы просто объединяют в группы без учёта разрядов.",
-    "У повних послідовностях шукати ознаки перенесення з розряду в розряд. Порівняти з моделями, де вузли просто об’єднують у групи без урахування розрядів."
+    "У повних послідовностях шукати ознаки перенесення з розряду в розряд. Порівняти з моделями, де вузли просто об’єднують у групи без урахування розрядів.",
+    "Buscar indicios de acarreo entre posiciones en secuencias completas y comparar los resultados con modelos de agrupación sin valor posicional."
   ],
   "Cord thickness may indicate place value": [
     "Толщина шнура может указывать на разряд числа",
-    "Товщина шнура може вказувати на розряд числа"
+    "Товщина шнура може вказувати на розряд числа",
+    "El grosor de la cuerda podría indicar el valor posicional"
   ],
   "A possible parallel between some herding khipus and Wari examples": [
     "Возможное сходство между некоторыми пастушескими кипу и образцами вари",
-    "Можлива подібність між деякими пастушими кіпу та зразками варі"
+    "Можлива подібність між деякими пастушими кіпу та зразками варі",
+    "Posible paralelo entre algunos khipus de pastores y ejemplares wari"
   ],
   "Splitstoser cites Mackey’s observations of systematic differences in cord thickness and examines variation in Wari cords.": [
     "Сплитстосер ссылается на наблюдения Макки о закономерных различиях в толщине шнуров и изучает, как она меняется у шнуров вари.",
-    "Сплітстосер посилається на спостереження Маккі про закономірні відмінності в товщині шнурів і вивчає, як вона змінюється у шнурів варі."
+    "Сплітстосер посилається на спостереження Маккі про закономірні відмінності в товщині шнурів і вивчає, як вона змінюється у шнурів варі.",
+    "Splitstoser cita las observaciones de Mackey sobre diferencias sistemáticas en el grosor de las cuerdas y examina la variación en las cuerdas wari."
   ],
   "Thickness varies with load and attachment level. A parallel across periods cannot establish a historical connection.": [
     "Толщина зависит от нагрузки и уровня крепления. Сходство образцов разных эпох само по себе не доказывает историческую связь.",
-    "Товщина залежить від навантаження й рівня кріплення. Подібність зразків різних епох сама собою не доводить історичного зв’язку."
+    "Товщина залежить від навантаження й рівня кріплення. Подібність зразків різних епох сама собою не доводить історичного зв’язку.",
+    "El grosor varía con la carga y el nivel de unión. Un paralelo entre épocas no demuestra una conexión histórica."
   ],
   "Within a single attachment level, compare thickness with independently inferred orders of magnitude.": [
     "На одном уровне крепления сопоставить толщину шнуров с порядками величин, установленными независимо.",
-    "На одному рівні кріплення зіставити товщину шнурів із незалежно визначеними порядками величин."
+    "На одному рівні кріплення зіставити товщину шнурів із незалежно визначеними порядками величин.",
+    "Dentro de un mismo nivel de unión, comparar el grosor con órdenes de magnitud inferidos de forma independiente."
   ],
   "An additive system can represent quantities without relying on place value": [
     "Количества можно записывать сложением значений без учёта разрядов",
-    "Кількості можна записувати додаванням значень без урахування розрядів"
+    "Кількості можна записувати додаванням значень без урахування розрядів",
+    "Un sistema aditivo puede representar cantidades sin recurrir al valor posicional"
   ],
   "Florio and Overmann’s reconstruction of khipu and yupana use": [
     "Как использовали кипу и счётную доску юпану по версии Флорио и Оверманн",
-    "Як користувалися кіпу та лічильною дошкою юпаною за версією Флоріо й Оверманн"
+    "Як користувалися кіпу та лічильною дошкою юпаною за версією Флоріо й Оверманн",
+    "Reconstrucción del uso del khipu y la yupana propuesta por Florio y Overmann"
   ],
   "The authors propose that physical features distinguish units of different numerical weights.": [
     "По предположению авторов, физические признаки позволяют различать единицы с разным числовым весом.",
-    "Автори припускають, що фізичні ознаки дають змогу розрізняти одиниці з різною числовою вагою."
+    "Автори припускають, що фізичні ознаки дають змогу розрізняти одиниці з різною числовою вагою.",
+    "Los autores proponen que los rasgos físicos distinguen unidades con distinto peso numérico."
   ],
   "Place-value readings already predict totals on some objects. The additive model needs independent evidence for the weights.": [
     "На некоторых кипу позиционное чтение уже позволяет предсказать итоги. Для модели сложения нужно независимо подтвердить вес каждой единицы.",
-    "На деяких кіпу позиційне читання вже дає змогу передбачити підсумки. Для моделі додавання потрібно незалежно підтвердити вагу кожної одиниці."
+    "На деяких кіпу позиційне читання вже дає змогу передбачити підсумки. Для моделі додавання потрібно незалежно підтвердити вагу кожної одиниці.",
+    "Las lecturas posicionales ya permiten predecir totales en algunos objetos. El modelo aditivo requiere pruebas independientes de los pesos asignados."
   ],
   "Fix the rules before examining the cords that record totals and compare the models’ predictions.": [
     "Зафиксировать правила до осмотра шнуров с итогами и сравнить предсказания моделей.",
-    "Зафіксувати правила до огляду шнурів із підсумками й порівняти передбачення моделей."
+    "Зафіксувати правила до огляду шнурів із підсумками й порівняти передбачення моделей.",
+    "Fijar las reglas antes de examinar las cuerdas que registran totales y comparar las predicciones de los modelos."
   ],
   "Calculations used place value on the yupana and additive notation on the khipu": [
     "На юпане считали по разрядам, а на кипу числа записывали как сумму значений",
-    "На юпані лічили за розрядами, а на кіпу числа записували як суму значень"
+    "На юпані лічили за розрядами, а на кіпу числа записували як суму значень",
+    "Los cálculos usaban el valor posicional en la yupana y una notación aditiva en el khipu"
   ],
   "A hybrid reconstruction published in 2026": [
     "Смешанная модель, опубликованная в 2026 году",
-    "Змішана модель, опублікована 2026 року"
+    "Змішана модель, опублікована 2026 року",
+    "Reconstrucción híbrida publicada en 2026"
   ],
   "Zen Vasconcellos and Rojas Gamarra proposed a formal scheme based on the values 1, 2, 3 and 5.": [
     "Зен Васконселлос и Рохас Гамарра предложили формальную схему на основе чисел 1, 2, 3 и 5.",
-    "Зен Васконселлос і Рохас Гамарра запропонували формальну схему на основі чисел 1, 2, 3 і 5."
+    "Зен Васконселлос і Рохас Гамарра запропонували формальну схему на основі чисел 1, 2, 3 і 5.",
+    "Zen Vasconcellos y Rojas Gamarra propusieron un esquema formal basado en los valores 1, 2, 3 y 5."
   ],
   "Florio and Overmann challenged its mathematical and historical basis. The ability to represent numbers does not establish how people actually worked.": [
     "Флорио и Оверманн оспорили математические и исторические основания схемы. Возможность записать числа ещё не доказывает, что люди так и делали.",
-    "Флоріо й Оверманн поставили під сумнів математичні та історичні підстави цієї схеми. Можливість записати числа ще не доводить, що люди саме так і робили."
+    "Флоріо й Оверманн поставили під сумнів математичні та історичні підстави цієї схеми. Можливість записати числа ще не доводить, що люди саме так і робили.",
+    "Florio y Overmann cuestionaron sus fundamentos matemáticos e históricos. La posibilidad de representar números no demuestra cómo se trabajaba en la práctica."
   ],
   "Find a specimen for which the two models make different observable predictions and test them blind.": [
     "Найти образец, для которого модели предсказывают разные наблюдаемые результаты, и проверить их вслепую.",
-    "Знайти зразок, для якого моделі передбачають різні спостережувані результати, і перевірити їх наосліп."
+    "Знайти зразок, для якого моделі передбачають різні спостережувані результати, і перевірити їх наосліп.",
+    "Encontrar un ejemplar para el que los dos modelos hagan predicciones observables distintas y ponerlas a prueba a ciegas."
   ],
   "Some top cords give the sum of the pendants in a group": [
     "На некоторых верхних шнурах записана сумма значений подвесных шнуров группы",
-    "На деяких верхніх шнурах записано суму значень підвісних шнурів групи"
+    "На деяких верхніх шнурах записано суму значень підвісних шнурів групи",
+    "Algunas cuerdas superiores indican la suma de las cuerdas colgantes de un grupo"
   ],
   "Examples from Locke and the Khipu Field Guide (KFG)": [
     "Примеры Локка и справочника Khipu Field Guide (KFG)",
-    "Приклади Локка й довідника Khipu Field Guide (KFG)"
+    "Приклади Локка й довідника Khipu Field Guide (KFG)",
+    "Ejemplos de Locke y de Khipu Field Guide (KFG)"
   ],
   "The top cord physically joins the same set of pendants whose values add up to its own.": [
     "Верхний шнур соединяет именно те подвесные шнуры, сумма чисел на которых равна его значению.",
-    "Верхній шнур з’єднує саме ті підвісні шнури, сума чисел на яких дорівнює його значенню."
+    "Верхній шнур з’єднує саме ті підвісні шнури, сума чисел на яких дорівнює його значенню.",
+    "La cuerda superior une físicamente las mismas cuerdas colgantes cuyos valores suman el suyo."
   ],
   "Most known sums take other forms. A top cord can serve another purpose.": [
     "Большинство известных сумм записано иначе. У верхнего шнура может быть другое назначение.",
-    "Більшість відомих сум записано інакше. Верхній шнур може мати інше призначення."
+    "Більшість відомих сум записано інакше. Верхній шнур може мати інше призначення.",
+    "La mayoría de las sumas conocidas adopta otras formas. Una cuerda superior puede cumplir otra función."
   ],
   "Compare the physically connected groups with randomly chosen neighboring groups of the same length.": [
     "Сравнить группы, связанные верхним шнуром, со случайно выбранными соседними группами той же длины.",
-    "Порівняти групи, з’єднані верхнім шнуром, із випадково вибраними сусідніми групами тієї самої довжини."
+    "Порівняти групи, з’єднані верхнім шнуром, із випадково вибраними сусідніми групами тієї самої довжини.",
+    "Comparar los grupos unidos físicamente con grupos vecinos de igual longitud elegidos al azar."
   ],
   "Top cords occur more often in day-to-day accounting records": [
     "Верхние шнуры чаще встречаются в повседневных учётных записях",
-    "Верхні шнури частіше трапляються в повсякденних облікових записах"
+    "Верхні шнури частіше трапляються в повсякденних облікових записах",
+    "Las cuerdas superiores son más frecuentes en los registros contables cotidianos"
   ],
   "Medrano and Khosla’s typology": [
     "Типология Медрано и Хослы",
-    "Типологія Медрано й Хосли"
+    "Типологія Медрано й Хосли",
+    "Tipología de Medrano y Khosla"
   ],
   "Their study links top cords with other features of primary accounting records.": [
     "Авторы связывают наличие верхних шнуров с другими признаками первичных учётных записей.",
-    "Автори пов’язують наявність верхніх шнурів з іншими ознаками первинних облікових записів."
+    "Автори пов’язують наявність верхніх шнурів з іншими ознаками первинних облікових записів.",
+    "Su estudio relaciona las cuerdas superiores con otros rasgos de los registros contables primarios."
   ],
   "Researchers often infer the accounting level from the structure itself, which risks circular reasoning.": [
     "Уровень учёта часто определяют по самой структуре кипу. Тогда возникает риск кругового доказательства.",
-    "Рівень обліку часто визначають за самою структурою кіпу. Тоді виникає ризик кола в доведенні."
+    "Рівень обліку часто визначають за самою структурою кіпу. Тоді виникає ризик кола в доведенні.",
+    "Con frecuencia se deduce el nivel contable a partir de la propia estructura, lo que conlleva el riesgo de un razonamiento circular."
   ],
   "Assign accounting levels using archaeological context alone and test the relationship at new sites.": [
     "Определить уровень учёта только по археологическому контексту и проверить связь на находках из других мест.",
-    "Визначити рівень обліку лише за археологічним контекстом і перевірити зв’язок на знахідках з інших місць."
+    "Визначити рівень обліку лише за археологічним контекстом і перевірити зв’язок на знахідках з інших місць.",
+    "Asignar niveles contables usando solo el contexto arqueológico y comprobar la relación en otros sitios."
   ],
   "One pendant can give the sum of neighboring pendants": [
     "На одном подвесном шнуре может быть записана сумма значений соседних",
-    "На одному підвісному шнурі може бути записана сума значень сусідніх"
+    "На одному підвісному шнурі може бути записана сума значень сусідніх",
+    "Una cuerda colgante puede indicar la suma de las cuerdas colgantes vecinas"
   ],
   "Contiguous runs within one khipu": [
     "Непрерывные последовательности в пределах одного кипу",
-    "Неперервні послідовності в межах одного кіпу"
+    "Неперервні послідовності в межах одного кіпу",
+    "Secuencias contiguas dentro de un khipu"
   ],
   "KFG reports many exact matches and compares them with simulations.": [
     "В KFG приведено много точных совпадений и дано сравнение с результатами моделирования.",
-    "У KFG наведено багато точних збігів і подано порівняння з результатами моделювання."
+    "У KFG наведено багато точних збігів і подано порівняння з результатами моделювання.",
+    "KFG informa de numerosas coincidencias exactas y las compara con simulaciones."
   ],
   "Small values and long sequences can produce chance matches.": [
     "При малых числах и длинных последовательностях возможны случайные совпадения.",
-    "За малих чисел і довгих послідовностей можливі випадкові збіги."
+    "За малих чисел і довгих послідовностей можливі випадкові збіги.",
+    "Los valores pequeños y las secuencias largas pueden generar coincidencias por azar."
   ],
   "Repeat the entire search after shuffling whole blocks while preserving value frequencies and sequence lengths.": [
     "Перемешать целые блоки, сохранив частоты значений и длины последовательностей, и повторить весь поиск.",
-    "Перемішати цілі блоки, зберігши частоти значень і довжини послідовностей, і повторити весь пошук."
+    "Перемішати цілі блоки, зберігши частоти значень і довжини послідовностей, і повторити весь пошук.",
+    "Repetir toda la búsqueda después de reordenar al azar bloques completos, conservando las frecuencias de los valores y las longitudes de las secuencias."
   ],
   "Color may determine which values to add": [
     "Цвет может указывать, какие значения складывать",
-    "Колір може вказувати, які значення додавати"
+    "Колір може вказувати, які значення додавати",
+    "El color podría determinar qué valores se suman"
   ],
   "Pendants of the same color in different groups": [
     "Подвесные шнуры одного цвета в разных группах",
-    "Підвісні шнури одного кольору в різних групах"
+    "Підвісні шнури одного кольору в різних групах",
+    "Cuerdas colgantes del mismo color en grupos distintos"
   ],
   "KFG lists sums that follow color across group boundaries.": [
     "В KFG описаны суммы, объединяющие шнуры одного цвета из разных групп.",
-    "У KFG описано суми, що об’єднують шнури одного кольору з різних груп."
+    "У KFG описано суми, що об’єднують шнури одного кольору з різних груп.",
+    "KFG enumera sumas que siguen un mismo color a través de los límites de los grupos."
   ],
   "Color also varies with position and the prevalence of different fibers.": [
     "Цвет связан также с позицией шнура и распространённостью разных волокон.",
-    "Колір також пов’язаний із позицією шнура й поширеністю різних волокон."
+    "Колір також пов’язаний із позицією шнура й поширеністю різних волокон.",
+    "El color también varía según la posición y la frecuencia de los distintos tipos de fibra."
   ],
   "Compare predictions from color and position in groups where the order of colors changes.": [
     "Сравнить прогнозы по цвету и по позиции в группах, где порядок цветов меняется.",
-    "Порівняти прогнози за кольором і за позицією в групах, де порядок кольорів змінюється."
+    "Порівняти прогнози за кольором і за позицією в групах, де порядок кольорів змінюється.",
+    "Comparar las predicciones basadas en el color y en la posición en grupos donde cambia el orden de los colores."
   ],
   "A pendant’s position within its group may define a column to sum": [
     "Позиция подвесного шнура в группе может определять, какой столбец суммировать",
-    "Позиція підвісного шнура в групі може визначати стовпець для підсумовування"
+    "Позиція підвісного шнура в групі може визначати стовпець для підсумовування",
+    "La posición de una cuerda colgante dentro de su grupo podría definir una columna que se debe sumar"
   ],
   "Repeated groups on one khipu": [
     "Повторяющиеся группы на одном кипу",
-    "Повторювані групи на одному кіпу"
+    "Повторювані групи на одному кіпу",
+    "Grupos repetidos en un mismo khipu"
   ],
   "Some totals combine values from corresponding positions in adjacent groups.": [
     "Некоторые итоги объединяют значения на одинаковых позициях в соседних группах.",
-    "Деякі підсумки об’єднують значення на однакових позиціях у сусідніх групах."
+    "Деякі підсумки об’єднують значення на однакових позиціях у сусідніх групах.",
+    "Algunos totales combinan valores de posiciones correspondientes en grupos contiguos."
   ],
   "Results depend on group boundaries, the reconstruction of missing sections and the direction of reading.": [
     "Результат зависит от границ групп, восстановления пропусков и направления чтения.",
-    "Результат залежить від меж груп, відновлення пропусків і напрямку читання."
+    "Результат залежить від меж груп, відновлення пропусків і напрямку читання.",
+    "Los resultados dependen de los límites de los grupos, la reconstrucción de los tramos faltantes y la dirección de lectura."
   ],
   "Define the boundaries before reading the numbers and predict a hidden group.": [
     "Определить границы до чтения чисел и предсказать значения скрытой группы.",
-    "Визначити межі до читання чисел і передбачити значення прихованої групи."
+    "Визначити межі до читання чисел і передбачити значення прихованої групи.",
+    "Definir los límites antes de leer los números y predecir los valores de un grupo oculto."
   ],
   "Subsidiary cords may summarize values on a subset of pendants": [
     "На дочерних шнурах могут быть записаны суммы значений части подвесных шнуров",
-    "На дочірніх шнурах можуть бути записані суми значень частини підвісних шнурів"
+    "На дочірніх шнурах можуть бути записані суми значень частини підвісних шнурів",
+    "Las cuerdas subsidiarias podrían resumir los valores de un subconjunto de cuerdas colgantes"
   ],
   "Relationships between different attachment levels": [
     "Связи между уровнями крепления",
-    "Зв’язки між рівнями кріплення"
+    "Зв’язки між рівнями кріплення",
+    "Relaciones entre distintos niveles de unión"
   ],
   "KFG distinguishes sums of pendant values recorded on subsidiaries from sums across corresponding positions on other subsidiaries.": [
     "KFG различает два случая. На дочернем шнуре может быть записана сумма значений подвесных шнуров или сумма значений в тех же позициях на других дочерних шнурах.",
-    "KFG розрізняє два випадки. На дочірньому шнурі може бути записана сума значень підвісних шнурів або сума значень на тих самих позиціях на інших дочірніх шнурах."
+    "KFG розрізняє два випадки. На дочірньому шнурі може бути записана сума значень підвісних шнурів або сума значень на тих самих позиціях на інших дочірніх шнурах.",
+    "KFG distingue las sumas de valores de cuerdas colgantes registradas en cuerdas subsidiarias de las sumas de posiciones correspondientes en otras cuerdas subsidiarias."
   ],
   "Two transcriptions may assign the same cord to different parents.": [
     "В двух описаниях один и тот же шнур могут отнести к разным родительским шнурам.",
-    "У двох описах той самий шнур можуть віднести до різних батьківських шнурів."
+    "У двох описах той самий шнур можуть віднести до різних батьківських шнурів.",
+    "Dos transcripciones pueden atribuir una misma cuerda a distintas cuerdas de origen."
   ],
   "Recalculate the sums for every documented version of the attachment tree.": [
     "Пересчитать суммы для каждой документированной схемы крепления шнуров.",
-    "Перерахувати суми для кожної задокументованої схеми кріплення шнурів."
+    "Перерахувати суми для кожної задокументованої схеми кріплення шнурів.",
+    "Volver a calcular las sumas para cada versión documentada del árbol de uniones."
   ],
   "A top cord can give twice the sum of a group": [
     "На верхнем шнуре может быть записана удвоенная сумма группы",
-    "На верхньому шнурі може бути записана подвоєна сума групи"
+    "На верхньому шнурі може бути записана подвоєна сума групи",
+    "Una cuerda superior puede indicar el doble de la suma de un grupo"
   ],
   "The KFG sample": [
     "Выборка KFG",
-    "Вибірка KFG"
+    "Вибірка KFG",
+    "Muestra de KFG"
   ],
   "The KFG overview reports 21 such matches on 10 objects.": [
     "В обзоре KFG указано 21 такое совпадение на 10 предметах.",
-    "В огляді KFG зафіксовано 21 такий збіг на 10 предметах."
+    "В огляді KFG зафіксовано 21 такий збіг на 10 предметах.",
+    "El resumen de KFG señala 21 coincidencias de este tipo en 10 objetos."
   ],
   "Rare equalities alone cannot establish that doubling was a distinct operation.": [
     "Столь редких равенств недостаточно, чтобы признать удвоение отдельной операцией.",
-    "Таких рідкісних рівностей недостатньо, щоб визнати подвоєння окремою операцією."
+    "Таких рідкісних рівностей недостатньо, щоб визнати подвоєння окремою операцією.",
+    "Unas pocas igualdades por sí solas no demuestran que la duplicación fuera una operación diferenciada."
   ],
   "Compare the frequency of doubling with other multipliers using the same search procedure and accounting for all multipliers tested.": [
     "Одним и тем же способом искать удвоения и другие кратные суммы. Сравнить частоты с поправкой на все проверенные множители.",
-    "В однаковий спосіб шукати подвоєння й інші кратні суми. Порівняти частоти з поправкою на всі перевірені множники."
+    "В однаковий спосіб шукати подвоєння й інші кратні суми. Порівняти частоти з поправкою на всі перевірені множники.",
+    "Comparar la frecuencia de duplicación con la de otros multiplicadores usando el mismo procedimiento de búsqueda y teniendo en cuenta todos los multiplicadores probados."
   ],
   "A neighboring pendant records the difference between a pendant and its subsidiary": [
     "На соседнем подвесном шнуре записана разность значений подвесного шнура и его дочернего шнура",
-    "На сусідньому підвісному шнурі записано різницю значень підвісного шнура та його дочірнього шнура"
+    "На сусідньому підвісному шнурі записано різницю значень підвісного шнура та його дочірнього шнура",
+    "Una cuerda colgante vecina registra la diferencia entre una cuerda colgante y su subsidiaria"
   ],
   "The Ascher difference relation": [
     "Правило вычитания, описанное Ашерами",
-    "Правило віднімання, описане Ашерами"
+    "Правило віднімання, описане Ашерами",
+    "Relación de diferencia de los Ascher"
   ],
   "KFG describes arrangements in which x − y = z.": [
     "В KFG описаны случаи, когда x − y = z.",
-    "У KFG описано випадки, коли x − y = z."
+    "У KFG описано випадки, коли x − y = z.",
+    "KFG describe disposiciones en las que x − y = z."
   ],
   "The same equality can be written x = y + z. It leaves the direction of calculation open.": [
     "То же равенство можно записать как x = y + z. Равенство не показывает, складывали числа или вычитали.",
-    "Ту саму рівність можна записати як x = y + z. Рівність не показує, чи числа додавали, чи віднімали."
+    "Ту саму рівність можна записати як x = y + z. Рівність не показує, чи числа додавали, чи віднімали.",
+    "La misma igualdad puede escribirse como x = y + z. Queda abierta la cuestión de en qué sentido se hizo el cálculo."
   ],
   "Check whether the same pattern recurs in sequences with identical cord arrangements.": [
     "Проверить, повторяется ли эта закономерность в последовательностях с таким же расположением шнуров.",
-    "Перевірити, чи повторюється ця закономірність у послідовностях із таким самим розташуванням шнурів."
+    "Перевірити, чи повторюється ця закономірність у послідовностях із таким самим розташуванням шнурів.",
+    "Comprobar si el patrón se repite en secuencias con idéntica disposición de las cuerdas."
   ],
   "Some records divide a whole into simple fractions": [
     "В некоторых записях целое разделено на простые доли",
-    "У деяких записах ціле поділено на прості частки"
+    "У деяких записах ціле поділено на прості частки",
+    "Algunos registros dividen un todo en fracciones sencillas"
   ],
   "The Aschers’ Berlin example with six groups of ten": [
     "Берлинский пример Ашеров с шестью группами по десять шнуров",
-    "Берлінський приклад Ашерів із шістьма групами по десять шнурів"
+    "Берлінський приклад Ашерів із шістьма групами по десять шнурів",
+    "Ejemplo de Berlín estudiado por los Ascher, con seis grupos de diez"
   ],
   "Restoring one value yields a total of 1,000. Sums across corresponding positions approximate simple fractions of that total.": [
     "После восстановления одного значения получается сумма 1 000. Суммы по одинаковым позициям близки к простым долям этого итога.",
-    "Після відновлення одного значення виходить сума 1 000. Суми за однаковими позиціями близькі до простих часток цього підсумку."
+    "Після відновлення одного значення виходить сума 1 000. Суми за однаковими позиціями близькі до простих часток цього підсумку.",
+    "Al restituir un valor, se obtiene un total de 1000. Las sumas de las posiciones correspondientes se aproximan a fracciones sencillas de ese total."
   ],
   "Rounding and choosing the missing value can make the pattern fit.": [
     "Округление и подбор пропущенного значения могут создать видимость закономерности.",
-    "Округлення й добір пропущеного значення можуть створити видимість закономірності."
+    "Округлення й добір пропущеного значення можуть створити видимість закономірності.",
+    "El redondeo y la elección del valor faltante pueden hacer que el patrón encaje."
   ],
   "Specify acceptable denominators and errors in advance and compare with permutations of the same numbers.": [
     "Заранее задать допустимые знаменатели и погрешности и сравнить результат с перестановками тех же чисел.",
-    "Заздалегідь визначити допустимі знаменники й похибки та порівняти результат із перестановками тих самих чисел."
+    "Заздалегідь визначити допустимі знаменники й похибки та порівняти результат із перестановками тих самих чисел.",
+    "Especificar de antemano los denominadores y errores admisibles y comparar los resultados con permutaciones de los mismos números."
   ],
   "At least 74% of the objects studied exhibit Ascher relations": [
     "Соотношения Ашеров встречаются как минимум на 74% изученных предметов",
-    "Співвідношення Ашерів трапляються щонайменше на 74% вивчених предметів"
+    "Співвідношення Ашерів трапляються щонайменше на 74% вивчених предметів",
+    "Al menos el 74 % de los objetos estudiados presenta relaciones de Ascher"
   ],
   "Medrano and Khosla’s fixed sample of 650 objects": [
     "Фиксированная выборка Медрано и Хослы из 650 предметов",
-    "Фіксована вибірка Медрано й Хосли з 650 предметів"
+    "Фіксована вибірка Медрано й Хосли з 650 предметів",
+    "Muestra fija de 650 objetos de Medrano y Khosla"
   ],
   "The authors report this estimate under their definitions.": [
     "Авторы получили эту оценку по собственным определениям.",
-    "Автори отримали цю оцінку за власними визначеннями."
+    "Автори отримали цю оцінку за власними визначеннями.",
+    "Los autores presentan esta estimación según sus propias definiciones."
   ],
   "The updated KFG overview reports about 71% by its own count. The samples and definitions need to be reconciled.": [
     "В обновлённом обзоре KFG по другому подсчёту вышло около 71%. Нужно сопоставить выборки и определения.",
-    "В оновленому огляді KFG за іншим підрахунком вийшло близько 71%. Потрібно зіставити вибірки й визначення."
+    "В оновленому огляді KFG за іншим підрахунком вийшло близько 71%. Потрібно зіставити вибірки й визначення.",
+    "El resumen actualizado de KFG informa de cerca del 71 % según su propio conteo. Es necesario conciliar las muestras y las definiciones."
   ],
   "Freeze the object lists, exclusions and versions of each formula. Compare the results object by object.": [
     "Зафиксировать списки предметов, исключения и версии каждой формулы. Сравнить результаты по каждому предмету.",
-    "Зафіксувати списки предметів, винятки й версії кожної формули. Порівняти результати для кожного предмета."
+    "Зафіксувати списки предметів, винятки й версії кожної формули. Порівняти результати для кожного предмета.",
+    "Fijar las listas de objetos, las exclusiones y las versiones de cada fórmula. Comparar los resultados objeto por objeto."
   ],
   "A white pendant may mark the boundary of a run of values to add": [
     "Белый подвесной шнур может отмечать границу ряда слагаемых",
-    "Білий підвісний шнур може позначати межу ряду доданків"
+    "Білий підвісний шнур може позначати межу ряду доданків",
+    "Una cuerda colgante blanca podría señalar el límite de una secuencia de valores que se deben sumar"
   ],
   "Medrano and Khosla’s hypothesis": [
     "Гипотеза Медрано и Хослы",
-    "Гіпотеза Медрано й Хосли"
+    "Гіпотеза Медрано й Хосли",
+    "Hipótesis de Medrano y Khosla"
   ],
   "The authors observed white cords at the boundaries of groups involved in sums.": [
     "Авторы заметили белые шнуры на границах групп, значения которых суммировали.",
-    "Автори помітили білі шнури на межах груп, значення яких підсумовували."
+    "Автори помітили білі шнури на межах груп, значення яких підсумовували.",
+    "Los autores observaron cuerdas blancas en los límites de grupos que intervienen en sumas."
   ],
   "White is common and may occupy a regular position in a repeating color sequence.": [
     "Белый цвет встречается часто и может занимать постоянное место в повторяющейся последовательности цветов.",
-    "Білий колір трапляється часто й може мати постійне місце в повторюваній послідовності кольорів."
+    "Білий колір трапляється часто й може мати постійне місце в повторюваній послідовності кольорів.",
+    "El blanco es frecuente y puede ocupar una posición fija en una secuencia repetitiva de colores."
   ],
   "Compare boundary and interior cords at the same position in the color cycle.": [
     "Сравнить шнуры на границе и внутри группы, занимающие одинаковую позицию в цикле цветов.",
-    "Порівняти шнури на межі й усередині групи, що займають однакову позицію в циклі кольорів."
+    "Порівняти шнури на межі й усередині групи, що займають однакову позицію в циклі кольорів.",
+    "Comparar cuerdas del límite y del interior que ocupen la misma posición en el ciclo de colores."
   ],
   "A figure-eight knot may mark the edge of a run of addends": [
     "Узел в форме восьмёрки может отмечать край ряда слагаемых",
-    "Вузол у формі вісімки може позначати край ряду доданків"
+    "Вузол у формі вісімки може позначати край ряду доданків",
+    "Un nudo en forma de ocho podría señalar el extremo de una secuencia de sumandos"
   ],
   "An exploratory KFG analysis": [
     "Предварительный анализ KFG",
-    "Попередній аналіз KFG"
+    "Попередній аналіз KFG",
+    "Análisis exploratorio de KFG"
   ],
   "Figure-eight knots occur at the edges of some identified runs.": [
     "В некоторых найденных рядах такие узлы встречаются по краям.",
-    "У деяких виявлених рядах такі вузли трапляються на краях."
+    "У деяких виявлених рядах такі вузли трапляються на краях.",
+    "Hay nudos en forma de ocho en los extremos de algunas secuencias identificadas."
   ],
   "This knot often represents one. Using it to choose the span can bias the result.": [
     "Такой узел часто означает единицу. Если выбирать границы ряда по этому признаку, результат может быть смещён.",
-    "Такий вузол часто означає одиницю. Вибір меж ряду за цією ознакою може спотворити результат."
+    "Такий вузол часто означає одиницю. Вибір меж ряду за цією ознакою може спотворити результат.",
+    "Este nudo suele representar el uno. Usarlo para elegir el tramo puede sesgar el resultado."
   ],
   "Identify spans from the numbers alone. Test whether figure eights occur unusually often at the edges after matching the frequency of final digits equal to one.": [
     "Определить ряды только по числам. Уравнять частоту чисел с единицей в конце и проверить, необычно ли часто восьмёрки встречаются по краям.",
-    "Визначити ряди лише за числами. Зрівняти частоту чисел з одиницею в кінці й перевірити, чи незвично часто вісімки трапляються на краях."
+    "Визначити ряди лише за числами. Зрівняти частоту чисел з одиницею в кінці й перевірити, чи незвично часто вісімки трапляються на краях.",
+    "Identificar los tramos usando solo los números. Igualar la frecuencia con que la última cifra es uno y comprobar si los nudos en forma de ocho aparecen en los extremos con una frecuencia inusual."
   ],
   "One pendant may give the same total for values on its left and right": [
     "Один подвесной шнур может давать одинаковый итог для чисел слева и справа от него",
-    "Один підвісний шнур може давати однаковий підсумок для чисел ліворуч і праворуч від нього"
+    "Один підвісний шнур може давати однаковий підсумок для чисел ліворуч і праворуч від нього",
+    "Una cuerda colgante podría indicar el mismo total para los valores a su izquierda y a su derecha"
   ],
   "KFG examples of equal sums on both sides": [
     "Примеры равных сумм с обеих сторон в KFG",
-    "Приклади рівних сум з обох боків у KFG"
+    "Приклади рівних сум з обох боків у KFG",
+    "Ejemplos de KFG de sumas iguales a ambos lados"
   ],
   "KFG describes equal sums on either side of a single position.": [
     "В KFG описаны случаи, когда суммы с обеих сторон от одной позиции равны.",
-    "У KFG описано випадки, коли суми з обох боків від однієї позиції рівні."
+    "У KFG описано випадки, коли суми з обох боків від однієї позиції рівні.",
+    "KFG describe sumas iguales a ambos lados de una misma posición."
   ],
   "Several spans can draw on the same repeated small numbers.": [
     "В несколько отрезков могут входить одни и те же повторяющиеся малые числа.",
-    "До кількох відрізків можуть входити ті самі повторювані малі числа."
+    "До кількох відрізків можуть входити ті самі повторювані малі числа.",
+    "Varios tramos pueden incluir los mismos números pequeños repetidos."
   ],
   "Restrict the eligible spans in advance and compare with shuffled blocks.": [
     "Заранее ограничить выбор отрезков и сравнить результат с перемешанными блоками.",
-    "Заздалегідь обмежити вибір відрізків і порівняти результат із перемішаними блоками."
+    "Заздалегідь обмежити вибір відрізків і порівняти результат із перемішаними блоками.",
+    "Delimitar de antemano los tramos admisibles y comparar con bloques reordenados al azar."
   ],
   "Equal sums on opposite sides of a cord indicate double-entry bookkeeping": [
     "Равные суммы по обе стороны шнура указывают на двойную бухгалтерскую запись",
-    "Рівні суми по обидва боки шнура вказують на подвійний бухгалтерський запис"
+    "Рівні суми по обидва боки шнура вказують на подвійний бухгалтерський запис",
+    "Las sumas iguales a ambos lados de una cuerda indican una contabilidad por partida doble"
   ],
   "KFG’s proposed accounting interpretation": [
     "Бухгалтерское объяснение, предложенное в KFG",
-    "Бухгалтерське пояснення, запропоноване в KFG"
+    "Бухгалтерське пояснення, запропоноване в KFG",
+    "Interpretación contable propuesta por KFG"
   ],
   "The balance between the two sides is consistent with paired entries.": [
     "Равновесие двух сторон согласуется с парными проводками.",
-    "Рівновага двох сторін узгоджується з парними проведеннями."
+    "Рівновага двох сторін узгоджується з парними проведеннями.",
+    "El equilibrio entre los dos lados es compatible con asientos emparejados."
   ],
   "Different ways of dividing the same total can produce the same equality. Debits and credits have not been identified.": [
     "Такое равенство можно получить, по-разному разбив один итог на части. Дебет и кредит не установлены.",
-    "Таку рівність можна отримати, по-різному поділивши один підсумок на частини. Дебет і кредит не встановлено."
+    "Таку рівність можна отримати, по-різному поділивши один підсумок на частини. Дебет і кредит не встановлено.",
+    "Distintas formas de dividir un mismo total pueden producir la misma igualdad. No se han identificado débitos ni créditos."
   ],
   "Look for recurring pairs of offsetting transactions and check them against an independent ledger.": [
     "Найти повторяющиеся пары взаимно компенсирующих операций и сверить их с независимой учётной книгой.",
-    "Знайти повторювані пари операцій, які взаємно компенсуються, і звірити їх із незалежною обліковою книгою."
+    "Знайти повторювані пари операцій, які взаємно компенсуються, і звірити їх із незалежною обліковою книгою.",
+    "Buscar pares recurrentes de transacciones que se compensen entre sí y contrastarlos con un libro de cuentas independiente."
   ],
   "Separate khipus may preserve parallel versions of one account": [
     "Разные кипу могут содержать параллельные версии одного счёта",
-    "Різні кіпу можуть містити паралельні версії одного рахунку"
+    "Різні кіпу можуть містити паралельні версії одного рахунку",
+    "Distintos khipus podrían conservar versiones paralelas de una misma cuenta"
   ],
   "Urton’s comparison of AS194 and AS195": [
     "Сравнение AS194 и AS195 у Уртона",
-    "Порівняння AS194 та AS195 в Уртона"
+    "Порівняння AS194 та AS195 в Уртона",
+    "Comparación de AS194 y AS195 realizada por Urton"
   ],
   "The structures and numbers agree almost throughout. Chronicles describe parallel recordkeeping.": [
     "Структура и числа почти везде совпадают. Хроники описывают параллельное ведение записей.",
-    "Структура й числа майже скрізь збігаються. Хроніки описують паралельне ведення записів."
+    "Структура й числа майже скрізь збігаються. Хроніки описують паралельне ведення записів.",
+    "Las estructuras y los números coinciden casi por completo. Las crónicas describen el uso de registros paralelos."
   ],
   "Independent checks, direct copies and practice copies all remain plausible.": [
     "Возможны независимые проверки, прямое копирование и изготовление учебных копий.",
-    "Можливі незалежні перевірки, пряме копіювання та виготовлення навчальних копій."
+    "Можливі незалежні перевірки, пряме копіювання та виготовлення навчальних копій.",
+    "Siguen siendo plausibles las verificaciones independientes, las copias directas y las copias realizadas como ejercicio."
   ],
   "Verify that the physical objects are distinct and compare systematic discrepancies with independent errors.": [
     "Убедиться, что это два разных предмета, и сопоставить систематические расхождения с независимыми ошибками.",
-    "Переконатися, що це два різні предмети, і зіставити систематичні розбіжності з незалежними помилками."
+    "Переконатися, що це два різні предмети, і зіставити систематичні розбіжності з незалежними помилками.",
+    "Verificar que se trate de objetos físicos distintos y comparar las discrepancias sistemáticas con los errores independientes."
   ],
   "Part of a record may have been copied": [
     "Часть записи могла быть скопирована",
-    "Частину запису могли скопіювати"
+    "Частину запису могли скопіювати",
+    "Parte de un registro podría haberse copiado"
   ],
   "AS159 and AS173, also AS114 and AS123": [
     "AS159 и AS173, а также AS114 и AS123",
-    "AS159 та AS173, а також AS114 та AS123"
+    "AS159 та AS173, а також AS114 та AS123",
+    "AS159 y AS173, así como AS114 y AS123"
   ],
   "Seven positions correspond in the first pair. A matching section of ten cords has been described in the second.": [
     "В первой паре совпадают семь позиций. Во второй описан совпадающий участок из десяти шнуров.",
-    "У першій парі збігаються сім позицій. У другій описано однакову ділянку з десяти шнурів."
+    "У першій парі збігаються сім позицій. У другій описано однакову ділянку з десяти шнурів.",
+    "En el primer par coinciden siete posiciones. En el segundo se ha descrito un tramo coincidente de diez cuerdas."
   ],
   "The rest of each record differs. A shared convention can resemble copying.": [
     "Остальные части записей различаются. Общие правила записи могут создать впечатление копирования.",
-    "Решта записів відрізняється. Спільні правила запису можуть створити враження копіювання."
+    "Решта записів відрізняється. Спільні правила запису можуть створити враження копіювання.",
+    "El resto de cada registro difiere. Una convención compartida puede dar la impresión de que se hizo una copia."
   ],
   "Estimate how rare the matching segment is across all offsets tested and check structural agreement outside the selected window.": [
     "Оценить редкость такого совпадения с учётом всех проверенных сдвигов и сравнить структуру за пределами выбранного участка.",
-    "Оцінити рідкісність такого збігу з урахуванням усіх перевірених зсувів і порівняти структуру за межами вибраної ділянки."
+    "Оцінити рідкісність такого збігу з урахуванням усіх перевірених зсувів і порівняти структуру за межами вибраної ділянки.",
+    "Estimar la rareza del segmento coincidente entre todos los desplazamientos ensayados y comprobar la concordancia estructural fuera del tramo seleccionado."
   ],
   "Three khipus may share one numerical passage": [
     "Один и тот же числовой фрагмент может встречаться на трёх кипу",
-    "Той самий числовий фрагмент може траплятися на трьох кіпу"
+    "Той самий числовий фрагмент може траплятися на трьох кіпу",
+    "Tres khipus podrían compartir un mismo segmento numérico"
   ],
   "UR6, UR9 and UR21 from Chachapoyas": [
     "UR6, UR9 и UR21 из Чачапояса",
-    "UR6, UR9 та UR21 із Чачапояса"
+    "UR6, UR9 та UR21 із Чачапояса",
+    "UR6, UR9 y UR21 de Chachapoyas"
   ],
   "Urton describes a similar segment and proposes a link between the records.": [
     "Уртон описывает сходный участок и предполагает связь между записями.",
-    "Уртон описує подібну ділянку й припускає зв’язок між записами."
+    "Уртон описує подібну ділянку й припускає зв’язок між записами.",
+    "Urton describe un segmento similar y propone un vínculo entre los registros."
   ],
   "The match cannot determine which record came first or who passed information to whom.": [
     "По совпадению нельзя установить, какая запись появилась первой и кто кому передавал сведения.",
-    "За збігом неможливо встановити, який запис з’явився першим і хто кому передавав відомості."
+    "За збігом неможливо встановити, який запис з’явився першим і хто кому передавав відомості.",
+    "La coincidencia no permite determinar qué registro fue anterior ni quién transmitió información a quién."
   ],
   "Verify that the objects are physically distinct. Compare order, branching and values against an independently specified null model.": [
     "Убедиться, что это разные предметы. Сравнить порядок шнуров, ветвление и значения с независимо заданной нулевой моделью.",
-    "Переконатися, що це різні предмети. Порівняти порядок шнурів, розгалуження та значення з незалежно визначеною нульовою моделлю."
+    "Переконатися, що це різні предмети. Порівняти порядок шнурів, розгалуження та значення з незалежно визначеною нульовою моделлю.",
+    "Verificar que sean objetos físicos distintos. Contrastar el orden, las ramificaciones y los valores con un modelo nulo definido de forma independiente."
   ],
   "Seven Puruchuco khipus show arithmetic correspondences across three levels": [
     "Семь кипу из Пуручуко связаны арифметическими соотношениями на трёх уровнях",
-    "Сім кіпу з Пуручуко пов’язані арифметичними співвідношеннями на трьох рівнях"
+    "Сім кіпу з Пуручуко пов’язані арифметичними співвідношеннями на трьох рівнях",
+    "Siete khipus de Puruchuco muestran correspondencias aritméticas entre tres niveles"
   ],
   "Urton and Brezine’s hierarchy": [
     "Иерархия Уртона и Брезин",
-    "Ієрархія Уртона й Брезін"
+    "Ієрархія Уртона й Брезін",
+    "Jerarquía de Urton y Brezine"
   ],
   "Some blocks aligned by position and color approximate the sums of blocks on an adjacent level.": [
     "Значения некоторых блоков, сопоставленных по позиции и цвету, близки к суммам блоков соседнего уровня.",
-    "Значення деяких блоків, зіставлених за позицією та кольором, близькі до сум блоків сусіднього рівня."
+    "Значення деяких блоків, зіставлених за позицією та кольором, близькі до сум блоків сусіднього рівня.",
+    "Algunos bloques alineados por posición y color se aproximan a las sumas de bloques de un nivel contiguo."
   ],
   "There are damaged cords, numerical discrepancies, manually chosen boundaries and inserted empty positions.": [
     "Есть повреждённые шнуры, расхождения в числах, вручную выбранные границы и вставленные пустые позиции.",
-    "Є пошкоджені шнури, розбіжності в числах, вручну вибрані межі та вставлені порожні позиції."
+    "Є пошкоджені шнури, розбіжності в числах, вручну вибрані межі та вставлені порожні позиції.",
+    "Hay cuerdas dañadas, discrepancias numéricas, límites elegidos a mano y posiciones vacías insertadas."
   ],
   "Publish every residual, distinguish empty positions from zeros and repeat the calculation with alternative annotations.": [
     "Опубликовать каждую разность, отличать пустые позиции от нулей и повторить расчёт с другими вариантами разметки.",
-    "Оприлюднити кожну різницю, розрізняти порожні позиції й нулі та повторити розрахунок з іншими варіантами розмітки."
+    "Оприлюднити кожну різницю, розрізняти порожні позиції й нулі та повторити розрахунок з іншими варіантами розмітки.",
+    "Publicar cada residuo, distinguir las posiciones vacías de los ceros y repetir el cálculo con anotaciones alternativas."
   ],
   "The Puruchuco records show reports moving up an administrative hierarchy": [
     "Записи из Пуручуко показывают, как отчёты передавали вверх по административной иерархии",
-    "Записи з Пуручуко показують, як звіти передавали вгору адміністративною ієрархією"
+    "Записи з Пуручуко показують, як звіти передавали вгору адміністративною ієрархією",
+    "Los registros de Puruchuco muestran el envío de informes hacia niveles superiores de una jerarquía administrativa"
   ],
   "One administrative interpretation of the numerical matches": [
     "Одна из административных трактовок числовых совпадений",
-    "Одне з адміністративних тлумачень числових збігів"
+    "Одне з адміністративних тлумачень числових збігів",
+    "Una interpretación administrativa de las coincidencias numéricas"
   ],
   "Smaller quantities are consistent with consolidated totals.": [
     "Меньшие величины согласуются со сводными итогами.",
-    "Менші величини узгоджуються зі зведеними підсумками."
+    "Менші величини узгоджуються зі зведеними підсумками.",
+    "Las cantidades menores son compatibles con totales consolidados."
   ],
   "Brezine and Villacorta explicitly allow the reverse process of distributing assigned quotas.": [
     "Брезин и Вильякорта прямо допускают и обратный процесс — распределение назначенных квот.",
-    "Брезін і Вільякорта прямо допускають і зворотний процес — розподіл призначених квот."
+    "Брезін і Вільякорта прямо допускають і зворотний процес — розподіл призначених квот.",
+    "Brezine y Villacorta admiten expresamente el proceso inverso de reparto de cuotas asignadas."
   ],
   "Look for independent dates, a written ledger or a traceable sequence of later corrections. Equalities alone cannot settle the issue.": [
     "Найти независимые датировки, письменную учётную книгу или прослеживаемую последовательность позднейших исправлений. Одних равенств недостаточно.",
-    "Знайти незалежні датування, письмову облікову книгу або послідовність пізніших виправлень, яку можна простежити. Самих рівностей недостатньо."
+    "Знайти незалежні датування, письмову облікову книгу або послідовність пізніших виправлень, яку можна простежити. Самих рівностей недостатньо.",
+    "Buscar fechas obtenidas de forma independiente, un libro de cuentas escrito o una secuencia rastreable de correcciones posteriores. Las igualdades por sí solas no resuelven la cuestión."
   ],
   "The Puruchuco levels reflect the allocation of quotas from the top down": [
     "Уровни записей в Пуручуко отражают распределение квот сверху вниз",
-    "Рівні записів у Пуручуко відображають розподіл квот згори вниз"
+    "Рівні записів у Пуручуко відображають розподіл квот згори вниз",
+    "Los niveles de Puruchuco reflejan la asignación de cuotas de arriba hacia abajo"
   ],
   "An alternative to consolidating reports": [
     "Альтернатива гипотезе о сведении отчётов",
-    "Альтернатива гіпотезі про зведення звітів"
+    "Альтернатива гіпотезі про зведення звітів",
+    "Alternativa a la consolidación de informes"
   ],
   "A total could have been divided among territorial units.": [
     "Общий объём могли распределить между территориями.",
-    "Загальний обсяг могли розподілити між територіями."
+    "Загальний обсяг могли розподілити між територіями.",
+    "Un total pudo haberse repartido entre unidades territoriales."
   ],
   "The same arithmetic describes both division into shares and addition. Even round numbers leave the direction open.": [
     "И деление на доли, и сложение описываются одним равенством. Даже круглые числа не указывают направление расчёта.",
-    "І поділ на частки, і додавання описуються однією рівністю. Навіть круглі числа не вказують напрямку розрахунку."
+    "І поділ на частки, і додавання описуються однією рівністю. Навіть круглі числа не вказують напрямку розрахунку.",
+    "La misma aritmética describe tanto el reparto en partes como la suma. Ni siquiera los números redondos aclaran el sentido del proceso."
   ],
   "Compare the rules for distributing remainders with those in independently documented quota systems.": [
     "Сравнить правила распределения остатков с правилами из независимо документированных систем квот.",
-    "Порівняти правила розподілу залишків із правилами з незалежно задокументованих систем квот."
+    "Порівняти правила розподілу залишків із правилами з незалежно задокументованих систем квот.",
+    "Comparar las reglas de distribución de los remanentes con las de sistemas de cuotas documentados de forma independiente."
   ],
   "Two objects with different structures may regroup the same quantities": [
     "На двух предметах разного строения одни и те же количества могут быть сгруппированы по-разному",
-    "На двох предметах різної будови ті самі кількості можуть бути згруповані по-різному"
+    "На двох предметах різної будови ті самі кількості можуть бути згруповані по-різному",
+    "Dos objetos de estructura distinta podrían reagrupar las mismas cantidades"
   ],
   "KH0082 and KH0083 from the Lluta Valley": [
     "KH0082 и KH0083 из долины Льюта",
-    "KH0082 та KH0083 з долини Льюта"
+    "KH0082 та KH0083 з долини Льюта",
+    "KH0082 y KH0083 del valle de Lluta"
   ],
   "Thompson proposes a correspondence between 1,830 cords on the first object and 540 on the second, grouped differently.": [
     "Томпсон предполагает соответствие между 1 830 шнурами первого кипу и 540 шнурами второго при разной группировке.",
-    "Томпсон припускає відповідність між 1 830 шнурами першого кіпу й 540 шнурами другого за різного групування."
+    "Томпсон припускає відповідність між 1 830 шнурами першого кіпу й 540 шнурами другого за різного групування.",
+    "Thompson propone una correspondencia entre 1830 cuerdas del primer objeto y 540 del segundo, agrupadas de otra manera."
   ],
   "The comparison omits part of the second object. Matches are approximate, and the AS70 and UR35 descriptions of KH0083 disagree.": [
     "Часть второго кипу в сравнение не вошла. Совпадения приблизительны, а описания KH0083 под номерами AS70 и UR35 расходятся.",
-    "Частину другого кіпу в порівнянні не враховано. Збіги приблизні, а описи KH0083 під номерами AS70 та UR35 різняться."
+    "Частину другого кіпу в порівнянні не враховано. Збіги приблизні, а описи KH0083 під номерами AS70 та UR35 різняться.",
+    "La comparación omite parte del segundo objeto. Las coincidencias son aproximadas y las descripciones AS70 y UR35 de KH0083 difieren."
   ],
   "Derive the transformation rules from a subset of blocks and test the remaining blocks separately under both descriptions.": [
     "Вывести правила преобразования на части блоков. Проверить их на остальных блоках отдельно для каждого описания.",
-    "Вивести правила перетворення на частині блоків. Перевірити їх на решті блоків окремо для кожного опису."
+    "Вивести правила перетворення на частині блоків. Перевірити їх на решті блоків окремо для кожного опису.",
+    "Deducir las reglas de transformación a partir de un subconjunto de bloques y comprobar por separado los bloques restantes con ambas descripciones."
   ],
   "Knots below the first units position may be excluded from numerical totals": [
     "Узлы ниже первой позиции единиц могут не входить в числовые итоги",
-    "Вузли нижче першої позиції одиниць можуть не входити до числових підсумків"
+    "Вузли нижче першої позиції одиниць можуть не входити до числових підсумків",
+    "Los nudos situados por debajo de la primera posición de las unidades podrían excluirse de los totales numéricos"
   ],
   "The pair KH0082 and KH0083 only": [
     "Только пара KH0082 и KH0083",
-    "Лише пара KH0082 та KH0083"
+    "Лише пара KH0082 та KH0083",
+    "Solo el par KH0082 y KH0083"
   ],
   "Thompson discusses this convention as a way to reconcile the two records.": [
     "Томпсон рассматривает это правило как способ согласовать две записи.",
-    "Томпсон розглядає це правило як спосіб узгодити два записи."
+    "Томпсон розглядає це правило як спосіб узгодити два записи.",
+    "Thompson examina esta convención como una forma de conciliar los dos registros."
   ],
   "The same pair inspired the rule. Excluded knots might encode an additional quantity.": [
     "Правило возникло при изучении этой же пары. Исключённые узлы могут обозначать дополнительное количество.",
-    "Правило виникло під час вивчення цієї ж пари. Вилучені вузли можуть позначати додаткову кількість."
+    "Правило виникло під час вивчення цієї ж пари. Вилучені вузли можуть позначати додаткову кількість.",
+    "La regla surgió del mismo par. Los nudos excluidos podrían codificar una cantidad adicional."
   ],
   "Specify both readings in advance and compare their predictions on another independently linked set of objects.": [
     "Заранее задать оба способа чтения и сравнить их прогнозы на другом наборе предметов, связь между которыми установлена независимо.",
-    "Заздалегідь визначити обидва способи читання й порівняти їхні прогнози на іншому наборі предметів, зв’язок між якими встановлено незалежно."
+    "Заздалегідь визначити обидва способи читання й порівняти їхні прогнози на іншому наборі предметів, зв’язок між якими встановлено незалежно.",
+    "Especificar ambas lecturas de antemano y comparar sus predicciones en otro conjunto de objetos vinculados por pruebas independientes."
   ],
   "Arithmetic relations can help reunite two fragments": [
     "Арифметические соотношения могут помочь соединить два фрагмента кипу",
-    "Арифметичні співвідношення можуть допомогти з’єднати два фрагменти кіпу"
+    "Арифметичні співвідношення можуть допомогти з’єднати два фрагменти кіпу",
+    "Las relaciones aritméticas pueden ayudar a reunir dos fragmentos"
   ],
   "One published case from Medrano and Khosla": [
     "Один случай из публикации Медрано и Хослы",
-    "Один випадок із публікації Медрано й Хосли"
+    "Один випадок із публікації Медрано й Хосли",
+    "Un caso publicado por Medrano y Khosla"
   ],
   "The authors report reconstructing a record from separated parts.": [
     "Авторы сообщают, что восстановили запись из разрозненных частей.",
-    "Автори повідомляють, що відновили запис із розрізнених частин."
+    "Автори повідомляють, що відновили запис із розрізнених частин.",
+    "Los autores afirman haber reconstruido un registro a partir de partes separadas."
   ],
   "A plausible numerical join alone cannot establish a physical match for a new candidate.": [
     "Для новой пары фрагментов правдоподобного совпадения чисел недостаточно, чтобы доказать, что части составляли одно целое.",
-    "Для нової пари фрагментів правдоподібного збігу чисел недостатньо, щоб довести, що частини становили єдине ціле."
+    "Для нової пари фрагментів правдоподібного збігу чисел недостатньо, щоб довести, що частини становили єдине ціле.",
+    "Una unión numérica plausible por sí sola no demuestra que dos nuevos fragmentos encajen físicamente."
   ],
   "Split known complete records in a blind test and measure how often the method joins fragments to similar but unrelated objects.": [
     "В слепом тесте разделить заведомо полные записи и измерить, как часто метод соединяет фрагменты с похожими, но не связанными с ними предметами.",
-    "У сліпому тесті розділити завідомо повні записи й виміряти, як часто метод поєднує фрагменти зі схожими, але не пов’язаними з ними предметами."
+    "У сліпому тесті розділити завідомо повні записи й виміряти, як часто метод поєднує фрагменти зі схожими, але не пов’язаними з ними предметами.",
+    "Dividir registros completos conocidos en una prueba a ciegas y medir con qué frecuencia el método une fragmentos con objetos similares pero sin relación."
   ],
   "Storehouse records referred to specific crops": [
     "В записях со склада речь шла о конкретных сельскохозяйственных культурах",
-    "У складських записах ішлося про конкретні сільськогосподарські культури"
+    "У складських записах ішлося про конкретні сільськогосподарські культури",
+    "Los registros de los depósitos se referían a cultivos específicos"
   ],
   "The 34 Inkawasi finds in the first publication": [
     "34 находки из Инкауаси в первой публикации",
-    "34 знахідки з Інкауасі в першій публікації"
+    "34 знахідки з Інкауасі в першій публікації",
+    "Los 34 hallazgos de Inkawasi de la primera publicación"
   ],
   "Some khipus were found alongside chili peppers, peanuts and beans.": [
     "Некоторые кипу нашли рядом с перцем чили, арахисом и фасолью.",
-    "Деякі кіпу знайшли поряд із перцем чилі, арахісом і квасолею."
+    "Деякі кіпу знайшли поряд із перцем чилі, арахісом і квасолею.",
+    "Algunos khipus se hallaron junto a ajíes, maní y frijoles."
   ],
   "Proximity in a storehouse cannot identify the commodity recorded on any particular cord.": [
     "По соседству на складе нельзя определить, какой продукт учитывали на конкретном шнуре.",
-    "За сусідством на складі неможливо визначити, який продукт обліковували на конкретному шнурі."
+    "За сусідством на складі неможливо визначити, який продукт обліковували на конкретному шнурі.",
+    "La cercanía en un depósito no permite identificar qué producto se registró en una cuerda concreta."
   ],
   "Look for consistent differences between rooms with known crop remains and comparable preservation.": [
     "Искать устойчивые различия между помещениями с известными остатками разных культур и сходной сохранностью находок.",
-    "Шукати сталі відмінності між приміщеннями з відомими рештками різних культур і подібною збереженістю знахідок."
+    "Шукати сталі відмінності між приміщеннями з відомими рештками різних культур і подібною збереженістю знахідок.",
+    "Buscar diferencias sistemáticas entre recintos con restos de cultivos identificados y un estado de conservación comparable."
   ],
   "Inkawasi used standardized units to account for stocks": [
     "В Инкауаси запасы учитывали в стандартных единицах",
-    "В Інкауасі запаси обліковували в стандартних одиницях"
+    "В Інкауасі запаси обліковували в стандартних одиницях",
+    "En Inkawasi se usaban unidades estandarizadas para contabilizar las existencias"
   ],
   "Inkawasi storehouse records": [
     "Складские записи из Инкауаси",
-    "Складські записи з Інкауасі"
+    "Складські записи з Інкауасі",
+    "Registros de los depósitos de Inkawasi"
   ],
   "The authors describe potential recurring units and similar numerical records on physically paired khipus.": [
     "Авторы описывают возможные повторяющиеся единицы и сходные числовые записи на кипу, физически соединённых попарно.",
-    "Автори описують можливі повторювані одиниці й подібні числові записи на кіпу, фізично з’єднаних попарно."
+    "Автори описують можливі повторювані одиниці й подібні числові записи на кіпу, фізично з’єднаних попарно.",
+    "Los autores describen posibles unidades recurrentes y registros numéricos similares en khipus emparejados físicamente."
   ],
   "Standard packaging or a common deduction rate could also produce repetition.": [
     "Повторы также могли возникнуть из-за стандартной тары или единой нормы отчислений.",
-    "Повтори також могли виникнути через стандартну тару або єдину норму відрахувань."
+    "Повтори також могли виникнути через стандартну тару або єдину норму відрахувань.",
+    "Los envases estandarizados o una tasa de deducción común también podrían generar repeticiones."
   ],
   "Compare with independent measures of capacity and examine the distribution for each crop.": [
     "Сравнить с независимо установленными мерами вместимости и изучить распределение значений для каждой культуры.",
-    "Порівняти з незалежно встановленими мірами місткості й дослідити розподіл значень для кожної культури."
+    "Порівняти з незалежно встановленими мірами місткості й дослідити розподіл значень для кожної культури.",
+    "Comparar con medidas de capacidad obtenidas de forma independiente y examinar la distribución para cada cultivo."
   ],
   "A recurring subtraction uses the fixed number 15": [
     "В нескольких записях вычитают одно и то же число 15",
-    "У кількох записах віднімають те саме число 15"
+    "У кількох записах віднімають те саме число 15",
+    "En una resta recurrente se usa el número fijo 15"
   ],
   "UR267A and UR267B from Inkawasi": [
     "UR267A и UR267B из Инкауаси",
-    "UR267A та UR267B з Інкауасі"
+    "UR267A та UR267B з Інкауасі",
+    "UR267A y UR267B de Inkawasi"
   ],
   "Repeated triples include 206 − 15 = 191 at positions 11–13 on UR267A.": [
     "Среди повторяющихся троек есть 206 − 15 = 191 на позициях 11–13 кипу UR267A.",
-    "Серед повторюваних трійок є 206 − 15 = 191 на позиціях 11–13 кіпу UR267A."
+    "Серед повторюваних трійок є 206 − 15 = 191 на позиціях 11–13 кіпу UR267A.",
+    "Entre las ternas repetidas figura 206 − 15 = 191 en las posiciones 11–13 de UR267A."
   ],
   "The terms change order in neighboring records. The purpose of the operation remains unknown.": [
     "В соседних записях порядок чисел меняется. Цель операции неизвестна.",
-    "У сусідніх записах порядок чисел змінюється. Мета операції невідома."
+    "У сусідніх записах порядок чисел змінюється. Мета операції невідома.",
+    "El orden de los términos cambia en los registros vecinos. Se desconoce la finalidad de la operación."
   ],
   "Test both orientations across the full sample and report every triple that breaks the rule.": [
     "Проверить оба направления чтения на всей выборке и привести каждую тройку, нарушающую правило.",
-    "Перевірити обидва напрямки читання на всій вибірці й навести кожну трійку, яка порушує правило."
+    "Перевірити обидва напрямки читання на всій вибірці й навести кожну трійку, яка порушує правило.",
+    "Probar ambas orientaciones en toda la muestra e informar de cada terna que incumpla la regla."
   ],
   "The regular deduction supported storehouse staff": [
     "Регулярные отчисления шли на содержание работников склада",
-    "Регулярні відрахування йшли на утримання працівників складу"
+    "Регулярні відрахування йшли на утримання працівників складу",
+    "La deducción periódica servía para mantener al personal de los depósitos"
   ],
   "The tax-in-kind hypothesis at Inkawasi": [
     "Гипотеза о натуральном налоге в Инкауаси",
-    "Гіпотеза про натуральний податок в Інкауасі"
+    "Гіпотеза про натуральний податок в Інкауасі",
+    "Hipótesis del tributo en especie en Inkawasi"
   ],
   "Urton and Chu suggest that running a complex storage system could explain the recurring deductions.": [
     "Уртон и Чу предполагают, что повторяющиеся отчисления могли покрывать расходы на работу сложной системы складов.",
-    "Уртон і Чу припускають, що повторювані відрахування могли покривати витрати на роботу складної системи складів."
+    "Уртон і Чу припускають, що повторювані відрахування могли покривати витрати на роботу складної системи складів.",
+    "Urton y Chu sugieren que el funcionamiento de un sistema complejo de almacenamiento podría explicar las deducciones recurrentes."
   ],
   "A seed reserve is also plausible. The numbers do not name the recipient.": [
     "Возможен и запас семян для посева. По числам нельзя установить получателя.",
-    "Можливий і запас насіння для посіву. За числами неможливо встановити одержувача."
+    "Можливий і запас насіння для посіву. За числами неможливо встановити одержувача.",
+    "También es plausible una reserva de semillas. Los números no identifican al destinatario."
   ],
   "Compare deductions with independently documented staff rations and seasonal patterns of deliveries.": [
     "Сопоставить отчисления с независимо документированными нормами питания работников и сезонностью поставок.",
-    "Зіставити відрахування з незалежно задокументованими нормами харчування працівників і сезонністю постачання."
+    "Зіставити відрахування з незалежно задокументованими нормами харчування працівників і сезонністю постачання.",
+    "Comparar las deducciones con las raciones del personal documentadas de forma independiente y los patrones estacionales de las entregas."
   ],
   "The fixed deduction set aside seed for planting": [
     "На семена откладывали фиксированное количество из запасов",
-    "На насіння відкладали фіксовану кількість із запасів"
+    "На насіння відкладали фіксовану кількість із запасів",
+    "La deducción fija reservaba semillas para la siembra"
   ],
   "An alternative interpretation at Inkawasi": [
     "Другая трактовка находок из Инкауаси",
-    "Інше тлумачення знахідок з Інкауасі"
+    "Інше тлумачення знахідок з Інкауасі",
+    "Otra interpretación para Inkawasi"
   ],
   "The literature discusses deductions for seed.": [
     "В литературе обсуждается отчисление семян на посев.",
-    "У літературі обговорюють відрахування насіння на посів."
+    "У літературі обговорюють відрахування насіння на посів.",
+    "La bibliografía aborda las deducciones destinadas a semillas."
   ],
   "The evidence is insufficient to link a single number to both crop type and area planted.": [
     "Недостаточно данных, чтобы связать одно число и с видом культуры, и с площадью посева.",
-    "Даних замало, щоб пов’язати одне число і з видом культури, і з площею посіву."
+    "Даних замало, щоб пов’язати одне число і з видом культури, і з площею посіву.",
+    "Las pruebas no bastan para vincular un mismo número tanto al tipo de cultivo como a la superficie sembrada."
   ],
   "Test whether crop type and the planting cycle predict the deduction when other conditions are held constant.": [
     "Проверить, позволяют ли вид культуры и цикл посевных работ предсказать размер отчисления при прочих равных условиях.",
-    "Перевірити, чи дають змогу вид культури й цикл посівних робіт передбачити розмір відрахування за інших однакових умов."
+    "Перевірити, чи дають змогу вид культури й цикл посівних робіт передбачити розмір відрахування за інших однакових умов.",
+    "Comprobar si el tipo de cultivo y el ciclo de siembra predicen la deducción cuando las demás condiciones se mantienen constantes."
   ],
   "Six Santa Valley khipus are linked to the 1670 census": [
     "Шесть кипу из долины Санта связаны с переписью 1670 года",
-    "Шість кіпу з долини Санта пов’язані з переписом 1670 року"
+    "Шість кіпу з долини Санта пов’язані з переписом 1670 року",
+    "Seis khipus del valle del Santa están vinculados al censo de 1670"
   ],
   "San Pedro de Corongo": [
     "Сан-Педро-де-Коронго",
-    "Сан-Педро-де-Коронго"
+    "Сан-Педро-де-Коронго",
+    "San Pedro de Corongo"
   ],
   "The census lists 132 taxpayers and six ayllus. The six objects contain 133 groups of six cords.": [
     "В переписи указаны 132 налогоплательщика и шесть общин айлью. На шести кипу насчитали 133 группы по шесть шнуров.",
-    "У переписі зазначено 132 платників податків і шість громад айлью. На шести кіпу нарахували 133 групи по шість шнурів."
+    "У переписі зазначено 132 платників податків і шість громад айлью. На шести кіпу нарахували 133 групи по шість шнурів.",
+    "El censo enumera 132 tributarios y seis ayllus. Los seis objetos contienen 133 grupos de seis cuerdas."
   ],
   "The counts differ by one. FitzPatrick proposed another grouping. Recounting a single transcription provides no independent confirmation.": [
     "Числа расходятся на единицу. Фицпатрик предложил другую группировку. Повторный подсчёт по одному описанию не даёт независимого подтверждения.",
-    "Числа різняться на одиницю. Фіцпатрік запропонував інше групування. Повторний підрахунок за одним описом не дає незалежного підтвердження."
+    "Числа різняться на одиницю. Фіцпатрік запропонував інше групування. Повторний підрахунок за одним описом не дає незалежного підтвердження.",
+    "Los conteos difieren en una unidad. FitzPatrick propuso otra agrupación. Repetir el conteo de una misma transcripción no aporta una confirmación independiente."
   ],
   "Compare all available alternative censuses from the region and specify penalties for omissions and rearrangements in advance.": [
     "Сравнить со всеми другими доступными переписями региона, заранее определив штрафы за пропуски и перестановки.",
-    "Порівняти з усіма іншими доступними переписами регіону, заздалегідь визначивши штрафи за пропуски й перестановки."
+    "Порівняти з усіма іншими доступними переписами регіону, заздалегідь визначивши штрафи за пропуски й перестановки.",
+    "Comparar todos los demás censos disponibles de la región y fijar de antemano las penalizaciones por omisiones y cambios de orden."
   ],
   "Part of UR6 represents a two-year calendar": [
     "На части кипу UR6 записан календарь на два года",
-    "На частині кіпу UR6 записано календар на два роки"
+    "На частині кіпу UR6 записано календар на два роки",
+    "Una parte de UR6 representa un calendario de dos años"
   ],
   "Laguna de los Cóndores, UR006 or KH0242": [
     "Лагуна-де-лос-Кондорес, UR006 или KH0242",
-    "Лагуна-де-лос-Кондорес, UR006 або KH0242"
+    "Лагуна-де-лос-Кондорес, UR006 або KH0242",
+    "Laguna de los Cóndores, UR006 o KH0242"
   ],
   "Urton identifies 730 of 762 pendants in 24 pairs of groups, consistent with two years of 365 days.": [
     "Уртон объединяет 730 из 762 подвесных шнуров в 24 пары групп. Это согласуется с двумя годами по 365 дней.",
-    "Уртон об’єднує 730 із 762 підвісних шнурів у 24 пари груп. Це узгоджується з двома роками по 365 днів."
+    "Уртон об’єднує 730 із 762 підвісних шнурів у 24 пари груп. Це узгоджується з двома роками по 365 днів.",
+    "Urton identifica 730 de las 762 cuerdas colgantes en 24 pares de grupos, lo que concuerda con dos años de 365 días."
   ],
   "The count depends on how loops are classified. Twenty-four synodic months alone do not span 730 days.": [
     "Результат зависит от того, как классифицировать петли. Двадцать четыре синодических месяца сами по себе не составляют 730 дней.",
-    "Результат залежить від того, як класифікувати петлі. Двадцять чотири синодичні місяці самі собою не становлять 730 днів."
+    "Результат залежить від того, як класифікувати петлі. Двадцять чотири синодичні місяці самі собою не становлять 730 днів.",
+    "El conteo depende de cómo se clasifiquen los bucles. Veinticuatro meses sinódicos por sí solos no abarcan 730 días."
   ],
   "Map the loops and account for the unused positions before comparing alternative calendars.": [
     "Составить схему петель и объяснить пропущенные позиции, прежде чем сравнивать разные варианты календаря.",
-    "Скласти схему петель і пояснити пропущені позиції, перш ніж порівнювати різні варіанти календаря."
+    "Скласти схему петель і пояснити пропущені позиції, перш ніж порівнювати різні варіанти календаря.",
+    "Localizar los bucles y dar cuenta de las posiciones no utilizadas antes de comparar calendarios alternativos."
   ],
   "The same object records people who owed tribute": [
     "На том же кипу записаны люди, обязанные платить дань",
-    "На тому самому кіпу записано людей, зобов’язаних сплачувати данину"
+    "На тому самому кіпу записано людей, зобов’язаних сплачувати данину",
+    "El mismo objeto registra a personas que debían tributar"
   ],
   "UR6 from the Chachapoyas burial complex": [
     "UR6 из погребального комплекса Чачапояса",
-    "UR6 з поховального комплексу Чачапояса"
+    "UR6 з поховального комплексу Чачапояса",
+    "UR6 del complejo funerario de Chachapoyas"
   ],
   "Urton combined calendar and population readings in his analysis of the burial archive.": [
     "В анализе погребального архива Уртон объединил календарную трактовку с учётом населения.",
-    "В аналізі поховального архіву Уртон поєднав календарне тлумачення з обліком населення."
+    "В аналізі поховального архіву Уртон поєднав календарне тлумачення з обліком населення.",
+    "Urton combinó lecturas del calendario y de la población en su análisis del archivo funerario."
   ],
   "Accepting the calendar interpretation would still leave individual identities unverified.": [
     "Даже если принять календарную трактовку, личности отдельных людей останутся неподтверждёнными.",
-    "Навіть якщо прийняти календарне тлумачення, особи окремих людей залишаться непідтвердженими."
+    "Навіть якщо прийняти календарне тлумачення, особи окремих людей залишаться непідтвердженими.",
+    "Aunque se aceptara la interpretación calendárica, las identidades individuales seguirían sin comprobarse."
   ],
   "Test the population model separately against independent settlement evidence and plausible levels of tribute obligations.": [
     "Отдельно проверить модель учёта населения по независимым данным о поселениях и правдоподобным размерам дани.",
-    "Окремо перевірити модель обліку населення за незалежними даними про поселення та правдоподібними розмірами данини."
+    "Окремо перевірити модель обліку населення за незалежними даними про поселення та правдоподібними розмірами данини.",
+    "Evaluar por separado el modelo de población con datos independientes sobre los asentamientos y niveles plausibles de obligaciones tributarias."
   ],
   "The hierarchy of ritual ceque lines reflects a calendar sequence recorded on a khipu": [
     "Иерархия ритуальных линий секе отражает записанную на кипу календарную последовательность",
-    "Ієрархія ритуальних ліній секе відображає записану на кіпу календарну послідовність"
+    "Ієрархія ритуальних ліній секе відображає записану на кіпу календарну послідовність",
+    "La jerarquía de las líneas rituales llamadas ceques refleja una secuencia calendárica registrada en un khipu"
   ],
   "Zuidema’s reconstruction of Cusco": [
     "Реконструкция Куско по Зёйдеме",
-    "Реконструкція Куско за Зейдемою"
+    "Реконструкція Куско за Зейдемою",
+    "Reconstrucción de Cusco propuesta por Zuidema"
   ],
   "The account transmitted through Polo and Cobo describes 41 lines and 328 shrines. Zuidema proposes a correspondence with a sequence of days.": [
     "В сообщении, переданном Поло и Кобо, описаны 41 линия и 328 святилищ. Зёйдема связывает их с последовательностью дней.",
-    "У повідомленні, переданому Поло й Кобо, описано 41 лінію та 328 святилищ. Зейдема пов’язує їх із послідовністю днів."
+    "У повідомленні, переданому Поло й Кобо, описано 41 лінію та 328 святилищ. Зейдема пов’язує їх із послідовністю днів.",
+    "El relato transmitido por Polo y Cobo describe 41 líneas y 328 santuarios. Zuidema propone una correspondencia con una secuencia de días."
   ],
   "The original khipu is missing. Several calendar schemes could fit the ritual geography.": [
     "Исходное кипу утрачено. Расположению ритуальных мест могут соответствовать разные календари.",
-    "Первісне кіпу втрачено. Розташуванню ритуальних місць можуть відповідати різні календарі."
+    "Первісне кіпу втрачено. Розташуванню ритуальних місць можуть відповідати різні календарі.",
+    "El khipu original no se conserva. Varios esquemas calendáricos podrían ajustarse a la geografía ritual."
   ],
   "Compare independently dated festivals against permutations that preserve the geometry and number of lines.": [
     "Сопоставить независимо установленные даты праздников с перестановками, сохраняющими геометрию и число линий.",
-    "Зіставити незалежно встановлені дати свят із перестановками, що зберігають геометрію й кількість ліній."
+    "Зіставити незалежно встановлені дати свят із перестановками, що зберігають геометрію й кількість ліній.",
+    "Contrastar festividades fechadas de forma independiente con permutaciones que conserven la geometría y la cantidad de líneas."
   ],
   "AS84 may reconcile solar and lunar cycles": [
     "В AS84 могут быть согласованы солнечные и лунные циклы",
-    "В AS84 можуть бути узгоджені сонячні та місячні цикли"
+    "В AS84 можуть бути узгоджені сонячні та місячні цикли",
+    "AS84 podría conciliar los ciclos solares y lunares"
   ],
   "Juliana Martins’s exploratory reconstruction": [
     "Предварительная реконструкция Жулианы Мартинс",
-    "Попередня реконструкція Жуліани Мартінс"
+    "Попередня реконструкція Жуліани Мартінс",
+    "Reconstrucción exploratoria de Juliana Martins"
   ],
   "With the chosen grouping, 62 periods of 29.5 days approximate five solar years.": [
     "При выбранной группировке 62 периода по 29,5 дня дают примерно пять солнечных лет.",
-    "За вибраного групування 62 періоди по 29,5 дня дають приблизно п’ять сонячних років."
+    "За вибраного групування 62 періоди по 29,5 дня дають приблизно п’ять сонячних років.",
+    "Con la agrupación elegida, 62 períodos de 29,5 días equivalen aproximadamente a cinco años solares."
   ],
   "The analyst selected the order and grouping. The findspot is unknown, and other approximations are possible.": [
     "Порядок и группировку выбрала исследовательница. Место находки неизвестно. Возможны другие приближения.",
-    "Порядок і групування вибрала дослідниця. Місце знахідки невідоме. Можливі інші наближення."
+    "Порядок і групування вибрала дослідниця. Місце знахідки невідоме. Можливі інші наближення.",
+    "La analista eligió el orden y la agrupación. Se desconoce el lugar del hallazgo y son posibles otras aproximaciones."
   ],
   "Repeat the entire search over groupings on shuffled copies and check for independent lunar phase markers.": [
     "Повторить весь поиск группировок на копиях с перемешанными данными и проверить наличие независимых указателей фаз Луны.",
-    "Повторити весь пошук групувань на копіях із перемішаними даними й перевірити наявність незалежних позначок фаз Місяця."
+    "Повторити весь пошук групувань на копіях із перемішаними даними й перевірити наявність незалежних позначок фаз Місяця.",
+    "Repetir la búsqueda completa de agrupaciones en copias reordenadas al azar y buscar indicadores independientes de las fases lunares."
   ],
   "Leading digits reliably distinguish narrative khipus from accounting records": [
     "По первым цифрам можно надёжно отличить повествовательные кипу от учётных",
-    "За першими цифрами можна надійно відрізнити оповідні кіпу від облікових"
+    "За першими цифрами можна надійно відрізнити оповідні кіпу від облікових",
+    "Las primeras cifras permiten distinguir con fiabilidad los khipus narrativos de los registros contables"
   ],
   "KFG’s comparison with Benford’s law": [
     "Сравнение с законом Бенфорда в KFG",
-    "Порівняння із законом Бенфорда в KFG"
+    "Порівняння із законом Бенфорда в KFG",
+    "Comparación de KFG con la ley de Benford"
   ],
   "KFG compares the distribution of leading digits with the number of sums found.": [
     "В KFG распределение первых цифр сопоставляют с количеством найденных сумм.",
-    "У KFG розподіл перших цифр зіставляють із кількістю знайдених сум."
+    "У KFG розподіл перших цифр зіставляють із кількістю знайдених сум.",
+    "KFG compara la distribución de las primeras cifras con la cantidad de sumas encontradas."
   ],
   "Even Locke’s verified arithmetic example can fit Benford’s law poorly. Small samples and fixed quotas distort digit frequencies.": [
     "Даже проверенный арифметический пример Локка может плохо согласовываться с законом Бенфорда. Малые выборки и фиксированные квоты искажают частоты цифр.",
-    "Навіть перевірений арифметичний приклад Локка може погано узгоджуватися із законом Бенфорда. Малі вибірки й фіксовані квоти спотворюють частоти цифр."
+    "Навіть перевірений арифметичний приклад Локка може погано узгоджуватися із законом Бенфорда. Малі вибірки й фіксовані квоти спотворюють частоти цифр.",
+    "Incluso el ejemplo aritmético verificado de Locke puede ajustarse mal a la ley de Benford. Las muestras pequeñas y las cuotas fijas distorsionan las frecuencias de las cifras."
   ],
   "First test records classified independently and matched for sample size and range of values.": [
     "Сначала проверить независимо классифицированные записи со сходным числом наблюдений и диапазоном значений.",
-    "Спершу перевірити незалежно класифіковані записи з подібною кількістю спостережень і діапазоном значень."
+    "Спершу перевірити незалежно класифіковані записи з подібною кількістю спостережень і діапазоном значень.",
+    "Probar primero con registros clasificados de forma independiente y emparejados por tamaño de la muestra e intervalo de valores."
   ],
   "Matching catalogue entries always represent distinct physical objects": [
     "Совпадающие записи в каталогах всегда описывают разные физические предметы",
-    "Записи в каталогах, що збігаються, завжди описують різні фізичні предмети"
+    "Записи в каталогах, що збігаються, завжди описують різні фізичні предмети",
+    "Las entradas coincidentes de los catálogos siempre representan objetos físicos distintos"
   ],
   "Combining digital catalogues": [
     "Объединение цифровых каталогов",
-    "Об’єднання цифрових каталогів"
+    "Об’єднання цифрових каталогів",
+    "Integración de catálogos digitales"
   ],
   "Two records can have different identifiers and measurements.": [
     "У двух записей могут различаться идентификаторы и результаты измерений.",
-    "У двох записів можуть відрізнятися ідентифікатори та результати вимірювань."
+    "У двох записів можуть відрізнятися ідентифікатори та результати вимірювань.",
+    "Dos registros pueden tener identificadores y medidas diferentes."
   ],
   "KFG has identified and removed multiple descriptions of the same objects.": [
     "В KFG выявили и удалили повторные описания одних и тех же предметов.",
-    "У KFG виявили й вилучили повторні описи тих самих предметів."
+    "У KFG виявили й вилучили повторні описи тих самих предметів.",
+    "KFG ha identificado y eliminado descripciones duplicadas de los mismos objetos."
   ],
   "Check museum numbers, former owners, images and aliases before counting independent cases.": [
     "Сверить музейные номера, прежних владельцев, изображения и другие названия, прежде чем считать наблюдения независимыми.",
-    "Звірити музейні номери, колишніх власників, зображення й інші назви, перш ніж вважати спостереження незалежними."
+    "Звірити музейні номери, колишніх власників, зображення й інші назви, перш ніж вважати спостереження незалежними.",
+    "Comprobar los números de inventario, los antiguos propietarios, las imágenes y los nombres alternativos antes de contar casos independientes."
   ],
   "Aligning short passages can identify possible pairs across museums": [
     "Сопоставление коротких фрагментов помогает находить возможные пары кипу в разных музеях",
-    "Зіставлення коротких фрагментів допомагає знаходити можливі пари кіпу в різних музеях"
+    "Зіставлення коротких фрагментів допомагає знаходити можливі пари кіпу в різних музеях",
+    "La alineación de tramos cortos puede identificar posibles pares de khipus de distintos museos"
   ],
   "Contreras’s December 2026 preprint": [
     "Препринт Контрерас за декабрь 2026 года",
-    "Препринт Контрерас за грудень 2026 року"
+    "Препринт Контрерас за грудень 2026 року",
+    "Prepublicación de Contreras de diciembre de 2026"
   ],
   "Among 9,114 selected pairs, the author reports 18 matches in 12 families, including a known Lima–Gothenburg pair.": [
     "По данным Контрерас, среди 9 114 отобранных пар нашлось 18 совпадений в 12 семействах, включая известную пару из Лимы и Гётеборга.",
-    "За даними авторки, серед 9 114 відібраних пар виявлено 18 збігів у 12 родинах, зокрема відому пару з Ліми й Гетеборга."
+    "За даними авторки, серед 9 114 відібраних пар виявлено 18 збігів у 12 родинах, зокрема відому пару з Ліми й Гетеборга.",
+    "Entre 9114 pares seleccionados, el autor informa de 18 coincidencias en 12 familias, incluido un par conocido de Lima y Gotemburgo."
   ],
   "The threshold, sample selection and null model affect the result. Curators still need to verify the proposed new links.": [
     "Результат зависит от порога, отбора образцов и нулевой модели. Новые связи ещё предстоит проверить хранителям коллекций.",
-    "Результат залежить від порога, добору зразків і нульової моделі. Нові зв’язки ще мають перевірити хранителі колекцій."
+    "Результат залежить від порога, добору зразків і нульової моделі. Нові зв’язки ще мають перевірити хранителі колекцій.",
+    "El umbral, la selección de la muestra y el modelo nulo afectan el resultado. Los curadores aún deben verificar los nuevos vínculos propuestos."
   ],
   "Repeat the full selection process with other transcriptions, flagging known pairs and multiple descriptions of the same object.": [
     "Повторить весь отбор с другими транскрипциями, отмечая известные пары и повторные описания одного предмета.",
-    "Повторити весь добір з іншими транскрипціями, позначаючи відомі пари та повторні описи одного предмета."
+    "Повторити весь добір з іншими транскрипціями, позначаючи відомі пари та повторні описи одного предмета.",
+    "Repetir todo el proceso de selección con otras transcripciones, señalando los pares conocidos y las descripciones múltiples de un mismo objeto."
   ],
   "The higher frequency of zeros on dark brown cords must carry meaning": [
     "Более частые нули на тёмно-коричневых шнурах обязательно что-то означают",
-    "Частіші нулі на темно-коричневих шнурах обов’язково щось означають"
+    "Частіші нулі на темно-коричневих шнурах обов’язково щось означають",
+    "La mayor frecuencia de ceros en las cuerdas de color marrón oscuro necesariamente tiene un significado"
   ],
   "Contreras’s analysis of individual pendants in a preprint": [
     "Анализ отдельных подвесных шнуров в препринте Контрерас",
-    "Аналіз окремих підвісних шнурів у препринті Контрерас"
+    "Аналіз окремих підвісних шнурів у препринті Контрерас",
+    "Análisis de cuerdas colgantes individuales en una prepublicación de Contreras"
   ],
   "In the raw data, dark cords appear to record zero more often.": [
     "Судя по исходным данным, на тёмных шнурах чаще записан ноль.",
-    "Судячи з вихідних даних, на темних шнурах частіше записано нуль."
+    "Судячи з вихідних даних, на темних шнурах частіше записано нуль.",
+    "En los datos sin procesar, las cuerdas oscuras parecen registrar el cero con mayor frecuencia."
   ],
   "The excess falls sharply after accounting for breakage. Fiber type matters, and a chemical cause remains unproven.": [
     "После учёта обрывов разница резко уменьшается. Тип волокна имеет значение, а химическая причина пока не доказана.",
-    "Після врахування обривів різниця різко зменшується. Тип волокна має значення, а хімічну причину поки не доведено."
+    "Після врахування обривів різниця різко зменшується. Тип волокна має значення, а хімічну причину поки не доведено.",
+    "El exceso disminuye drásticamente al tener en cuenta las roturas. El tipo de fibra influye y sigue sin demostrarse una causa química."
   ],
   "Distinguish broken cords from intact unknotted cords and compare estimates within each object by material.": [
     "Отделить оборванные шнуры от целых шнуров без узлов и сравнить оценки для разных материалов в пределах каждого кипу.",
-    "Відокремити обірвані шнури від цілих шнурів без вузлів і порівняти оцінки для різних матеріалів у межах кожного кіпу."
+    "Відокремити обірвані шнури від цілих шнурів без вузлів і порівняти оцінки для різних матеріалів у межах кожного кіпу.",
+    "Distinguir las cuerdas rotas de las intactas sin nudos y comparar las estimaciones por material dentro de cada objeto."
   ],
   "Clustering structural features reliably reveals origin or record type": [
     "Группировка по строению позволяет надёжно установить происхождение кипу или тип записи",
-    "Групування за будовою дає змогу надійно визначити походження кіпу або тип запису"
+    "Групування за будовою дає змогу надійно визначити походження кіпу або тип запису",
+    "Agrupar los rasgos estructurales permite identificar con fiabilidad la procedencia o el tipo de registro"
   ],
   "OKR and KFG models tested in Contreras’s preprints": [
     "Модели на данных OKR и KFG в препринтах Контрерас",
-    "Моделі на даних OKR і KFG у препринтах Контрерас"
+    "Моделі на даних OKR і KFG у препринтах Контрерас",
+    "Modelos de OKR y KFG evaluados en las prepublicaciones de Contreras"
   ],
   "Initial analyses found distinct groups and promising classification scores.": [
     "Первоначальный анализ выявил чёткие группы и дал обнадёживающие результаты классификации.",
-    "Початковий аналіз виявив чіткі групи й дав обнадійливі результати класифікації."
+    "Початковий аналіз виявив чіткі групи й дав обнадійливі результати класифікації.",
+    "Los análisis iniciales identificaron grupos diferenciados y resultados de clasificación prometedores."
   ],
   "Results depend on size, catalogue, museum and completeness. The author withdrew the typological interpretation in version 2.": [
     "Результаты зависят от размера, каталога, музея и полноты записи. В версии 2 автор отказалась от типологической трактовки.",
-    "Результати залежать від розміру, каталогу, музею та повноти запису. У версії 2 авторка відмовилася від типологічного тлумачення."
+    "Результати залежать від розміру, каталогу, музею та повноти запису. У версії 2 авторка відмовилася від типологічного тлумачення.",
+    "Los resultados dependen del tamaño, el catálogo, el museo y el grado de integridad. El autor retiró la interpretación tipológica en la versión 2."
   ],
   "Compare with null corpora, hold out entire institutions and measure how much information remains after accounting for object size.": [
     "Сравнить с контрольными наборами данных без искомой связи. Оставлять для проверки целые коллекции учреждений и измерить, сколько информации остаётся после учёта размера кипу.",
-    "Порівняти з контрольними наборами даних без очікуваного зв’язку. Залишати для перевірки цілі колекції установ і виміряти, скільки інформації залишається після врахування розміру кіпу."
+    "Порівняти з контрольними наборами даних без очікуваного зв’язку. Залишати для перевірки цілі колекції установ і виміряти, скільки інформації залишається після врахування розміру кіпу.",
+    "Comparar con corpus generados bajo la hipótesis nula, reservar instituciones enteras para la prueba y medir cuánta información queda al tener en cuenta el tamaño del objeto."
   ],
   "The number of distinct sum types varies with khipu size and recording conventions": [
     "Число разных типов сумм зависит от размера кипу и правил ведения записей",
-    "Кількість різних типів сум залежить від розміру кіпу й правил ведення записів"
+    "Кількість різних типів сум залежить від розміру кіпу й правил ведення записів",
+    "La cantidad de tipos de suma varía según el tamaño del khipu y las convenciones de registro"
   ],
   "The KFG corpus in Contreras’s preprint": [
     "Корпус KFG в препринте Контрерас",
-    "Корпус KFG у препринті Контрерас"
+    "Корпус KFG у препринті Контрерас",
+    "Corpus de KFG en la prepublicación de Contreras"
   ],
   "Size explained 42–70% of the variance in many derived measures. Results also differed by cataloguer prefix.": [
     "Размер объяснял 42–70% разброса многих расчётных показателей. Результаты также различались в зависимости от префикса составителя каталога.",
-    "Розмір пояснював 42–70% розкиду багатьох розрахункових показників. Результати також різнилися залежно від префікса укладача каталогу."
+    "Розмір пояснював 42–70% розкиду багатьох розрахункових показників. Результати також різнилися залежно від префікса укладача каталогу.",
+    "El tamaño explicó entre el 42 y el 70 % de la varianza de muchas medidas derivadas. Los resultados también variaron según el prefijo de quien catalogó la pieza."
   ],
   "Collection composition and the identity of the cataloguer are partly confounded. Causation remains unresolved.": [
     "Влияние состава коллекции трудно отделить от влияния составителя каталога. Причинная связь не установлена.",
-    "Вплив складу колекції складно відокремити від впливу укладача каталогу. Причинного зв’язку не встановлено."
+    "Вплив складу колекції складно відокремити від впливу укладача каталогу. Причинного зв’язку не встановлено.",
+    "Es difícil separar por completo los efectos de la composición de la colección y de la identidad de quien la catalogó. La relación causal sigue sin aclararse."
   ],
   "Compare repeated descriptions of the same object and select comparison objects of similar size and completeness.": [
     "Сопоставить повторные описания одного предмета и подобрать для сравнения предметы сходного размера и полноты.",
-    "Зіставити повторні описи одного предмета й дібрати для порівняння предмети подібного розміру та повноти."
+    "Зіставити повторні описи одного предмета й дібрати для порівняння предмети подібного розміру та повноти.",
+    "Comparar varias descripciones del mismo objeto y elegir piezas de tamaño y grado de integridad similares para la comparación."
   ],
   "A khipu from Ica combines solar and lunar counts": [
     "В одном кипу из Ики сочетаются солнечный и лунный счёт времени",
-    "В одному кіпу з Іки поєднано сонячний і місячний відлік часу"
+    "В одному кіпу з Іки поєднано сонячний і місячний відлік часу",
+    "Un khipu de Ica combina conteos solares y lunares"
   ],
   "Zuidema’s reconstruction": [
     "Реконструкция Зёйдемы",
-    "Реконструкція Зейдеми"
+    "Реконструкція Зейдеми",
+    "Reconstrucción de Zuidema"
   ],
   "The six values 54, 60, 61, 60, 70 and 60 sum to 365.": [
     "Шесть чисел 54, 60, 61, 60, 70 и 60 в сумме дают 365.",
-    "Шість чисел 54, 60, 61, 60, 70 і 60 у сумі дають 365."
+    "Шість чисел 54, 60, 61, 60, 70 і 60 у сумі дають 365.",
+    "Los seis valores 54, 60, 61, 60, 70 y 60 suman 365."
   ],
   "The proposed interpretation allows reordering. The total alone cannot establish a lunar cycle.": [
     "Предложенное толкование допускает перестановки. Одна сумма не доказывает связь с лунным циклом.",
-    "Запропоноване тлумачення допускає перестановки. Сама сума не доводить зв’язку з місячним циклом."
+    "Запропоноване тлумачення допускає перестановки. Сама сума не доводить зв’язку з місячним циклом.",
+    "La interpretación propuesta permite cambiar el orden. El total por sí solo no demuestra la existencia de un ciclo lunar."
   ],
   "Preserve the original order, predict the internal boundaries and measure how often all blocks of that length sum to 365.": [
     "Сохранить исходный порядок, предсказать внутренние границы и проверить, какая доля всех блоков такой длины даёт в сумме 365.",
-    "Зберегти початковий порядок, передбачити внутрішні межі й перевірити, яка частка всіх блоків такої довжини дає в сумі 365."
+    "Зберегти початковий порядок, передбачити внутрішні межі й перевірити, яка частка всіх блоків такої довжини дає в сумі 365.",
+    "Conservar el orden original, predecir los límites internos y medir qué proporción de todos los bloques de esa longitud suma 365."
   ],
   "The Chachapoyas calendar reading may reflect early European influence": [
     "В календарной трактовке кипу из Чачапояса может прослеживаться раннее европейское влияние",
-    "У календарному тлумаченні кіпу з Чачапояса може простежуватися ранній європейський вплив"
+    "У календарному тлумаченні кіпу з Чачапояса може простежуватися ранній європейський вплив",
+    "La interpretación calendárica de Chachapoyas podría reflejar una influencia europea temprana"
   ],
   "Alternating month lengths in Zuidema’s analysis": [
     "Чередование месяцев разной длины в анализе Зёйдемы",
-    "Чергування місяців різної тривалості в аналізі Зейдеми"
+    "Чергування місяців різної тривалості в аналізі Зейдеми",
+    "Alternancia en la duración de los meses en el análisis de Zuidema"
   ],
   "A short month among groups of 30 and 31 positions reminded the author of February.": [
     "Короткий месяц среди групп из 30 и 31 позиции напомнил автору февраль.",
-    "Короткий місяць серед груп із 30 і 31 позиції нагадав авторові лютий."
+    "Короткий місяць серед груп із 30 і 31 позиції нагадав авторові лютий.",
+    "Un mes corto entre grupos de 30 y 31 posiciones le recordó al autor el mes de febrero."
   ],
   "The resemblance depends on the grouping and cannot date the object.": [
     "Сходство зависит от группировки и не позволяет датировать предмет.",
-    "Подібність залежить від групування й не дає змоги датувати предмет."
+    "Подібність залежить від групування й не дає змоги датувати предмет.",
+    "El parecido depende de la agrupación y no permite fechar el objeto."
   ],
   "Compare independent dates and the frequency of short months in other plausible groupings.": [
     "Сопоставить независимые датировки и частоту коротких месяцев при других правдоподобных группировках.",
-    "Зіставити незалежні датування й частоту коротких місяців за інших правдоподібних групувань."
+    "Зіставити незалежні датування й частоту коротких місяців за інших правдоподібних групувань.",
+    "Comparar las fechas obtenidas de forma independiente y la frecuencia de meses cortos en otras agrupaciones plausibles."
   ],
   "Knot directions encode the coordinates of stars in the Pleiades": [
     "Направление узлов кодирует координаты звёзд в Плеядах",
-    "Напрямок вузлів кодує координати зір у Плеядах"
+    "Напрямок вузлів кодує координати зір у Плеядах",
+    "La dirección de los nudos codifica las coordenadas de estrellas de las Pléyades"
   ],
   "A Pachacamac khipu studied by Saez-Rodriguez": [
     "Кипу из Пачакамака, которое изучал Саэс-Родригес",
-    "Кіпу з Пачакамака, яке вивчав Саес-Родрігес"
+    "Кіпу з Пачакамака, яке вивчав Саес-Родрігес",
+    "Un khipu de Pachacamac estudiado por Saez-Rodriguez"
   ],
   "The author divided the record into quadrants and matched pairs of values to celestial coordinates.": [
     "Автор разделил запись на квадранты и сопоставил пары значений с небесными координатами.",
-    "Автор поділив запис на квадранти й зіставив пари значень із небесними координатами."
+    "Автор поділив запис на квадранти й зіставив пари значень із небесними координатами.",
+    "El autor dividió el registro en cuadrantes e hizo corresponder pares de valores con coordenadas celestes."
   ],
   "Choices of scale, axes, star group and order leave many degrees of freedom. Independent confirmation is lacking.": [
     "Выбор масштаба, осей, группы звёзд и порядка допускает много вариантов. Независимого подтверждения нет.",
-    "Вибір масштабу, осей, групи зір і порядку допускає багато варіантів. Незалежного підтвердження немає."
+    "Вибір масштабу, осей, групи зір і порядку допускає багато варіантів. Незалежного підтвердження немає.",
+    "La elección de la escala, los ejes, el grupo de estrellas y el orden deja muchos grados de libertad. Falta una confirmación independiente."
   ],
   "Fix the transformation before revealing the remaining points and compare the fit with other star groups.": [
     "Зафиксировать преобразование до раскрытия остальных точек и сравнить точность совпадения для других групп звёзд.",
-    "Зафіксувати перетворення до відкриття решти точок і порівняти точність збігу для інших груп зір."
+    "Зафіксувати перетворення до відкриття решти точок і порівняти точність збігу для інших груп зір.",
+    "Fijar la transformación antes de revelar los puntos restantes y comparar el ajuste con el de otros grupos de estrellas."
   ],
   "UR19 may record the Moon’s diameter and distance from Earth": [
     "На UR19 могут быть записаны диаметр Луны и расстояние до неё от Земли",
-    "На UR19 можуть бути записані діаметр Місяця й відстань до нього від Землі"
+    "На UR19 можуть бути записані діаметр Місяця й відстань до нього від Землі",
+    "UR19 podría registrar el diámetro de la Luna y su distancia a la Tierra"
   ],
   "Saez-Rodriguez’s astronomical interpretation": [
     "Астрономическая трактовка Саэса-Родригеса",
-    "Астрономічне тлумачення Саеса-Родрігеса"
+    "Астрономічне тлумачення Саеса-Родрігеса",
+    "Interpretación astronómica de Saez-Rodriguez"
   ],
   "The proposed reconstruction uses a classification of knot types and a conversion of units.": [
     "В реконструкции используются классификация узлов по типам и пересчёт единиц измерения.",
-    "У реконструкції використано класифікацію вузлів за типами й перерахунок одиниць вимірювання."
+    "У реконструкції використано класифікацію вузлів за типами й перерахунок одиниць вимірювання.",
+    "La reconstrucción propuesta usa una clasificación de los tipos de nudo y una conversión de unidades."
   ],
   "Neither the units nor the astronomical purpose has independent support. Searching enough alternatives can produce close numerical matches.": [
     "Ни единицы измерения, ни астрономическое назначение не получили независимого подтверждения. При большом числе вариантов можно найти близкие совпадения.",
-    "Ні одиниці вимірювання, ні астрономічне призначення не отримали незалежного підтвердження. Серед багатьох варіантів можна знайти близькі збіги."
+    "Ні одиниці вимірювання, ні астрономічне призначення не отримали незалежного підтвердження. Серед багатьох варіантів можна знайти близькі збіги.",
+    "Ni las unidades ni la finalidad astronómica cuentan con respaldo independiente. Si se exploran suficientes alternativas, pueden obtenerse coincidencias numéricas muy cercanas."
   ],
   "Establish units from an external source and repeat the full search on similar khipus, accounting for the number of constants sought.": [
     "Установить единицы измерения по внешнему источнику и повторить весь поиск на сходных кипу с поправкой на количество искомых констант.",
-    "Встановити одиниці вимірювання за зовнішнім джерелом і повторити весь пошук на подібних кіпу з поправкою на кількість шуканих сталих."
+    "Встановити одиниці вимірювання за зовнішнім джерелом і повторити весь пошук на подібних кіпу з поправкою на кількість шуканих сталих.",
+    "Establecer las unidades a partir de una fuente externa y repetir toda la búsqueda en khipus similares, teniendo en cuenta la cantidad de constantes buscadas."
   ]
 }

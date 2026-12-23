@@ -14,7 +14,7 @@ from scripts.ci.validate import validate
 ROOT = Path(__file__).resolve().parents[1]
 ASSETS = ("index.html", "style.css", "locale.js", "app.js", "mark.svg",
           "cleveland.jpg", "dallas.jpg", "social-card.jpg")
-DICTIONARIES = ("interface", "about", "roadmap", "studies", "numbers", "meaning", "ai")
+DICTIONARIES = ("interface", "welcome", "about", "roadmap", "studies", "numbers", "meaning", "ai")
 OUTPUTS = (*ASSETS, "data.json", "i18n.json")
 FIELDS = ("id", "title", "outcome", "sources", "baseline", "limitation",
           "implementation", "verification", "reports", "plan", "forecast")
@@ -36,9 +36,9 @@ def translations(root):
     messages = {}
     for name in DICTIONARIES:
         for source, pair in read_json(root, f"site/i18n/{name}.json").items():
-            if (not source.strip() or not isinstance(pair, list) or len(pair) != 2
+            if (not source.strip() or not isinstance(pair, list) or len(pair) != 3
                     or not all(isinstance(s, str) and s.strip() for s in pair)):
-                raise ValueError(f"Expected Russian and Ukrainian translations for {source!r}")
+                raise ValueError(f"Expected Russian, Ukrainian and Spanish translations for {source!r}")
             slots = sorted(re.findall(r"{\w+}", source))
             if any(sorted(re.findall(r"{\w+}", text)) != slots for text in pair):
                 raise ValueError(f"Changed translation placeholders for {source!r}")

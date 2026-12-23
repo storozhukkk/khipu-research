@@ -78,7 +78,7 @@ class Bundle(unittest.TestCase):
             self.assertEqual(files[f"dashboard/{name}"], files[f"site/{name}"])
         self.assertNotIn("dashboard/social-card.html", files)
         translations = json.loads(files["dashboard/i18n.json"])
-        self.assertEqual(translations["About the project"], ["О проекте", "Про проєкт"])
+        self.assertEqual(translations["About the project"], ["О проекте", "Про проєкт", "Sobre el proyecto"])
         self.assertEqual(files["RELEASE_NOTES.md"], b"Test notes\n")
         report = files["REPRODUCIBILITY.md"]
         self.assertEqual(report, assets["REPRODUCIBILITY.md"])

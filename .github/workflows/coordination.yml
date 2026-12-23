@@ -27,7 +27,7 @@ jobs:
       (github.event_name != 'issue_comment' ||
         (!github.event.issue.pull_request && github.event.comment.user.type == 'User' &&
          contains(github.event.issue.labels.*.name, 'ready') &&
-         (github.event.comment.body == '/claim' || github.event.comment.body == '/release')))
+         (github.event.comment.body == '/claim' || startsWith(github.event.comment.body, '/release '))))
     concurrency:
       group: research-coordination
       queue: max

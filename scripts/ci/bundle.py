@@ -22,6 +22,7 @@ PUBLIC = {
     "catalog/meaning.csv", "experiments/PLAN.md", "experiments/README.md",
     "theories/current/README.md", "theories/failed/README.md",
     "site/social-card.html", "research/directions.json", ".github/ISSUE_TEMPLATE/research.yml",
+    ".github/ISSUE_TEMPLATE/evidence.yml",
     *(f"site/{name}" for name in pages.ASSETS),
     *(f"site/i18n/{name}.json" for name in pages.DICTIONARIES),
 }

@@ -46,14 +46,29 @@ class Pages(unittest.TestCase):
 
     def test_about_and_language_assets(self):
         messages = pages.translations(ROOT)
-        self.assertEqual(messages["About the project"], ["О проекте", "Про проєкт"])
-        self.assertEqual(messages["Units"], ["Единицы", "Одиниці"])
+        self.assertEqual(messages["About the project"], ["О проекте", "Про проєкт", "Sobre el proyecto"])
+        self.assertEqual(messages["Units"], ["Единицы", "Одиниці", "Unidades"])
         html = (ROOT / "site/index.html").read_text(encoding="utf8")
         self.assertIn('href="#about"', html)
-        for lang in ("en", "ru", "uk"):
+        for lang in ("en", "ru", "uk", "es"):
             self.assertIn(f'lang="{lang}" value="{lang}"', html)
         for source in pages.read_json(ROOT, "site/i18n/about.json"):
             self.assertIn(source, html)
+
+    def test_home_uses_the_published_correction_and_links_the_evidence_form(self):
+        data = pages.dashboard(ROOT)
+        readings = {row["edition"]: (row["sum_068"], row["ur067"])
+                    for row in data["puruchuco"] if row["index"] == 1}
+        self.assertEqual(readings["2024"], (6, 0))
+        self.assertEqual(readings["2026"], (6, 6))
+        html = (ROOT / "site/index.html").read_text(encoding="utf8")
+        script = (ROOT / "site/app.js").read_text(encoding="utf8")
+        for source in pages.read_json(ROOT, "site/i18n/welcome.json"):
+            self.assertIn(source, html + script)
+        for link in ("#home", "#overview", "#contribute", "#experiments/E01", "#roadmap"):
+            self.assertIn(f'href="{link}"', html)
+        self.assertIn("issues/new?template=evidence.yml", html)
+        self.assertTrue((ROOT / ".github/ISSUE_TEMPLATE/evidence.yml").is_file())
 
     def test_roadmap_is_curated_linked_and_translated(self):
         public = pages.dashboard(ROOT)["roadmap"]
@@ -92,8 +107,8 @@ class Pages(unittest.TestCase):
         folder = root / "site/i18n"
         (folder / "other.json").write_text('{"unpublished-sentinel":[]}', encoding="utf8")
         self.assertNotIn("unpublished-sentinel", pages.translations(root))
-        for pair in (["a"], ["a", ""], ["a {n}", "b"], ["a", 0], ["a", "b"]):
-            # A valid pair with a different translation also fails on a conflicting key.
+        for pair in (["a"], ["a", "b"], ["a", "b", ""], ["a", "b", "c {n}"], ["a", "b", 0], ["a", "b", "c"]):
+            # A valid list with a different translation also fails on a conflicting key.
             (folder / "ai.json").write_text(json.dumps({"About the project": pair}), encoding="utf8")
             with self.subTest(pair=pair), self.assertRaises(ValueError):
                 pages.translations(root)

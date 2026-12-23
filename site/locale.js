@@ -2,13 +2,13 @@
 
 // The English text is also the key. New findings stay visible in English until
 // translated. Editing the original retires the old translation automatically.
-const languages = ["en", "ru", "uk"];
+const languages = ["en", "ru", "uk", "es"];
 const preference = "khipu-research.language";
 let language = "en", translations = {};
 
 function t(source, values) {
   const pair = Object.hasOwn(translations, source) && translations[source];
-  const text = language === "en" || !pair ? source : pair[language === "ru" ? 0 : 1];
+  const text = language === "en" || !pair ? source : (pair[languages.indexOf(language) - 1] ?? source);
   return values ? text.replace(/\{(\w+)\}/g, (_, name) => values[name]) : text;
 }
 
@@ -33,7 +33,7 @@ function rememberLanguage(value) {
 }
 
 // These elements are present before the first render. Keep their original
-// strings so switching directly between Russian and Ukrainian is lossless.
+// strings so switching directly between languages is lossless.
 const staticText = Array.from(document.querySelectorAll(
   "[data-i18n], nav a:not([href='#about']), .skip, #rule option, .guide summary, #cord-title, #milestone-title, #clear, #more, #message"
 ), node => [node, node.textContent]);

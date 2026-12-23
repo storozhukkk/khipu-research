@@ -1,0 +1,167 @@
+{
+  "Home": [
+    "Главная",
+    "Головна",
+    "Inicio"
+  ],
+  "Research": [
+    "Исследования",
+    "Дослідження",
+    "Investigación"
+  ],
+  "Records of the Andes": [
+    "Записи из Анд",
+    "Записи з Анд",
+    "Registros de los Andes"
+  ],
+  "Can one khipu tell us what’s missing from another?": [
+    "Можно ли по одному кипу узнать, чего не хватает на другом?",
+    "Чи можна за одним кіпу дізнатися, чого бракує на іншому?",
+    "¿Puede un quipu revelar qué falta en otro?"
+  ],
+  "In the Andes, people kept records with knotted cords called khipus. We can read many of the numbers. We often don’t know what they counted.": [
+    "В Андах люди вели записи с помощью шнуров с узлами — кипу. Многие числа мы умеем читать. А вот что именно считали, часто остаётся загадкой.",
+    "В Андах люди вели записи за допомогою шнурів із вузлами — кіпу. Багато чисел ми вміємо читати. А от що саме рахували, часто лишається загадкою.",
+    "En los Andes se llevaban registros con cuerdas anudadas llamadas quipus. Podemos leer muchos de los números, aunque a menudo ignoramos qué contaban."
+  ],
+  "Explore research →": [
+    "К исследованиям →",
+    "До досліджень →",
+    "Ver investigaciones →"
+  ],
+  "Join the project →": [
+    "Присоединиться →",
+    "Долучитися →",
+    "Participar →"
+  ],
+  "A clue from Puruchuco": [
+    "Подсказка из Пуручуко",
+    "Підказка з Пуручуко",
+    "Una pista de Puruchuco"
+  ],
+  "Where did the six go?": [
+    "Куда пропала шестёрка?",
+    "Куди зникла шістка?",
+    "¿Dónde quedó el seis?"
+  ],
+  "Three cords on one khipu add up to six. On a related khipu, the catalogue once listed zero in the corresponding place. Switch editions to see what changed.": [
+    "Три шнура на одном кипу дают в сумме шесть. На другом, связанном с ним кипу в том же месте каталог раньше показывал ноль. Сравните две версии.",
+    "Три шнури на одному кіпу дають у сумі шість. На іншому, пов’язаному з ним кіпу в тому самому місці каталог раніше показував нуль. Порівняйте дві версії.",
+    "Tres cuerdas de un quipu suman seis. En otro quipu relacionado, el catálogo antes indicaba cero en la posición correspondiente. Cambia de edición para ver qué pasó."
+  ],
+  "Karen Thompson documented the correction using a published drawing. We knew the answer when we repeated the comparison.": [
+    "Карен Томпсон описала исправление по опубликованному рисунку. Когда мы повторяли сравнение, ответ был уже известен.",
+    "Карен Томпсон описала виправлення за опублікованим малюнком. Коли ми повторювали порівняння, відповідь уже була відома.",
+    "Karen Thompson documentó la corrección a partir de un dibujo publicado. Ya conocíamos la respuesta cuando repetimos la comparación."
+  ],
+  "Earlier entry": [
+    "Старая запись",
+    "Попередній запис",
+    "Registro anterior"
+  ],
+  "Corrected entry": [
+    "После исправления",
+    "Після виправлення",
+    "Registro corregido"
+  ],
+  "Our next test": [
+    "Следующая проверка",
+    "Наступна перевірка",
+    "Nuestra próxima prueba"
+  ],
+  "View experiments →": [
+    "Смотреть эксперименты →",
+    "Переглянути експерименти →",
+    "Ver experimentos →"
+  ],
+  "Contribute evidence →": [
+    "Поделиться сведениями →",
+    "Поділитися відомостями →",
+    "Aportar información →"
+  ],
+  "Contribute evidence": [
+    "Как поделиться сведениями",
+    "Як поділитися відомостями",
+    "Cómo aportar información"
+  ],
+  "A guide for museums, archives, Andean communities and anyone checking a catalogue.": [
+    "Для музеев, архивов, жителей Анд и всех, кто сверяет записи в каталогах.",
+    "Для музеїв, архівів, жителів Анд і всіх, хто звіряє записи в каталогах.",
+    "Una guía para museos, archivos, comunidades andinas y quienes revisan catálogos."
+  ],
+  "What would help?": [
+    "Что нам пригодится?",
+    "Що нам стане в пригоді?",
+    "¿Qué nos sería útil?"
+  ],
+  "Photographs": [
+    "Фотографии",
+    "Фотографії",
+    "Fotografías"
+  ],
+  "A public image of the full object and close-ups of the knots, with a scale, orientation, object number and credit. Use existing images. Leave handling to trained custodians.": [
+    "Открытые снимки целого кипу и узлов крупным планом. Важны масштаб, ориентация, номер предмета и автор. Используйте готовые снимки. С самим кипу работают специалисты.",
+    "Відкриті знімки цілого кіпу та вузлів зблизька. Важливі масштаб, орієнтація, номер предмета й автор. Використовуйте наявні світлини. Із самим кіпу працюють фахівці.",
+    "Imágenes públicas del objeto completo y de los nudos en detalle, con escala, orientación, número de inventario y autoría. Usa fotos existentes. Deja la manipulación en manos de especialistas."
+  ],
+  "Archive references": [
+    "Архивные ссылки",
+    "Архівні посилання",
+    "Referencias de archivo"
+  ],
+  "A dated field drawing, inventory card or earlier catalogue entry. Include a public reference, page and any known alternative identifiers.": [
+    "Полевой рисунок, инвентарная карточка или старая запись в каталоге с датой. Укажите открытый источник, страницу и другие известные номера предмета.",
+    "Польовий малюнок, інвентарна картка або давній запис у каталозі з датою. Укажіть відкрите джерело, сторінку та інші відомі номери предмета.",
+    "Un dibujo de campo, una ficha de inventario o una entrada anterior del catálogo con fecha. Incluye una referencia pública, la página y otros identificadores conocidos."
+  ],
+  "Repeat examinations": [
+    "Повторные осмотры",
+    "Повторні огляди",
+    "Nuevos exámenes"
+  ],
+  "Which group was inspected again, when and by what method? We need checks that confirmed the original reading too. Keep every individual result private.": [
+    "Какую группу осмотрели повторно, когда и как? Важны и проверки, подтвердившие прежнее чтение. Сохраните в тайне результаты по каждому шнуру.",
+    "Яку групу оглянули повторно, коли та як? Важливі й перевірки, що підтвердили попереднє прочитання. Не розголошуйте результатів щодо окремих шнурів.",
+    "¿Qué grupo se volvió a examinar, cuándo y con qué método? También importan las lecturas que se confirmaron. Reserva todos los resultados individuales."
+  ],
+  "Catalogue corrections": [
+    "Исправления в каталогах",
+    "Виправлення в каталогах",
+    "Correcciones de catálogo"
+  ],
+  "For an already public discrepancy, cite both editions and the exact row or cord. Explain how to locate it and what remains uncertain.": [
+    "Для уже опубликованного расхождения укажите обе версии и точную строку или шнур. Объясните, как найти это место и в чём остались сомнения.",
+    "Для вже оприлюдненої розбіжності вкажіть обидві версії та точний рядок або шнур. Поясніть, як знайти це місце та в чому лишилися сумніви.",
+    "Si la discrepancia ya es pública, cita ambas ediciones y la fila o cuerda exacta. Explica cómo localizarla y qué dudas quedan."
+  ],
+  "Protect unpublished readings": [
+    "Как защитить неопубликованные данные",
+    "Як захистити неопубліковані дані",
+    "Protege las lecturas inéditas"
+  ],
+  "First check institutional and community permissions. Specify the licence, preferred credit and limits on reuse. If the existence of a record is sensitive, stop here.": [
+    "Сначала уточните разрешения учреждения и общины. Укажите лицензию, желаемую подпись и ограничения на использование. Если даже факт существования записи закрыт, ничего не публикуйте.",
+    "Спершу уточніть дозволи установи та громади. Укажіть ліцензію, бажаний підпис та обмеження використання. Якщо навіть існування запису є таємницею, нічого не публікуйте.",
+    "Primero consulta los permisos de la institución y de la comunidad. Indica la licencia, los créditos deseados y los límites de uso. Si la existencia del registro es confidencial, detente aquí."
+  ],
+  "For a blind test, an independent custodian keeps the answers. We agree on the test and record predictions first. The custodian then compares them and shares only approved totals through an agreed channel.": [
+    "При слепой проверке ответы остаются у независимого хранителя. Мы согласуем проверку и заранее запишем прогнозы. Затем хранитель сверит их и передаст по согласованному каналу только разрешённые сводные результаты.",
+    "Під час сліпої перевірки відповіді лишаються в незалежного зберігача. Ми узгодимо перевірку й заздалегідь запишемо прогнози. Потім зберігач звірить їх і передасть узгодженим каналом лише дозволені зведені результати.",
+    "En una prueba a ciegas, una persona independiente conserva las respuestas. Acordamos el método y registramos las predicciones de antemano. Esa persona las coteja y comparte solo los totales autorizados por el canal acordado."
+  ],
+  "GitHub is public. Submit only a public reference or a general description. Never attach files, unpublished answers, private locations or contact details. Each lead is reviewed before inclusion.": [
+    "GitHub открыт всем. Дайте только общедоступную ссылку или общее описание. Не прикладывайте файлы, неопубликованные ответы, закрытые сведения о местонахождении или личные контакты. Каждое предложение проходит проверку.",
+    "GitHub відкритий для всіх. Надайте лише загальнодоступне посилання або загальний опис. Не додавайте файлів, неопублікованих відповідей, закритих відомостей про місце зберігання чи особистих контактів. Кожну пропозицію перевіряємо.",
+    "GitHub es público. Comparte solo una referencia pública o una descripción general. No adjuntes archivos, respuestas inéditas, ubicaciones reservadas ni datos de contacto. Revisamos cada aporte antes de incorporarlo."
+  ],
+  "Suggest a public source ↗": [
+    "Предложить источник ↗",
+    "Запропонувати джерело ↗",
+    "Proponer una fuente pública ↗"
+  ],
+  "Can we predict a reading before a curator checks the cord?": [
+    "Сможем ли мы предсказать число до того, как хранитель проверит шнур?",
+    "Чи зможемо ми передбачити число до того, як зберігач перевірить шнур?",
+    "¿Podemos predecir un número antes de que alguien examine la cuerda en el museo?"
+  ]
+}

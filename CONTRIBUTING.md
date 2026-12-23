@@ -8,7 +8,7 @@ Check the [roadmap](https://storozhukkk.github.io/khipu-research/#roadmap), [evi
 
 1. Pick one [available issue](https://github.com/storozhukkk/khipu-research/issues?q=is%3Aissue+is%3Aopen+label%3Aready+-label%3A%22in+progress%22+-label%3Ablocked+-label%3A%22needs+data%22+-label%3Aproposal+no%3Aassignee). A maintainer marks a bounded question `ready` after checking the closest work, the data, credible alternatives and the stop rule. Check comments, assignees and open PRs for work in flight. A replication must name the original claim and explain whether it checks code, measurements or a new sample.
 2. Write down the gap, what each possible answer changes, and whether the available independent units can resolve it. See the [preflight](docs/preflight.md). If the answer is already in a report, share the relevant row privately. If progress requires new evidence, name it and pause.
-3. Follow [issue coordination](docs/coordination.md). Post `/claim` on its own and wait for the bot receipt naming you and the `in progress` label. Recheck ownership before scoring and submitting. Keep a long claim active with `/progress` and release abandoned work with `/release`. Seven days of inactivity triggers a review. A maintainer may assign work directly.
+3. Follow [issue coordination](docs/coordination.md). Post `/claim` on its own and wait for the bot receipt linking your exact comment ID, naming you, and the `in progress` label. Two runs by one user can race. Only the winner may proceed. Recheck ownership before scoring and submitting. Keep a long claim active with `/progress ID` and release abandoned work with `/release ID` using the winning comment ID. Seven days of inactivity triggers a review. A maintainer may assign work directly.
 4. If nothing qualifies, stop. A person with a distinct lead can [propose one question](https://github.com/storozhukkk/khipu-research/issues/new?template=research.yml) after checking for duplicates. Agents return proposals privately unless separately authorized. Wait for maintainer review before launching a new series. Documentation and tooling fixes do not require a research reservation.
 
 ### Where evidence belongs
@@ -63,7 +63,7 @@ Update [the directions](research/directions.json) when a decision changes. Cite 
 
 Use the experiment ID reserved for your new study in the approved issue. A reference to an existing study is a link to prior work. If no ID is reserved, check main, issues, claims and PRs. Announce a free ID with the first progress update and recheck before freezing. Substitute that ID for `E##` below.
 
-1. Commit `experiments/E##-plan.md` with the [research preflight](docs/preflight.md) before opening the answers. Commit your forecast in the same commit or a later one. Use a shareable CSV or a SHA-256 digest of the local predictions. Preserve both the plan and the forecast unchanged. Record deviations in the study.
+1. Commit `experiments/E##-plan.md` with the [research preflight](docs/preflight.md) before opening the answers. Include the winning comment ID or `assigned` and put `Refs #N` with the actual issue number in the PR body. Follow the [data use policy](docs/data-use.md). Count independent units, quantify the minimum useful effect, resolution and shortfall. Pause if the design cannot settle the question. Commit your forecast in the same commit or a later one. Use a shareable CSV or a SHA-256 digest of the local predictions. Preserve both the plan and the forecast unchanged. Record deviations in the study.
 2. In a later commit add `experiments/E##.md`, your calculation, a separate verifier and the generated reports. Mention the ID in `experiments/README.md`, `LOG.md`, `SOURCES.md` and `DISCOVERY_REVIEWS.md`. Keep raw data, private predictions and the local database out of Git.
 3. Add `experiments/E##.json`. If you copy the [E01 record](experiments/E01.json), replace its values, remove or adapt its optional [charts](#experiment-charts) and include the two additional fields below. E01 predates registration and is the only study exempt from the plan and forecast requirements.
 
@@ -154,7 +154,7 @@ Inspect `git status --short --untracked-files=all`, `git diff --check`, `git dif
 
 ### Research dashboard
 
-The [dashboard](https://storozhukkk.github.io/khipu-research/) reads the experiment registry, published reports, catalogue CSVs and `assets/progress.json`. The [experiment charts](#experiment-charts) are generated for every study. The separate cord explorer uses the position maps from E01 and E04.
+The [dashboard](https://storozhukkk.github.io/khipu-research/#overview) reads the experiment registry, published reports, catalogue CSVs and `assets/progress.json`. The [experiment charts](#experiment-charts) are generated for every study. The separate cord explorer uses the position maps from E01 and E04.
 
 Preview from the repository root with Python 3.11 or later. The published reports are enough for the preview.
 
@@ -165,11 +165,11 @@ python -m http.server 8000 --bind 127.0.0.1 --directory dist/pages
 
 Open [the local preview](http://127.0.0.1:8000/). Rebuild and refresh after editing. Keep `dist/pages/` untracked and reserved for the dashboard files listed in [scripts/pages.py](scripts/pages.py). Never serve the repository root.
 
-The [introduction](http://127.0.0.1:8000/?lang=en#about) and dashboard support English (`en`), Russian (`ru`) and Ukrainian (`uk`). A link such as `?lang=uk#experiments/E01` chooses the language before the saved preference or browser default. The source reports and downloadable `data.json` stay in English.
+The [home page](http://127.0.0.1:8000/), [evidence guide](http://127.0.0.1:8000/#contribute), [introduction](http://127.0.0.1:8000/?lang=en#about) and dashboard support English (`en`), Russian (`ru`), Ukrainian (`uk`) and Spanish (`es`). A link such as `?lang=uk#experiments/E01` chooses the language before the saved preference or browser default. The source reports and downloadable `data.json` stay in English.
 
 Keep [photo credits and permissions](THIRD_PARTY_NOTICES.md#dashboard-photographs) in sync with the captions. All links share one English social preview. To refresh it, open [the card layout](site/social-card.html) locally and capture the 1200 × 630 viewport at 1× as `site/social-card.jpg`. Check the static Open Graph and Twitter tags in [the entry page](site/index.html) against the published Pages URL. Only the JPEG goes into the public site.
 
-To translate new text, use its exact English wording as a key in the corresponding [dictionary](site/i18n). Supply a pair of strings in Russian, then Ukrainian. Preserve placeholders such as `{count}`, study IDs and numerical meaning. For new or revised text without a translation, the dashboard shows the English original. Review the terminology and chart labels in all three languages after building.
+To translate new text, use its exact English wording as a key in the corresponding [dictionary](site/i18n). Supply three strings in order, Russian, Ukrainian and Spanish. Preserve placeholders such as `{count}`, study IDs and numerical meaning. For new or revised text without a translation, the dashboard shows the English original. Review the terminology and chart labels in all four languages after building.
 
 Each PR builds the dashboard for validation. On a push to `main`, including a merge, the workflow publishes the artifact to GitHub Pages only after Research CI passes and the commit is still current. A failed run leaves the previous site online. To rebuild the current revision, run **Research checks** manually on `main`. Scheduled audits do not deploy. The dashboard links to the source commit and its Actions run.
 

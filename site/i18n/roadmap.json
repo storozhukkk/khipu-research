@@ -1,134 +1,167 @@
 {
   "Can we predict which cord needs a correction and what number it should show?": [
     "Можно ли заранее указать шнур, для которого нужно исправить запись, и назвать верное число?",
-    "Чи можна заздалегідь вказати шнур, для якого треба виправити запис, і назвати правильне число?"
+    "Чи можна заздалегідь вказати шнур, для якого треба виправити запис, і назвати правильне число?",
+    "¿Podemos predecir qué cuerda necesita una corrección y qué número debería mostrar?"
   ],
   "We checked ten leads in the literature. We found no family of khipus with documented independent checks of both a corrected reading and an unchanged one.": [
     "Мы проверили десять зацепок в публикациях. Ни для одной семьи кипу мы не нашли документов о независимой проверке и исправленных чисел, и тех, что остались без изменений.",
-    "Ми перевірили десять зачіпок у публікаціях. Для жодної родини кіпу ми не знайшли документів про незалежну перевірку і виправлених чисел, і тих, що залишилися без змін."
+    "Ми перевірили десять зачіпок у публікаціях. Для жодної родини кіпу ми не знайшли документів про незалежну перевірку і виправлених чисел, і тих, що залишилися без змін.",
+    "Revisamos diez pistas bibliográficas. No encontramos ninguna familia de khipus con verificaciones independientes documentadas tanto de una lectura corregida como de otra que se mantuvo igual."
   ],
   "Look for evidence of a second examination among 17 records from 2012. Keep the readings hidden from anyone making predictions.": [
     "В 17 записях из базы 2012 года ищем свидетельства повторного осмотра. Тем, кто будет делать прогнозы, нельзя показывать сами числа.",
-    "У 17 записах із бази 2012 року шукаємо свідчення повторного огляду. Ті, хто робитиме прогнози, не мають бачити самих чисел."
+    "У 17 записах із бази 2012 року шукаємо свідчення повторного огляду. Ті, хто робитиме прогнози, не мають бачити самих чисел.",
+    "Buscar indicios de un segundo examen en 17 registros de 2012. Mantener las lecturas ocultas a quienes harán predicciones."
   ],
   "Check 17 archival records for repeat examinations": [
     "Проверить 17 архивных записей на следы повторного осмотра",
-    "Перевірити 17 архівних записів на ознаки повторного огляду"
+    "Перевірити 17 архівних записів на ознаки повторного огляду",
+    "Buscar nuevos exámenes en 17 registros de archivo"
   ],
   "Can a cord’s color predict whether a catalogue lists another cord hanging from it?": [
     "Можно ли по цвету шнура предсказать, отмечен ли в каталоге прикреплённый к нему шнур?",
-    "Чи можна за кольором шнура передбачити, чи вказано в каталозі прикріплений до нього шнур?"
+    "Чи можна за кольором шнура передбачити, чи вказано в каталозі прикріплений до нього шнур?",
+    "¿Permite el color de una cuerda predecir si el catálogo registra otra que cuelga de ella?"
   ],
   "Color alone did better than four features together. We still need to test color on a separate set of khipus.": [
     "Прогноз по одному цвету оказался точнее, чем по четырём признакам вместе. Осталось проверить этот результат на другой выборке кипу.",
-    "Прогноз лише за кольором виявився точнішим, ніж за чотирма ознаками разом. Ще треба перевірити цей результат на іншій вибірці кіпу."
+    "Прогноз лише за кольором виявився точнішим, ніж за чотирма ознаками разом. Ще треба перевірити цей результат на іншій вибірці кіпу.",
+    "El color por sí solo dio mejores resultados que cuatro características juntas. Aún debemos comprobarlo en otro conjunto de khipus."
   ],
   "Check the identities behind 54 unmatched catalogue labels before comparing colors. Different labels may describe the same object.": [
     "Прежде чем сравнивать цвета, выясним, какие предметы стоят за 54 кодами без соответствия в другом каталоге. У одного предмета может быть несколько кодов.",
-    "Перш ніж порівнювати кольори, з’ясуємо, які предмети стоять за 54 кодами без відповідника в іншому каталозі. Один предмет може мати кілька кодів."
+    "Перш ніж порівнювати кольори, з’ясуємо, які предмети стоять за 54 кодами без відповідника в іншому каталозі. Один предмет може мати кілька кодів.",
+    "Verificar qué objetos corresponden a las 54 etiquetas sin coincidencia antes de comparar los colores. Distintas etiquetas pueden describir el mismo objeto."
   ],
   "Trace 54 unmatched catalogue labels": [
     "Установить происхождение 54 записей каталога",
-    "З’ясувати походження 54 записів каталогу"
+    "З’ясувати походження 54 записів каталогу",
+    "Rastrear 54 etiquetas de catálogo sin coincidencia"
   ],
   "Which Berlin khipu does the record AS149 describe?": [
     "Какое кипу из берлинской коллекции описано в записи AS149?",
-    "Яке кіпу з берлінської колекції описано в записі AS149?"
+    "Яке кіпу з берлінської колекції описано в записі AS149?",
+    "¿A qué khipu de Berlín corresponde el registro AS149?"
   ],
   "One catalogue gives VA44866C. Another points to the museum entry V A 44866 a.": [
     "В одном каталоге указан номер VA44866C. Другой ссылается на музейную карточку V A 44866 a.",
-    "В одному каталозі вказано номер VA44866C. Інший посилається на музейну картку V A 44866 a."
+    "В одному каталозі вказано номер VA44866C. Інший посилається на музейну картку V A 44866 a.",
+    "Un catálogo indica VA44866C. Otro remite a la ficha del museo V A 44866 a."
   ],
   "Find a dated inventory linking AS149 to a museum number. Check the counts of cords and groups and record any remaining conflicts.": [
     "Ищем датированную опись, которая связывает AS149 с музейным номером. Сверим число шнуров и групп и укажем, какие расхождения остались.",
-    "Шукаємо датований опис, що пов’язує AS149 з музейним номером. Звіримо кількість шнурів і груп та вкажемо, які розбіжності залишилися."
+    "Шукаємо датований опис, що пов’язує AS149 з музейним номером. Звіримо кількість шнурів і груп та вкажемо, які розбіжності залишилися.",
+    "Buscar un inventario fechado que vincule AS149 con un número de museo. Verificar las cantidades de cuerdas y grupos y documentar las discrepancias pendientes."
   ],
   "Compare the Berlin inventory records": [
     "Сопоставить записи берлинского музея",
-    "Зіставити записи берлінського музею"
+    "Зіставити записи берлінського музею",
+    "Comparar los inventarios de Berlín"
   ],
   "Why do so many numbers on cords end in zero?": [
     "Почему так много чисел на шнурах оканчиваются нулём?",
-    "Чому так багато чисел на шнурах закінчуються нулем?"
+    "Чому так багато чисел на шнурах закінчуються нулем?",
+    "¿Por qué tantos números en las cuerdas terminan en cero?"
   ],
   "We counted each number from 23 to 992 at most once per catalogue entry. Across 321 entries, the share ending in zero averaged 24.92%.": [
     "В каждой записи каталога мы считали числа от 23 до 992 без повторов. По 321 записи доля чисел с нулём на конце составила в среднем 24,92%.",
-    "У кожному записі каталогу ми рахували числа від 23 до 992 без повторів. За 321 записом частка чисел із нулем наприкінці становила в середньому 24,92%."
+    "У кожному записі каталогу ми рахували числа від 23 до 992 без повторів. За 321 записом частка чисел із нулем наприкінці становила в середньому 24,92%.",
+    "Contamos cada número del 23 al 992 una sola vez por ficha cuando aparecía. En 321 fichas, la proporción media de números terminados en cero fue del 24,92 %."
   ],
   "Identify cords likely to carry totals without looking at their numbers. Repeat the comparison without those cords.": [
     "По признакам, не связанным с числами, выделим шнуры, на которых могли записывать итоги. Повторим сравнение без этих шнуров.",
-    "За ознаками, не пов’язаними з числами, виділимо шнури, на яких могли записувати підсумки. Повторимо порівняння без цих шнурів."
+    "За ознаками, не пов’язаними з числами, виділимо шнури, на яких могли записувати підсумки. Повторимо порівняння без цих шнурів.",
+    "Identificar posibles cuerdas de totales sin consultar sus números. Repetir la comparación excluyéndolas."
   ],
   "Test explanations for the extra zeros": [
     "Проверить причины избытка нулей в конце чисел",
-    "Перевірити причини надлишку нулів наприкінці чисел"
+    "Перевірити причини надлишку нулів наприкінці чисел",
+    "Evaluar explicaciones para el exceso de ceros finales"
   ],
   "When should we leave a Santa Valley inventory row unmatched?": [
     "Когда лучше оставить строку описи из долины Санта без соответствия?",
-    "Коли краще залишити рядок опису з долини Санта без відповідника?"
+    "Коли краще залишити рядок опису з долини Санта без відповідника?",
+    "¿Cuándo conviene dejar una fila del inventario del valle del Santa sin asignar?"
   ],
   "We changed two rows in a simulated list for one khipu but allowed for just one error. In some cases all the possible matches pointed to the same wrong cord.": [
     "В модели для одного кипу мы изменили две строки описи, а при поиске соответствий допустили только одну ошибку. Иногда все подходящие схемы указывали на один и тот же неверный шнур.",
-    "У моделі для одного кіпу ми змінили два рядки опису, а під час пошуку відповідників допустили лише одну помилку. Іноді всі прийнятні схеми вказували на той самий хибний шнур."
+    "У моделі для одного кіпу ми змінили два рядки опису, а під час пошуку відповідників допустили лише одну помилку. Іноді всі прийнятні схеми вказували на той самий хибний шнур.",
+    "Cambiamos dos filas de una lista simulada de un khipu, pero solo permitimos un error. En algunos casos, todas las correspondencias posibles señalaban la misma cuerda equivocada."
   ],
   "Try a warning rule on new simulated changes. Count both wrong matches avoided and correct matches kept.": [
     "Проверим правило отбора на новых искусственных изменениях. Посчитаем, скольких ошибок удалось избежать и сколько верных соответствий сохранить.",
-    "Перевіримо правило відбору на нових штучних змінах. Порахуємо, скількох помилок вдалося уникнути й скільки правильних відповідників зберегти."
+    "Перевіримо правило відбору на нових штучних змінах. Порахуємо, скількох помилок вдалося уникнути й скільки правильних відповідників зберегти.",
+    "Probar una regla de alerta con nuevos cambios simulados. Contar tanto los errores evitados como los aciertos conservados."
   ],
   "Flag unreliable matches between rows and cords": [
     "Выявить ненадёжные соответствия между строками и шнурами",
-    "Виявити ненадійні відповідності між рядками й шнурами"
+    "Виявити ненадійні відповідності між рядками й шнурами",
+    "Detectar asignaciones dudosas entre filas y cuerdas"
   ],
   "Can one khipu predict a row of numbers on another?": [
     "Можно ли по одному кипу предсказать ряд чисел на другом?",
-    "Чи можна за одним кіпу передбачити ряд чисел на іншому?"
+    "Чи можна за одним кіпу передбачити ряд чисел на іншому?",
+    "¿Podemos predecir una fila de números de un khipu a partir de otro?"
   ],
   "Researchers have proposed how rows on two Lluta Valley khipus might match. Some columns may simply have large shares in most rows.": [
     "Исследователи предложили схему соответствия рядов на двух кипу из долины Льюта. Возможно, на одни и те же столбцы просто приходится большая доля почти в каждом ряду.",
-    "Дослідники запропонували схему відповідності рядів на двох кіпу з долини Льюта. Можливо, на ті самі стовпці просто припадає велика частка майже в кожному ряду."
+    "Дослідники запропонували схему відповідності рядів на двох кіпу з долини Льюта. Можливо, на ті самі стовпці просто припадає велика частка майже в кожному ряду.",
+    "Se ha propuesto una correspondencia entre las filas de dos khipus del valle de Lluta. Es posible que ciertas columnas simplemente representen una proporción alta en casi todas las filas."
   ],
   "Keep the published boundaries fixed. Compare the proposed pairing with every way to reorder the six rows.": [
     "Сохраним границы из публикации. Сравним предложенную схему со всеми перестановками шести рядов.",
-    "Збережемо межі з публікації. Порівняємо запропоновану схему з усіма перестановками шести рядів."
+    "Збережемо межі з публікації. Порівняємо запропоновану схему з усіма перестановками шести рядів.",
+    "Mantener fijos los límites publicados. Comparar el emparejamiento propuesto con todas las formas de reordenar las seis filas."
   ],
   "Compare the six rows of KH0082 and KH0083": [
     "Сопоставить шесть рядов KH0082 и KH0083",
-    "Зіставити шість рядів KH0082 і KH0083"
+    "Зіставити шість рядів KH0082 і KH0083",
+    "Comparar las seis filas de KH0082 y KH0083"
   ],
   "Can one cutoff halve false alarms and keep 90% of the original recovery rate?": [
     "Можно ли одним порогом вдвое сократить число ложных тревог и сохранить 90% исходной доли точных исправлений?",
-    "Чи можна одним порогом удвічі зменшити кількість хибних тривог і зберегти 90% початкової частки точних виправлень?"
+    "Чи можна одним порогом удвічі зменшити кількість хибних тривог і зберегти 90% початкової частки точних виправлень?",
+    "¿Puede un solo umbral reducir a la mitad las falsas alarmas y conservar el 90 % de la tasa de recuperación?"
   ],
   "To keep 90% of their recovery rate, both methods needed at least 22 of 24 alerts on unchanged records. Our simulation allowed only 12.": [
     "Чтобы сохранить 90% исходного показателя, обоим методам понадобилось не менее 22 предупреждений из 24 на неизменённых записях. В опыте допускалось только 12.",
-    "Щоб зберегти 90% початкового показника, обом методам знадобилося щонайменше 22 попередження з 24 на незмінених записах. У досліді дозволялося лише 12."
+    "Щоб зберегти 90% початкового показника, обом методам знадобилося щонайменше 22 попередження з 24 на незмінених записах. У досліді дозволялося лише 12.",
+    "Para conservar el 90 % de la tasa de recuperación, ambos métodos necesitaron al menos 22 de 24 alertas en registros sin cambios. La simulación solo permitía 12."
   ],
   "The table covers every limit for these two rankings. Reopen if new evidence changes the ranking or a new rule accounts for record size.": [
     "Для обоих методов проверены все лимиты предупреждений. Вернёмся к вопросу, если новые данные изменят ранжирование или появится правило, учитывающее размер записи.",
-    "Для обох методів перевірили всі ліміти попереджень. Повернемося до питання, якщо нові дані змінять ранжування або з’явиться правило, що враховує розмір запису."
+    "Для обох методів перевірили всі ліміти попереджень. Повернемося до питання, якщо нові дані змінять ранжування або з’явиться правило, що враховує розмір запису.",
+    "La tabla cubre todos los límites para estas dos clasificaciones. Retomar si nuevos datos cambian el orden o si una nueva regla considera el tamaño del registro."
   ],
   "Do colors on three consecutive cords repeat across families of khipus?": [
     "Повторяется ли порядок цветов на трёх соседних шнурах у разных семей кипу?",
-    "Чи повторюється порядок кольорів на трьох сусідніх шнурах у різних родин кіпу?"
+    "Чи повторюється порядок кольорів на трьох сусідніх шнурах у різних родин кіпу?",
+    "¿Se repiten los colores de tres cuerdas consecutivas en distintas familias de khipus?"
   ],
   "After shuffling cords while preserving neighboring pairs, the average share of repeated triples changed by just 0.35 percentage points. We had set a five-point threshold.": [
     "При перестановке шнуров с сохранением соседних пар средняя доля повторяющихся троек изменилась всего на 0,35 процентного пункта. Заранее заданный порог составлял пять пунктов.",
-    "Після перестановки шнурів зі збереженням сусідніх пар середня частка повторюваних трійок змінилася лише на 0,35 відсоткового пункту. Заздалегідь визначений поріг становив п’ять пунктів."
+    "Після перестановки шнурів зі збереженням сусідніх пар середня частка повторюваних трійок змінилася лише на 0,35 відсоткового пункту. Заздалегідь визначений поріг становив п’ять пунктів.",
+    "Al reordenar las cuerdas conservando los pares vecinos, la proporción media de tríos repetidos cambió apenas 0,35 puntos porcentuales. Habíamos fijado un umbral de cinco puntos."
   ],
   "On independent families with documented groups, test whether a pattern like “same, same, different” occurs more often than local repetition predicts.": [
     "Нужны независимые семьи кипу с известными границами групп. Проверим, встречается ли рисунок «два одинаковых цвета, затем другой» чаще, чем можно ожидать по повторам соседних цветов.",
-    "Потрібні незалежні родини кіпу з відомими межами груп. Перевіримо, чи трапляється візерунок «два однакові кольори, потім інший» частіше, ніж можна очікувати за повторами сусідніх кольорів."
+    "Потрібні незалежні родини кіпу з відомими межами груп. Перевіримо, чи трапляється візерунок «два однакові кольори, потім інший» частіше, ніж можна очікувати за повторами сусідніх кольорів.",
+    "En familias independientes con grupos documentados, comprobar si un patrón como «igual, igual, distinto» es más frecuente de lo que predice la repetición local."
   ],
   "Why did a zero at Puruchuco become a six in a later catalogue?": [
     "Почему в новом издании каталога ноль на кипу из Пуручуко стал шестёркой?",
-    "Чому в новому виданні каталогу нуль на кіпу з Пуручуко став шісткою?"
+    "Чому в новому виданні каталогу нуль на кіпу з Пуручуко став шісткою?",
+    "¿Por qué un cero de Puruchuco pasó a ser un seis en un catálogo posterior?"
   ],
   "Karen Thompson used a published drawing to correct the reading for cord 13 on UR067. The six matches the sum 3 + 2 + 1 on another khipu.": [
     "По опубликованному рисунку Карен Томпсон исправила запись для шнура 13 на UR067. Шестёрка совпала с суммой 3 + 2 + 1 на другом кипу.",
-    "За опублікованим малюнком Карен Томпсон виправила запис для шнура 13 на UR067. Шістка збіглася із сумою 3 + 2 + 1 на іншому кіпу."
+    "За опублікованим малюнком Карен Томпсон виправила запис для шнура 13 на UR067. Шістка збіглася із сумою 3 + 2 + 1 на іншому кіпу.",
+    "Karen Thompson usó un dibujo publicado para corregir la lectura de la cuerda 13 de UR067. El seis coincide con la suma 3 + 2 + 1 en otro khipu."
   ],
   "Use this known example to check calculations. A blind test needs a different family with readings kept hidden until predictions are recorded.": [
     "На этом известном примере можно проверять расчёты. Для слепого теста нужна другая семья кипу, где числа останутся скрытыми до записи прогнозов.",
-    "На цьому відомому прикладі можна перевіряти обчислення. Для сліпого тесту потрібна інша родина кіпу, де числа залишаться прихованими до запису прогнозів."
+    "На цьому відомому прикладі можна перевіряти обчислення. Для сліпого тесту потрібна інша родина кіпу, де числа залишаться прихованими до запису прогнозів.",
+    "Usar este ejemplo conocido para comprobar los cálculos. Una prueba a ciegas requiere otra familia cuyas lecturas permanezcan ocultas hasta registrar las predicciones."
   ]
 }

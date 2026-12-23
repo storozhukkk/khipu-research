@@ -42,6 +42,48 @@ def available(issue):
             and not issue["assignees"] and not labels(issue) & HOLD)
 
 
+def reservation(comments):
+    """Return the bot receipt, owner ID and the ID of the winning /claim comment."""
+    receipts = [c for c in comments if (c.get("user") or {}).get("login") == BOT and c["body"].startswith(MARKER)]
+    if not receipts:
+        return None, 0, 0
+    if len(receipts) != 1:
+        raise ValueError("Conflicting reservations require maintainer review")
+    receipt = receipts[0]
+    match = re.fullmatch(r"<!-- khipu-claim ([0-9]+) ([0-9]+) -->", receipt["body"].splitlines()[0])
+    if not match:
+        raise ValueError("Invalid claim receipt")
+    owner, claim_id = map(int, match.groups())
+    if bool(owner) != bool(claim_id) or (owner and not any(
+        c["id"] == claim_id and (c.get("user") or {}).get("id") == owner
+        and c["body"] == "/claim" and c["created_at"] <= receipt["updated_at"]
+        and c["created_at"] == c["updated_at"] for c in comments
+    )):
+        raise ValueError("Missing or changed winning /claim")
+    return receipt, owner, claim_id
+
+
+def expired(comments, at):
+    receipt, owner, claim_id = reservation(comments)
+    deadline = datetime.fromisoformat(receipt["updated_at"]) + timedelta(days=7)
+    updates = sorted(
+        datetime.fromisoformat(c["created_at"]) for c in comments
+        if (c.get("user") or {}).get("id") == owner and c["created_at"] == c["updated_at"]
+        and c["body"].splitlines()[:1] == [f"/progress {claim_id}"]
+    )
+    for update in updates:
+        if update > at or update >= deadline:
+            break  # A late comment cannot revive an expired claim before the daily sweep.
+        deadline = max(deadline, update + timedelta(days=7))
+    return at >= deadline
+
+
+def bot_label(events):
+    changes = [e for e in events if (e.get("label") or {}).get("name", "").casefold() == BUSY]
+    return bool(changes and changes[-1]["event"] == "labeled" and
+                (changes[-1].get("actor") or {}).get("login") == BOT)
+
+
 def linked(events):
     # A connected event does not identify its target. Leave ambiguous links for review.
     for event in events:
@@ -83,34 +125,24 @@ def coordinate(number, command=None):
         return
 
     comments = api(f"{path}/comments?per_page=100", pages=True)
-    receipts = [c for c in comments if (c.get("user") or {}).get("login") == BOT and c["body"].startswith(MARKER)]
-    if len(receipts) > 1:
+    try:
+        receipt, owner, claim_id = reservation(comments)
+    except ValueError:
+        print(f"Review the claim receipt on #{number} before changing it.")
         return
-    receipt = receipts[0] if receipts else None
-    owner = 0
-    if receipt:
-        match = re.match(r"<!-- khipu-claim (\d+) -->", receipt["body"])
-        if not match:
-            return
-        owner = int(match[1])
-        if command and command["created_at"] <= receipt["updated_at"]:
-            return  # An old queued command or workflow retry cannot take a newly freed slot.
+    if receipt and command and command["created_at"] <= receipt["updated_at"]:
+        return  # An old queued command or workflow retry cannot take a newly freed slot.
     if busy != bool(owner):
         return  # A mismatched label and receipt require manual review.
     if command:
         user = command["user"]
-        if not any(c["id"] == command["id"] and c["user"]["id"] == user["id"]
-                   and c["body"] == command["body"] for c in comments):
+        if not any(c["id"] == command["id"] and (c.get("user") or {}).get("id") == user["id"]
+                   and c["body"] == command["body"] and c["created_at"] == c["updated_at"] for c in comments):
             return
-        if not claim and user["id"] != owner:
+        if not claim and (user["id"] != owner or command["body"] != f"/release {claim_id}"):
             return
-    else:
-        # A progress comment already has an author and timestamp. No bot reply needed.
-        activity = max([receipt["updated_at"]] + [
-            c["created_at"] for c in comments if (c.get("user") or {}).get("id") == owner
-        ])
-        if datetime.now(timezone.utc) - datetime.fromisoformat(activity) < timedelta(days=7):
-            return
+    elif not expired(comments, datetime.now(timezone.utc)):
+        return
 
     events = api(f"{path}/timeline?per_page=100", pages=True)
     if command:
@@ -124,10 +156,8 @@ def coordinate(number, command=None):
     if linked(events):
         print(f"Review links on #{number} before changing its claim.")
         return
-    if busy:
-        changes = [e for e in events if (e.get("label") or {}).get("name", "").casefold() == BUSY]
-        if not changes or changes[-1]["event"] != "labeled" or (changes[-1].get("actor") or {}).get("login") != BOT:
-            return
+    if busy and not bot_label(events):
+        return
     # A maintainer or contributor may have intervened while we were reading the thread.
     live = api(path)
     if (not available(live) or labels(live) != labels(issue) or live["updated_at"] != issue["updated_at"]
@@ -135,10 +165,13 @@ def coordinate(number, command=None):
         return
     if claim:
         api(f"{path}/labels", "POST", labels=[BUSY])
-        body = (f"{MARKER}{user['id']} -->\nReserved by @{user['login']}. "
-                "Post `/progress` with a brief update within seven days or `/release` to step aside.")
+        claim_id = command["id"]
+        body = (f"{MARKER}{user['id']} {claim_id} -->\nReserved by @{user['login']} through "
+                f"[claim {claim_id}](https://github.com/{REPO}/issues/{number}#issuecomment-{claim_id}). "
+                f"Only the linked request holds this reservation. Use `/progress {claim_id}` within seven days "
+                f"or `/release {claim_id}` to step aside.")
     else:
-        body = f"{MARKER}0 -->\nReservation released. Check current labels and open PRs before starting."
+        body = f"{MARKER}0 0 -->\nReservation released. Check current labels and open PRs before starting."
     if receipt:
         api(f"issues/comments/{receipt['id']}", "PATCH", body=body)
     else:
@@ -158,8 +191,8 @@ def run(event, payload):
         issue, comment = payload["issue"], payload["comment"]
         if (available(issue) and "ready" in labels(issue) and comment["user"]["type"] == "User"
                 and comment["user"]["id"] == payload["sender"]["id"]
-                and comment["body"] in ("/claim", "/release")
-                and (BUSY in labels(issue)) == (comment["body"] == "/release")):
+                and re.fullmatch(r"/claim|/release [1-9][0-9]*", comment["body"])
+                and (BUSY in labels(issue)) == comment["body"].startswith("/release ")):
             coordinate(issue["number"], comment)
 
 

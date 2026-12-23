@@ -11,9 +11,11 @@
 ## Research decision
 
 <!-- Omit for documentation and tooling. Link the approved issue using # followed by its number. -->
-- Approved task, closest work and the gap it left
+- Refs #N (replace N with the approved task number). Include the winning claim link or sole assignment.
+- Closest work and the gap it left
 - Competing explanations and what new observation, control or correction distinguishes them
-- Source versions, permissions, independence, overlap, exposure and why the sample is adequate
+- Source versions, permissions, independence, overlap, exposure and data role
+- For experiments, independent count, minimum useful effect, attainable resolution and additional units needed
 - Decision reached, evidence level, limits, effects on earlier claims and exact conditions for reopening
 - For a source review, link the frozen scope and give selection counts, exclusions, unresolved cases and access dates
 

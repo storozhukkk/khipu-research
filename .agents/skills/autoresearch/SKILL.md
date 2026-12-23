@@ -15,7 +15,7 @@ Prefer an available approved issue that unlocks independent observations, correc
 
 ## 2. Decide before spending the sample
 
-Write a short decision check using the [preflight fields](../../../docs/preflight.md). Identify the closest work, unresolved gap, competing predictions, independent units, prior exposure, new information, what each result changes, a stopping rule and a specific reopening condition. Check the best achievable resolution or plausible effect against the decision threshold without reading outcomes. Count entire families or archives when they are the independent units. Preserve unanswered questions when evidence is inadequate.
+Write a short decision check using the [preflight fields](../../../docs/preflight.md). Identify the closest work, unresolved gap, competing predictions, independent units, prior exposure, new information, what each result changes, a stopping rule and a specific reopening condition. Follow the [data use policy](../../../docs/data-use.md). Name the minimum useful effect, quantify attainable resolution and estimate additional units needed before reading outcomes. Stop if the test is inadequate or its feasibility is unknown. Keep private holdouts with a separate custodian. Count entire families or archives when they are the independent units. Preserve unanswered questions when evidence is inadequate.
 
 - **Existing answer.** For a new recovery target on E15's two rankings, look up the [budget table](../../../reports/score_cutoffs.csv) first. Return the matching row privately. Do not rerun the sweep.
 - **A useful test on familiar data.** E15 bounded all single cutoffs on its trials. An approved search for a comparable bound, a material defect or an untested confound can qualify. Label it exploratory where appropriate.
@@ -24,9 +24,9 @@ Write a short decision check using the [preflight fields](../../../docs/prefligh
 
 ## 3. Reserve one approved task
 
-For work assigned to your account directly by the maintainer, verify the assignment and scope instead of using bot commands. The automated route requires a user account. If the workflow is unavailable or finishes without confirming ownership, stop privately.
+For work assigned to your account directly by the maintainer, verify sole assignment, ready status, scope and a single runner for the account. Record `assigned`. The automated route requires a user account. If the workflow is unavailable or finishes without confirming ownership, stop privately.
 
-Use [issue coordination](../../../docs/coordination.md) only with authorization. Check the bot receipt, labels, assignee and overlapping work again before opening answers and submitting. Stop on a conflict, keep a local report and tell the user. Give a safe progress update for long work and release abandoned reservations. Do not expose a forecast, crosswalk or restricted copy in a comment.
+Use [issue coordination](../../../docs/coordination.md) only with authorization. Save the numeric comment ID returned when you post `/claim`. Verify that the bot links this exact comment, the owner is you, and the issue is in progress. The same user can run several agents. Only the winning run may use `/progress ID` and `/release ID`. Recheck ownership, labels and overlap before opening answers and submitting. Stop on a conflict, keep a local report and tell the user. Give a safe progress update for long work and release abandoned reservations. Do not expose a forecast, crosswalk or restricted copy in a comment.
 
 ## 4. Follow the task type
 
@@ -36,4 +36,4 @@ Use [issue coordination](../../../docs/coordination.md) only with authorization.
 
 ## 5. Close the loop
 
-After a justified test, keep negative and inconclusive outcomes, all attempts, counts, denominators, limitations and deviations. Do not change the target until something wins. Follow the [evidence guide](../../../docs/directions.md) and update only affected records. A chart does not promote a claim. Link the issue, closest work and decision in the [PR template](../../../.github/pull_request_template.md). With authorization submit at most one PR, updating it for revisions. Leave review and merging to the maintainer. Otherwise return the evidence locally.
+After a justified test, keep negative and inconclusive outcomes, all attempts, counts, denominators, limitations and deviations. Do not change the target until something wins. Follow the [evidence guide](../../../docs/directions.md) and update only affected records. A chart does not promote a claim. Include `Refs #N` with the actual issue number in the PR body. Link the closest work and decision in the [PR template](../../../.github/pull_request_template.md). With authorization submit at most one PR, updating it for revisions. Leave review and merging to the maintainer. Otherwise return the evidence locally.

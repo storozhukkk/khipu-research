@@ -69,6 +69,10 @@ function inventory() {
 
 function milestones() {
   const states = {done: "Complete", preparing: "In progress", planned: "Planned"};
+  const current = data.progress.stages.find(item => item.status === "preparing")
+    || data.progress.stages.find(item => item.status === "planned") || data.progress.stages.at(-1);
+  if (current) $("#latest").replaceChildren(el("span", "eyebrow", states[current.status]),
+    el("h3", "", current.title), el("p", "", current.note), link("Research roadmap", "#roadmap"));
   for (const item of data.progress.stages) {
     const stage = el("details", item.status);
     stage.name = "stages";
@@ -324,7 +328,8 @@ function methods() {
     el("section", "box", el("h2", "", "Join the research"),
       el("p", "", "Start with the roadmap. You can check a source, correct a record or test an approved question. If the evidence runs out, explain what would let the work resume."),
       el("div", "links", link("Research roadmap", "#roadmap"), link("Copy the AI agent prompt ↗", repo + "#join-the-research-with-your-ai-agent"),
-        external("Contributor guide", "CONTRIBUTING.md"), external("Research log", "LOG.md"))));
+        link("Contribute evidence →", "#contribute"), external("Contributor guide", "CONTRIBUTING.md"),
+        external("Research log", "LOG.md"))));
 }
 
 // Draw a twisted thread along a sampled centreline. The coils are illustrative.
@@ -498,7 +503,7 @@ function bindExplorer() {
   $("#next").onclick = () => pick(selected + 1);
   $("#edition").onchange = $("#rule").onchange = () => compare();
   new ResizeObserver(() => {
-    if (!$("#home").hidden) {
+    if (!$("#dashboard").hidden) {
       $("#stepper").hidden = $("#scroll").scrollWidth <= $("#scroll").clientWidth;
       draw();
       pick(selected);
@@ -548,7 +553,8 @@ function renderRoadmap() {
   const tasks = new Map(data.roadmap.tasks.map(task => [task.number, task]));
   const welcome = el("div", "road-intro",
     el("div", "", el("h2", "", "How to help"),
-      el("p", "", "You can trace a source without writing code. Check GitHub for current openings and reserve one approved task before starting.")),
+      el("p", "", "You can trace a source without writing code. Check GitHub for current openings and reserve one approved task before starting."),
+      link("Contribute evidence →", "#contribute")),
     link("Find available tasks ↗", "https://github.com/storozhukkk/khipu-research/issues?q=is%3Aissue+is%3Aopen+label%3Aready+-label%3A%22in+progress%22+-label%3Ablocked+-label%3A%22needs+data%22+-label%3Aproposal+no%3Aassignee", "available"));
   const filters = el("div", "road-filters");
   filters.setAttribute("role", "group");
@@ -579,7 +585,18 @@ function renderRoadmap() {
   show(root.dataset.filter || "all");
 }
 
+function showEdition(edition) {
+  const record = data.puruchuco.find(row => row.index === 1 && row.edition === edition);
+  for (const button of document.querySelectorAll(".switch button")) {
+    button.setAttribute("aria-pressed", String(button.value === edition));
+  }
+  const label = edition === "2024" ? "Earlier entry" : "Corrected entry";
+  $("#entry").replaceChildren(String(record.ur067), el("small", "", label));
+}
+
 const sections = {
+  home: ["Home", ""],
+  contribute: ["Contribute evidence", "A guide for museums, archives, Andean communities and anyone checking a catalogue."],
   overview: ["Research overview", "Explore the numbers and patterns recorded on Andean knotted cords."],
   experiments: ["Experiments", "Switch comparisons, inspect the underlying values and open study details for methods and limitations."],
   catalogue: ["Evidence catalogue", "Search claims about khipus and published computational work. Expand an entry to inspect its sources."],
@@ -592,11 +609,12 @@ function navigate(saved) {
   const hash = location.hash === "#content" && saved ? page : location.hash.slice(1);
   if (hash === "content" && page && !saved) return;
   const single = data.studies.find(item => hash === "experiments/" + item.id);
-  page = single ? "experiments" : Object.hasOwn(sections, hash) ? hash : "overview";
+  page = single ? "experiments" : Object.hasOwn(sections, hash) ? hash : "home";
   const [title, subtitle] = sections[page];
   document.title = t(single ? single.title : title) + " · Khipu Research";
   for (const a of document.querySelectorAll("nav a")) {
-    if (a.hash === "#" + page) a.setAttribute("aria-current", "page");
+    const parent = {experiments: "overview", contribute: "roadmap"}[page] || page;
+    if (a.hash === "#" + parent) a.setAttribute("aria-current", "page");
     else a.removeAttribute("aria-current");
   }
   const date = new Date(data.updated + "T00:00:00Z").toLocaleDateString(language === "en" ? "en-GB" : language,
@@ -608,9 +626,17 @@ function navigate(saved) {
   if (page === "overview") intro.lastChild.append(" ", link("What is a khipu? →", "#about"));
   $("#heading").replaceChildren(intro, el("div", "meta", meta,
     el("span", "", t("Updated {date}", {date}))));
-  $("#heading").hidden = page === "about";
+  $("#heading").hidden = page === "about" || page === "home";
+  $("#welcome").hidden = page !== "home";
+  $("#evidence").hidden = page !== "contribute";
+  if (page === "home" || page === "about") {
+    // Share the diagram and its selected example without duplicating SVG IDs.
+    const container = page === "home" ? $("#worked-example") : $("#story .intro");
+    if ($("#lesson").parentElement !== container) container.append($("#lesson"));
+    if (page === "home") showEdition($('.switch [aria-pressed="true"]').value);
+  }
   $("#story").hidden = page !== "about";
-  $("#home").hidden = page !== "overview";
+  $("#dashboard").hidden = page !== "overview";
   $("#method-cards").hidden = page !== "methods";
   $("#research-map").hidden = page !== "roadmap";
   if (page === "roadmap") renderRoadmap();
@@ -704,6 +730,7 @@ async function init() {
       $("#content").focus();
     };
     for (const button of $("#examples").children) button.onclick = () => selectExample(button.value);
+    for (const button of document.querySelectorAll(".switch button")) button.onclick = () => showEdition(button.value);
     const photo = $("#photo");
     for (const button of document.querySelectorAll(".photographs button")) {
       button.onclick = () => {

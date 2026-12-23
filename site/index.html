@@ -31,11 +31,11 @@
   <a href="#content" class="skip">Skip to research</a>
   <header>
     <div class="wrap bar">
-      <a class="brand" href="#overview"><img src="./mark.svg" width="42" height="42" alt="">Khipu Research</a>
+      <a class="brand" href="#home"><img src="./mark.svg" width="42" height="42" alt="">Khipu Research</a>
       <nav aria-label="Main">
-        <a href="#overview">Overview</a>
+        <a href="#home">Home</a>
         <a href="#about"><span data-i18n>About the project</span><span data-i18n>About</span></a>
-        <a href="#experiments">Experiments</a>
+        <a href="#overview">Research</a>
         <a href="#catalogue">Catalogue</a>
         <a href="#roadmap">Roadmap</a>
         <a href="#methods">Methods</a>
@@ -49,6 +49,7 @@
             <option lang="en" value="en">English</option>
             <option lang="ru" value="ru">Русский</option>
             <option lang="uk" value="uk">Українська</option>
+            <option lang="es" value="es">Español</option>
           </select>
         </label>
         <a class="github" aria-label="GitHub" href="https://github.com/storozhukkk/khipu-research">
@@ -62,7 +63,87 @@
     <p id="message" role="status">Loading research records…</p>
     <noscript>JavaScript is required to use the explorer. <a href="https://github.com/storozhukkk/khipu-research">Read the reports on GitHub</a>.</noscript>
     <div id="heading"></div>
-    <div id="home" hidden>
+    <article id="welcome" hidden>
+      <div class="lead">
+        <div>
+          <p class="eyebrow" data-i18n>Records of the Andes</p>
+          <h1 data-i18n>Can one khipu tell us what’s missing from another?</h1>
+          <p data-i18n>In the Andes, people kept records with knotted cords called khipus. We can read many of the numbers. We often don’t know what they counted.</p>
+          <div class="links">
+            <a href="#overview" class="primary" data-i18n>Explore research →</a>
+            <a href="#roadmap" data-i18n>Join the project →</a>
+          </div>
+        </div>
+        <figure>
+          <img src="./cleveland.jpg" width="1075" height="893" fetchpriority="high" alt="Pale and dark cords spread out in a fan, with several loops above the main cord.">
+          <figcaption><a href="https://www.clevelandart.org/art/1940.469" data-i18n>The Cleveland Museum of Art ↗</a> · 1940.469 · <span data-i18n>Gift of John Wise</span> · <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a></figcaption>
+        </figure>
+      </div>
+      <div id="worked-example" class="intro">
+        <section class="story-lead">
+          <p class="eyebrow" data-i18n>A clue from Puruchuco</p>
+          <h2 data-i18n>Where did the six go?</h2>
+          <p data-i18n>Three cords on one khipu add up to six. On a related khipu, the catalogue once listed zero in the corresponding place. Switch editions to see what changed.</p>
+          <div class="edition-example">
+            <div class="switch" role="group" aria-label="Catalogue edition">
+              <button type="button" value="2024" aria-pressed="true">KFG 2024</button>
+              <button type="button" value="2026" aria-pressed="false">KFG 2026</button>
+            </div>
+            <div class="tally">
+              <div><small>UR068</small><strong>3 + 2 + 1 = 6</strong></div>
+              <div aria-live="polite" aria-atomic="true"><small>UR067 · p13</small><strong id="entry"></strong></div>
+            </div>
+          </div>
+          <p data-i18n>Karen Thompson documented the correction using a published drawing. We knew the answer when we repeated the comparison.</p>
+          <div class="links">
+            <a href="#experiments/E01" data-i18n>See the Puruchuco comparison →</a>
+            <a href="#about" data-i18n>About the project</a>
+          </div>
+        </section>
+      </div>
+      <section class="next-step">
+        <div>
+          <p class="eyebrow" data-i18n>Our next test</p>
+          <h2 data-i18n>Can we predict a reading before a curator checks the cord?</h2>
+          <div class="links">
+            <a href="#experiments" data-i18n>View experiments →</a>
+            <a href="#contribute" data-i18n>Contribute evidence →</a>
+          </div>
+        </div>
+        <div id="latest"></div>
+      </section>
+    </article>
+    <article id="evidence" hidden>
+      <div class="intro">
+        <section class="story-lead">
+          <h2 data-i18n>What would help?</h2>
+          <h3 data-i18n>Photographs</h3>
+          <p data-i18n>A public image of the full object and close-ups of the knots, with a scale, orientation, object number and credit. Use existing images. Leave handling to trained custodians.</p>
+          <h3 data-i18n>Archive references</h3>
+          <p data-i18n>A dated field drawing, inventory card or earlier catalogue entry. Include a public reference, page and any known alternative identifiers.</p>
+          <h3 data-i18n>Repeat examinations</h3>
+          <p data-i18n>Which group was inspected again, when and by what method? We need checks that confirmed the original reading too. Keep every individual result private.</p>
+          <h3 data-i18n>Catalogue corrections</h3>
+          <p data-i18n>For an already public discrepancy, cite both editions and the exact row or cord. Explain how to locate it and what remains uncertain.</p>
+        </section>
+        <figure>
+          <img src="./dallas.jpg" width="1280" height="886" loading="lazy" alt="Closely spaced brown and white cords with smaller strings branching off them.">
+          <figcaption><span data-i18n>Dallas Museum of Art</span> · <a href="https://commons.wikimedia.org/wiki/File:Fragmentary_quipu_%28khipu%29_composed_of_two_main_cords_with_subsidiary_and_tertiary_cords,_Inca,_Peru,_Late_Horizon,_1476-1534_AD,_cotton,_plant_fiber,_indigo_dye_-_Dallas_Museum_of_Art_-_DSC04703.jpg" data-i18n>Photo by Daderot, Wikimedia Commons ↗</a> · <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a></figcaption>
+        </figure>
+      </div>
+      <section class="next-step">
+        <div>
+          <h2 data-i18n>Protect unpublished readings</h2>
+          <p data-i18n>First check institutional and community permissions. Specify the licence, preferred credit and limits on reuse. If the existence of a record is sensitive, stop here.</p>
+          <p data-i18n>For a blind test, an independent custodian keeps the answers. We agree on the test and record predictions first. The custodian then compares them and shares only approved totals through an agreed channel.</p>
+        </div>
+        <div>
+          <p data-i18n>GitHub is public. Submit only a public reference or a general description. Never attach files, unpublished answers, private locations or contact details. Each lead is reviewed before inclusion.</p>
+          <a class="primary" href="https://github.com/storozhukkk/khipu-research/issues/new?template=evidence.yml" data-i18n>Suggest a public source ↗</a>
+        </div>
+      </section>
+    </article>
+    <div id="dashboard" hidden>
       <div id="counts"></div>
       <div class="panels">
         <section class="box explorer" aria-labelledby="cord-title">
@@ -257,6 +338,7 @@
           <a href="#experiments/E01" data-i18n>See the Puruchuco comparison →</a>
           <a href="#catalogue" data-i18n>Browse the evidence →</a>
           <a href="#roadmap" data-i18n>Join the research →</a>
+          <a href="#contribute" data-i18n>Contribute evidence →</a>
         </div>
       </section>
     </article>

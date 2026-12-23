@@ -8,8 +8,9 @@ from urllib.parse import urlsplit
 
 
 PREFLIGHT = (
-    "Issue", "Closest work", "Gap", "Alternatives", "New evidence or control",
-    "Provenance and exposure", "Feasibility", "If supported", "If rejected",
+    "Issue", "Claim", "Closest work", "Gap", "Alternatives", "New evidence or control",
+    "Provenance and exposure", "Data use", "Independent units", "Minimum effect",
+    "Feasibility", "Additional units", "If supported", "If rejected",
     "Stop when", "Reopen when",
 )
 
@@ -59,6 +60,14 @@ def preflight(text, prior_files):
 
     if not re.fullmatch(r"#[1-9][0-9]*", answers["Issue"]):
         raise ValueError("identify the approved issue with a number such as #49")
+    if not re.fullmatch(r"assigned|[1-9][0-9]*", answers["Claim"]):
+        raise ValueError("Claim must be the winning comment ID or assigned")
+    if answers["Data use"] not in ("development", "validation", "holdout"):
+        raise ValueError("Data use must be development, validation or holdout. Retire exhausted comparisons.")
+    if not re.match(r"^[1-9][0-9]*\s+\S", answers["Independent units"]):
+        raise ValueError("Independent units must begin with a positive count and identify the unit")
+    if not re.match(r"^(?:0|[1-9][0-9]*|unknown)\s+\S", answers["Additional units"]):
+        raise ValueError("Additional units must give a count or unknown followed by a reason")
     reference = answers["Closest work"]
     if reference not in prior_files:
         url = urlsplit(reference)
@@ -67,6 +76,7 @@ def preflight(text, prior_files):
             raise ValueError("cite a file in the target branch or an absolute HTTP(S) URL for 'Closest work'")
     if answers["If supported"].casefold() == answers["If rejected"].casefold():
         raise ValueError("state the distinct implications of support and rejection")
+    return answers
 
 
 def check(base, head):
