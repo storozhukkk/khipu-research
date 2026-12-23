@@ -1,0 +1,62 @@
+{
+  "id": "E19",
+  "title": "Does the previous color help predict the next one on a different khipu?",
+  "outcome": "negative",
+  "sources": ["S01"],
+  "baseline": "Compare slot and preceding color with the best of frequency, slot, copying and transition on all 3,159 targets.",
+  "limitation": "Familiar records and provisional family boundaries. Matching lengths and exact training codes often disappear when whole families are withheld.",
+  "plan": "experiments/E19-plan.md",
+  "forecast": "experiments/E19-forecast.sha256",
+  "implementation": "scripts/next_color_transfer.py",
+  "mode": "freeze-score",
+  "verification": "experiments/check_next_color_transfer.py",
+  "reports": ["reports/next_color_transfer.json"],
+  "metrics": {
+    "Eligible records": "family.records",
+    "Groups": "family.counts.groups",
+    "Positions": "family.counts.positions",
+    "Positions with matching lengths within site": "family.counts.supported",
+    "Family holdout combined hits": "family.counts.combined",
+    "Copy hits": "family.counts.copy",
+    "Family holdout gain (pp)": "family.balanced.gain_pp",
+    "Site holdout gain (pp)": "site.balanced.gain_pp",
+    "Reached five-point margin within site": "family.passes"
+  },
+  "charts": [
+    {
+      "title": "Full-code accuracy when the family is withheld",
+      "scale": "fraction",
+      "values": {
+        "Frequency": "family.balanced.frequency",
+        "Slot": "family.balanced.slot",
+        "Copy previous color": "family.balanced.copy",
+        "Transition": "family.balanced.transition",
+        "Slot and previous color": "family.balanced.combined"
+      },
+      "note": "Trained on other families at the same site. Each record has equal weight within its site and each site has equal weight overall. Abstentions count as misses."
+    },
+    {
+      "title": "Full-code accuracy when the site is withheld",
+      "scale": "fraction",
+      "values": {
+        "Frequency": "site.balanced.frequency",
+        "Slot": "site.balanced.slot",
+        "Copy previous color": "site.balanced.copy",
+        "Transition": "site.balanced.transition",
+        "Slot and previous color": "site.balanced.combined"
+      },
+      "note": "Same targets, weights and abstention rule. Training also excludes relatives of any held-site record. Copying wins again."
+    },
+    {
+      "title": "How many positions have a training group of the same length?",
+      "scale": "count",
+      "total": "family.counts.positions",
+      "values": {
+        "Family withheld": "family.counts.supported",
+        "Site withheld": "site.counts.supported",
+        "Copy needs no training": "family.counts.positions"
+      },
+      "note": "Each target counts once. Only copying makes a prediction when training lacks the required length."
+    }
+  ]
+}

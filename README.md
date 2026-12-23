@@ -89,6 +89,7 @@ One excluded position matched and one did not. The two remaining discrepancies a
 - **T02 · Test color correspondences.** In [E02](experiments/E02.md), a color mapping predicted 68 of 129 later codes correctly. Position within the target group predicted 88. These four families had been studied before. Transfer to new families remains open.
   In [E05](experiments/E05.md), identical colors on neighboring pendants exceeded the expectation from group palettes by 1.41 percentage points on average, balancing sites and records. None of four sites reached the five-point margin.
   In [E18](experiments/E18.md), combining position with the previous color reached 62.13% accuracy in held-out groups on the same records. Position alone reached 54.18%. The strongest baseline, learning transitions without position, reached 59.26%. The gain over that baseline fell short of five points.
+  [E19](experiments/E19.md) withheld entire families on those same targets. Accuracy fell to 15.77% for the combined rule. Copying the previous color reached 50.72% and still won when training covered the required group length. With a whole site withheld the combined rule reached 21.24%.
 - **T03 · Revisit a calendar claim.** Check whether the proposed period on UR006 survives alternative ways of classifying loops and pendant cords.
 
 In [our UR006 recount](experiments/E04.md), 23 of 24 pairs matched the forecast. The rule abstained at a marker. Skipping it after scoring gave 729 pendants. The eighth loop needs a physical check.

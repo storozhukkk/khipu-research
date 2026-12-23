@@ -8,6 +8,10 @@
 
 [E07](experiments/E07.md) tested both margins from the [forecast](experiments/E07-forecast.csv). Equal accession weights give a 17.27 percentage point excess of final zeros, but the adjusted nine ratio of 0.908 misses the 0.85 threshold. Including damaged cords or ambiguous IDs moves it below that threshold. Retain the negative joint result and the pooled observation separately. The cause, record independence and generality across archives remain open.
 
+## 2026-12-23 · E19, T02
+
+[E19](experiments/E19.md) repeated the E18 task with entire families withheld. The combined rule trailed copying by 34.95 percentage points within sites and 29.48 when transferring between sites. Missing training lengths explain only part of the deficit. The [registered exclusions](experiments/E19-plan.md) and a second calculation from S01 left the decision unchanged. Preserve E18 as evidence about familiar objects. Use copying as a control on future records.
+
 ## 2026-12-23 · E18, T02
 
 [E18](experiments/E18.md) held out whole groups in E05's 79 records. Knowing the previous color improved balanced accuracy by 7.96 percentage points over slot alone. The gain over the strongest baseline was 2.87 points, below the [five-point forecast](experiments/E18-plan.md). Omitting one site at a time or excluding KH0237 left that decision unchanged. SQL recovered all five sets of predictions. Retain the within-record comparison and keep transfer to new objects open.

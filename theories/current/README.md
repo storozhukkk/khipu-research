@@ -28,6 +28,8 @@ The [first source review](../../docs/t01-evidence.md) examined ten leads. It est
 
 ## T02 · Does a color pattern carry over from one khipu to another?
 
+**2026-12-23 · [E19](../../experiments/E19.md).** With whole families held out, the combined E18 rule scored 15.77% against 50.72% for copying the previous code. Among positions with a matching group length in training, copying still led by 34.08 points. Test whether a new rule can choose between copying and changing color on independently grouped records. Check full-code compatibility and keep related parts together before reading the answers.
+
 **2026-12-23 · [E18](../../experiments/E18.md).** In held-out groups on familiar records, slot and previous color beat slot alone by 7.96 points. The gain over the strongest baseline was 2.87 points. This fell short of the five-point forecast. In a future transfer test, include transitions learned within the target object among the controls whenever the previous target color is available.
 
 **2026-12-22 · [E02](../../experiments/E02.md).** A mapping trained on the first block predicted 68/129 exact codes in later groups. Position alone predicted 88/129. The mapping beat shuffled source colors but lost to position even after omitting the largest family. The [narrow claim failed](../failed/README.md) on reused records. Whether a mapping adds information in new families with independently established group boundaries remains open.
