@@ -1,0 +1,65 @@
+{
+  "id": "E23",
+  "title": "Can four physical features predict a recorded subsidiary cord?",
+  "outcome": "negative",
+  "sources": ["S01"],
+  "baseline": "Compare the four-feature vote with the strongest of twelve simpler rules on the same withheld pendants. Color alone won.",
+  "limitation": "The target is a recorded parent link. Incomplete cataloguing, damage and provisional family assignments limit interpretation.",
+  "plan": "experiments/E23-plan.md",
+  "forecast": "experiments/E23-forecast.sha256",
+  "implementation": "scripts/subsidiary_links.py",
+  "mode": "freeze-score",
+  "verification": "experiments/check_subsidiary_links.py",
+  "reports": ["reports/subsidiary_links.json"],
+  "metrics": {
+    "Eligible pendants": "family.n",
+    "With recorded children": "family.positive",
+    "Contributing blocks": "coverage.eligible_blocks",
+    "Full balanced accuracy": "family.full.balanced",
+    "Color balanced accuracy": "family.alternatives.C.balanced",
+    "Family gain in points": "family.gain_pp",
+    "Site gain in points": "site_transfer.gain_pp",
+    "Matched permutation p": "shuffle.p",
+    "Forecast passed": "passes"
+  },
+  "charts": [
+    {
+      "title": "Balanced accuracy across withheld families",
+      "scale": "fraction",
+      "values": {
+        "Training majority": "family.alternatives.majority.balanced",
+        "Position and size": "family.alternatives.P.balanced",
+        "Color": "family.alternatives.C.balanced",
+        "Twist": "family.alternatives.T.balanced",
+        "Attachment": "family.alternatives.A.balanced",
+        "Position, size and color": "family.alternatives.PC.balanced",
+        "Full vote": "family.full.balanced"
+      },
+      "note": "Pool 24,735 predictions across 66 blocks and weight the two classes equally. A constant prediction scores 50%."
+    },
+    {
+      "title": "What happens when one feature is removed?",
+      "scale": "fraction",
+      "values": {
+        "Full vote": "family.full.balanced",
+        "Without position and size": "family.alternatives.CTA.balanced",
+        "Without color": "family.alternatives.PTA.balanced",
+        "Without twist": "family.alternatives.PCA.balanced",
+        "Without attachment": "family.alternatives.PCT.balanced",
+        "Color alone": "family.alternatives.C.balanced"
+      },
+      "note": "Balanced accuracy on identical family folds. Dropping attachment helps, but color alone still leads."
+    },
+    {
+      "title": "Does the full vote beat the best simpler rule?",
+      "scale": "number",
+      "values": {
+        "Withhold families": "family.gain_pp",
+        "Withhold sites": "site_transfer.gain_pp",
+        "Exclude broken or cut": "without_damage.gain_pp",
+        "Exclude largest block": "without_largest.gain_pp"
+      },
+      "note": "Differences in percentage points of balanced accuracy. Reselect the strongest baseline in each comparison. The forecast required a gain of two points on the family test."
+    }
+  ]
+}

@@ -28,6 +28,8 @@ The [first source review](../../docs/t01-evidence.md) examined ten leads. It est
 
 ## T02 · Does a color pattern carry over from one khipu to another?
 
+**2026-12-23 · [E23](../../experiments/E23.md).** Color alone predicted recorded subsidiary links better than a four-feature vote across 66 blocks. The shuffle comparison tested the joint model's advantage. Test color alone against layout and preservation controls on independent records with documented parent links.
+
 **2026-12-23 · [E20](../../experiments/E20.md).** With color visible and numerical ranges hidden, adding color to site and layout gained 0.72 points of mean recall across 12 withheld blocks. Group shuffles matched or beat the gain in 67 of 99 trials. For new families, measure overlap in layouts and colors before opening totals.
 
 **2026-12-23 · [E21](../../experiments/E21.md).** Exact triples covered 24.67% of distinct types on average across families, against 24.32% after preserving adjacent pairs. No mixed four- or five-cord sequence occurred in three families. Test whether abstract equality patterns add information beyond the small number of possible shapes and local copying.
