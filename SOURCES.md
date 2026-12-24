@@ -82,6 +82,10 @@ Gary Urton describes the paired groups in [2001, pp. 135–140](https://doi.org/
 
 2026-12-23 · [E17](experiments/E17.md) reuses [E08](experiments/E08.md)'s one record from the Open Khipu Repository Team and contributors, S01 revision `4039ca5` under the [MIT notice](THIRD_PARTY_NOTICES.md). [Aguiar v1, §II](https://arxiv.org/html/2612.31802v1) supplies the alignment rule. We generated the two edits and checked their consequences on the same catalogue. We distribute derived counts and a synthetic example. No archival reading enters the test.
 
+### E25 · Lluta row comparison
+
+2026-12-24 · [E25](experiments/E25.md) uses Manuel Medrano and Ashok Khosla’s S02 snapshot `167b8df` ([MIT notice](THIRD_PARTY_NOTICES.md)), AS069 and KH0083. Credit Marcia and Robert Ascher and Gary Urton for the underlying observations. Karen M. Thompson, [A Numerical Connection Between Two Khipus](https://doi.org/10.1080/00776297.2024.2411789), *Ñawpa Pacha* 45(1), 83–104 (2025, online 2024), Tables 1, 3–8, supplies the fixed comparison and two readings. The [article](https://www.tandfonline.com/doi/pdf/10.1080/00776297.2024.2411789) carries [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/). We link the paper and provide our analysis, signed numerical differences from the workbook sums and checksums. The workbooks, article, tables and images stay outside Git. Vladimir Muravev's S05 [prior search](https://github.com/VladimirMoor/khipu-links/blob/7a5e8393cf1f630aff8b1b5484c1f7bb425048f2/docs/project_log_ru.md#L160-L185) used this same pair.
+
 ### E06 · Ica group sums
 
 - 2026-12-22 · [E06](experiments/E06.md) uses S01 (Open Khipu Repository Team and contributors) and S02 (Manuel Medrano and Ashok Khosla), [MIT notices](THIRD_PARTY_NOTICES.md). The two editions describe the same records. Vladimir Muravev's S05 [A17 account](https://github.com/VladimirMoor/khipu-links/blob/7a5e8393cf1f630aff8b1b5484c1f7bb425048f2/docs/project_log_ru.md#L266-L285) supplies a prior comparison.

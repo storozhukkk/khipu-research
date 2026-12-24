@@ -94,20 +94,15 @@
     "Чи можна за одним кіпу передбачити ряд чисел на іншому?",
     "¿Podemos predecir una fila de números de un khipu a partir de otro?"
   ],
-  "Researchers have proposed how rows on two Lluta Valley khipus might match. Some columns may simply have large shares in most rows.": [
-    "Исследователи предложили схему соответствия рядов на двух кипу из долины Льюта. Возможно, на одни и те же столбцы просто приходится большая доля почти в каждом ряду.",
-    "Дослідники запропонували схему відповідності рядів на двох кіпу з долини Льюта. Можливо, на ті самі стовпці просто припадає велика частка майже в кожному ряду.",
-    "Se ha propuesto una correspondencia entre las filas de dos khipus del valle de Lluta. Es posible que ciertas columnas simplemente representen una proporción alta en casi todas las filas."
+  "On one published pair, matching six rows reduced mean error from 11.56% to 5.82%. The sparse seventh row had no overlap.": [
+    "В одной опубликованной паре сопоставление шести рядов снизило среднюю ошибку с 11,56% до 5,82%. В разреженном седьмом ряду совпадений нет.",
+    "В одній опублікованій парі зіставлення шести рядів зменшило середню похибку з 11,56% до 5,82%. У розрідженому сьомому ряду збігів немає.",
+    "En un par publicado, emparejar seis filas redujo el error medio del 11,56 % al 5,82 %. La séptima fila tenía pocos datos y no hubo coincidencias."
   ],
-  "Keep the published boundaries fixed. Compare the proposed pairing with every way to reorder the six rows.": [
-    "Сохраним границы из публикации. Сравним предложенную схему со всеми перестановками шести рядов.",
-    "Збережемо межі з публікації. Порівняємо запропоновану схему з усіма перестановками шести рядів.",
-    "Mantener fijos los límites publicados. Comparar el emparejamiento propuesto con todas las formas de reordenar las seis filas."
-  ],
-  "Compare the six rows of KH0082 and KH0083": [
-    "Сопоставить шесть рядов KH0082 и KH0083",
-    "Зіставити шість рядів KH0082 і KH0083",
-    "Comparar las seis filas de KH0082 y KH0083"
+  "Test a separate pair whose rows and columns can be aligned before seeing their numbers.": [
+    "Проверить другую пару, ряды и столбцы которой можно сопоставить до просмотра чисел.",
+    "Перевірити іншу пару, ряди й стовпці якої можна зіставити до перегляду чисел.",
+    "Probar con otro par cuyas filas y columnas se puedan alinear antes de ver las cifras."
   ],
   "Can one cutoff halve false alarms and keep 90% of the original recovery rate?": [
     "Можно ли одним порогом вдвое сократить число ложных тревог и сохранить 90% исходной доли точных исправлений?",

@@ -1,0 +1,76 @@
+{
+  "id": "E25",
+  "title": "Does matching rows improve predictions in the Lluta pair?",
+  "outcome": "positive",
+  "sources": [
+    "S02"
+  ],
+  "baseline": "Predict each row from the mean shares of the other five rows on either khipu.",
+  "limitation": "One selected pair with a published alignment. The seventh row has no overlap. This cannot establish transfer to a new pair.",
+  "plan": "experiments/E25-plan.md",
+  "forecast": "experiments/E25-forecast.sha256",
+  "implementation": "scripts/lluta.py",
+  "mode": "run",
+  "verification": "experiments/check_lluta.py",
+  "reports": [
+    "reports/lluta.json"
+  ],
+  "metrics": {
+    "Matched row": "primary.mean.paired",
+    "Other KH0082 rows": "primary.mean.source",
+    "Other KH0083 rows": "primary.mean.target",
+    "Mean error reduction": "primary.mean.gain",
+    "Rank among 720 orders": "primary.orders.first_rank",
+    "Seventh row error": "primary.row_seven.paired"
+  },
+  "charts": [
+    {
+      "title": "Mean error across six rows",
+      "scale": "fraction",
+      "values": {
+        "Matched row": "primary.mean.paired",
+        "Other KH0082 rows": "primary.mean.source",
+        "Other KH0083 rows": "primary.mean.target"
+      },
+      "note": "Lower total variation is better. One published pair, equal row weights. Workbook sums differ in 8 of 70 source cells and 29 of 70 target cells. The separate seventh row has maximum error (100%)."
+    },
+    {
+      "title": "Error by row and method",
+      "scale": "fraction",
+      "values": {
+        "1 · Matched row": "primary.rows.0.paired",
+        "1 · Other KH0082 rows": "primary.rows.0.source",
+        "1 · Other KH0083 rows": "primary.rows.0.target",
+        "2 · Matched row": "primary.rows.1.paired",
+        "2 · Other KH0082 rows": "primary.rows.1.source",
+        "2 · Other KH0083 rows": "primary.rows.1.target",
+        "3 · Matched row": "primary.rows.2.paired",
+        "3 · Other KH0082 rows": "primary.rows.2.source",
+        "3 · Other KH0083 rows": "primary.rows.2.target",
+        "4 · Matched row": "primary.rows.3.paired",
+        "4 · Other KH0082 rows": "primary.rows.3.source",
+        "4 · Other KH0083 rows": "primary.rows.3.target",
+        "5 · Matched row": "primary.rows.4.paired",
+        "5 · Other KH0082 rows": "primary.rows.4.source",
+        "5 · Other KH0083 rows": "primary.rows.4.target",
+        "6 · Matched row": "primary.rows.5.paired",
+        "6 · Other KH0082 rows": "primary.rows.5.source",
+        "6 · Other KH0083 rows": "primary.rows.5.target"
+      },
+      "note": "Each row compares ten shares. Lower error is better. The fourth row helped identify the published alignment."
+    },
+    {
+      "title": "Error reduction after omitting one row",
+      "scale": "fraction",
+      "values": {
+        "Without row 1": "primary.omissions.0.gain",
+        "Without row 2": "primary.omissions.1.gain",
+        "Without row 3": "primary.omissions.2.gain",
+        "Without row 4": "primary.omissions.3.gain",
+        "Without row 5": "primary.omissions.4.gain",
+        "Without row 6": "primary.omissions.5.gain"
+      },
+      "note": "Each bar compares the remaining five matches with the better of the two recalculated averages. All six gains are positive."
+    }
+  ]
+}
