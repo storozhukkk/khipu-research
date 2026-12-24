@@ -8,6 +8,10 @@
 
 [E07](experiments/E07.md) tested both margins from the [forecast](experiments/E07-forecast.csv). Equal accession weights give a 17.27 percentage point excess of final zeros, but the adjusted nine ratio of 0.908 misses the 0.85 threshold. Including damaged cords or ambiguous IDs moves it below that threshold. Retain the negative joint result and the pooled observation separately. The cause, record independence and generality across archives remain open.
 
+## 2026-12-24 · T02, separate evidence for color
+
+[The 54-label review](docs/t02-evidence.md) traced 20 catalogue keys to S01. None of 15 literal accession matches selected the registry-linked S01 row. Nineteen labels in three series warrant independent identity and coverage checks. Zero families are cleared. This changes the next source check and leaves the E23 comparison and its limitations intact.
+
 ## 2026-12-23 · E23, T02
 
 [E23](experiments/E23.md) missed both [forecast criteria](experiments/E23-plan.md). Position, color, twist and attachment together trailed color alone by 4.80 points across families and 4.45 across sites. Matched shuffles equaled or exceeded the observed gap in 51 of 99 refits. Treat the color-only result as a candidate for a new test. Catalogue links cannot establish which historical cords survived.
