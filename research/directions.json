@@ -93,18 +93,20 @@
     {
       "id": "N28",
       "question": "Can one khipu predict a row of numbers on another?",
-      "status": "open",
-      "finding": "Researchers have proposed how rows on two Lluta Valley khipus might match. Some columns may simply have large shares in most rows.",
-      "next": "Keep the published boundaries fixed. Compare the proposed pairing with every way to reorder the six rows.",
+      "status": "needs-data",
+      "finding": "On one published pair, matching six rows reduced mean error from 11.56% to 5.82%. The sparse seventh row had no overlap.",
+      "next": "Test a separate pair whose rows and columns can be aligned before seeing their numbers.",
       "evidence": [
+        {
+          "path": "experiments/E25.md",
+          "level": "exploratory"
+        },
         {
           "path": "catalog/numbers.csv",
           "level": "proposal"
         }
       ],
-      "issues": [
-        49
-      ]
+      "issues": []
     },
     {
       "id": "E15",
@@ -158,11 +160,6 @@
     {
       "number": 42,
       "title": "Flag unreliable matches between rows and cords",
-      "type": "experiment"
-    },
-    {
-      "number": 49,
-      "title": "Compare the six rows of KH0082 and KH0083",
       "type": "experiment"
     }
   ]
