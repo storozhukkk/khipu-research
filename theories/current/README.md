@@ -14,7 +14,7 @@ The [cross-catalog audit](https://github.com/Disentangle-Lab/khipu-okr-kfg-conco
 
 [E15](../../experiments/E15.md) found that any single cutoff retaining 90% on these trials requires at least 22 of the 24 alerts for either ranking. Test whether accounting for record size and repetition improves the scores before trying to transfer a cutoff.
 
-The [first source review](../../docs/t01-evidence.md) examined ten leads. It established no eligible family for scoring. Independent checks of unchanged readings remain essential. A separate reviewer should hold any new evidence.
+The [first source review](../../docs/t01-evidence.md) examined ten leads. It established no eligible family for scoring. The [archival review](../../docs/t01-legacy.md) found two firsthand accounts of one object among 17 legacy records. A separate reviewer should verify the source of both entries and align cords without seeing their values. Independent checks of unchanged readings remain essential.
 
 ### Draft protocol awaiting preregistration
 

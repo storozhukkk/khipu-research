@@ -4,20 +4,15 @@
     "Чи можна заздалегідь вказати шнур, для якого треба виправити запис, і назвати правильне число?",
     "¿Podemos predecir qué cuerda necesita una corrección y qué número debería mostrar?"
   ],
-  "We checked ten leads in the literature. We found no family of khipus with documented independent checks of both a corrected reading and an unchanged one.": [
-    "Мы проверили десять зацепок в публикациях. Ни для одной семьи кипу мы не нашли документов о независимой проверке и исправленных чисел, и тех, что остались без изменений.",
-    "Ми перевірили десять зачіпок у публікаціях. Для жодної родини кіпу ми не знайшли документів про незалежну перевірку і виправлених чисел, і тих, що залишилися без змін.",
-    "Revisamos diez pistas bibliográficas. No encontramos ninguna familia de khipus con verificaciones independientes documentadas tanto de una lectura corregida como de otra que se mantuvo igual."
+  "Of 17 legacy records, one led to two firsthand accounts of the same object. We still lack a family with independently checked changes and unchanged readings.": [
+    "Одна из 17 архивных записей привела к двум описаниям одного предмета, сделанным при личном осмотре. Пока ни для одной семьи кипу мы не подтвердили независимую проверку как исправленных, так и неизменённых чисел.",
+    "Один із 17 архівних записів привів до двох описів одного предмета, зроблених під час особистого огляду. Поки що для жодної родини кіпу ми не підтвердили незалежну перевірку як виправлених, так і незмінених чисел.",
+    "Uno de los 17 registros históricos condujo a dos descripciones de primera mano del mismo objeto. Aún falta una familia con verificaciones independientes de lecturas corregidas y sin cambios."
   ],
-  "Look for evidence of a second examination among 17 records from 2012. Keep the readings hidden from anyone making predictions.": [
-    "В 17 записях из базы 2012 года ищем свидетельства повторного осмотра. Тем, кто будет делать прогнозы, нельзя показывать сами числа.",
-    "У 17 записах із бази 2012 року шукаємо свідчення повторного огляду. Ті, хто робитиме прогнози, не мають бачити самих чисел.",
-    "Buscar indicios de un segundo examen en 17 registros de 2012. Mantener las lecturas ocultas a quienes harán predicciones."
-  ],
-  "Check 17 archival records for repeat examinations": [
-    "Проверить 17 архивных записей на следы повторного осмотра",
-    "Перевірити 17 архівних записів на ознаки повторного огляду",
-    "Buscar nuevos exámenes en 17 registros de archivo"
+  "Have a separate reviewer trace both entries to the field records and check whether the same cords can be identified without using their values.": [
+    "Другому исследователю нужно установить, на какие полевые записи опираются оба описания и можно ли сопоставить шнуры без подсказки записанных на них чисел.",
+    "Іншому досліднику потрібно встановити, на які польові записи спираються обидва описи та чи можна зіставити шнури без підказки записаних на них чисел.",
+    "Pedir a otro investigador que rastree ambas entradas hasta los registros de campo y compruebe si puede identificar las mismas cuerdas sin usar sus valores."
   ],
   "Can a cord’s color predict whether a catalogue lists another cord hanging from it?": [
     "Можно ли по цвету шнура предсказать, отмечен ли в каталоге прикреплённый к нему шнур?",

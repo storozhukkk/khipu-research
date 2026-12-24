@@ -43,6 +43,8 @@ Gary Urton describes the paired groups in [2001, pp. 135–140](https://doi.org/
 
 ### T01 · Sources for a blind test
 
+2026-12-24 · The [legacy review](docs/t01-legacy.md) compares the Harvard Khipu Database Project's 2012 export (Gary Urton and Carrie Brezine) with S01 and consults S02 and S04. [A26's recovery record](https://github.com/Fibinachi/khipu/tree/16176691c05fc68bf6e93816c1d02152a1786803/structural-spec) credits Edinson Sánchez and Claude. Its [CC BY 4.0 terms](https://github.com/Fibinachi/khipu/blob/16176691c05fc68bf6e93816c1d02152a1786803/LICENSE) cover the documentation. We computed aggregate counts and checked the archive hash against the recovery manifest. We assume no redistribution rights for the database or field materials. The [source trail](docs/t01-legacy.md#evidence-for-the-14) links the consulted originals and records access gaps. No new input entered the manifest.
+
 2026-12-23 · The [first source review](docs/t01-evidence.md) used the S02 summary from Medrano and Khosla’s GitHub snapshot `167b8df` and Karen M. Thompson’s S04 KBCR v6 (v09, 13 March 2026). The [source archive](https://api.figshare.com/v2/articles/25661322/versions/6) identifies the three CSVs in our manifest under CC BY-NC-SA 4.0. S05 supplied a check for possible prior exposure. The [access record](docs/t01-evidence.md#how-to-repeat-the-review) links public sources. We share aggregate counts only and retain no answer key in Git.
 
 ### E15 · Global score cutoffs
