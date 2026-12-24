@@ -24,15 +24,10 @@
     "Прогноз лише за кольором виявився точнішим, ніж за чотирма ознаками разом. Ще треба перевірити цей результат на іншій вибірці кіпу.",
     "El color por sí solo dio mejores resultados que cuatro características juntas. Aún debemos comprobarlo en otro conjunto de khipus."
   ],
-  "Check the identities behind 54 unmatched catalogue labels before comparing colors. Different labels may describe the same object.": [
-    "Прежде чем сравнивать цвета, выясним, какие предметы стоят за 54 кодами без соответствия в другом каталоге. У одного предмета может быть несколько кодов.",
-    "Перш ніж порівнювати кольори, з’ясуємо, які предмети стоять за 54 кодами без відповідника в іншому каталозі. Один предмет може мати кілька кодів.",
-    "Verificar qué objetos corresponden a las 54 etiquetas sin coincidencia antes de comparar los colores. Distintas etiquetas pueden describir el mismo objeto."
-  ],
-  "Trace 54 unmatched catalogue labels": [
-    "Установить происхождение 54 записей каталога",
-    "З’ясувати походження 54 записів каталогу",
-    "Rastrear 54 etiquetas de catálogo sin coincidencia"
+  "Of 54 labels, 19 in three recording series need a separate review of family ties and how consistently observers recorded links.": [
+    "Из 54 записей для отдельной проверки отобрали 19 из трёх серий. Нужно выяснить, связаны ли эти кипу между собой и насколько полно исследователи отмечали крепления шнуров.",
+    "Із 54 записів для окремої перевірки відібрали 19 із трьох серій. Треба з’ясувати, чи пов’язані ці кіпу між собою та наскільки повно дослідники позначали кріплення шнурів.",
+    "De 54 registros, quedan 19 de tres series para una revisión independiente. Hay que comprobar si los khipus están relacionados y con qué regularidad se registraron las uniones entre cuerdas."
   ],
   "Which Berlin khipu does the record AS149 describe?": [
     "Какое кипу из берлинской коллекции описано в записи AS149?",

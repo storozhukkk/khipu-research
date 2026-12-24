@@ -27,16 +27,18 @@
       "question": "Can a cord’s color predict whether a catalogue lists another cord hanging from it?",
       "status": "needs-data",
       "finding": "Color alone did better than four features together. We still need to test color on a separate set of khipus.",
-      "next": "Check the identities behind 54 unmatched catalogue labels before comparing colors. Different labels may describe the same object.",
+      "next": "Of 54 labels, 19 in three recording series need a separate review of family ties and how consistently observers recorded links.",
       "evidence": [
         {
           "path": "experiments/E23.md",
           "level": "tested"
+        },
+        {
+          "path": "docs/t02-evidence.md",
+          "level": "candidate"
         }
       ],
-      "issues": [
-        48
-      ]
+      "issues": []
     },
     {
       "id": "E06",
@@ -146,11 +148,6 @@
     }
   ],
   "tasks": [
-    {
-      "number": 48,
-      "title": "Trace 54 unmatched catalogue labels",
-      "type": "source"
-    },
     {
       "number": 27,
       "title": "Compare the Berlin inventory records",

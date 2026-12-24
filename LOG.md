@@ -40,6 +40,8 @@
 
 **2026-12-23** · [E07](experiments/E07.md) addresses [issue #5](https://github.com/storozhukkk/khipu-research/issues/5). The same 3,978 distinct readings yield C/W of 0.709 pooled and 0.908 with equal accession weights. Direct SQL confirmed the result. The blind test still needs independent material.
 
+**2026-12-24** · [T02 source review](docs/t02-evidence.md) addressed [issue #48](https://github.com/storozhukkk/khipu-research/issues/48). Of 54 unmatched labels, 35 were held back and 19 in three recording series need independent review. No family is cleared to test color. Verify that observers recorded direct links consistently before sizing the test.
+
 **2026-12-23** · [E23](experiments/E23.md) addressed [issue #41](https://github.com/storozhukkk/khipu-research/issues/41). A vote using color, twist, attachment and position detected 1,116 of 5,221 pendants with recorded children. It trailed color alone by 4.80 points of balanced accuracy across 24,735 pendants. A raw recount reproduced both holdouts and 99 matched refits.
 
 **2026-12-23** · [E20](experiments/E20.md) addressed [issue #38](https://github.com/storozhukkk/khipu-research/issues/38). On 7,365 pendants from 202 records, color reached 25.91% mean recall against 25.18% for layout. The gain missed the five-point margin and 67/99 shuffles matched or beat it. A separate raw calculation verified all refits.
