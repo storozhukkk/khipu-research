@@ -859,6 +859,21 @@
     "Джерела",
     "Fuentes"
   ],
+  "Project code (MIT)": [
+    "Код проекта (MIT)",
+    "Код проєкту (MIT)",
+    "Código del proyecto (MIT)"
+  ],
+  "Original text, reports and diagrams (CC BY 4.0)": [
+    "Авторские тексты, отчёты и схемы (CC BY 4.0)",
+    "Авторські тексти, звіти й схеми (CC BY 4.0)",
+    "Textos, informes y diagramas originales (CC BY 4.0)"
+  ],
+  "Separate terms for third-party materials": [
+    "Отдельные условия для сторонних материалов",
+    "Окремі умови для сторонніх матеріалів",
+    "Condiciones específicas para materiales de terceros"
+  ],
   "Could not load the dashboard. Refresh the page or ": [
     "Не удалось загрузить данные. Обновите страницу или ",
     "Не вдалося завантажити дані. Оновіть сторінку або ",

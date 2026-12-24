@@ -1,5 +1,8 @@
 # Khipu Research
 
+[![Code under MIT](https://img.shields.io/badge/code-MIT-075d62)](LICENSE)
+[![Original research under CC BY 4.0](https://img.shields.io/badge/original_research-CC_BY_4.0-86512e)](LICENSE-CONTENT.md)
+
 [**Project home**](https://storozhukkk.github.io/khipu-research/) · [Research dashboard](https://storozhukkk.github.io/khipu-research/#overview) · [Progress](#progress) · [Quick start](#start) · [Reproduce the results](#reproduce) · [AI research review](docs/ai.md) · [Contribute](CONTRIBUTING.md)
 
 **Can one khipu tell us which cord on another deserves a second look, and what number a curator might find there?**
@@ -192,6 +195,18 @@ Before running an experiment, write a [short plan](experiments/PLAN.md). Name th
 Each reviewed [release](https://github.com/storozhukkk/khipu-research/releases) packages the research code, catalogue, derived reports and a local dashboard. Use the named research ZIP and its `SHA256SUMS` file. The separate `REPRODUCIBILITY.md` report links the exact commit to its CI run. Raw inputs must be fetched separately.
 
 When citing a result, include the study ID, the version or commit you examined and the original sources. See [citation metadata](CITATION.cff) and the [release process](CONTRIBUTING.md#research-releases). A successful replay checks the calculations on the same records. Independent evidence requires new observations.
+
+## Licenses and reuse
+
+We keep our findings openly accessible, including negative results and corrections. When we cannot share the underlying records, we publish the methods, limitations and aggregate results we have permission to share.
+
+| What you want to reuse | Terms |
+| --- | --- |
+| Project code, including analysis scripts, tests, workflows and dashboard code | [MIT](LICENSE). Keep the copyright and permission notices when distributing copies or substantial portions. |
+| Our original reports, documentation, catalogue commentary, translations and diagrams | [CC BY 4.0](LICENSE-CONTENT.md). Credit the authors, link to the work and license, and indicate changes. |
+| Source records, photographs and other third-party materials | [Original terms and credits](THIRD_PARTY_NOTICES.md) apply, including when the material appears in a report or chart. |
+
+See [how to credit an adapted result](LICENSE-CONTENT.md#reusing-a-finding) and [how licensing works for contributions](CONTRIBUTING.md#licensing-your-contribution).
 
 ## Data and credits
 

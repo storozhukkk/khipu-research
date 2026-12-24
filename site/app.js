@@ -711,6 +711,9 @@ async function init() {
     ]);
     data = records;
     translations = messages || {};
+    $("#license-code").href = file("LICENSE");
+    $("#license-content").href = file("LICENSE-CONTENT.md");
+    $("#license-third-party").href = file("THIRD_PARTY_NOTICES.md");
     let current = location.href;
     $("#language").disabled = !messages;
     $("#language").onchange = event => {
