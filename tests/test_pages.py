@@ -55,6 +55,24 @@ class Pages(unittest.TestCase):
         for source in pages.read_json(ROOT, "site/i18n/about.json"):
             self.assertIn(source, html)
 
+    def test_footer_links_to_translated_license_scopes(self):
+        html = (ROOT / "site/index.html").read_text(encoding="utf8")
+        footer = html.split("<footer", 1)[1].split("</footer>", 1)[0]
+        messages = pages.translations(ROOT)
+        base = "https://github.com/storozhukkk/khipu-research/blob/main/"
+        for name, label, license_name in (
+            ("LICENSE", "Project code (MIT)", "MIT"),
+            ("LICENSE-CONTENT.md", "Original text, reports and diagrams (CC BY 4.0)", "CC BY 4.0"),
+            ("THIRD_PARTY_NOTICES.md", "Separate terms for third-party materials", None),
+        ):
+            with self.subTest(name=name):
+                self.assertIn(f'href="{base}{name}" data-i18n>{label}</a>', footer)
+                self.assertTrue((ROOT / name).is_file())
+                self.assertIn(label, messages)
+                if license_name:
+                    for translation in messages[label]:
+                        self.assertIn(license_name, translation)
+
     def test_home_uses_the_published_correction_and_links_the_evidence_form(self):
         data = pages.dashboard(ROOT)
         readings = {row["edition"]: (row["sum_068"], row["ur067"])

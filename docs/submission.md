@@ -16,5 +16,5 @@ Ask whether an independent set of new readings is available for validation. Avoi
 ## Before submitting
 
 1. Check for overlap with recent work. Document source versions, exclusions, controls and newly available readings. Agree on permitted uses with the custodians before obtaining data.
-2. List authors, contact details and individual contributions. Describe any assistance from AI. Choose a license for the project’s own files and check the terms of each third-party item alongside the venue’s instructions.
+2. List authors, contact details and individual contributions. Describe any assistance from AI. Check that the venue allows our findings to remain openly accessible. Include the applicable [project licenses](../README.md#licenses-and-reuse) and check the [terms of each third-party item](../THIRD_PARTY_NOTICES.md) against the venue’s instructions.
 3. Link to a specific immutable revision. Include the commands, an error table and a clear account of which checks reused the same data. Obtain the project owner’s authorization before any public submission.

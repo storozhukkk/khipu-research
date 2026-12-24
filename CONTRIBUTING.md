@@ -22,6 +22,12 @@ Check the [roadmap](https://storozhukkk.github.io/khipu-research/#roadmap), [evi
 
 An unsuccessful **bounded** search can settle whether a route is usable. Report exactly what was checked and what would justify another search. A repeated search with no new information needs no PR. A candidate source enters the input manifest only after a maintainer has reviewed identity, overlap, terms, version, checksums and fitness for the proposed use. [Evidence levels](docs/directions.md) apply to specific findings. Record a change of interpretation in [review history](DISCOVERY_REVIEWS.md) and preserve previous evidence.
 
+## Licensing your contribution
+
+You keep the rights you hold in your work. By submitting a contribution, you agree to share your original code under [MIT](LICENSE) and your original research writing, documentation, translations and diagrams under [CC BY 4.0](LICENSE-CONTENT.md). These terms apply to the corresponding parts of a mixed submission.
+
+Submit only material you have permission to share. Identify third-party material, its source, terms and any changes in the PR. Preserve required credits in the [source ledger](SOURCES.md) and [third-party notices](THIRD_PARTY_NOTICES.md). When redistribution rights are unclear, provide a public citation and a description of the gap. Keep restricted files, sensitive information and unreleased readings out of public issues, PRs and Git history.
+
 ## Opening a pull request
 
 1. Read the [research rules](AGENTS.md). Check the [log](LOG.md) and [open PRs](https://github.com/storozhukkk/khipu-research/pulls) for related work. Link the earlier study and explain what your test adds.
@@ -183,7 +189,7 @@ The generated notes include the latest studies, limitations and recent changes s
 
 | Asset | Contents |
 | --- | --- |
-| `khipu-research-vX.Y.Z.zip` | Code, catalogue, public studies, derived reports, dashboard, input manifest, citation, credits, release notes and internal checksums |
+| `khipu-research-vX.Y.Z.zip` | Code, catalogue, public studies, derived reports, dashboard, input manifest, citation, both project licenses, third-party notices, release notes and internal checksums |
 | `REPRODUCIBILITY.md` | Source commit, CI run, verified input and test counts, submitted and reproduced metrics, replay commands |
 | `SHA256SUMS` | SHA-256 digests of the research ZIP and reproduction report |
 

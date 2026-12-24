@@ -1,8 +1,14 @@
 # Third-party notices
 
-[Experiment E02](experiments/E02.md) uses the same MIT-licensed S01 snapshot credited below. The [report](reports/color_transfer.json) contains derived counts and checksums. The [source ledger](SOURCES.md) credits the work that motivated our test.
+The project licenses cover our [code](LICENSE) and [original research and documentation](LICENSE-CONTENT.md). Each external source keeps its own terms, including in mixed works such as the dashboard and derived reports. The [source ledger](SOURCES.md) records versions, contributors and terms for each input.
 
-[Experiment E01](experiments/E01.md) and its [comparison table](reports/puruchuco.csv) use values from S01–S03. See the [source ledger](SOURCES.md) for full citations, contributor credits and terms for the other inputs. The following notices apply to those third-party materials. The project has yet to select a license for its original work.
+## Research inputs
+
+The [input manifest](data/manifest.json) points to separately downloaded files. For example, Karen M. Thompson’s [Khipu-Biblio Cross-Reference v6](https://doi.org/10.26188/25661322.v6) (S04) is licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). The source tables and our local search index stay outside the repository and release archive. Consult the source terms before sharing any extract.
+
+[Experiment E01](experiments/E01.md) and its [comparison table](reports/puruchuco.csv) use values from S01–S03. The MIT notices below apply to those sources.
+
+[Experiment E02](experiments/E02.md) uses the same MIT-licensed S01 snapshot credited below. The [report](reports/color_transfer.json) contains derived counts and checksums. The [source ledger](SOURCES.md) credits the work that motivated our test.
 
 [Experiment E03](experiments/E03.md) and its [aggregate audit](reports/missing_cords.json) use the S01 database. The original records remain with the Open Khipu Repository.
 

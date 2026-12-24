@@ -70,7 +70,8 @@ class Bundle(unittest.TestCase):
         self.check_manifest(files)
         self.assertNotIn(b"unpublished-sentinel", b"".join(files.values()))
         for path in ("scripts/build.py", "tests/test_project.py", "docs/numbers.md", "CITATION.cff",
-                     "reports/ur006.csv", "experiments/E04-forecast.csv", "THIRD_PARTY_NOTICES.md",
+                     "reports/ur006.csv", "experiments/E04-forecast.csv",
+                     "LICENSE", "LICENSE-CONTENT.md", "THIRD_PARTY_NOTICES.md",
                      "data/manifest.json", "catalog/index.html", ".agents/skills/autoresearch/SKILL.md"):
             self.assertEqual(files[path], (self.root / path).read_bytes())
         data = json.loads(files["dashboard/data.json"])
@@ -100,6 +101,17 @@ class Bundle(unittest.TestCase):
         other = self.root / "rebuilt"
         bundle.build(self.root, other, **self.args)
         self.assertEqual({p.name: p.read_bytes() for p in other.iterdir()}, assets)
+
+    def test_missing_license_blocks_release(self):
+        for name in ("LICENSE", "LICENSE-CONTENT.md"):
+            with self.subTest(name=name):
+                self.git("rm", "--cached", "-q", "--", name)
+                self.git("commit", "-qm", f"Omit {name}")
+                revision = self.git("rev-parse", "HEAD")
+                self.git("restore", "--source", self.sha, "--staged", "--", name)
+                with self.assertRaisesRegex(ValueError, name):
+                    bundle.build(self.root, self.output, **(self.args | {"sha": revision}))
+                self.assertFalse(self.output.exists())
 
     def test_invalid_input_or_stale_output_fails_closed(self):
         for fields in (dict(tag="../invalid"), dict(tag="v0.2.1"), dict(sha="HEAD"), dict(run_id=""),

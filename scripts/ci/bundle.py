@@ -13,12 +13,13 @@ from scripts import pages
 from scripts.ci.check_files import check_file
 
 REPO = "https://github.com/storozhukkk/khipu-research"
+REQUIRED = {"CITATION.cff", "README.md", "LICENSE", "LICENSE-CONTENT.md", "THIRD_PARTY_NOTICES.md", "catalog/index.html"}
 PUBLIC = {
-    "README.md", "AGENTS.md", "CITATION.cff", "CONTRIBUTING.md", "DISCOVERY_REVIEWS.md",
-    "LOG.md", "SOURCES.md", "THIRD_PARTY_NOTICES.md", ".gitignore", ".gitattributes",
+    *REQUIRED, "AGENTS.md", "CONTRIBUTING.md", "DISCOVERY_REVIEWS.md",
+    "LOG.md", "SOURCES.md", ".gitignore", ".gitattributes",
     ".agents/skills/autoresearch/SKILL.md", ".github/CODEOWNERS", ".github/pull_request_template.md",
     "assets/progress.json", "assets/progress.svg", "data/manifest.json", "data/README.md",
-    "catalog/index.html", "catalog/README.md", "catalog/ai.csv", "catalog/numbers.csv",
+    "catalog/README.md", "catalog/ai.csv", "catalog/numbers.csv",
     "catalog/meaning.csv", "experiments/PLAN.md", "experiments/README.md",
     "theories/current/README.md", "theories/failed/README.md",
     "site/social-card.html", "research/directions.json", ".github/ISSUE_TEMPLATE/research.yml",
@@ -104,8 +105,9 @@ def build(root: Path, output: Path, *, tag: str, sha: str, run_id: str, summary:
     with tempfile.TemporaryDirectory() as tmp:
         work = Path(tmp).resolve()
         files = _snapshot(root, sha, work)
-        if not {"CITATION.cff", "README.md", "THIRD_PARTY_NOTICES.md", "catalog/index.html"} <= files.keys():
-            raise ValueError("Missing citation, documentation, third-party notices or offline catalogue")
+        missing = sorted(name for name in REQUIRED if not files.get(name, b"").strip())
+        if missing:
+            raise ValueError(f"Missing or empty release files: {', '.join(missing)}")
         if json.loads(files["CITATION.cff"]).get("version") != tag[1:]:
             raise ValueError("Citation version does not match the release tag")
         pages.build(work, sha, updated, run_id)
