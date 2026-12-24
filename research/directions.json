@@ -59,18 +59,20 @@
     {
       "id": "E07",
       "question": "Why do so many numbers on cords end in zero?",
-      "status": "open",
-      "finding": "We counted each number from 23 to 992 at most once per catalogue entry. Across 321 entries, the share ending in zero averaged 24.92%.",
-      "next": "Identify cords likely to carry totals without looking at their numbers. Repeat the comparison without those cords.",
+      "status": "needs-data",
+      "finding": "After removing possible totals, the excess of final zeros rose from 17.93 to 18.84 percentage points in the same 305 entries.",
+      "next": "Seek a ledger that identifies totals independently. Have a second observer check the units knots before seeing earlier readings.",
       "evidence": [
+        {
+          "path": "experiments/E22.md",
+          "level": "exploratory"
+        },
         {
           "path": "experiments/E07.md",
           "level": "tested"
         }
       ],
-      "issues": [
-        40
-      ]
+      "issues": []
     },
     {
       "id": "E17",
@@ -154,11 +156,6 @@
       "number": 27,
       "title": "Compare the Berlin inventory records",
       "type": "source"
-    },
-    {
-      "number": 40,
-      "title": "Test explanations for the extra zeros",
-      "type": "experiment"
     },
     {
       "number": 42,

@@ -719,6 +719,86 @@
     "Загальний підсумок AS149",
     "Total combinado de AS149"
   ],
+  "Do possible totals explain the excess of final zeros?": [
+    "Объясняют ли возможные итоги избыток чисел с нулём на конце?",
+    "Чи пояснюють можливі підсумки надлишок чисел із нулем наприкінці?",
+    "¿Explican los posibles totales el exceso de ceros finales?"
+  ],
+  "Compare the share ending in zero with the mean of the shares ending in 8 and 2. Weight each accession equally.": [
+    "Сравниваем долю чисел с нулём на конце со средней долей чисел, оканчивающихся на 8 и на 2. У каждой записи одинаковый вес.",
+    "Порівнюємо частку чисел із нулем наприкінці із середньою часткою чисел, що закінчуються на 8 і на 2. Кожен запис має однакову вагу.",
+    "Comparamos la proporción de números terminados en cero con la media de las proporciones de los terminados en 8 y en 2. Cada ficha tiene el mismo peso."
+  ],
+  "Position suggests a possible total. It cannot establish the cord’s role or distinguish rounding from a recording convention.": [
+    "Положение шнура позволяет предположить, что на нём записан итог. Этого недостаточно, чтобы установить его роль или отличить округление от особенностей записи.",
+    "Розташування шнура дає підставу припустити, що на ньому записано підсумок. Цього замало, щоб установити його роль або відрізнити округлення від особливостей запису.",
+    "La posición de una cuerda sugiere que podría registrar un total. No basta para confirmar su función ni para distinguir el redondeo de una práctica de registro."
+  ],
+  "Accessions in both comparisons": [
+    "Записи в обоих сравнениях",
+    "Записи в обох порівняннях",
+    "Fichas en ambas comparaciones"
+  ],
+  "Paired reduction in percentage points": [
+    "Снижение по тем же записям, п. п.",
+    "Зменшення за тими самими записами, в. п.",
+    "Reducción en las mismas fichas, en puntos porcentuales"
+  ],
+  "Two-point reduction reached": [
+    "Снижение достигло двух пунктов",
+    "Зменшення досягло двох пунктів",
+    "Se alcanzó una reducción de dos puntos"
+  ],
+  "Distinct readings after removal": [
+    "Различные значения после исключения",
+    "Різні значення після вилучення",
+    "Valores distintos tras la exclusión"
+  ],
+  "Excess of final zeros in percentage points": [
+    "Избыток нулей на конце, п. п.",
+    "Надлишок нулів наприкінці, в. п.",
+    "Exceso de ceros finales en puntos porcentuales"
+  ],
+  "Before removal": [
+    "До исключения",
+    "До вилучення",
+    "Antes de la exclusión"
+  ],
+  "After removal": [
+    "После исключения",
+    "Після вилучення",
+    "Después de la exclusión"
+  ],
+  "In the same 305 accessions, the excess rose by 0.91 points after removing 1,343 cords. We counted each remaining value once per accession.": [
+    "В тех же 305 записях избыток вырос на 0,91 пункта после исключения 1 343 шнуров. Каждое оставшееся значение учитывали один раз на запись.",
+    "У тих самих 305 записах надлишок зріс на 0,91 пункта після вилучення 1 343 шнурів. Кожне значення, що залишилося, враховували один раз на запис.",
+    "En las mismas 305 fichas, el exceso aumentó 0,91 puntos tras excluir 1343 cuerdas. Contamos cada valor restante una vez por ficha."
+  ],
+  "How the excess changed across accessions": [
+    "Как изменился избыток в отдельных записях",
+    "Як змінився надлишок в окремих записах",
+    "Cómo cambió el exceso en cada ficha"
+  ],
+  "Excess fell": [
+    "Избыток снизился",
+    "Надлишок зменшився",
+    "El exceso disminuyó"
+  ],
+  "No change in excess": [
+    "Избыток не изменился",
+    "Надлишок не змінився",
+    "El exceso no cambió"
+  ],
+  "Excess rose": [
+    "Избыток вырос",
+    "Надлишок зріс",
+    "El exceso aumentó"
+  ],
+  "Of the 321 original accessions, 16 had no eligible readings left. Another 81 had no flagged cords and count as unchanged.": [
+    "В 16 из 321 исходной записи не осталось подходящих значений. Ещё в 81 записи ни один шнур не исключили, поэтому избыток не изменился.",
+    "У 16 із 321 початкового запису не залишилося придатних значень. Ще у 81 записі жодного шнура не вилучили, тому надлишок не змінився.",
+    "De las 321 fichas iniciales, 16 se quedaron sin lecturas válidas. En otras 81 no se excluyó ninguna cuerda y el exceso no cambió."
+  ],
   "Do rare final nines and frequent zeros survive equal weights?": [
     "Сохранятся ли редкие девятки и частые нули на конце чисел при равных весах?",
     "Чи збережуться рідкісні дев’ятки й часті нулі в кінці чисел за однакової ваги?",
