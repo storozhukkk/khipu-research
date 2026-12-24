@@ -92,6 +92,10 @@ Five same-object primary-cord matches and two knot-cluster count discrepancies d
 
 [E17](experiments/E17.md) confirms both forecasts on E08's familiar object. When we altered two counts but allowed one disagreement, 1,109 of 74,412 lists fixed at least 50 addresses with at least one mistake. Another 73,294 searches returned no maps. Allowing both disagreements kept the generating map throughout. This limits what a high fixed count can tell us when the number of errors is unknown. The raw S01 calculation agreed. The handwritten inventory still requires independent checks.
 
+## 2026-12-24 · E26, Huando
+
+[E26](experiments/E26.md) reproduces Hyland’s group 8 equality on one familiar object, conditional on retaining the damaged pendant’s visible 30 and subtracting an earlier subsidiary reading. Holding that signed contribution fixed, adding the lower quantity misses by 18 and subtracting it matches. The later record alone leaves the contribution unknown. Group 7 changes both the transcription and sign in the published comparison. Its broken top supplies no second exact check. Keep [M35](catalog/meaning.csv) open and [N08](catalog/numbers.csv) limited to documented examples. An independently verified attachment, reading or role could change this assessment.
+
 ## 2026-12-24 · E25, Lluta
 
 [E25](experiments/E25.md) challenges a shared column pattern as an explanation for the [N28](catalog/numbers.csv) correspondence. On six selected rows, the matched rule reduced mean total variation by 0.05739 versus the better average. Omitting row 4 retained a gain of 0.05395. The sparse seventh row had disjoint support. The result is exploratory on the published pair. Keep the discrepancies with S02, the knot interpretation and any claim of transfer open. A new test needs another pair whose alignment is independent of the values.

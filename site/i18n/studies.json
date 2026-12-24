@@ -1,4 +1,49 @@
 {
+  "Which signs reproduce the Huando total?": [
+    "При каких знаках получается итоговая сумма кипу из Уандо?",
+    "За яких знаків виходить підсумкова сума кіпу з Уандо?",
+    "¿Con qué signos se reproduce el total de Huando?"
+  ],
+  "Add the lower 9 to the upper 100 and keep the same sign for the subsidiary in each comparison.": [
+    "К верхней сумме 100 прибавляем нижнюю 9. В каждом сравнении знак для дочернего шнура остаётся тем же.",
+    "До верхньої суми 100 додаємо нижню 9. У кожному порівнянні знак для дочірнього шнура лишається тим самим.",
+    "Sumamos los 9 de la parte inferior a los 100 de la superior y mantenemos el mismo signo para la cuerda subsidiaria en cada comparación."
+  ],
+  "One published khipu. The calculation retains 30 on a broken pendant. The later record lacks the subsidiary.": [
+    "Одно опубликованное кипу. Для оборванного шнура сохраняем значение 30. В поздней записи нет дочернего шнура.",
+    "Одне опубліковане кіпу. Для обірваного шнура зберігаємо значення 30. У пізнішому записі немає дочірнього шнура.",
+    "Un solo khipu publicado. Conservamos el valor 30 de una cuerda colgante rota. La cuerda subsidiaria no figura en el registro posterior."
+  ],
+  "Group 8 · predicted total minus 89": [
+    "Группа 8 · расчётная сумма минус 89",
+    "Група 8 · розрахована сума мінус 89",
+    "Grupo 8 · total calculado menos 89"
+  ],
+  "Add 9, add 2": [
+    "Прибавить 9 и прибавить 2",
+    "Додати 9 і додати 2",
+    "Sumar 9 y sumar 2"
+  ],
+  "Add 9, subtract 2": [
+    "Прибавить 9 и вычесть 2",
+    "Додати 9 і відняти 2",
+    "Sumar 9 y restar 2"
+  ],
+  "Subtract 9, add 2": [
+    "Вычесть 9 и прибавить 2",
+    "Відняти 9 і додати 2",
+    "Restar 9 y sumar 2"
+  ],
+  "Subtract 9, subtract 2": [
+    "Вычесть 9 и вычесть 2",
+    "Відняти 9 і відняти 2",
+    "Restar 9 y restar 2"
+  ],
+  "One Huando khipu, four choices using the 2 from Locke (1928). Only subtracting both quantities gives zero error. Without that earlier observation the result is indeterminate.": [
+    "Одно кипу из Уандо и четыре варианта расчёта со значением 2 из записи Локка (1928). Ошибка равна нулю только при вычитании обеих величин. Без ранней записи итог неизвестен.",
+    "Одне кіпу з Уандо та чотири варіанти обчислення зі значенням 2 із запису Локка (1928). Похибка дорівнює нулю лише за віднімання обох величин. Без раннього запису підсумок невідомий.",
+    "Un khipu de Huando y cuatro opciones que usan el 2 registrado por Locke (1928). Solo al restar ambas cantidades se obtiene un error nulo. Sin esa observación anterior el resultado es indeterminado."
+  ],
   "Does matching rows improve predictions in the Lluta pair?": [
     "Помогает ли сопоставление рядов точнее предсказывать доли в паре кипу из Льюты?",
     "Чи допомагає зіставлення рядів точніше передбачати частки в парі кіпу з Льюти?",

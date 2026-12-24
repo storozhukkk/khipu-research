@@ -12,6 +12,7 @@
 | E21 | [Negative result](experiments/E21.md) | Exact triples gained 0.35 points over the adjacent-pair control. Test how often a small set of abstract patterns repeats by chance. |
 | R00 | Literature review | [35 computational entries](docs/ai.md), [50 numerical claims](docs/numbers.md) and [43 claims about meaning and use](docs/meaning.md). Add primary sources and counterexamples. |
 | D00 | Database built | [S01–S05](SOURCES.md), nine files. [E03](experiments/E03.md) checked the 526 unmatched knot rows and 416 unmatched color rows. Their origins remain unresolved. |
+| E26 | [Exploratory reproduction](experiments/E26.md) · [#56](https://github.com/storozhukkk/khipu-research/issues/56) | Huando group 8 gives 89 only after subtracting both the lower 9 and Locke’s earlier 2. Group 7 permits a range. Seek independent evidence of the subsidiary’s role. |
 | E25 | [Exploratory result](experiments/E25.md) · [#49](https://github.com/storozhukkk/khipu-research/issues/49) | The matched rows ranked first among 720 orders on the published Lluta pair. The seventh row had no overlap. Seek an independently aligned pair. |
 | E01 | [Exploratory reproduction](experiments/E01.md) | A known relationship is sensitive to transcription and damage. Exclude Puruchuco from independent testing. |
 | E09 | [Sensitivity test](experiments/E09.md) | A six-match margin survives 22 unknown pendants. Check the eight further readings released by the knotted-end rule. |

@@ -118,8 +118,11 @@ def signed(upper, lower):
 
 def forecast(cords):
     upper, lower = split(cords, 8, {2, 3, 5, 7})
-    u, l = sum(upper), sum(lower)
-    group8 = {"diagnostics": signed(u, l), "grid": grid(u, l, EARLIER)}
+    upper_sum, lower_sum = sum(upper), sum(lower)
+    group8 = {
+        "diagnostics": signed(upper_sum, lower_sum),
+        "grid": grid(upper_sum, lower_sum, EARLIER),
+    }
 
     upper, lower = split(cords, 7, {9, 10, 11, 12, 14})
     edition = signed(sum(upper), sum(lower))
@@ -137,3 +140,74 @@ def forecast(cords):
 def digest(predictions):
     payload = json.dumps(predictions, sort_keys=True, separators=(",", ":"))
     return sha256(payload.encode("ascii")).hexdigest()
+
+
+def score_grid(predictions, top):
+    cells = {}
+    counts = dict(hit=0, miss=0, indeterminate=0, unscored=0)
+    compatible = []
+    for lower, row in predictions.items():
+        cells[lower] = {}
+        for subsidiary, prediction in row.items():
+            residual = None if prediction is None else prediction - top
+            if lower == "separate":
+                status = "unscored"
+            elif subsidiary == "unavailable":
+                status = "indeterminate"
+            elif residual == 0:
+                status = "hit"
+                compatible.append({"lower": lower, "subsidiary": subsidiary})
+            else:
+                status = "miss"
+            counts[status] += 1
+            cells[lower][subsidiary] = {
+                "prediction": prediction, "residual": residual, "status": status,
+            }
+    return {"grid": cells, "counts": counts, "compatible": compatible}
+
+
+def score(predictions, cords):
+    seal = digest(predictions)
+    if seal != SEAL.read_text(encoding="ascii").strip():
+        raise ValueError("Changed E26 forecast")
+    tops = {str(g): sum(cords[p]) for g, p in TOPS.items()}
+    controls = {
+        group: {"prediction": value, "top": tops[group], "residual": value - tops[group]}
+        for group, value in predictions["controls"].items()
+    }
+    # Hyland p. 176 and the broken termination allow any final digit.
+    base = tops["7"]
+    seven = {"min": base, "max": base + 9}
+    for source, values in predictions["group7"].items():
+        seven[source] = {
+            **values,
+            "compatible": [op for op in ("add", "subtract") if base <= values[op] <= base + 9],
+        }
+
+    top = tops["8"]
+    eight = predictions["group8"]
+    diagnostics = eight["diagnostics"]
+    return {
+        "forecast_sha256": seal,
+        "controls": controls,
+        "group7": seven,
+        "group8": {
+            "top": top,
+            "lower": diagnostics["lower"],
+            "historical_subsidiary": EARLIER,
+            "diagnostics": {
+                key: {"subtotal": diagnostics[key], "difference": diagnostics[key] - top}
+                for key in ("upper", "add", "subtract")
+            },
+            **score_grid(eight["grid"], top),
+        },
+    }
+
+
+if __name__ == "__main__":
+    cords = records()
+    report = score(forecast(cords), cords)
+    (ROOT / "reports/huando.json").write_text(
+        json.dumps(report, indent=2) + "\n", encoding="utf8", newline="\n"
+    )
+    print("E26 group 8:", report["group8"]["counts"])

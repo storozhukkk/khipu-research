@@ -1,0 +1,38 @@
+{
+  "id": "E26",
+  "title": "Which signs reproduce the Huando total?",
+  "outcome": "reproduction",
+  "sources": [
+    "S01",
+    "S02"
+  ],
+  "baseline": "Add the lower 9 to the upper 100 and keep the same sign for the subsidiary in each comparison.",
+  "limitation": "One published khipu. The calculation retains 30 on a broken pendant. The later record lacks the subsidiary.",
+  "plan": "experiments/E26-plan.md",
+  "forecast": "experiments/E26-forecast.sha256",
+  "implementation": "scripts/huando.py",
+  "mode": "run",
+  "verification": "experiments/check_huando.py",
+  "reports": [
+    "reports/huando.json"
+  ],
+  "metrics": {
+    "Add 9, add 2": "group8.grid.add.add.residual",
+    "Add 9, subtract 2": "group8.grid.add.subtract.residual",
+    "Subtract 9, add 2": "group8.grid.subtract.add.residual",
+    "Subtract 9, subtract 2": "group8.grid.subtract.subtract.residual"
+  },
+  "charts": [
+    {
+      "title": "Group 8 · predicted total minus 89",
+      "scale": "number",
+      "values": {
+        "Add 9, add 2": "group8.grid.add.add.residual",
+        "Add 9, subtract 2": "group8.grid.add.subtract.residual",
+        "Subtract 9, add 2": "group8.grid.subtract.add.residual",
+        "Subtract 9, subtract 2": "group8.grid.subtract.subtract.residual"
+      },
+      "note": "One Huando khipu, four choices using the 2 from Locke (1928). Only subtracting both quantities gives zero error. Without that earlier observation the result is indeterminate."
+    }
+  ]
+}
