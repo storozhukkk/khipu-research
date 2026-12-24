@@ -69,6 +69,8 @@ M25, M26 and M27 therefore form a chain of assumptions. Even if the khipus refer
 - [Lucrezia Milillo and colleagues (2023, section 9)](https://www.mdpi.com/2571-9408/6/3/124) used instrumental analysis on two Wari khipus and detected a hidden second component and traces of a lost wrapping. Keep the original observation, the instrumental finding and the reconstruction in separate fields.
 - [Hyland (2024)](https://research-portal.st-andrews.ac.uk/en/publications/knot-anomalies-on-inka-khipus-revising-lockes-knot-typology/) examines additional knots low on the pendants. [FitzPatrick (2026)](https://www.cambridge.org/core/journals/latin-american-antiquity/article/knot-tricks-what-mathematical-knot-theory-can-reveal-about-the-structure-of-khipu-knot-encoding/41EA129948DF7555A99F4B11E57C30F5) showed how certain knots can change shape without being untied. Record visible shape, position and plausible alternative classifications, then measure how much the conclusions change when the classification changes.
 
+The [M35 source review](m35-review.md) shows why counting knots after a unit can give a different result from counting knots below the local row of units. Compare the [invented cords](m35-review.md#what-changes-on-invented-cords) before combining published estimates.
+
 ## How to expand the catalog
 
 The search covered researcher and place names alongside *khipu*, *quipu*, *moiety*, *revisita*, *parcialidad*, *ply*, *colour banding*, *ethnocategories*, *khipu boards*, *confession* and *rebus*. We consulted articles, openly available theses, individual book chapters, museum descriptions and working materials. For some publications we had access only to an abstract or a secondary account.

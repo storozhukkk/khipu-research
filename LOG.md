@@ -34,6 +34,8 @@
 
 ## Updates
 
+**2026-12-24** · [M35 source review](docs/m35-review.md) for [issue #57](https://github.com/storozhukkk/khipu-research/issues/57). The KFG example gives 1,411/60,858 cords (2.32%). Rounding alone cannot explain the summary's 3%. Keep the estimates separate pending dated rosters and complete counting rules.
+
 **2026-12-24** · [T01 archival review](docs/t01-legacy.md) for [issue #47](https://github.com/storozhukkk/khipu-research/issues/47). Of 17 legacy keys, 14 correspond to compound labels. One case meets the documentary threshold for a separate review. Eligibility for scoring remains open.
 
 **2026-12-23** · [UR068 source review](docs/ur068-review.md) for [issue #26](https://github.com/storozhukkk/khipu-research/issues/26). All four E14 positions can be located in the catalogues. None could be traced to both the end and knot area in independent evidence we could inspect. Check the Puruchuco sampling photographs for museum object T-3467 if access becomes available.
