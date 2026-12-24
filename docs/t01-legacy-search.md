@@ -1,0 +1,18 @@
+# T01 · Protocol for reviewing legacy records
+
+2026-12-24 UTC · [Issue #47](https://github.com/storozhukkk/khipu-research/issues/47) · **Claim** assigned · @storozhukkk with OpenAI Codex · base `1e5fe95`.
+
+**Decision.** Can the 2012 export lead a separate reviewer to two documented examinations of the same object? The [ten literature leads](t01-evidence.md) did not establish a family with both changed and unchanged readings. The issue identifies a different starting point, 17 missing keys and a report of 14 alternate recordings. These counts are known in advance, as are the published project examples. I have checked the field names in S01 and S04. I have yet to inspect the legacy cases. This is a source review for [T01](../theories/current/README.md), using public metadata for development.
+
+## Search in this order
+
+1. Through 2026-12-24 UTC, use only [A26 at 1617669](https://github.com/Fibinachi/khipu/tree/16176691c05fc68bf6e93816c1d02152a1786803/structural-spec) and the [manifest](../data/manifest.json) versions of S01, S02 and S04 to select and index cases. Hash the A26 archive. Read the `KHIPU_MAIN` dump as text without running SQL. Compare distinct numeric keys with S01 and repeat the difference by a second extraction and calculation. Stop if the two do not reproduce the same 17 keys.
+2. Visit those keys in ascending order. Trace duplicate pointers both ways, original and current investigator aliases, collection and accession in both versions. Normalize case, spacing and punctuation for discovery. Check suffixes, joins, changes of number and conflicting attributions before accepting identity. Use only structural presence to check for empty records. Compare with A26's count and its stated basis. Do not read cord values, free-text object notes or answer tables.
+3. For each plausible pair use S02 summary aliases and S04 v09 connection and bibliography fields, including reprint credits. Check likely recorders' original catalogues or field documentation via linked public sources, then by author, title or collection if needed. Seek original dates, observer credits, methods and positional documentation only. Stop at the provenance of these cases or an access gap. Include all 17 even if a source is missing. No replacement cases.
+
+## What counts
+
+- One securely identified physical object with two distinct, dated firsthand examinations suffices to request a separate check. Require records that link observers to the object and support fresh inspection. A database date, editor, translation, rekeying or second transcription of one field sheet cannot establish it. Record weaker leads, missing material, contradictory identities and exclusions separately. Describe what could align the same cord without opening outcomes.
+- Count at most one qualifying object per distinct physical unit, collapsing aliases and joined parts. The audit resolves single records in a census of 17 keys. It needs no extra keys. The number of independent families and the shortfall for a blind test are unknown. No scoring, model, inference of correction rates or claim of transfer.
+- If none qualifies, retire this search until new documentation establishes identity and dated independent observation or corrects the selection. If one qualifies, pass the provenance question to an independent custodian for permissions, cord alignment, prior exposure, accounting links and explicit changed and confirmed unchanged controls.
+- Keep keys, joins and individual readings out of Git. Publish aggregate evidence only. Treat familiar or potentially exposed material as development. Exclude this reviewer from prediction on the screened material.
