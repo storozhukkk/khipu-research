@@ -30,7 +30,7 @@
         "Before removal": "distinct.common.excess_pp",
         "After removal": "distinct.after.excess_pp"
       },
-      "note": "In the same 305 accessions, the excess rose by 0.91 points after removing 1,369 cords. We counted each remaining value once per accession."
+      "note": "In the same 305 accessions, the excess rose by 0.91 points after removing 1,343 cords. We counted each remaining value once per accession."
     },
     {
       "title": "How the excess changed across accessions",

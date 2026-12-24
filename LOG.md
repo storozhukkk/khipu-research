@@ -41,7 +41,7 @@
 
 **2026-12-23** · [E07](experiments/E07.md) addresses [issue #5](https://github.com/storozhukkk/khipu-research/issues/5). The same 3,978 distinct readings yield C/W of 0.709 pooled and 0.908 with equal accession weights. Direct SQL confirmed the result. The blind test still needs independent material.
 
-**2026-12-24** · [E22](experiments/E22.md) addressed [issue #40](https://github.com/storozhukkk/khipu-research/issues/40). On 305 common accessions, excluding 1,369 possible totals raised the excess of final zeros from 17.93 to 18.84 points. Raw SQL confirmed the comparison. The two editions agree on 4,815 of 4,818 matched positions and share earlier sources.
+**2026-12-24** · [E22](experiments/E22.md) addressed [issue #40](https://github.com/storozhukkk/khipu-research/issues/40). On 305 common accessions, excluding 1,343 possible totals raised the excess of final zeros from 17.93 to 18.84 points. Raw SQL confirmed the comparison. The two editions agree on 4,815 of 4,818 matched positions and share earlier sources.
 
 **2026-12-24** · [T02 source review](docs/t02-evidence.md) addressed [issue #48](https://github.com/storozhukkk/khipu-research/issues/48). Of 54 unmatched labels, 35 were held back and 19 in three recording series need independent review. No family is cleared to test color. Verify that observers recorded direct links consistently before sizing the test.
 
