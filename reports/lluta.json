@@ -1,0 +1,251 @@
+{
+  "forecast_sha256": "1472781beefe85dd5fe8a32b835e5ba4021ee1cc48ab79bf6fa7bac8778facb8",
+  "s02": {
+    "AS069": {
+      "clusters": [
+        18,
+        10,
+        22,
+        21,
+        23,
+        24,
+        25,
+        23,
+        24,
+        25
+      ],
+      "pendants": 1404,
+      "included": 1567,
+      "excluded": 264,
+      "blank_knots": 1175,
+      "numeric_zeros": 1175,
+      "broken": [
+        "p692",
+        "p940s4",
+        "p1221"
+      ],
+      "value_sum": 12790
+    },
+    "KH0083": {
+      "clusters": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "pendants": 70,
+      "included": 531,
+      "excluded": 54,
+      "blank_knots": 219,
+      "numeric_zeros": 219,
+      "broken": [],
+      "value_sum": 12754
+    }
+  },
+  "primary": {
+    "rows": [
+      {
+        "paired": 0.1014137235,
+        "target": 0.1738028902,
+        "source": 0.1568262575
+      },
+      {
+        "paired": 0.051738386,
+        "target": 0.0889138039,
+        "source": 0.0800305226
+      },
+      {
+        "paired": 0.0880658393,
+        "target": 0.0989450435,
+        "source": 0.1059805954
+      },
+      {
+        "paired": 0.0184173045,
+        "target": 0.095067646,
+        "source": 0.1160111341
+      },
+      {
+        "paired": 0.0445843941,
+        "target": 0.1058256257,
+        "source": 0.1057600768
+      },
+      {
+        "paired": 0.0449602878,
+        "target": 0.1445084014,
+        "source": 0.1289178438
+      }
+    ],
+    "mean": {
+      "paired": 0.0581966559,
+      "target": 0.1178439018,
+      "source": 0.1155877384,
+      "gain": 0.0573910825
+    },
+    "orders": {
+      "count": 720,
+      "better": 0,
+      "tied": 1,
+      "first_rank": 1,
+      "last_rank": 1
+    },
+    "omissions": [
+      {
+        "omitted": 1,
+        "paired": 0.0495532423,
+        "target": 0.1001262284,
+        "source": 0.104456531,
+        "gain": 0.050572986
+      },
+      {
+        "omitted": 2,
+        "paired": 0.0594883098,
+        "target": 0.1278882315,
+        "source": 0.1275140672,
+        "gain": 0.0680257573
+      },
+      {
+        "omitted": 3,
+        "paired": 0.0522228192,
+        "target": 0.1264397535,
+        "source": 0.1215789051,
+        "gain": 0.069356086
+      },
+      {
+        "omitted": 4,
+        "paired": 0.0661525261,
+        "target": 0.126281059,
+        "source": 0.1201020429,
+        "gain": 0.0539495168
+      },
+      {
+        "omitted": 5,
+        "paired": 0.0609191082,
+        "target": 0.125537299,
+        "source": 0.1249461865,
+        "gain": 0.0640270783
+      },
+      {
+        "omitted": 6,
+        "paired": 0.0608439295,
+        "target": 0.1141791544,
+        "source": 0.1153868331,
+        "gain": 0.0533352249
+      }
+    ],
+    "row_seven": {
+      "source_nonzero_columns": [
+        1
+      ],
+      "target_nonzero_columns": [
+        7
+      ],
+      "paired": 1.0
+    }
+  },
+  "sensitivity": {
+    "rows": [
+      {
+        "paired": 0.1014137235,
+        "target": 0.1743363659,
+        "source": 0.1623885462
+      },
+      {
+        "paired": 0.0495058474,
+        "target": 0.081714067,
+        "source": 0.0761584871
+      },
+      {
+        "paired": 0.0628798315,
+        "target": 0.101690986,
+        "source": 0.1091378989
+      },
+      {
+        "paired": 0.0152458237,
+        "target": 0.0897994805,
+        "source": 0.1138816716
+      },
+      {
+        "paired": 0.0431889553,
+        "target": 0.1043110614,
+        "source": 0.1009899667
+      },
+      {
+        "paired": 0.0402243708,
+        "target": 0.1542201093,
+        "source": 0.1349729051
+      }
+    ],
+    "mean": {
+      "paired": 0.0520764254,
+      "target": 0.1176786783,
+      "source": 0.1162549126,
+      "gain": 0.0641784872
+    },
+    "orders": {
+      "count": 720,
+      "better": 0,
+      "tied": 1,
+      "first_rank": 1,
+      "last_rank": 1
+    },
+    "omissions": [
+      {
+        "omitted": 1,
+        "paired": 0.0422089657,
+        "target": 0.0998775243,
+        "source": 0.1038099377,
+        "gain": 0.0576685586
+      },
+      {
+        "omitted": 2,
+        "paired": 0.052590541,
+        "target": 0.1291319958,
+        "source": 0.129448043,
+        "gain": 0.0765414549
+      },
+      {
+        "omitted": 3,
+        "paired": 0.0499157441,
+        "target": 0.1251870566,
+        "source": 0.1205497269,
+        "gain": 0.0706339827
+      },
+      {
+        "omitted": 4,
+        "paired": 0.0594425457,
+        "target": 0.1270437586,
+        "source": 0.1210529509,
+        "gain": 0.0616104052
+      },
+      {
+        "omitted": 5,
+        "paired": 0.0538539194,
+        "target": 0.1251146575,
+        "source": 0.1264929318,
+        "gain": 0.0712607381
+      },
+      {
+        "omitted": 6,
+        "paired": 0.0544468363,
+        "target": 0.1122274016,
+        "source": 0.1143547747,
+        "gain": 0.0577805654
+      }
+    ],
+    "row_seven": {
+      "source_nonzero_columns": [
+        1
+      ],
+      "target_nonzero_columns": [
+        7
+      ],
+      "paired": 1.0
+    }
+  },
+  "minimum_met": true,
+  "stable": true,
+  "outcome": "positive"
+}

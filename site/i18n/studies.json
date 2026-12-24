@@ -1,4 +1,199 @@
 {
+  "Does matching rows improve predictions in the Lluta pair?": [
+    "Помогает ли сопоставление рядов точнее предсказывать доли в паре кипу из Льюты?",
+    "Чи допомагає зіставлення рядів точніше передбачати частки в парі кіпу з Льюти?",
+    "¿Mejora la predicción al emparejar filas en los dos khipus de Lluta?"
+  ],
+  "Predict each row from the mean shares of the other five rows on either khipu.": [
+    "Для каждого ряда берём средние доли по пяти другим рядам на каждом из двух кипу.",
+    "Для кожного ряду беремо середні частки за п’ятьма іншими рядами на кожному з двох кіпу.",
+    "Para cada fila calculamos las proporciones medias de las otras cinco filas de cada khipu."
+  ],
+  "One selected pair with a published alignment. The seventh row has no overlap. This cannot establish transfer to a new pair.": [
+    "Одна выбранная пара с опубликованным соответствием. В седьмом ряду совпадений нет. Переносимость на другую пару остаётся открытым вопросом.",
+    "Одна вибрана пара з опублікованою відповідністю. У сьомому ряду збігів немає. Чи спрацює метод на іншій парі, ще невідомо.",
+    "Solo hay un par seleccionado con una alineación publicada. La séptima fila no tiene coincidencias. Falta probar el método en otro par."
+  ],
+  "Matched row": [
+    "Соответствующий ряд",
+    "Відповідний ряд",
+    "Fila emparejada"
+  ],
+  "Other KH0082 rows": [
+    "Другие ряды KH0082",
+    "Інші ряди KH0082",
+    "Otras filas de KH0082"
+  ],
+  "Other KH0083 rows": [
+    "Другие ряды KH0083",
+    "Інші ряди KH0083",
+    "Otras filas de KH0083"
+  ],
+  "Mean error reduction": [
+    "Среднее снижение ошибки",
+    "Середнє зменшення похибки",
+    "Reducción media del error"
+  ],
+  "Rank among 720 orders": [
+    "Место среди 720 вариантов",
+    "Місце серед 720 варіантів",
+    "Puesto entre 720 órdenes"
+  ],
+  "Seventh row error": [
+    "Ошибка в седьмом ряду",
+    "Похибка в сьомому ряду",
+    "Error en la séptima fila"
+  ],
+  "Mean error across six rows": [
+    "Средняя ошибка по шести рядам",
+    "Середня похибка за шістьма рядами",
+    "Error medio de seis filas"
+  ],
+  "Lower total variation is better. One published pair, equal row weights. Workbook sums differ in 8 of 70 source cells and 29 of 70 target cells. The separate seventh row has maximum error (100%).": [
+    "Чем меньше расстояние полной вариации, тем лучше. Одна опубликованная пара, вес рядов одинаков. Суммы из файлов отличаются в 8 из 70 ячеек источника и 29 из 70 ячеек цели. В отдельном седьмом ряду ошибка максимальна (100%).",
+    "Що менша відстань повної варіації, то краще. Одна опублікована пара, вага рядів однакова. Суми з файлів відрізняються у 8 із 70 вихідних комірок і 29 із 70 цільових. В окремому сьомому ряду похибка максимальна (100%).",
+    "Cuanto menor sea la distancia de variación total, mejor. Un solo par publicado, con igual peso por fila. Las sumas de los archivos difieren en 8 de 70 celdas de origen y 29 de 70 de destino. La séptima fila, evaluada aparte, tiene el error máximo (100%)."
+  ],
+  "1 · Matched row": [
+    "1 · Соответствующий ряд",
+    "1 · Відповідний ряд",
+    "1 · Fila emparejada"
+  ],
+  "1 · Other KH0082 rows": [
+    "1 · Другие ряды KH0082",
+    "1 · Інші ряди KH0082",
+    "1 · Otras filas de KH0082"
+  ],
+  "1 · Other KH0083 rows": [
+    "1 · Другие ряды KH0083",
+    "1 · Інші ряди KH0083",
+    "1 · Otras filas de KH0083"
+  ],
+  "Without row 1": [
+    "Без ряда 1",
+    "Без ряду 1",
+    "Sin la fila 1"
+  ],
+  "2 · Matched row": [
+    "2 · Соответствующий ряд",
+    "2 · Відповідний ряд",
+    "2 · Fila emparejada"
+  ],
+  "2 · Other KH0082 rows": [
+    "2 · Другие ряды KH0082",
+    "2 · Інші ряди KH0082",
+    "2 · Otras filas de KH0082"
+  ],
+  "2 · Other KH0083 rows": [
+    "2 · Другие ряды KH0083",
+    "2 · Інші ряди KH0083",
+    "2 · Otras filas de KH0083"
+  ],
+  "Without row 2": [
+    "Без ряда 2",
+    "Без ряду 2",
+    "Sin la fila 2"
+  ],
+  "3 · Matched row": [
+    "3 · Соответствующий ряд",
+    "3 · Відповідний ряд",
+    "3 · Fila emparejada"
+  ],
+  "3 · Other KH0082 rows": [
+    "3 · Другие ряды KH0082",
+    "3 · Інші ряди KH0082",
+    "3 · Otras filas de KH0082"
+  ],
+  "3 · Other KH0083 rows": [
+    "3 · Другие ряды KH0083",
+    "3 · Інші ряди KH0083",
+    "3 · Otras filas de KH0083"
+  ],
+  "Without row 3": [
+    "Без ряда 3",
+    "Без ряду 3",
+    "Sin la fila 3"
+  ],
+  "4 · Matched row": [
+    "4 · Соответствующий ряд",
+    "4 · Відповідний ряд",
+    "4 · Fila emparejada"
+  ],
+  "4 · Other KH0082 rows": [
+    "4 · Другие ряды KH0082",
+    "4 · Інші ряди KH0082",
+    "4 · Otras filas de KH0082"
+  ],
+  "4 · Other KH0083 rows": [
+    "4 · Другие ряды KH0083",
+    "4 · Інші ряди KH0083",
+    "4 · Otras filas de KH0083"
+  ],
+  "Without row 4": [
+    "Без ряда 4",
+    "Без ряду 4",
+    "Sin la fila 4"
+  ],
+  "5 · Matched row": [
+    "5 · Соответствующий ряд",
+    "5 · Відповідний ряд",
+    "5 · Fila emparejada"
+  ],
+  "5 · Other KH0082 rows": [
+    "5 · Другие ряды KH0082",
+    "5 · Інші ряди KH0082",
+    "5 · Otras filas de KH0082"
+  ],
+  "5 · Other KH0083 rows": [
+    "5 · Другие ряды KH0083",
+    "5 · Інші ряди KH0083",
+    "5 · Otras filas de KH0083"
+  ],
+  "Without row 5": [
+    "Без ряда 5",
+    "Без ряду 5",
+    "Sin la fila 5"
+  ],
+  "6 · Matched row": [
+    "6 · Соответствующий ряд",
+    "6 · Відповідний ряд",
+    "6 · Fila emparejada"
+  ],
+  "6 · Other KH0082 rows": [
+    "6 · Другие ряды KH0082",
+    "6 · Інші ряди KH0082",
+    "6 · Otras filas de KH0082"
+  ],
+  "6 · Other KH0083 rows": [
+    "6 · Другие ряды KH0083",
+    "6 · Інші ряди KH0083",
+    "6 · Otras filas de KH0083"
+  ],
+  "Without row 6": [
+    "Без ряда 6",
+    "Без ряду 6",
+    "Sin la fila 6"
+  ],
+  "Error by row and method": [
+    "Ошибка по рядам и методам",
+    "Похибка за рядами й методами",
+    "Error por fila y método"
+  ],
+  "Each row compares ten shares. Lower error is better. The fourth row helped identify the published alignment.": [
+    "В каждом ряду сравниваются десять долей. Меньше ошибка — лучше результат. Четвёртый ряд помог установить опубликованное соответствие.",
+    "У кожному ряду порівнюємо десять часток. Менша похибка означає кращий результат. Четвертий ряд допоміг встановити опубліковану відповідність.",
+    "Cada fila compara diez proporciones. Es mejor un error menor. La cuarta fila ayudó a identificar la alineación publicada."
+  ],
+  "Error reduction after omitting one row": [
+    "Снижение ошибки после исключения одного ряда",
+    "Зменшення похибки після вилучення одного ряду",
+    "Reducción del error al omitir una fila"
+  ],
+  "Each bar compares the remaining five matches with the better of the two recalculated averages. All six gains are positive.": [
+    "Для пяти оставшихся пар показано снижение ошибки по сравнению с лучшим из двух заново рассчитанных средних профилей. Выигрыш есть во всех шести случаях.",
+    "Для п’яти пар, що залишилися, показано зменшення похибки порівняно з кращим із двох перерахованих середніх профілів. Виграш є в усіх шести випадках.",
+    "Cada barra compara las cinco parejas restantes con la mejor de las dos medias recalculadas. Las seis mejoras son positivas."
+  ],
   "Puruchuco across three catalogue editions": [
     "Пуручуко в трёх изданиях каталога",
     "Пуручуко в трьох виданнях каталогу",

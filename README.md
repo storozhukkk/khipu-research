@@ -127,6 +127,8 @@ In [our Santa Valley test](experiments/E08.md), we omitted one pendant and chang
 
 [E23](experiments/E23.md) tested whether a pendant has a recorded subsidiary. A vote combining position, color, twist and attachment reached 50.52% balanced accuracy across withheld families. Color alone reached 55.32%. Missing links in the catalogue cannot establish physical absence.
 
+[E25](experiments/E25.md) compared six rows on two Lluta Valley khipus. Matching the published rows reduced mean error from 11.56% to 5.82% of the row total. The sparse seventh row missed completely. We need an independently aligned pair to learn whether the rule transfers.
+
 In [our Ica comparison](experiments/E06.md), one of 74,501 candidate equations matched at all five positions. Sorting each group by magnitude recovered the same known pair. A blind reading of the two objects would test whether the transcribed sums survive physical inspection.
 
 [Study designs and failure criteria](theories/current/README.md) · [Claims we reconsidered](theories/failed/README.md)
