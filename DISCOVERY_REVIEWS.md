@@ -8,6 +8,10 @@
 
 [E07](experiments/E07.md) tested both margins from the [forecast](experiments/E07-forecast.csv). Equal accession weights give a 17.27 percentage point excess of final zeros, but the adjusted nine ratio of 0.908 misses the 0.85 threshold. Including damaged cords or ambiguous IDs moves it below that threshold. Retain the negative joint result and the pooled observation separately. The cause, record independence and generality across archives remain open.
 
+## 2026-12-24 · E22, possible totals
+
+[E22](experiments/E22.md) reproduced E07's 3,978 readings. Excluding group edges and possible tops failed to reduce the excess of final zeros by the forecast two points. Losing 16 accessions added 0.66 points and removal within 305 survivors added 0.91. Keep E07's result. Retire this positional screen as a two-point explanation. New evidence should establish roles and intact units independently of the recorded numbers. Agreement across editions cannot settle a shared recording practice.
+
 ## 2026-12-24 · T02, separate evidence for color
 
 [The 54-label review](docs/t02-evidence.md) traced 20 catalogue keys to S01. None of 15 literal accession matches selected the registry-linked S01 row. Nineteen labels in three series warrant independent identity and coverage checks. Zero families are cleared. This changes the next source check and leaves the E23 comparison and its limitations intact.

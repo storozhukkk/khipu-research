@@ -131,6 +131,8 @@ In [our Ica comparison](experiments/E06.md), one of 74,501 candidate equations m
 
 [Study designs and failure criteria](theories/current/README.md) · [Claims we reconsidered](theories/failed/README.md)
 
+**Do possible totals explain the extra zeros?** In [E22](experiments/E22.md), the excess of final zeros rose from 17.93 to 18.84 percentage points across the same 305 catalogue entries after removing group edges and possible top cords. Position alone cannot identify totals.
+
 **How much does the size of a khipu matter?** In [E07](experiments/E07.md), the apparent shortage of final nines weakened when each of 321 museum accessions received equal weight. Final zeros remained frequent, averaging 24.92% against a 7.65% local baseline. Accession numbers only approximate physical objects.
 
 <a id="start"></a>

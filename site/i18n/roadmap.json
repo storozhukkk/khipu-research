@@ -54,20 +54,15 @@
     "Чому так багато чисел на шнурах закінчуються нулем?",
     "¿Por qué tantos números en las cuerdas terminan en cero?"
   ],
-  "We counted each number from 23 to 992 at most once per catalogue entry. Across 321 entries, the share ending in zero averaged 24.92%.": [
-    "В каждой записи каталога мы считали числа от 23 до 992 без повторов. По 321 записи доля чисел с нулём на конце составила в среднем 24,92%.",
-    "У кожному записі каталогу ми рахували числа від 23 до 992 без повторів. За 321 записом частка чисел із нулем наприкінці становила в середньому 24,92%.",
-    "Contamos cada número del 23 al 992 una sola vez por ficha cuando aparecía. En 321 fichas, la proporción media de números terminados en cero fue del 24,92 %."
+  "After removing possible totals, the excess of final zeros rose from 17.93 to 18.84 percentage points in the same 305 entries.": [
+    "После исключения возможных итогов избыток нулей на конце вырос с 17,93 до 18,84 процентного пункта в тех же 305 записях.",
+    "Після вилучення можливих підсумків надлишок нулів наприкінці зріс із 17,93 до 18,84 відсоткового пункта в тих самих 305 записах.",
+    "Al excluir los posibles totales, el exceso de ceros finales aumentó de 17,93 a 18,84 puntos porcentuales en las mismas 305 fichas."
   ],
-  "Identify cords likely to carry totals without looking at their numbers. Repeat the comparison without those cords.": [
-    "По признакам, не связанным с числами, выделим шнуры, на которых могли записывать итоги. Повторим сравнение без этих шнуров.",
-    "За ознаками, не пов’язаними з числами, виділимо шнури, на яких могли записувати підсумки. Повторимо порівняння без цих шнурів.",
-    "Identificar posibles cuerdas de totales sin consultar sus números. Repetir la comparación excluyéndolas."
-  ],
-  "Test explanations for the extra zeros": [
-    "Проверить причины избытка нулей в конце чисел",
-    "Перевірити причини надлишку нулів наприкінці чисел",
-    "Evaluar explicaciones para el exceso de ceros finales"
+  "Seek a ledger that identifies totals independently. Have a second observer check the units knots before seeing earlier readings.": [
+    "Найти ведомость, по которой можно независимо определить итоги. Попросить другого наблюдателя проверить узлы единиц, не показывая ему прежние значения.",
+    "Знайти відомість, за якою можна незалежно визначити підсумки. Попросити іншого спостерігача перевірити вузли одиниць, не показуючи йому попередні значення.",
+    "Buscar un registro que identifique los totales de forma independiente. Pedir a otra persona que revise los nudos de las unidades antes de ver las lecturas anteriores."
   ],
   "When should we leave a Santa Valley inventory row unmatched?": [
     "Когда лучше оставить строку описи из долины Санта без соответствия?",
