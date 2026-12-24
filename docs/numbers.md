@@ -23,6 +23,8 @@ Even Inka numerical notation is a subject of debate. [Cinzia Florio and Karenlei
 
 [Medrano and Ashok Khosla (online 2024, journal issue 2025)](https://doi.org/10.1017/laq.2024.5) reported Ascher relations on at least 74% of 650 objects. They proposed joining two fragments on arithmetic grounds and suggested that white cords might mark boundaries. Top cords accounted for a minority of the sums. The [updated Khipu Field Guide (KFG) overview](https://www.khipufieldguide.com/notebook/analyses/ascher_sums_overview.html) reports about 71%. The samples overlap. To compare these estimates, we need the object lists and the precise version of each rule.
 
+The [top-cord source review](top-cord-evidence.md) asks whether an attachment description can identify all members of a group before anyone compares the numbers. Forty groups warrant a separate custody check. Their arithmetic and completeness remain untested.
+
 KFG offers several ways to investigate these claims.
 
 - [Simulating sums of neighboring pendants](https://khipufieldguide.com/notebook/appendix/notebooks/03%20-%20Monte%20Carlo%20Pendant%20Pendant%20Sum%20Simulation.html). A useful control preserves actual sequence lengths, repetitions, blocks and gaps.

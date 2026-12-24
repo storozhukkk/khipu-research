@@ -44,6 +44,10 @@
 
 [E04](experiments/E04.md) tested whether the published one-cord difference could be localized using strict adjacency. The rule missed its 24/24 threshold because p68 carries no children. A later skip to p69 yields 729 and isolates the difference at p179, where the records show nine children and Urton's 2005 diagram shows ten. Retain the failed test alongside this conditional result. A second implementation verified the strict computation. The study reuses one object and previously published counts. No blind test, transfer or physical confirmation has occurred.
 
+## 2026-12-24 · M35 / N08, top-cord attachments
+
+The [bounded source review](docs/top-cord-evidence.md) found written attachment evidence sufficient to refer 40 groups for a separate custody check. Two masked readings of one transcription cannot establish physical survival or independent replication. [E26](experiments/E26.md) remains conditional on its published readings. Keep N08 limited to documented examples and M35 open. Reassess referrals if a source, identity or exposure check fails.
+
 ## 2026-12-24 · M35, nether knots
 
 The [source comparison](docs/m35-review.md) preserves Hyland's report of over 20% in OKR. KFG's suffix test and Muravev's cluster counts cannot verify that estimate. On KH0082 Thompson distinguishes knots following a unit from those below the local register. Keep morphology, position and proposed function separate. Reassess comparability with dated rosters and implementations or an explicit correction.
