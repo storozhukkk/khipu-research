@@ -44,6 +44,10 @@
 
 [E04](experiments/E04.md) tested whether the published one-cord difference could be localized using strict adjacency. The rule missed its 24/24 threshold because p68 carries no children. A later skip to p69 yields 729 and isolates the difference at p179, where the records show nine children and Urton's 2005 diagram shows ten. Retain the failed test alongside this conditional result. A second implementation verified the strict computation. The study reuses one object and previously published counts. No blind test, transfer or physical confirmation has occurred.
 
+## 2026-12-24 · M35, nether knots
+
+The [source comparison](docs/m35-review.md) preserves Hyland's report of over 20% in OKR. KFG's suffix test and Muravev's cluster counts cannot verify that estimate. On KH0082 Thompson distinguishes knots following a unit from those below the local register. Keep morphology, position and proposed function separate. Reassess comparability with dated rosters and implementations or an explicit correction.
+
 ## 2026-12-24 · T01, archival records
 
 The [bounded review of 17 keys](docs/t01-legacy.md) reproduces A26's 14 missing entries under compound names. Only one reached our threshold of two dated firsthand accounts. Keep it as a candidate until a separate reviewer checks observation lineage and cord identity. No correction or unchanged control was scored. The earlier literature screen stands.
