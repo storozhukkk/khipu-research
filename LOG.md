@@ -35,6 +35,8 @@
 
 ## Updates
 
+**2026-12-24** · [M35 / N08 attachment review](docs/top-cord-evidence.md) for [issue #58](https://github.com/storozhukkk/khipu-research/issues/58). We screened 242 catalogue rows. Two masked readers agreed on 54 complete memberships from 71 selected cards. Refer 40 in five provisional families to a separate custodian. Holdout eligibility and numerical function remain unknown.
+
 **2026-12-24** · [M35 source review](docs/m35-review.md) for [issue #57](https://github.com/storozhukkk/khipu-research/issues/57). The KFG example gives 1,411/60,858 cords (2.32%). Rounding alone cannot explain the summary's 3%. Keep the estimates separate pending dated rosters and complete counting rules.
 
 **2026-12-24** · [T01 archival review](docs/t01-legacy.md) for [issue #47](https://github.com/storozhukkk/khipu-research/issues/47). Of 17 legacy keys, 14 correspond to compound labels. One case meets the documentary threshold for a separate review. Eligibility for scoring remains open.
