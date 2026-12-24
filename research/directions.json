@@ -4,9 +4,13 @@
       "id": "T01",
       "question": "Can we predict which cord needs a correction and what number it should show?",
       "status": "needs-data",
-      "finding": "We checked ten leads in the literature. We found no family of khipus with documented independent checks of both a corrected reading and an unchanged one.",
-      "next": "Look for evidence of a second examination among 17 records from 2012. Keep the readings hidden from anyone making predictions.",
+      "finding": "Of 17 legacy records, one led to two firsthand accounts of the same object. We still lack a family with independently checked changes and unchanged readings.",
+      "next": "Have a separate reviewer trace both entries to the field records and check whether the same cords can be identified without using their values.",
       "evidence": [
+        {
+          "path": "docs/t01-legacy.md",
+          "level": "candidate"
+        },
         {
           "path": "docs/t01-evidence.md",
           "level": "tested"
@@ -16,9 +20,7 @@
           "level": "proposal"
         }
       ],
-      "issues": [
-        47
-      ]
+      "issues": []
     },
     {
       "id": "E23",
@@ -146,11 +148,6 @@
     }
   ],
   "tasks": [
-    {
-      "number": 47,
-      "title": "Check 17 archival records for repeat examinations",
-      "type": "source"
-    },
     {
       "number": 27,
       "title": "Compare the Berlin inventory records",

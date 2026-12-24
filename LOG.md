@@ -1,6 +1,6 @@
 # Research log
 
-| ID | Status on 2026-12-23 | Evidence and next step |
+| ID | Status on 2026-12-24 | Evidence and next step |
 | --- | --- | --- |
 | E07 | [Negative joint test](experiments/E07.md) | With equal weights across 321 accessions the adjusted nine ratio missed its threshold. The zero excess persisted. Resolve identities and reread units blind. |
 | E23 | [Negative result](experiments/E23.md) | Four features reached 50.52% balanced accuracy for recorded children, below color alone at 55.32%. Test color separately on new families. |
@@ -15,7 +15,7 @@
 | E09 | [Sensitivity test](experiments/E09.md) | A six-match margin survives 22 unknown pendants. Check the eight further readings released by the knotted-end rule. |
 | E03 | [Source audit](experiments/E03.md) | No shared key, 0/324 predictions correct. Compare with an earlier export retaining parent cords. |
 | E10 | [Object-key audit](experiments/E10.md) | Both neighbors agreed on 265/330 missing color cord IDs. Check the six knot-side leads against a dated register with a cord crosswalk. |
-| T01 | [First source review](docs/t01-evidence.md) | Ten leads yielded no verified family with both a correction and an unchanged control. Seek independent records before sizing the blind test. |
+| T01 | [Literature](docs/t01-evidence.md) and [legacy records](docs/t01-legacy.md) | One object has two firsthand accounts. Verify the sources and match the cords before considering a blind test. |
 | E11 | [Negative pilot](experiments/E11.md) | Paired context restored 300/2,206 injected changes. Frequency restored 354. Check false alerts on verified unchanged readings. |
 | E13 | [Withholding proposals](experiments/E13.md) | Neither method halved sham alerts while retaining 90% of its equal-block recovery rate. The paired rule lost 162 exact repairs. |
 | E15 | [Global score cutoffs](experiments/E15.md) | At most 12 alerts retained 71.86% for frequency and 71.28% for paired context at best. Test scores adjusted for repetition and record size. |
@@ -31,6 +31,8 @@
 | E16 | [Simultaneous changes](experiments/E16.md) | At that cap, a reversal needs at least 12 changes. The physical amount missing remains unknown. |
 
 ## Updates
+
+**2026-12-24** · [T01 archival review](docs/t01-legacy.md) for [issue #47](https://github.com/storozhukkk/khipu-research/issues/47). Of 17 legacy keys, 14 correspond to compound labels. One case meets the documentary threshold for a separate review. Eligibility for scoring remains open.
 
 **2026-12-23** · [UR068 source review](docs/ur068-review.md) for [issue #26](https://github.com/storozhukkk/khipu-research/issues/26). All four E14 positions can be located in the catalogues. None could be traced to both the end and knot area in independent evidence we could inspect. Check the Puruchuco sampling photographs for museum object T-3467 if access becomes available.
 
