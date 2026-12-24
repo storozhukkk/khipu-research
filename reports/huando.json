@@ -1,0 +1,119 @@
+{
+  "forecast_sha256": "9c7b7d1b3aaac3cf4ac77ed4bf84e3040fa3d31343ab9bd457b151856a0db028",
+  "controls": {
+    "1": {
+      "prediction": 596,
+      "top": 596,
+      "residual": 0
+    },
+    "6": {
+      "prediction": 75,
+      "top": 75,
+      "residual": 0
+    }
+  },
+  "group7": {
+    "min": 110,
+    "max": 119,
+    "s02": {
+      "upper": 112,
+      "lower": 10,
+      "add": 122,
+      "subtract": 102,
+      "compatible": []
+    },
+    "hyland": {
+      "upper": 130,
+      "lower": 11,
+      "add": 141,
+      "subtract": 119,
+      "compatible": [
+        "subtract"
+      ]
+    }
+  },
+  "group8": {
+    "top": 89,
+    "lower": 9,
+    "historical_subsidiary": 2,
+    "diagnostics": {
+      "upper": {
+        "subtotal": 100,
+        "difference": 11
+      },
+      "add": {
+        "subtotal": 109,
+        "difference": 20
+      },
+      "subtract": {
+        "subtotal": 91,
+        "difference": 2
+      }
+    },
+    "grid": {
+      "add": {
+        "unavailable": {
+          "prediction": null,
+          "residual": null,
+          "status": "indeterminate"
+        },
+        "add": {
+          "prediction": 111,
+          "residual": 22,
+          "status": "miss"
+        },
+        "subtract": {
+          "prediction": 107,
+          "residual": 18,
+          "status": "miss"
+        }
+      },
+      "subtract": {
+        "unavailable": {
+          "prediction": null,
+          "residual": null,
+          "status": "indeterminate"
+        },
+        "add": {
+          "prediction": 93,
+          "residual": 4,
+          "status": "miss"
+        },
+        "subtract": {
+          "prediction": 89,
+          "residual": 0,
+          "status": "hit"
+        }
+      },
+      "separate": {
+        "unavailable": {
+          "prediction": null,
+          "residual": null,
+          "status": "unscored"
+        },
+        "add": {
+          "prediction": null,
+          "residual": null,
+          "status": "unscored"
+        },
+        "subtract": {
+          "prediction": null,
+          "residual": null,
+          "status": "unscored"
+        }
+      }
+    },
+    "counts": {
+      "hit": 1,
+      "miss": 3,
+      "indeterminate": 2,
+      "unscored": 3
+    },
+    "compatible": [
+      {
+        "lower": "subtract",
+        "subsidiary": "subtract"
+      }
+    ]
+  }
+}
