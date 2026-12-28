@@ -51,6 +51,8 @@ Gary Urton describes the paired groups in [2001, pp. 135–140](https://doi.org/
 
 ### M35 · Nether-knot definitions
 
+2026-12-28 · [M35 clarification](docs/m35-review.md#clarification-on-28-december-2026). Sabine Hyland, personal communication, 24 December 2026. Cited with permission for the distinction between nether knots and ties that prevent unraveling. The catalogue paraphrases the observation. The correspondence remains private. The percentages come from the published chapter and KFG §4.15 below.
+
 2026-12-24 · [Source review](docs/m35-review.md) for [#57](https://github.com/storozhukkk/khipu-research/issues/57). We consulted [Sabine Hyland, 2024, pp. 172–176](https://doi.org/10.32873/unl.dc.zea.1617) (© Sabine Hyland), [Karen M. Thompson on KH0082](https://doi.org/10.1080/00776297.2024.2411789) ([CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/)), Ashok Khosla's [KFG §§4.13–4.16](https://khipufieldguide.com/databook/DatabaseBuild.html#canuto-khipus) and linked documentation. The review cites published counts and describes methods. Website material remains subject to its own terms. We checked S02 summary labels (Manuel Medrano and Ashok Khosla), S05 G816–G829 and [Vladimir Muravev's importer](https://github.com/VladimirMoor/khipu-links/blob/7a5e8393cf1f630aff8b1b5484c1f7bb425048f2/khipu/kfg2026_import.py) under the MIT terms above. No third-party code, source files, scans or new inputs included.
 
 ### T01 · Sources for a blind test

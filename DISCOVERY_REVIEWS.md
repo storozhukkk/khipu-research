@@ -48,6 +48,10 @@
 
 The [bounded source review](docs/top-cord-evidence.md) found written attachment evidence sufficient to refer 40 groups for a separate custody check. Two masked readings of one transcription cannot establish physical survival or independent replication. [E26](experiments/E26.md) remains conditional on its published readings. Keep N08 limited to documented examples and M35 open. Reassess referrals if a source, identity or exposure check fails.
 
+## 2026-12-28 · M35, knots at the end of a cord
+
+The earlier catalogue left open an ordinary fastening as an explanation. [Hyland’s clarification](docs/m35-review.md#clarification-on-28-december-2026) weighs against that reading on the basis of knot form. Keep M35 open. A verified example of a long or figure-eight knot securing a pendant against unraveling would warrant revisiting this distinction. No change to prevalence estimates, N08 or E26.
+
 ## 2026-12-24 · M35, nether knots
 
 The [source comparison](docs/m35-review.md) preserves Hyland's report of over 20% in OKR. KFG's suffix test and Muravev's cluster counts cannot verify that estimate. On KH0082 Thompson distinguishes knots following a unit from those below the local register. Keep morphology, position and proposed function separate. Reassess comparability with dated rosters and implementations or an explicit correction.

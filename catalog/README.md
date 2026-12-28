@@ -26,7 +26,7 @@ Snapshot dated 2026-12-22. We searched English and Spanish scholarship, the Russ
 
 We included claims with a traceable source, criticisms and negative results. Earlier versions matter where an author has withdrawn a conclusion. Results in preprints and external code repositories are reported as the authors’ findings.
 
-This is a working review of public material. The 745 bibliography entries in [S04 and the S05 index](../SOURCES.md) support further searches. We have not read or verified everything in either index. In some cases, only abstracts, author pages or citations in other papers were available. Check the original text, edition and page before citing a result in a paper. Further work should include Peruvian theses, community materials and Quechua scholarship with speakers of the language.
+This is a working review of public material. A later [clarification of M35](../docs/m35-review.md#clarification-on-28-december-2026) cites a personal communication with permission. The published counts remain separately sourced. The 745 bibliography entries in [S04 and the S05 index](../SOURCES.md) support further searches. We have not read or verified everything in either index. In some cases, only abstracts, author pages or citations in other papers were available. Check the original text, edition and page before citing a result in a paper. Further work should include Peruvian theses, community materials and Quechua scholarship with speakers of the language.
 
 ## Adding an entry
 
