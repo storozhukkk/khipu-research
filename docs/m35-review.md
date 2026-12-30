@@ -4,6 +4,16 @@
 
 [Issue #57](https://github.com/storozhukkk/khipu-research/issues/57) · [Frozen protocol](m35-search.md) at [e3fc259](https://github.com/storozhukkk/khipu-research/commit/e3fc259f56893a9756f12e993bc90ad396df7d63) · [Source ledger](../SOURCES.md) · Accessed 2026-12-24 UTC · @storozhukkk with OpenAI Codex
 
+## Clarification on 28 December 2026
+
+The earlier [M35 entry](https://github.com/storozhukkk/khipu-research/blob/e39ce686e4072ee7d465c2030363d05ed80bfcfa/catalog/meaning.csv#L36) suggested that the recurring form might serve a practical purpose in cord construction. We have withdrawn the suggestion that ordinary ties against unraveling explain nether knots.
+
+Sabine Hyland distinguishes the two by form. She describes long and figure-eight endings for nether knots. In her experience, the knots tied to prevent a pendant from unraveling vary in shape but never take either of those forms (personal communication, 24 December 2026, cited with permission). This observation narrows the possible explanations without establishing what nether knots did.
+
+For example, on [invented cord A](#what-changes-on-invented-cords) the lower knot is a single. Its position passes the low-knot test, but its shape falls outside Hyland’s description. The record does not tell us whether it secured the end. On cord B the last knot is a figure-eight within the usual row of units. Shape alone would miss that distinction.
+
+The clarification supplies no new count or list of objects. Hyland’s published estimate of over 20% and Khosla’s 230 of 668 (34%) in the §4.15 example remain separate. The original review follows unchanged.
+
 ## Proposed evidence for M35
 
 > Hyland reports a nether knot on at least one pendant or subsidiary in over 20% of the Open Khipu Repository (OKR) khipus she considered. The dated list and counting procedure remain unverified. Record the knot's **form** (often long or figure-eight) separately from **position** (order on the cord, spacing, relation to nearby units and distance from a preserved end). Its **function** remains open.

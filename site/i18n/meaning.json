@@ -844,30 +844,30 @@
     "Для підтвердженої пари зіставити точні позиції із задокументованими виправленнями.",
     "En un par confirmado, comparar las posiciones exactas con las correcciones documentadas."
   ],
-  "Extra knots lower down a pendant form a distinct class of marks": [
-    "Дополнительные узлы в нижней части подвесного шнура образуют отдельный класс меток",
-    "Додаткові вузли в нижній частині підвісного шнура утворюють окремий клас міток",
-    "Los nudos adicionales en la parte inferior de una cuerda colgante forman una clase de marcas distinta"
+  "Nether knots may form a distinct class of marks": [
+    "Нижние узлы (nether knots) могут образовывать отдельный класс меток",
+    "Нижні вузли (nether knots) можуть утворювати окремий клас міток",
+    "Los nudos inferiores (nether knots) podrían formar una clase de marcas distinta"
   ],
-  "So-called nether knots": [
-    "Так называемые нижние узлы",
-    "Так звані нижні вузли",
-    "Los llamados nudos inferiores"
+  "Below the usual row of units on pendant and subsidiary cords": [
+    "Ниже обычного ряда единиц на подвесных и дочерних шнурах",
+    "Нижче звичайного ряду одиниць на підвісних і дочірніх шнурах",
+    "Por debajo de la fila habitual de unidades en cuerdas colgantes y subsidiarias"
   ],
-  "Hyland reports these knots on more than a fifth of the khipus in the database version she studied.": [
-    "По данным Хайленд, такие узлы есть более чем на пятой части кипу в изученной ею версии базы данных.",
-    "За даними Гайленд, такі вузли є більш ніж на п’ятій частині кіпу у версії бази даних, яку вона вивчала.",
-    "Hyland informa que estos nudos aparecen en más de una quinta parte de los khipus de la versión de la base de datos que estudió."
+  "Sabine Hyland identifies long and figure-eight knots as the two endings of nether knots. She has seen neither form in the ties that keep pendants from unraveling (personal communication, 24 December 2026).": [
+    "По наблюдениям Сабин Хайленд (личное сообщение от 24 декабря 2026 года), нижние узлы заканчиваются длинным узлом или узлом-восьмёркой. Среди узлов, которыми закрепляют конец подвесного шнура, чтобы он не распускался, она не встречала ни одной из этих форм.",
+    "За спостереженнями Сабін Гайленд (особисте повідомлення від 24 грудня 2026 року), нижні вузли закінчуються довгим вузлом або вузлом-вісімкою. Серед вузлів, якими закріплюють кінець підвісного шнура, щоб він не розпускався, вона не зустрічала жодної з цих форм.",
+    "Según Sabine Hyland (comunicación personal, 24 de diciembre de 2026), los nudos inferiores terminan en un nudo largo o en forma de ocho. No ha observado ninguna de estas formas en los nudos que evitan que se deshilache una cuerda colgante."
   ],
-  "The form recurs, but it could serve a practical purpose in cord construction.": [
-    "Форма повторяется, но могла выполнять практическую функцию в конструкции шнура.",
-    "Форма повторюється, але могла виконувати практичну функцію в будові шнура.",
-    "La forma se repite, pero podría cumplir una función práctica en la confección de la cuerda."
+  "Hyland (2024) reports nether knots on over 20% of the OKR khipus she studied. Khosla’s separate search flagged 230 of 668 khipus (34%). The counting rules may differ. Neither figure explains the knots’ function.": [
+    "Хайленд (2024) отмечает нижние узлы более чем на 20% изученных ею кипу из OKR. Отдельный поиск Хослы выявил 230 из 668 кипу (34%). Неизвестно, совпадали ли правила подсчёта. Ни одна из этих оценок не объясняет назначение узлов.",
+    "Гайленд (2024) відзначає нижні вузли на понад 20% досліджених нею кіпу з OKR. Окремий пошук Хосли виявив 230 із 668 кіпу (34%). Невідомо, чи збігалися правила підрахунку. Жодна з цих оцінок не пояснює призначення вузлів.",
+    "Hyland (2024) señala la presencia de nudos inferiores en más del 20 % de los khipus del OKR que estudió. Khosla identificó 230 de 668 khipus (34 %) en una búsqueda aparte. No sabemos si usaron los mismos criterios de recuento. Ninguna cifra explica la función de los nudos."
   ],
-  "Measure associations with distance from the end of the pendant, wear and group boundaries.": [
-    "Измерить связь с расстоянием до конца подвесного шнура, износом и границами групп.",
-    "Виміряти зв’язок із відстанню до кінця підвісного шнура, зношенням і межами груп.",
-    "Medir las asociaciones con la distancia al extremo de la cuerda colgante, el desgaste y los límites de los grupos."
+  "Record the shape of each knot and its position relative to the units on nearby cords. Document the cord finish separately. On intact cords, test whether nether knots recur at group boundaries.": [
+    "Отдельно опишите форму узла, его положение относительно единиц на соседних шнурах и способ закрепления конца шнура. Проверьте на целых шнурах, повторяются ли нижние узлы на границах групп.",
+    "Окремо опишіть форму вузла, його положення відносно одиниць на сусідніх шнурах і спосіб закріплення кінця шнура. Перевірте на цілих шнурах, чи повторюються нижні вузли на межах груп.",
+    "Registrar por separado la forma del nudo, su posición respecto a las unidades de las cuerdas vecinas y cómo se asegura el extremo de la cuerda. Comprobar en cuerdas intactas si los nudos inferiores se repiten en los límites de los grupos."
   ],
   "Groups of pendant cords serve as units of record": [
     "Группы подвесных шнуров служат единицами записи",

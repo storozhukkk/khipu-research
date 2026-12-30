@@ -35,6 +35,8 @@
 
 ## Updates
 
+**2026-12-28** · [M35 clarification](docs/m35-review.md#clarification-on-28-december-2026). Sabine Hyland distinguishes nether knots from ties that prevent unraveling. The catalogue now asks readers to record form, position and cord finish separately. The function remains open.
+
 **2026-12-24** · [M35 / N08 attachment review](docs/top-cord-evidence.md) for [issue #58](https://github.com/storozhukkk/khipu-research/issues/58). We screened 242 catalogue rows. Two masked readers agreed on 54 complete memberships from 71 selected cards. Refer 40 in five provisional families to a separate custodian. Holdout eligibility and numerical function remain unknown.
 
 **2026-12-24** · [M35 source review](docs/m35-review.md) for [issue #57](https://github.com/storozhukkk/khipu-research/issues/57). The KFG example gives 1,411/60,858 cords (2.32%). Rounding alone cannot explain the summary's 3%. Keep the estimates separate pending dated rosters and complete counting rules.
