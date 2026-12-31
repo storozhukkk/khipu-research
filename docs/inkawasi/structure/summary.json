@@ -1,0 +1,271 @@
+{
+  "totals": {
+    "printed": 606,
+    "pendants": 428,
+    "deeper_paths": 85,
+    "paths": 513,
+    "repeat_references": 93,
+    "clusters": 114,
+    "same_blocks": 426,
+    "same_block_rows": 562,
+    "disputed_rows": 44,
+    "unique_conditional_trees": 428,
+    "changed_in_challenge": 4,
+    "repeat_order_sensitive": 16,
+    "label_collisions": 24,
+    "disputed_clusters": 2
+  },
+  "series": {
+    "UR275": {
+      "alias": "Pine",
+      "kh": "KH0514",
+      "pendants": 112,
+      "clusters": 26,
+      "printed": 138,
+      "paths": 125,
+      "deeper_paths": 13,
+      "repeat_references": 13,
+      "levels_x": {
+        "1": 112,
+        "2": 13
+      },
+      "levels_y": {
+        "1": 112,
+        "2": 13
+      },
+      "same_blocks": 112,
+      "same_block_rows": 138,
+      "disputed_rows": 0,
+      "ordered_spines": 1,
+      "unique_conditional_trees": 112,
+      "changed_rows": [],
+      "repeat_order_sensitive": 0,
+      "label_collisions": 0,
+      "disputed_clusters": 0,
+      "comparisons": {
+        "X_flat": {
+          "length": 125,
+          "exact": false,
+          "first_difference": 12
+        },
+        "X_consecutive": {
+          "length": 138,
+          "exact": false,
+          "first_difference": 77
+        },
+        "X_subtrees": {
+          "length": 138,
+          "exact": true,
+          "first_difference": null
+        },
+        "Y_flat": {
+          "length": 125,
+          "exact": false,
+          "first_difference": 12
+        },
+        "Y_consecutive": {
+          "length": 138,
+          "exact": false,
+          "first_difference": 77
+        },
+        "Y_subtrees": {
+          "length": 138,
+          "exact": true,
+          "first_difference": null
+        }
+      }
+    },
+    "UR267B": {
+      "alias": "Reed",
+      "kh": "KH0504",
+      "pendants": 103,
+      "clusters": 26,
+      "printed": 164,
+      "paths": 131,
+      "deeper_paths": 28,
+      "repeat_references": 33,
+      "levels_x": {
+        "1": 103,
+        "2": 24,
+        "3": 3,
+        "4": 1
+      },
+      "levels_y": {
+        "1": 103,
+        "2": 16,
+        "3": 5,
+        "4": 6,
+        "5": 1
+      },
+      "same_blocks": 102,
+      "same_block_rows": 132,
+      "disputed_rows": 32,
+      "ordered_spines": 1,
+      "unique_conditional_trees": 103,
+      "changed_rows": [
+        98,
+        99
+      ],
+      "repeat_order_sensitive": 10,
+      "label_collisions": 15,
+      "disputed_clusters": 1,
+      "comparisons": {
+        "X_flat": {
+          "length": 131,
+          "exact": false,
+          "first_difference": 8
+        },
+        "X_consecutive": {
+          "length": 164,
+          "exact": false,
+          "first_difference": 71
+        },
+        "X_subtrees": {
+          "length": 164,
+          "exact": true,
+          "first_difference": null
+        },
+        "Y_flat": {
+          "length": 131,
+          "exact": false,
+          "first_difference": 8
+        },
+        "Y_consecutive": {
+          "length": 179,
+          "exact": false,
+          "first_difference": 71
+        },
+        "Y_subtrees": {
+          "length": 179,
+          "exact": false,
+          "first_difference": 84
+        }
+      }
+    },
+    "UR268": {
+      "alias": "Elm",
+      "kh": "KH0505",
+      "pendants": 131,
+      "clusters": 33,
+      "printed": 210,
+      "paths": 169,
+      "deeper_paths": 38,
+      "repeat_references": 41,
+      "levels_x": {
+        "1": 131,
+        "2": 36,
+        "3": 1,
+        "4": 1
+      },
+      "levels_y": {
+        "1": 131,
+        "2": 35,
+        "3": 1,
+        "4": 2
+      },
+      "same_blocks": 130,
+      "same_block_rows": 198,
+      "disputed_rows": 12,
+      "ordered_spines": 1,
+      "unique_conditional_trees": 131,
+      "changed_rows": [
+        147,
+        148
+      ],
+      "repeat_order_sensitive": 6,
+      "label_collisions": 9,
+      "disputed_clusters": 1,
+      "comparisons": {
+        "X_flat": {
+          "length": 169,
+          "exact": false,
+          "first_difference": 12
+        },
+        "X_consecutive": {
+          "length": 210,
+          "exact": false,
+          "first_difference": 81
+        },
+        "X_subtrees": {
+          "length": 210,
+          "exact": true,
+          "first_difference": null
+        },
+        "Y_flat": {
+          "length": 169,
+          "exact": false,
+          "first_difference": 12
+        },
+        "Y_consecutive": {
+          "length": 212,
+          "exact": false,
+          "first_difference": 81
+        },
+        "Y_subtrees": {
+          "length": 212,
+          "exact": false,
+          "first_difference": 148
+        }
+      }
+    },
+    "UR267A": {
+      "alias": "Ash",
+      "kh": "KH0503",
+      "pendants": 82,
+      "clusters": 29,
+      "printed": 94,
+      "paths": 88,
+      "deeper_paths": 6,
+      "repeat_references": 6,
+      "levels_x": {
+        "1": 82,
+        "2": 6
+      },
+      "levels_y": {
+        "1": 82,
+        "2": 6
+      },
+      "same_blocks": 82,
+      "same_block_rows": 94,
+      "disputed_rows": 0,
+      "ordered_spines": 1,
+      "unique_conditional_trees": 82,
+      "changed_rows": [],
+      "repeat_order_sensitive": 0,
+      "label_collisions": 0,
+      "disputed_clusters": 0,
+      "comparisons": {
+        "X_flat": {
+          "length": 88,
+          "exact": false,
+          "first_difference": 21
+        },
+        "X_consecutive": {
+          "length": 94,
+          "exact": false,
+          "first_difference": 26
+        },
+        "X_subtrees": {
+          "length": 94,
+          "exact": true,
+          "first_difference": null
+        },
+        "Y_flat": {
+          "length": 88,
+          "exact": false,
+          "first_difference": 21
+        },
+        "Y_consecutive": {
+          "length": 94,
+          "exact": false,
+          "first_difference": 26
+        },
+        "Y_subtrees": {
+          "length": 94,
+          "exact": true,
+          "first_difference": null
+        }
+      }
+    }
+  }
+}

@@ -46,6 +46,8 @@ A future test set needs **separate labels for two descriptions of one object, tw
 
 [Urton and Alejandro Chu (2015)](https://doi.org/10.7183/1045-6635.26.4.512) studied 34 objects from the Inkawasi storehouse. Pairs physically tied together provide a rare independent clue when looking for parallel numerical records. Some finds lay near chili peppers, peanuts or beans. Proximity alone cannot identify which crop a particular column of numbers represents.
 
+The [Inkawasi register and reconstruction](inkawasi/structure/README.md) links 52 records across campaigns. In the four published series a branching cord can appear on several rows.
+
 [Medrano’s example of UR267A](https://www.gresham.ac.uk/watch-now/knot-just-numbers) is especially useful for testing models. Positions 11–13 give 206 − 15 = 191. Other entries rearrange the terms. [Urton and Chu (2019)](https://doi.org/10.1017/laq.2018.64) propose a tax in kind to support the storehouse. Another possibility is that the deduction set aside seed for planting.
 
 [Medrano and Urton (2018)](https://doi.org/10.1215/00141801-4260638) compared six khipus with a 1670 census in the Santa Valley. The census lists **132 taxpayers** and the objects carry **133 groups of six cords**. A difference of one matters when trying to identify individuals. [FitzPatrick (2024)](https://doi.org/10.1215/00141801-11266328) proposed a different assignment of kin groups to the two social divisions, or moieties. [Contreras (version 2, 2026)](https://arxiv.org/abs/2607.00185v2) also cautioned that reanalyzing the same transcription cannot independently verify the proposed link to the census.

@@ -35,6 +35,8 @@
 
 ## Updates
 
+**2026-12-31** · [Inkawasi · From finds to printed rows](docs/inkawasi/structure/README.md) · The site register links 52 records. For the four published series, one traversal maps 606 positions to 513 paths. Two branches remain disputed and an alternative traversal changes four assignments.
+
 **2026-12-28** · [M35 clarification](docs/m35-review.md#clarification-on-28-december-2026). Sabine Hyland distinguishes nether knots from ties that prevent unraveling. The catalogue now asks readers to record form, position and cord finish separately. The function remains open.
 
 **2026-12-24** · [M35 / N08 attachment review](docs/top-cord-evidence.md) for [issue #58](https://github.com/storozhukkk/khipu-research/issues/58). We screened 242 catalogue rows. Two masked readers agreed on 54 complete memberships from 71 selected cards. Refer 40 in five provisional families to a separate custodian. Holdout eligibility and numerical function remain unknown.

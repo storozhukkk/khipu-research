@@ -45,6 +45,10 @@ Gary Urton describes the paired groups in [2001, pp. 135–140](https://doi.org/
 - 2026-12-22 · [E04](experiments/E04.md) uses [S01 and S02 under MIT](THIRD_PARTY_NOTICES.md) for one object recorded by Urton, with credit to the Open Khipu Repository Team, Medrano and Khosla. S05 G866, G867, G872 and G877 informed the forecast from S10. Only derived counts, positions and analyses accompany the code.
 - The [catalogue](catalog/README.md) lists further sources and the strength of the evidence for each entry. Links point to the publications themselves. We do not store local copies of the papers.
 
+### Inkawasi · From finds to printed rows
+
+Urton and Chu’s [2015 inventory](https://doi.org/10.7183/1045-6635.26.4.512) and [2019 supplement](https://doi.org/10.1017/laq.2018.64), S01 and S02, checked 30 December 2026. Public field metadata and masked positions only. The publishers retain the original documents. The catalogue versions share provenance. See [Inkawasi · From finds to printed rows](docs/inkawasi/structure/README.md).
+
 ### M35 / N08 · Top-cord attachments
 
 2026-12-24 · The [source review](docs/top-cord-evidence.md) for [#58](https://github.com/storozhukkk/khipu-research/issues/58) uses S01 at `4039ca5` (Open Khipu Repository Team and [contributors](THIRD_PARTY_NOTICES.md)), S02 at `167b8df` (Medrano and Khosla, names only) and Karen M. Thompson's S04 as a reference index. The [Figshare record](https://api.figshare.com/v2/articles/25661322/versions/6) confirms the three file IDs and CC BY-NC-SA 4.0 terms. See the [access record](docs/top-cord-evidence.md#source-access-and-recheck) for Marcia and Robert Ascher's databooks and the other published sources. We assume no right to redistribute scans or descriptions. Only pooled observations and methods are included. No manifest change.
