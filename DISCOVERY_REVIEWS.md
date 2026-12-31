@@ -120,6 +120,10 @@ N33 documents a subtraction example. To measure its coverage, require exact equa
 
 [E25](experiments/E25.md) challenges a shared column pattern as an explanation for the [N28](catalog/numbers.csv) correspondence. On six selected rows, the matched rule reduced mean total variation by 0.05739 versus the better average. Omitting row 4 retained a gain of 0.05395. The sparse seventh row had disjoint support. The result is exploratory on the published pair. Keep the discrepancies with S02, the knot interpretation and any claim of transfer open. A new test needs another pair whose alignment is independent of the values.
 
+## 2026-12-31 · Inkawasi · Complete summaries on shorter khipus
+
+N28 describes regrouping as a possibility. A complete summary without conversion would have to conserve the total and accommodate each input. Both pairs fail even the second condition. The comparison cannot rule out a partial account or undocumented damage. Reopen with corrected values, group membership or bounds on missing amounts. See [Inkawasi · Complete summaries on shorter khipus](docs/inkawasi/summaries/README.md).
+
 ## 2026-12-22 · E06, A17
 
 [E06](experiments/E06.md) reproduces the AS143 and AS149 equality in the A17 log and Bonilla's [working paper](https://doi.org/10.5281/zenodo.25274105). Treat them as one previously inspected pair. The same 15 values occur in S01 and S02. Across 74,501 candidate equations, order and sorting each retain the same single match. No other equation survives when both records are removed. The physical grouping and the A/C suffix on AS149 need a museum check. Retain the arithmetic as an observation and keep the historical interpretation and transfer open.

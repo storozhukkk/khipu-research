@@ -44,6 +44,8 @@ At Inkawasi we asked [whether the shape of the branches can identify matching gr
 
 A future test set needs **separate labels for two descriptions of one object, two fragments, parallel accounts and a link between details and a total**. Similarity alone cannot tell them apart.
 
+Two [physically joined pairs at Inkawasi](inkawasi/summaries/README.md) let us check one precise proposal. Could every recorded input fit on the shorter khipu in unchanged units? In both pairs at least one input is larger than all the recorded outputs together.
+
 ## Commodities, deductions and censuses · N31–N36
 
 [Urton and Alejandro Chu (2015)](https://doi.org/10.7183/1045-6635.26.4.512) studied 34 objects from the Inkawasi storehouse. Pairs physically tied together provide a rare independent clue when looking for parallel numerical records. Some finds lay near chili peppers, peanuts or beans. Proximity alone cannot identify which crop a particular column of numbers represents.
