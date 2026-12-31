@@ -13,7 +13,7 @@ Try the [cord explorer](https://storozhukkk.github.io/khipu-research/#overview).
 
 The [experiment charts](https://storozhukkk.github.io/khipu-research/#experiments) update automatically after successful checks on `main`. In [E02](https://storozhukkk.github.io/khipu-research/#experiments/E02), switch between family-weighted accuracy and pooled hits. Choose **Table** for the reported values or **Study details** for the baseline, limitations and code.
 
-Explore the [Inkawasi archive](docs/inkawasi/structure/README.md). Follow a branching cord through the published table to see why five rows can describe three cords.
+Explore the [Inkawasi archive](https://storozhukkk.github.io/khipu-research/#inkawasi). Trace a branching cord through a published table, check four series of deductions, try different pairings and compare the totals of physically joined records. Start with the [source reconstruction](docs/inkawasi/structure/README.md).
 
 Have a catalogue correction, archival record or new inspection? [How to contribute evidence](https://storozhukkk.github.io/khipu-research/#contribute). Share only public metadata. Keep unpublished readings with their custodian.
 

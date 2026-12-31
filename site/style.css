@@ -561,3 +561,172 @@ nav a span + span { display: none }
   .lead figcaption { font-size: 11px; padding: 35px 4% 10px }
   .tally small { font-size: 12px }
 }
+
+/* Inkawasi */
+.ia-cover {
+  margin-top: clamp(22px, 3vw, 40px);
+  background: #103f3b;
+  color: #fffaf0;
+  border-radius: 18px;
+  overflow: hidden;
+}
+.ia-title {
+  padding: clamp(28px, 4vw, 54px);
+  background: url("./inkawasi.svg") right bottom / 55% auto no-repeat;
+}
+.ia-title > * { max-width: 52% }
+.ia-title .eyebrow { color: #efbe83 }
+.ia-title h1 { font-size: clamp(40px, 4.6vw, 66px); margin: 14px 0 17px; line-height: 1.06; text-wrap: balance }
+.ia-title p:last-child { color: #e0ede3; font-size: 17px }
+.ia-index {
+  display: grid; grid-template-columns: repeat(4, minmax(0, 1fr));
+  border-top: 1px solid #ffffff30; background: #0b3532;
+}
+.ia-index a {
+  display: flex; gap: 12px; align-items: center; padding: 18px 9%;
+  color: #fffaf0; font-size: 15px; line-height: 1.35;
+}
+.ia-index a + a { border-left: 1px solid #ffffff30 }
+.ia-index span:first-child { color: #efbe83; font: 15px var(--mono) }
+.ia-index a::after { content: "↓"; margin-left: auto; color: #efbe83 }
+.ia-index a:hover { background: #17544c; text-decoration: none }
+.ia-index a:focus-visible { outline-offset: -4px; outline-color: #efbe83 }
+.ia-study {
+  display: grid; grid-template-columns: minmax(0, 0.94fr) minmax(0, 1.06fr);
+  align-items: center; gap: 6%; padding: clamp(36px, 4.6vw, 70px) 1.5%;
+}
+.ia-study + .ia-study { border-top: 1px solid #d3d8cc }
+.ia-study:focus { outline: none }
+.ia-more { margin-top: 14px; color: var(--teal); font-size: 14px }
+.ia-more summary { display: flex; align-items: baseline; gap: 9px; font-weight: 600 }
+.ia-more summary::before { content: "+"; font: 16px var(--mono) }
+.ia-more[open] summary::before { content: "−" }
+.ia-more[open] p { margin-top: 8px; font-size: 15px }
+.ia-study .story-lead > a { display: inline-block; margin-top: 18px }
+.ia-study .story-lead h2 { font-size: clamp(32px, 3vw, 42px) }
+.ia-figure { margin: 0; min-width: 0; padding: clamp(18px, 2.1vw, 31px) }
+.ia-figure figcaption { font-size: 14px; line-height: 1.48; color: var(--muted); margin-top: 14px }
+.ia-figure button { font-size: 14px; font-weight: 600; line-height: 1.35 }
+.ia-key, #ia-legend div, .ia-rows > div:first-child, #ia-positions button {
+  display: flex; align-items: center; justify-content: space-between; gap: 8px;
+}
+.ia-key { font-size: 15px; color: var(--muted) }
+.ia-key strong { color: var(--ink); font-weight: 650 }
+.ia-example {
+  display: grid; align-items: center; grid-template-columns: minmax(0, 1fr) 39%; gap: 7%;
+  margin: 4px 0 0;
+}
+#ia-branch { display: block; width: 100%; max-height: 225px }
+.ia-rope { color: #957349; --strand: #dfba82 }
+.ia-rope use { fill: none; stroke-width: 9; stroke: currentColor; stroke-linecap: round }
+.ia-rope > use + use { stroke: var(--strand); stroke-dasharray: 2 3.4; stroke-width: 6; stroke-linecap: butt }
+.ia-rope[data-cord] { color: var(--teal); --strand: #75aca0 }
+.ia-rope.ia-active { color: var(--rust); --strand: #ffbd78 }
+.ia-rope circle { fill: var(--paper); stroke: currentColor; stroke-width: 1.7 }
+.ia-rope text { fill: currentColor; text-anchor: middle; font: 600 17px var(--mono) }
+.ia-active circle { fill: currentColor }
+.ia-active text { fill: #fff }
+.ia-rows > div:first-child { font-size: 12px; color: var(--muted); text-align: right }
+.ia-rows > div:first-child span:first-child { text-align: left }
+#ia-positions { display: grid; gap: 3px; margin-top: 6px }
+#ia-positions button { position: relative; background: #eef3ec; padding: 4px 15px; min-height: 35px; border: 1px solid transparent }
+#ia-positions button::after { content: ""; position: absolute; left: 32%; right: 32%; border-top: 1px dotted #72938b }
+#ia-positions button span { font: 13px var(--mono) }
+#ia-positions button:hover { border-color: var(--teal) }
+#ia-positions [aria-pressed=true] { background: #9d4023; color: white }
+#ia-positions [aria-pressed=true]::after { border-color: #f1c6b4 }
+#ia-row { text-align: center; color: #85381f; font-weight: 600 }
+#ia-counts {
+  display: grid; grid-template-columns: repeat(3, minmax(0, 1fr));
+  margin-top: 16px; padding-top: 12px; border-top: 1px solid var(--edge);
+}
+#ia-counts .metric { display: flex; flex-direction: column-reverse; justify-content: end; text-align: center; position: relative; padding: 0 8% }
+#ia-counts .metric strong { font-size: 30px }
+#ia-counts .metric:nth-child(2) strong { color: var(--rust) }
+#ia-counts .metric + .metric::before { content: "+"; position: absolute; left: -6px; top: 5px; font: 22px var(--serif); color: var(--muted) }
+#ia-counts .metric:last-child::before { content: "=" }
+#ia-series { margin-top: 17px; display: grid; gap: 6px }
+#ia-series button {
+  width: 100%; display: grid; grid-template-columns: 7ch 1fr 5ch; padding: 9px 6px;
+  gap: 9px; align-items: center; font: 13px var(--mono); text-align: left; border-color: transparent;
+}
+#ia-series button:hover, #ia-series button[aria-pressed=true] { border-color: #77aca0; background: #eaf4ef }
+#ia-series strong { text-align: right }
+.ia-marks { display: grid; grid-template-columns: repeat(33, 1fr); gap: 2px }
+.ia-marks i, #ia-legend i { display: inline-block; height: 18px; border-radius: 3px }
+.ia-strict { background: #0e7162 }
+.ia-balanced { background: #d49737; border: 1px solid #9e6211 }
+.ia-mismatch { background: #dca48e; border-block: 4px solid var(--paper) }
+.ia-unscored { border: 1px dashed #798881 }
+#ia-legend {
+  border-top: 1px solid var(--edge); display: grid; grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px 7%; font-size: 14px; padding-top: 16px; margin-top: 16px;
+}
+#ia-legend i { width: 10px; flex: none }
+#ia-group-list { color: var(--ink) }
+#ia-group-list dl { display: grid; grid-template-columns: 41% 1fr; gap: 7px; margin: 6px 0 }
+#ia-group-list dd { margin: 0; font-variant-numeric: tabular-nums }
+#ia-legend strong { margin-left: auto; font-variant-numeric: tabular-nums }
+.ia-pairing { background: #103f3b; color: var(--paper); border-color: #103f3b }
+.ia-pairing .ia-key, .ia-pairing figcaption { color: #deebe1 }
+#ia-ways { font: 40px/1 var(--serif); color: #ffce8e }
+#ia-pair { margin: 22px 0 16px; font: 13px var(--mono) }
+#ia-pair svg { width: 100%; display: block; margin: 5px 0; fill: #ffce8e }
+#ia-pair path { stroke: #e7b87c; stroke-width: 2; fill: none }
+#ia-pair .ia-omit { fill: transparent; stroke: #83b7ad; stroke-width: 2 }
+#ia-next { background: #ffdfa9; margin-top: 18px; border-color: transparent; color: #103f3b }
+#ia-next:hover { background: #fff0d3 }
+.ia-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap }
+#ia-all { color: var(--teal); padding: 6px 10px }
+#ia-modes { display: flex; gap: 6px }
+#ia-modes button { flex: 1; min-height: 44px; padding: 6px }
+#ia-all[aria-pressed=true], #ia-modes button[aria-pressed=true] { background: #166459; border-color: #166459; color: white }
+#ia-totals h3 { font-size: 15px; margin: 19px 0 8px }
+#ia-totals p { font-size: 14px; margin-top: 6px; color: #8c3e22 }
+.ia-bar { display: grid; grid-template-columns: 6ch 1fr 6ch; align-items: center; gap: 10px; font: 14px var(--mono); line-height: 1.8 }
+.ia-bar > div { background: #eef0e9; border-radius: 2px }
+.ia-bar span { display: block; height: 15px; background: var(--teal); border-radius: 2px }
+.ia-bar + .ia-bar span { background: var(--rust) }
+.ia-bar strong { text-align: right }
+.ia-end { max-width: 720px; text-align: center; margin: auto; padding: 16px 0 }
+.ia-end p { font-size: 16px; margin-top: 15px }
+.ia-end .links { justify-content: center }
+@media (min-width: 1181px) {
+  nav { gap: clamp(13px, 6vw - 58px, 23px) }
+  .github { white-space: nowrap; padding-left: 0 }
+}
+@media (max-width: 1000px) {
+  .ia-study { padding-inline: 0; gap: 4% }
+  .ia-index a { padding: 16px; gap: 7px }
+  .ia-marks { gap: 1px }
+}
+@media (max-width: 820px) {
+  #inkawasi-page { max-width: 620px; margin: auto }
+  .ia-title { padding: 28px 28px 43%; background-size: 100% auto }
+  .ia-title > * { max-width: none }
+  .ia-title p:last-child { font-size: 16px }
+  .ia-index { grid-template-columns: repeat(2, 1fr) }
+  .ia-index a { font-size: 14px; border-bottom: 1px solid #ffffff24 }
+  .ia-study { grid-template-columns: minmax(0, 1fr); gap: 21px }
+  .ia-figure { padding: 22px }
+}
+@media (max-width: 570px) {
+  nav { grid-template-columns: repeat(12, minmax(0, 1fr)) }
+  nav a { grid-column: span 4 }
+  nav a:nth-child(-n+4) { grid-column: span 3 }
+  .ia-title { padding: 24px 20px 43% }
+  .ia-title h1 { font-size: clamp(35px, 8vw, 41px) }
+  .ia-index a { padding: 13px 9px; font-size: 13px }
+  .ia-index a::after { display: none }
+  .ia-index span:first-child { font-size: 12px }
+  .ia-example { gap: 4%; grid-template-columns: minmax(0, 1fr) 43% }
+  .ia-figure { padding: 16px 13px }
+  .ia-figure button, .ia-figure figcaption, .ia-key, #ia-legend { font-size: 13px }
+  #ia-series button { padding-inline: 4px; font-size: 12px; gap: 4px }
+  .ia-marks { gap: 2px; grid-template-columns: repeat(17, 1fr); min-height: 30px }
+  .ia-marks i { height: 14px }
+  #ia-legend { gap: 8px 4% }
+  #ia-legend div { gap: 5px }
+  #ia-counts .metric span { font-size: 12px }
+  #ia-counts .metric strong { font-size: 25px }
+}

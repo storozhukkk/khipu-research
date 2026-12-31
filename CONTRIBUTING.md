@@ -162,6 +162,8 @@ Inspect `git status --short --untracked-files=all`, `git diff --check`, `git dif
 
 The [dashboard](https://storozhukkk.github.io/khipu-research/#overview) reads the experiment registry, published reports, catalogue CSVs and `assets/progress.json`. The [experiment charts](#experiment-charts) are generated for every study. The separate cord explorer uses the position maps from E01 and E04.
 
+The [Inkawasi page](https://storozhukkk.github.io/khipu-research/#inkawasi) presents four published source audits outside the experiment registry. The [page builder](scripts/inkawasi_page.py) selects fields from six public files. The last comparison reads the two summary tables in the [shorter records report](docs/inkawasi/summaries/README.md). If a report changes, review the accompanying examples and translations, then run the page and bundle tests. Direct links such as `?lang=es#inkawasi/arithmetic` open a single chapter in context.
+
 Preview from the repository root with Python 3.11 or later. The published reports are enough for the preview.
 
 ```sh

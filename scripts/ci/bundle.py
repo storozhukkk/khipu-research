@@ -10,11 +10,14 @@ import tempfile
 from zipfile import ZipFile, ZipInfo
 
 from scripts import pages
+from scripts.inkawasi_page import INKAWASI_INPUTS
 from scripts.ci.check_files import check_file
 
 REPO = "https://github.com/storozhukkk/khipu-research"
 REQUIRED = {"CITATION.cff", "README.md", "LICENSE", "LICENSE-CONTENT.md", "THIRD_PARTY_NOTICES.md", "catalog/index.html"}
 PUBLIC = {
+    *INKAWASI_INPUTS,
+    *("docs/inkawasi/" + topic + "/README.md" for topic in ("structure", "arithmetic", "alignment")),
     *REQUIRED, "AGENTS.md", "CONTRIBUTING.md", "DISCOVERY_REVIEWS.md",
     "LOG.md", "SOURCES.md", ".gitignore", ".gitattributes",
     ".agents/skills/autoresearch/SKILL.md", ".github/CODEOWNERS", ".github/pull_request_template.md",

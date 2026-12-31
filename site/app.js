@@ -601,6 +601,7 @@ const sections = {
   experiments: ["Experiments", "Switch comparisons, inspect the underlying values and open study details for methods and limitations."],
   catalogue: ["Evidence catalogue", "Search claims about khipus and published computational work. Expand an entry to inspect its sources."],
   about: ["About the project", ""],
+  inkawasi: ["The Inkawasi archive", ""],
   roadmap: ["Research roadmap", "What we know, what we can test and where we need new observations."],
   methods: ["Methods", "How we count records, test predictions and evaluate new evidence."]
 };
@@ -609,7 +610,9 @@ function navigate(saved) {
   const hash = location.hash === "#content" && saved ? page : location.hash.slice(1);
   if (hash === "content" && page && !saved) return;
   const single = data.studies.find(item => hash === "experiments/" + item.id);
-  page = single ? "experiments" : Object.hasOwn(sections, hash) ? hash : "home";
+  const study = [...document.querySelectorAll(".ia-study")].find(section =>
+    hash === "inkawasi/" + section.id.slice(3));
+  page = study ? "inkawasi" : single ? "experiments" : Object.hasOwn(sections, hash) ? hash : "home";
   const [title, subtitle] = sections[page];
   document.title = t(single ? single.title : title) + " · Khipu Research";
   for (const a of document.querySelectorAll("nav a")) {
@@ -623,10 +626,14 @@ function navigate(saved) {
     ? link("CI passed", repo + "/actions/runs/" + data.runId, "verified")
     : el("span", "", "Local preview");
   const intro = el("div", "", el("h1", "", title), el("p", "", subtitle));
-  if (page === "overview") intro.lastChild.append(" ", link("What is a khipu? →", "#about"));
+  if (page === "overview") {
+    intro.lastChild.append(" ", link("What is a khipu? →", "#about"), " ", link("Explore Inkawasi →", "#inkawasi"));
+  }
   $("#heading").replaceChildren(intro, el("div", "meta", meta,
     el("span", "", t("Updated {date}", {date}))));
-  $("#heading").hidden = page === "about" || page === "home";
+  $("#heading").hidden = ["home", "about", "inkawasi"].includes(page);
+  $("#inkawasi-page").hidden = page !== "inkawasi";
+  if (page === "inkawasi") renderInkawasi(data.inkawasi);
   $("#welcome").hidden = page !== "home";
   $("#evidence").hidden = page !== "contribute";
   if (page === "home" || page === "about") {
@@ -643,7 +650,11 @@ function navigate(saved) {
   $("#records").hidden = !["overview", "experiments", "catalogue"].includes(page);
   if (!$("#records").hidden) renderRecords(single, saved);
   if (page === "overview") compare();
-  if (!saved) window.scrollTo(0, 0);
+  if (study && !saved) {
+    study.tabIndex = -1;
+    study.focus({preventScroll: true});
+    study.scrollIntoView();
+  } else if (!saved) window.scrollTo(0, 0);
 }
 
 function renderLanguage(value, preserve = false) {
@@ -721,6 +732,10 @@ async function init() {
       current = location.href;
       renderLanguage(event.target.value, true);
     };
+    // A second visit to the same chapter produces no hashchange.
+    for (const a of document.querySelectorAll('#inkawasi-page a[href^="#inkawasi"]')) {
+      a.onclick = () => { if (a.hash === location.hash) navigate(); };
+    }
     bindExplorer();
     $("#search").oninput = $("#topic").onchange = $("#status").onchange = () => filter();
     $("#clear").onclick = () => {
