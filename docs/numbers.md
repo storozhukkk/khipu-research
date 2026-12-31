@@ -50,6 +50,8 @@ The [Inkawasi register and reconstruction](inkawasi/structure/README.md) links 5
 
 [Medrano’s example of UR267A](https://www.gresham.ac.uk/watch-now/knot-just-numbers) is especially useful for testing models. Positions 11–13 give 206 − 15 = 191. Other entries rearrange the terms. [Urton and Chu (2019)](https://doi.org/10.1017/laq.2018.64) propose a tax in kind to support the storehouse. Another possibility is that the deduction set aside seed for planting.
 
+The [four-series arithmetic audit](inkawasi/arithmetic/README.md) finds the expected subtraction pattern in 35 of 105 scorable groups, with nine groups left unscored. The counting convention matters when a branch appears twice.
+
 [Medrano and Urton (2018)](https://doi.org/10.1215/00141801-4260638) compared six khipus with a 1670 census in the Santa Valley. The census lists **132 taxpayers** and the objects carry **133 groups of six cords**. A difference of one matters when trying to identify individuals. [FitzPatrick (2024)](https://doi.org/10.1215/00141801-11266328) proposed a different assignment of kin groups to the two social divisions, or moieties. [Contreras (version 2, 2026)](https://arxiv.org/abs/2607.00185v2) also cautioned that reanalyzing the same transcription cannot independently verify the proposed link to the census.
 
 ## Calendars and astronomy · N37–N40, N47–N50

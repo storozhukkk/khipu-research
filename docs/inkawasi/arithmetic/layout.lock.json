@@ -1,0 +1,10 @@
+{
+  "created": "2026-12-30T23:54:16.3507166+02:00",
+  "sha256": {
+    "protocol.lock.json": "fb0a369b9a2aa97b3fcbf434e287b58a681fed4d4966eeb28cc13057d240ccb0",
+    "segments.md": "78def3cc33f284112eb82d1d9d0ef580f7414b1f3d161c11e99d72bbc74c7fe5",
+    "boundaries.py": "ea61640d5d6b1127fc75d5f558ffa4aceea7503eabe8caed2c04f5d7fe52260a",
+    "author_spans.csv": "6cc6555924079e85f269100d165c44e78622dd06718dde92c70feba03dd674c3",
+    "roles.csv": "7ac82373ff6c981909a0d31072e771b487f379245b9a7ed4c960b5d8fffbe3a1"
+  }
+}
