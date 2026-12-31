@@ -44,7 +44,8 @@ class Bundle(unittest.TestCase):
         self.write("CITATION.cff", b'{"version":"0.2.0"}')
         excluded = {"private/notes.md", "data/raw/records.csv", "data/derived/corpus.sqlite",
                     "scripts/ci/private/extra.py", "catalog/extra.csv", "experiments/unlisted.csv",
-                    "dist/previous.zip", "dist/pages/data.json", "site/local.js", "site/i18n/private.json"}
+                    "dist/previous.zip", "dist/pages/data.json", "site/local.js", "site/i18n/private.json",
+                    "docs/inkawasi/summaries/unlisted.csv"}
         for name in excluded:
             self.write(name, b"unpublished-sentinel")
         self.git("add", "-f", "--", *sorted(names | excluded))
@@ -76,11 +77,14 @@ class Bundle(unittest.TestCase):
             self.assertEqual(files[path], (self.root / path).read_bytes())
         data = json.loads(files["dashboard/data.json"])
         self.assertEqual(data["roadmap"], json.loads(files["research/directions.json"]))
+        self.assertEqual(data["inkawasi"]["structure"]["printed"], 606)
+        for topic in ("structure", "arithmetic", "alignment", "summaries"):
+            self.assertIn(f"docs/inkawasi/{topic}/README.md", files)
         for direction in data["roadmap"]["directions"]:
             for item in direction["evidence"]:
                 self.assertIn(item["path"], files)
         self.assertEqual((data["revision"], data["runId"]), (self.sha, "123"))
-        for name in ("app.js", "locale.js", "cleveland.jpg", "dallas.jpg", "social-card.jpg"):
+        for name in ("app.js", "locale.js", "inkawasi.js", "inkawasi.svg", "cleveland.jpg", "dallas.jpg", "social-card.jpg"):
             self.assertEqual(files[f"dashboard/{name}"], files[f"site/{name}"])
         self.assertNotIn("dashboard/social-card.html", files)
         translations = json.loads(files["dashboard/i18n.json"])

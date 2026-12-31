@@ -25,6 +25,7 @@
   <link rel="icon" type="image/svg+xml" href="./mark.svg">
   <link rel="stylesheet" href="./style.css">
   <script src="./locale.js" defer></script>
+  <script src="./inkawasi.js" defer></script>
   <script src="./app.js" defer></script>
 </head>
 <body>
@@ -36,6 +37,7 @@
         <a href="#home">Home</a>
         <a href="#about"><span data-i18n>About the project</span><span data-i18n>About</span></a>
         <a href="#overview">Research</a>
+        <a href="#inkawasi">Inkawasi</a>
         <a href="#catalogue">Catalogue</a>
         <a href="#roadmap">Roadmap</a>
         <a href="#methods">Methods</a>
@@ -97,6 +99,7 @@
           <p data-i18n>Karen Thompson documented the correction using a published drawing. We knew the answer when we repeated the comparison.</p>
           <div class="links">
             <a href="#experiments/E01" data-i18n>See the Puruchuco comparison →</a>
+            <a href="#inkawasi" data-i18n>Explore Inkawasi →</a>
             <a href="#about" data-i18n>About the project</a>
           </div>
         </section>
@@ -199,6 +202,131 @@
       <div class="box" id="results"></div>
       <button id="more" type="button" hidden>Show more</button>
     </section>
+    <article id="inkawasi-page" hidden>
+      <div class="ia-cover">
+        <div class="ia-title">
+          <p class="eyebrow" data-i18n>Cañete Valley · Peru</p>
+          <h1 data-i18n>The Inkawasi archive</h1>
+          <p data-i18n>Archaeologists found knotted records called khipus in an Inca storehouse. Some lay together in a basket. Others were tied to each other. Four studies explore how these accounts might have worked.</p>
+        </div>
+        <div class="ia-index" role="group" aria-label="Explore the four studies">
+          <a href="#inkawasi/structure"><span>01</span> <span data-i18n>Reading the rows</span></a>
+          <a href="#inkawasi/arithmetic"><span>02</span> <span data-i18n>Checking the sums</span></a>
+          <a href="#inkawasi/alignment"><span>03</span> <span data-i18n>Matching groups</span></a>
+          <a href="#inkawasi/summaries"><span>04</span> <span data-i18n>Shorter records</span></a>
+        </div>
+      </div>
+
+      <section class="ia-study" id="ia-structure" aria-labelledby="ia-one">
+        <div class="story-lead">
+          <p class="eyebrow">01 &nbsp; / &nbsp; <span data-i18n>Reading the rows</span></p>
+          <h2 id="ia-one" data-i18n>Five rows, three cords</h2>
+          <p data-i18n>One pendant on UR267A has two branches. The table lists all three cords together, then lists each branch again. Select a row to follow its cord.</p>
+          <p id="ia-reading"></p>
+          <details class="ia-more">
+            <summary data-i18n>Which records belong together?</summary>
+            <p data-i18n>The site register links 52 records. Seventeen came from just three food contexts. Finding a khipu beside a crop cannot tell us which cord recorded that crop.</p>
+          </details>
+        </div>
+        <figure class="box ia-figure">
+          <div class="ia-key"><strong>UR267A</strong> <span data-i18n>Pendant 22</span></div>
+          <div class="ia-example">
+            <svg id="ia-branch" viewBox="0 0 270 214" role="img" aria-label="Pendant 22 and its two branches. Rows 24 through 28 refer to positions 22, 1, 2, 1 and 2.">
+              <defs>
+                <path id="ia-spine" d="M14 19 Q125 39 256 16"/>
+                <path id="ia-pendant" d="M132 23 C146 0 155 33 138 38 C129 40 124 33 126 26 C128 16 140 20 136 41 C128 91 140 121 135 174"/>
+                <path id="ia-arm1" d="M133 68 C125 61 136 54 139 63 C141 77 116 73 92 86 S48 103 42 142"/>
+                <path id="ia-arm2" d="M134 107 C143 100 129 94 128 102 C126 118 153 109 178 117 S221 128 228 158"/>
+              </defs>
+              <g class="ia-rope"><use href="#ia-spine"/><use href="#ia-spine"/></g>
+              <g data-cord="22" class="ia-rope">
+                <use href="#ia-pendant"/><use href="#ia-pendant"/>
+                <circle cx="135" cy="191" r="17"/><text x="135" y="197">22</text>
+              </g>
+              <g data-cord="1" class="ia-rope">
+                <use href="#ia-arm1"/><use href="#ia-arm1"/>
+                <circle cx="42" cy="159" r="17"/><text x="42" y="165">1</text>
+              </g>
+              <g data-cord="2" class="ia-rope">
+                <use href="#ia-arm2"/><use href="#ia-arm2"/>
+                <circle cx="228" cy="175" r="17"/><text x="228" y="181">2</text>
+              </g>
+            </svg>
+            <div class="ia-rows">
+              <div><span data-i18n>Table row</span><span data-i18n>Position</span></div>
+              <div id="ia-positions"></div>
+            </div>
+          </div>
+          <figcaption id="ia-row" aria-live="polite"></figcaption>
+          <div id="ia-counts"></div>
+        </figure>
+      </section>
+
+      <section class="ia-study" id="ia-arithmetic" aria-labelledby="ia-two">
+        <div class="story-lead">
+          <p class="eyebrow">02 &nbsp; / &nbsp; <span data-i18n>Checking the sums</span></p>
+          <h2 id="ia-two" data-i18n>How often do the sums work?</h2>
+          <p data-i18n>In UR267A, 206 minus 15 leaves 191. We checked whether the first number equals the sum of the rest, with the expected deduction in second place. We looked for 15 in UR267A, 10 in UR267B, 47 in UR275 and 208 in UR268.</p>
+          <p id="ia-result"></p>
+          <details class="ia-more">
+            <summary data-i18n>How much do repeated rows matter?</summary>
+            <p id="ia-repeats"></p>
+          </details>
+        </div>
+        <figure class="box ia-figure">
+          <div class="ia-key"><strong data-i18n>One mark per group</strong><button id="ia-all" type="button" data-i18n>All four series</button></div>
+          <div id="ia-series"></div>
+          <figcaption data-i18n>Select a series to see its counts. The fraction shows matches out of groups we could check.</figcaption>
+          <div id="ia-legend" aria-live="polite" aria-atomic="true"></div>
+          <details class="ia-more">
+            <summary data-i18n>Group numbers by result</summary>
+            <div id="ia-group-list"></div>
+          </details>
+        </figure>
+      </section>
+
+      <section class="ia-study" id="ia-alignment" aria-labelledby="ia-three">
+        <div class="story-lead">
+          <p class="eyebrow">03 &nbsp; / &nbsp; <span data-i18n>Matching groups</span></p>
+          <h2 id="ia-three" data-i18n>Can the cords tell us which entries go together?</h2>
+          <p data-i18n>We set aside the published examples and compared the shapes of the branches without using amounts. On the first pair, 16 groups on one khipu and 11 on the other share the same shape.</p>
+          <p id="ia-links"></p>
+        </div>
+        <figure class="box ia-figure ia-pairing">
+          <div class="ia-key"><span data-i18n>Equally good arrangements</span> <strong id="ia-ways"></strong></div>
+          <div id="ia-pair"></div>
+          <figcaption data-i18n>Any 11 of the 16 groups in the top row work if their order stays the same. The lines show one possible pairing.</figcaption>
+          <button id="ia-next" type="button" data-i18n>Show another arrangement</button>
+          <span id="ia-selection" class="ia-sr" aria-live="polite"></span>
+        </figure>
+      </section>
+
+      <section class="ia-study" id="ia-summaries" aria-labelledby="ia-four">
+        <div class="story-lead">
+          <p class="eyebrow">04 &nbsp; / &nbsp; <span data-i18n>Shorter records</span></p>
+          <h2 id="ia-four" data-i18n>Could the short khipu hold the totals?</h2>
+          <p data-i18n>We studied two pairs of khipus found tied together. The shorter khipu in each pair has fewer main pendants. If it summed every main entry on its companion exactly once, in the same units, the totals would agree.</p>
+          <p data-i18n>In both pairs, even one entry on the longer record exceeds the entire recorded sum on the shorter one. Damage leaves the original totals uncertain.</p>
+        </div>
+        <figure class="box ia-figure">
+          <div id="ia-modes" role="group" aria-label="Compare the two pairs">
+            <button type="button" aria-pressed="true" data-i18n>Recorded sums</button>
+            <button type="button" aria-pressed="false" data-i18n>Only clear readings</button>
+          </div>
+          <div id="ia-totals" aria-live="polite" aria-atomic="true"></div>
+          <figcaption id="ia-note"></figcaption>
+        </figure>
+      </section>
+
+      <div class="ia-end">
+        <h2 data-i18n>What the evidence leaves open</h2>
+        <p data-i18n>Original worksheets could explain the repeated rows. A drawing that identifies which groups belong together would let us test the proposed links independently.</p>
+        <div class="links">
+          <a href="#contribute" data-i18n>Share evidence →</a>
+          <a href="#inkawasi" data-i18n>Back to the top ↑</a>
+        </div>
+      </div>
+    </article>
     <section id="method-cards" hidden></section>
     <section id="research-map" hidden></section>
     <article id="story" hidden>

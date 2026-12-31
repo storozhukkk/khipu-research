@@ -1,5 +1,4 @@
 """Build the public dashboard in dist/pages/ with python -m scripts.pages."""
-import csv
 from datetime import datetime, timezone
 import json
 import os
@@ -10,25 +9,16 @@ import subprocess
 from scripts import catalog_page
 from scripts.charts import study_data
 from scripts.ci.validate import validate
+from scripts.inkawasi_page import inkawasi
+from scripts.public_data import public_file, read_json, rows
 
 ROOT = Path(__file__).resolve().parents[1]
 ASSETS = ("index.html", "style.css", "locale.js", "app.js", "mark.svg",
-          "cleveland.jpg", "dallas.jpg", "social-card.jpg")
-DICTIONARIES = ("interface", "welcome", "about", "roadmap", "studies", "numbers", "meaning", "ai")
+          "cleveland.jpg", "dallas.jpg", "social-card.jpg", "inkawasi.js", "inkawasi.svg")
+DICTIONARIES = ("interface", "welcome", "about", "inkawasi", "roadmap", "studies", "numbers", "meaning", "ai")
 OUTPUTS = (*ASSETS, "data.json", "i18n.json")
 FIELDS = ("id", "title", "outcome", "sources", "baseline", "limitation",
           "implementation", "verification", "reports", "plan", "forecast")
-
-
-def public_file(root, name):
-    path = root / name
-    if path.resolve() != path or not path.is_file():
-        raise ValueError(f"Expected a regular file at {name}")
-    return path
-
-
-def read_json(root, name):
-    return json.loads(public_file(root, name).read_text(encoding="utf8"))
 
 
 def translations(root):
@@ -45,11 +35,6 @@ def translations(root):
             if messages.setdefault(source, pair) != pair:
                 raise ValueError(f"Conflicting translations for {source!r}")
     return messages
-
-
-def rows(root, name):
-    with public_file(root, name).open(encoding="utf-8-sig", newline="") as stream:
-        yield from csv.DictReader(stream, strict=True)
 
 
 def roadmap(root):
@@ -162,6 +147,7 @@ def dashboard(root, revision="local", updated=None, run_id=""):
         "revision": revision,
         "updated": updated or progress["updated"],
         "runId": run_id,
+        "inkawasi": inkawasi(root),
         "inventory": read_json(root, "reports/inventory.json"),
         "progress": progress,
         "roadmap": roadmap(root),

@@ -1,0 +1,322 @@
+{
+  "Inkawasi": [
+    "Инкауаси",
+    "Інкауасі",
+    "Inkawasi"
+  ],
+  "The Inkawasi archive": [
+    "Архив Инкауаси",
+    "Архів Інкауасі",
+    "El archivo de Inkawasi"
+  ],
+  "Explore Inkawasi →": [
+    "К архиву Инкауаси →",
+    "До архіву Інкауасі →",
+    "Explorar Inkawasi →"
+  ],
+  "Cañete Valley · Peru": [
+    "Долина Каньете · Перу",
+    "Долина Каньєте · Перу",
+    "Valle de Cañete · Perú"
+  ],
+  "Archaeologists found knotted records called khipus in an Inca storehouse. Some lay together in a basket. Others were tied to each other. Four studies explore how these accounts might have worked.": [
+    "На складе инков археологи нашли кипу — шнуры с узлами, на которых вели записи. Одни кипу лежали вместе в корзине, другие были связаны между собой. В четырёх исследованиях мы разбираемся, как инки могли вести такой учёт.",
+    "На складі інків археологи знайшли кіпу — шнури з вузлами, на яких вели записи. Одні кіпу лежали разом у кошику, інші були зв’язані між собою. У чотирьох дослідженнях ми з’ясовуємо, як інки могли вести такий облік.",
+    "En un depósito inca, los arqueólogos encontraron khipus, registros hechos con cuerdas anudadas. Algunos estaban juntos en una canasta y otros estaban atados entre sí. Cuatro estudios exploran cómo se pudieron llevar estas cuentas."
+  ],
+  "Explore the four studies": [
+    "Четыре исследования",
+    "Чотири дослідження",
+    "Explora los cuatro estudios"
+  ],
+  "Reading the rows": [
+    "Как читать строки",
+    "Як читати рядки",
+    "Cómo leer las filas"
+  ],
+  "Checking the sums": [
+    "Проверка сумм",
+    "Перевірка сум",
+    "Comprobación de las sumas"
+  ],
+  "Matching groups": [
+    "Сопоставление групп",
+    "Зіставлення груп",
+    "Cómo emparejar los grupos"
+  ],
+  "Shorter records": [
+    "Короткие кипу",
+    "Короткі кіпу",
+    "Khipus más cortos"
+  ],
+  "Full report": [
+    "Полный отчёт",
+    "Повний звіт",
+    "Informe completo"
+  ],
+  "Five rows, three cords": [
+    "Пять строк, три шнура",
+    "П’ять рядків, три шнури",
+    "Cinco filas, tres cuerdas"
+  ],
+  "One pendant on UR267A has two branches. The table lists all three cords together, then lists each branch again. Select a row to follow its cord.": [
+    "К одному из подвесных шнуров кипу UR267A прикреплены два дочерних. В таблице сначала перечислены все три шнура, затем каждый дочерний шнур указан ещё раз. Выберите строку, чтобы увидеть, какому шнуру она соответствует.",
+    "До одного з підвісних шнурів кіпу UR267A прикріплено два дочірні. У таблиці спочатку перелічено всі три шнури, а потім кожен дочірній шнур указано ще раз. Виберіть рядок, щоб побачити, якому шнуру він відповідає.",
+    "De una de las cuerdas colgantes del khipu UR267A salen dos cuerdas subsidiarias. La tabla enumera primero las tres cuerdas juntas y luego vuelve a incluir cada subsidiaria. Elige una fila para ver a qué cuerda corresponde."
+  ],
+  "Across four series, this reading accounts for all {printed} rows. The catalogues disagree on the branches in two groups. A repeated row alone cannot tell us whether to add its value twice.": [
+    "Так можно объяснить все {printed} строк в четырёх сериях. В двух группах каталоги по-разному описывают дочерние шнуры. По одному лишь повтору строки нельзя судить, нужно ли дважды прибавлять её значение.",
+    "Так можна пояснити всі {printed} рядків у чотирьох серіях. У двох групах каталоги по-різному описують дочірні шнури. З самого лише повтору рядка не можна визначити, чи треба двічі додавати його значення.",
+    "Esta lectura explica las {printed} filas de las cuatro series. Los catálogos discrepan sobre las cuerdas subsidiarias de dos grupos. Que una fila se repita no basta para saber si hay que sumar su valor dos veces."
+  ],
+  "Distinct cords": [
+    "Разных шнуров",
+    "Різних шнурів",
+    "Cuerdas distintas"
+  ],
+  "Repeated rows": [
+    "Повторных строк",
+    "Повторних рядків",
+    "Filas repetidas"
+  ],
+  "Printed rows": [
+    "Строк в публикации",
+    "Рядків у публікації",
+    "Filas publicadas"
+  ],
+  "Pendant 22 and its two branches. Rows 24 through 28 refer to positions 22, 1, 2, 1 and 2.": [
+    "Подвесной шнур 22 и два его дочерних шнура. Строкам с 24 по 28 соответствуют позиции 22, 1, 2, 1 и 2.",
+    "Підвісний шнур 22 і два його дочірні шнури. Рядкам із 24 по 28 відповідають позиції 22, 1, 2, 1 і 2.",
+    "La cuerda colgante 22 y sus dos subsidiarias. Las filas de la 24 a la 28 corresponden a las posiciones 22, 1, 2, 1 y 2."
+  ],
+  "Table row": [
+    "Строка таблицы",
+    "Рядок таблиці",
+    "Fila de la tabla"
+  ],
+  "Row {row} · position {position}": [
+    "Строка {row} · позиция {position}",
+    "Рядок {row} · позиція {position}",
+    "Fila {row} · posición {position}"
+  ],
+  "Pendant 22": [
+    "Подвесной шнур 22",
+    "Підвісний шнур 22",
+    "Cuerda colgante 22"
+  ],
+  "First branch": [
+    "Первый дочерний шнур",
+    "Перший дочірній шнур",
+    "Primera cuerda subsidiaria"
+  ],
+  "Second branch": [
+    "Второй дочерний шнур",
+    "Другий дочірній шнур",
+    "Segunda cuerda subsidiaria"
+  ],
+  "First branch, listed again": [
+    "Первый дочерний шнур (повтор)",
+    "Перший дочірній шнур (повтор)",
+    "Primera cuerda subsidiaria (repetida)"
+  ],
+  "Second branch, listed again": [
+    "Второй дочерний шнур (повтор)",
+    "Другий дочірній шнур (повтор)",
+    "Segunda cuerda subsidiaria (repetida)"
+  ],
+  "How often do the sums work?": [
+    "Как часто сходятся суммы?",
+    "Як часто збігаються суми?",
+    "¿Con qué frecuencia cuadran las sumas?"
+  ],
+  "In UR267A, 206 minus 15 leaves 191. We checked whether the first number equals the sum of the rest, with the expected deduction in second place. We looked for 15 in UR267A, 10 in UR267B, 47 in UR275 and 208 in UR268.": [
+    "На кипу UR267A из 206 вычитают 15 и получают 191. Мы проверили, равно ли первое число сумме остальных и стоит ли на втором месте ожидаемый вычет. Для UR267A это 15, для UR267B — 10, для UR275 — 47, для UR268 — 208.",
+    "На кіпу UR267A від 206 віднімають 15 і отримують 191. Ми перевірили, чи дорівнює перше число сумі решти і чи стоїть на другому місці очікуване відрахування. Для UR267A це 15, для UR267B — 10, для UR275 — 47, для UR268 — 208.",
+    "En UR267A, al restar 15 de 206 quedan 191. Comprobamos si la primera cantidad es la suma de las demás y si la deducción prevista ocupa el segundo lugar. Buscamos 15 en UR267A, 10 en UR267B, 47 en UR275 y 208 en UR268."
+  ],
+  "{strict} of {scored} groups we could check met both conditions. We set {skipped} aside. The arithmetic alone cannot tell us whether the deduction was a tax or seed for planting.": [
+    "Оба условия выполнены в {strict} из {scored} групп, которые удалось проверить. Ещё {skipped} групп мы оставили в стороне. По одним числам нельзя понять, шла ли эта доля на уплату налога или её откладывали на семена.",
+    "Обидві умови виконано у {strict} зі {scored} груп, які вдалося перевірити. Ще {skipped} груп ми не враховували. Із самих лише чисел не зрозуміло, чи йшла ця частка на сплату податку, чи її відкладали на насіння.",
+    "Se cumplieron ambas condiciones en {strict} de los {scored} grupos que pudimos comprobar. Dejamos de lado otros {skipped} grupos. Los números por sí solos no indican si la deducción correspondía a un tributo o a una reserva de semillas para la siembra."
+  ],
+  "One mark per group": [
+    "Одна отметка на группу",
+    "Одна позначка на групу",
+    "Una marca por grupo"
+  ],
+  "Select a series to see its counts. The fraction shows matches out of groups we could check.": [
+    "Выберите серию, чтобы увидеть результаты. Дробь показывает, сколько из проверенных групп отвечают обоим условиям.",
+    "Виберіть серію, щоб побачити результати. Дріб показує, скільки з перевірених груп відповідають обом умовам.",
+    "Elige una serie para ver las cifras. La fracción indica qué proporción de los grupos comprobados cumple ambas condiciones."
+  ],
+  "Both conditions met": [
+    "Оба условия выполнены",
+    "Обидві умови виконано",
+    "Se cumplen ambas condiciones"
+  ],
+  "Sum only": [
+    "Сходится только сумма",
+    "Збігається лише сума",
+    "Solo cuadra la suma"
+  ],
+  "Sum differs": [
+    "Сумма не сходится",
+    "Сума не збігається",
+    "La suma no cuadra"
+  ],
+  "Set aside": [
+    "Вне проверки",
+    "Поза перевіркою",
+    "Sin comprobar"
+  ],
+  "All four series": [
+    "Все четыре серии",
+    "Усі чотири серії",
+    "Las cuatro series"
+  ],
+  "{series} · {strict} of {scored} checked groups meet both conditions": [
+    "{series} · Оба условия выполнены в {strict} из {scored} проверенных групп",
+    "{series} · Обидві умови виконано у {strict} з {scored} перевірених груп",
+    "{series} · Se cumplen ambas condiciones en {strict} de los {scored} grupos comprobados"
+  ],
+  "Can the cords tell us which entries go together?": [
+    "Можно ли по шнурам понять, какие записи связаны между собой?",
+    "Чи можна за шнурами визначити, які записи пов’язані між собою?",
+    "¿Podemos saber por las cuerdas qué registros van juntos?"
+  ],
+  "We set aside the published examples and compared the shapes of the branches without using amounts. On the first pair, 16 groups on one khipu and 11 on the other share the same shape.": [
+    "Мы исключили опубликованные примеры и сравнили расположение дочерних шнуров, не учитывая числа. В первой паре одинаково устроены 16 групп на одном кипу и 11 на другом.",
+    "Ми вилучили з порівняння опубліковані приклади й порівняли розташування дочірніх шнурів, не враховуючи чисел. У першій парі однакову будову мають 16 груп на одному кіпу й 11 на іншому.",
+    "Dejamos de lado los ejemplos publicados y comparamos la disposición de las cuerdas subsidiarias sin tener en cuenta las cantidades. En el primer par, 16 grupos de un khipu y 11 del otro tienen la misma estructura."
+  ],
+  "In the second pair, {left} and {right}, two links occur in all {count} best arrangements in catalogue order. Neither pair keeps a single link across all the checks, even with the direction fixed.": [
+    "Во второй паре ({left} и {right}) две связи между группами встречаются во всех {count} лучших вариантах сопоставления, сохраняющих порядок каталога. В обеих парах результат один и тот же. Даже если не менять направление чтения, ни одна связь не выдерживает всех проверок.",
+    "У другій парі ({left} і {right}) два зв’язки між групами трапляються в усіх {count} найкращих варіантах зіставлення, що зберігають порядок каталогу. В обох парах результат однаковий. Навіть за незмінного напрямку читання жоден зв’язок не витримує всіх перевірок.",
+    "En el segundo par ({left} y {right}), dos vínculos entre grupos aparecen en las {count} mejores combinaciones que respetan el orden del catálogo. En ninguno de los dos pares hubo un vínculo que superara todas las pruebas, incluso al mantener el mismo sentido de lectura."
+  ],
+  "Equally good arrangements": [
+    "Равноценные варианты",
+    "Рівноцінні варіанти",
+    "Combinaciones igual de válidas"
+  ],
+  "Any 11 of the 16 groups in the top row work if their order stays the same. The lines show one possible pairing.": [
+    "Подойдут любые 11 из 16 групп верхнего ряда, если сохранить их порядок. Линии показывают один из возможных вариантов.",
+    "Підійдуть будь-які 11 із 16 груп верхнього ряду, якщо зберегти їхній порядок. Лінії показують один із можливих варіантів.",
+    "Sirven 11 grupos cualesquiera de los 16 de la fila superior si se mantiene su orden. Las líneas muestran una posible combinación."
+  ],
+  "Show another arrangement": [
+    "Показать другой вариант",
+    "Показати інший варіант",
+    "Ver otra combinación"
+  ],
+  "Selected groups on the upper row, from left to right": [
+    "Выбранные группы в верхнем ряду слева направо",
+    "Вибрані групи у верхньому ряду зліва направо",
+    "Grupos elegidos en la fila superior, de izquierda a derecha"
+  ],
+  "Could the short khipu hold the totals?": [
+    "Могли ли на коротком кипу записывать итоги?",
+    "Чи могли на короткому кіпу записувати підсумки?",
+    "¿Podría el khipu más corto contener los totales?"
+  ],
+  "We studied two pairs of khipus found tied together. The shorter khipu in each pair has fewer main pendants. If it summed every main entry on its companion exactly once, in the same units, the totals would agree.": [
+    "Мы проверили две пары кипу. Когда их нашли, в каждой паре одно кипу было привязано к другому. Коротким мы называем кипу с меньшим числом основных подвесных шнуров. Если на нём подвели итог всех записей длинного кипу, учтя каждую ровно один раз и в тех же единицах, суммы должны совпасть.",
+    "Ми перевірили дві пари кіпу. Коли їх знайшли, у кожній парі одне кіпу було прив’язане до іншого. Коротшим називаємо кіпу з меншою кількістю основних підвісних шнурів. Якщо на ньому підсумували всі записи довшого кіпу, врахувавши кожен рівно один раз і в тих самих одиницях, суми мають збігатися.",
+    "Estudiamos dos pares de khipus. En cada par, los dos khipus se encontraron atados entre sí. Llamamos más corto al que tiene menos cuerdas colgantes principales. Si en él se sumó cada entrada del más largo una sola vez y en las mismas unidades, los totales deberían coincidir."
+  ],
+  "In both pairs, even one entry on the longer record exceeds the entire recorded sum on the shorter one. Damage leaves the original totals uncertain.": [
+    "В обеих парах даже одно число на длинном кипу больше суммы всех записанных чисел на коротком. Из-за повреждений мы не знаем точных первоначальных итогов.",
+    "В обох парах навіть одне число на довшому кіпу перевищує суму всіх записаних чисел на коротшому. Через пошкодження ми не знаємо точних початкових підсумків.",
+    "En ambos pares, una sola cantidad del khipu más largo supera la suma de todas las cantidades registradas en el más corto. Los daños impiden conocer con certeza los totales originales."
+  ],
+  "Recorded sums": [
+    "Суммы по записям",
+    "Суми за записами",
+    "Sumas registradas"
+  ],
+  "Only clear readings": [
+    "Только разборчивые записи",
+    "Лише розбірливі записи",
+    "Solo lecturas claras"
+  ],
+  "Compare the two pairs": [
+    "Сравнить две пары",
+    "Порівняти дві пари",
+    "Comparar los dos pares"
+  ],
+  "Corridor": [
+    "Коридор",
+    "Коридор",
+    "Pasillo"
+  ],
+  "Hall": [
+    "Зал",
+    "Зала",
+    "Sala"
+  ],
+  "Each pair has its own scale. The bars show the sums of the recorded values on the main pendants.": [
+    "У каждой пары свой масштаб. Полосы показывают суммы чисел, записанных на основных подвесных шнурах.",
+    "Кожна пара має свій масштаб. Смуги показують суми чисел, записаних на основних підвісних шнурах.",
+    "Cada par tiene su propia escala. Las barras muestran las sumas de los valores registrados en las cuerdas colgantes principales."
+  ],
+  "With uncertain readings set aside, the missing amounts have no known upper limit. The bars now show subtotals.": [
+    "Мы учли только те положительные числа, которые удалось уверенно прочитать на шнурах, где полностью сохранились концы с узлами. Для остальных значений верхняя граница неизвестна. Теперь полосы показывают частичные суммы.",
+    "Ми врахували лише ті додатні числа, які вдалося впевнено прочитати на шнурах, де повністю збереглися кінці з вузлами. Для решти значень верхня межа невідома. Тепер смуги показують часткові суми.",
+    "Solo contamos los valores positivos que se leen con claridad en cuerdas con el extremo anudado intacto. Se desconoce el límite superior de los valores restantes. Ahora las barras muestran sumas parciales."
+  ],
+  "The {count} unknown outputs would need to add up to at least {amount}.": [
+    "Чтобы итоги совпали, неизвестные значения на {count} шнурах короткого кипу должны в сумме дать не менее {amount}.",
+    "Щоб підсумки збіглися, невідомі значення на {count} шнурах коротшого кіпу мають у сумі дати щонайменше {amount}.",
+    "Para que los totales coincidan, los valores desconocidos de las {count} cuerdas del khipu más corto tendrían que sumar al menos {amount}."
+  ],
+  "Back to the top ↑": [
+    "Наверх ↑",
+    "Угору ↑",
+    "Volver arriba ↑"
+  ],
+  "What the evidence leaves open": [
+    "Какие вопросы остаются открытыми",
+    "Які питання залишаються відкритими",
+    "Preguntas pendientes"
+  ],
+  "Original worksheets could explain the repeated rows. A drawing that identifies which groups belong together would let us test the proposed links independently.": [
+    "Исходные рабочие таблицы могли бы объяснить, почему строки повторяются. Рисунок, на котором видно, какие группы соответствуют друг другу, позволил бы независимо проверить предполагаемые связи.",
+    "Початкові робочі таблиці могли б пояснити, чому рядки повторюються. Малюнок, на якому видно, які групи відповідають одна одній, дав би змогу незалежно перевірити ймовірні зв’язки.",
+    "Las hojas de trabajo originales podrían explicar por qué se repiten las filas. Un dibujo que indicara qué grupos se corresponden nos permitiría comprobar de forma independiente los vínculos propuestos."
+  ],
+  "Share evidence →": [
+    "Поделиться сведениями →",
+    "Поділитися відомостями →",
+    "Aportar información →"
+  ],
+  "Which records belong together?": [
+    "Какие записи связаны между собой?",
+    "Які записи пов’язані між собою?",
+    "¿Qué registros pertenecen al mismo conjunto?"
+  ],
+  "The site register links 52 records. Seventeen came from just three food contexts. Finding a khipu beside a crop cannot tell us which cord recorded that crop.": [
+    "В реестре 52 записи. Семнадцать из них связаны всего с тремя находками продуктов. Даже если кипу нашли рядом с урожаем, мы не знаем, на каком шнуре его учитывали.",
+    "У реєстрі 52 записи. Сімнадцять із них пов’язані лише з трьома знахідками продуктів. Навіть якщо кіпу знайшли поруч із врожаєм, ми не знаємо, на якому шнурі його обліковували.",
+    "El inventario reúne 52 registros. Diecisiete proceden de solo tres contextos con alimentos. Hallar un khipu junto a un cultivo no nos dice en qué cuerda se registró ese producto."
+  ],
+  "How much do repeated rows matter?": [
+    "Насколько повторы меняют суммы?",
+    "Як повтори впливають на суми?",
+    "¿Cuánto cambian las sumas al contar las filas repetidas?"
+  ],
+  "In {cases} marked sections, counting every row and counting each cord once gave different sums. The published total matched only the rows in {lines} cases, only the cords in {cords} and neither in {other}.": [
+    "В {cases} отмеченных фрагментах подсчёт по строкам и по отдельным шнурам дал разные суммы. В {lines} случаях итог в публикации совпал только с суммой по строкам, в {cords} — только по шнурам, ещё в {other} — ни с одной из них.",
+    "У {cases} позначених фрагментах підрахунок за рядками й за окремими шнурами дав різні суми. У {lines} випадках опублікований підсумок збігся лише із сумою за рядками, у {cords} — лише за шнурами, а ще у {other} — з жодною з них.",
+    "En {cases} tramos marcados, sumar todas las filas y contar cada cuerda una sola vez dio resultados distintos. El total publicado coincidió solo con las filas en {lines} casos, solo con las cuerdas en {cords} y con ninguno de los dos en {other}."
+  ],
+  "Largest single entry on {code} · {peak}": [
+    "Самое большое число на {code} · {peak}",
+    "Найбільше число на {code} · {peak}",
+    "Mayor valor individual en {code} · {peak}"
+  ],
+  "Group numbers by result": [
+    "Номера групп по результатам",
+    "Номери груп за результатами",
+    "Números de grupo por resultado"
+  ]
+}

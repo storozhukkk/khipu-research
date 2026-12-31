@@ -9,12 +9,13 @@ import unittest
 from unittest.mock import patch
 
 from scripts import pages
+from scripts.inkawasi_page import INKAWASI_INPUTS
 from scripts.charts import study_data
 from scripts.ci.validate import validate
 
 ROOT = Path(__file__).resolve().parents[1]
 ASSETS = {"index.html", "locale.js", "app.js", "style.css", "mark.svg",
-          "cleveland.jpg", "dallas.jpg", "social-card.jpg"}
+          "cleveland.jpg", "dallas.jpg", "social-card.jpg", "inkawasi.js", "inkawasi.svg"}
 
 
 class Pages(unittest.TestCase):
@@ -87,6 +88,20 @@ class Pages(unittest.TestCase):
             self.assertIn(f'href="{link}"', html)
         self.assertIn("issues/new?template=evidence.yml", html)
         self.assertTrue((ROOT / ".github/ISSUE_TEMPLATE/evidence.yml").is_file())
+
+    def test_inkawasi_links_reports_and_translates_the_interactive_sections(self):
+        html = (ROOT / "site/index.html").read_text(encoding="utf8")
+        script = (ROOT / "site/inkawasi.js").read_text(encoding="utf8")
+        self.assertIn('href="#inkawasi"', html)
+        for chapter in ("structure", "arithmetic", "alignment", "summaries"):
+            self.assertIn(f'href="#inkawasi/{chapter}"', html)
+            self.assertIn(f'id="ia-{chapter}"', html)
+            self.assertTrue((ROOT / "docs" / "inkawasi" / chapter / "README.md").is_file())
+        messages = pages.translations(ROOT)
+        for source in pages.read_json(ROOT, "site/i18n/inkawasi.json"):
+            self.assertIn(source, html + script)
+            self.assertIn(source, messages)
+        self.assertEqual(messages["Inkawasi"], ["Инкауаси", "Інкауасі", "Inkawasi"])
 
     def test_roadmap_is_curated_linked_and_translated(self):
         public = pages.dashboard(ROOT)["roadmap"]
@@ -193,7 +208,7 @@ class Pages(unittest.TestCase):
         temp = tempfile.TemporaryDirectory()
         self.addCleanup(temp.cleanup)
         root = Path(temp.name).resolve()
-        names = {"data/manifest.json", "LOG.md", "SOURCES.md", "DISCOVERY_REVIEWS.md",
+        names = {*INKAWASI_INPUTS, "data/manifest.json", "LOG.md", "SOURCES.md", "DISCOVERY_REVIEWS.md",
                  "experiments/README.md", "reports/inventory.json", "assets/progress.json",
                  "catalog/ai.csv", "catalog/numbers.csv", "catalog/meaning.csv",
                  "research/directions.json", "theories/current/README.md"}
@@ -241,6 +256,7 @@ class Pages(unittest.TestCase):
             self.assertNotIn(b"unpublished-sentinel", path.read_bytes())
         data = json.loads((output / "data.json").read_bytes())
         self.assertEqual((data["revision"], data["updated"], data["runId"]), (sha, "2026-01-01", "123"))
+        self.assertEqual(data["inkawasi"], pages.dashboard(ROOT)["inkawasi"])
         (output / "leftover.txt").touch()
         with self.assertRaisesRegex(ValueError, "leftover"):
             pages.build(root)
