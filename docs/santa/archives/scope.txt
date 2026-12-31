@@ -1,0 +1,12 @@
+# Locating Pallasca assessments and Corongo parish rolls, 1574–1600
+
+31 December 2026. Local archival review requested by @storozhukkk, baseline `112591e`. Codex coordinates the review with separate searches for Peruvian fiscal and ecclesiastical records and Spanish archival holdings.
+
+The [previous review](../corongo/README.md) already identifies a reference to a local copy of an assessment at Pallasca, rolls at Corongo, one partial account for another grant, and regional figures reported by modern authors. The [dating review](../chronology/README.md) motivates the interval. It does not establish a date of use. No numerical matching, candidate inspection or hypothesis fitting here.
+
+## Rules fixed before the search
+
+- Search public descriptions and editions in Peru (AGN, BNP, regional and ecclesiastical collections, FamilySearch) and Spain (PARES/AGI, library manuscripts and historical editions). Follow direct citations and adjacent dates to resolve coverage or custody. Limit to these families of sources and their direct leads. Use Pallasca / Apallasca / la Pallasca, Corongo, Conchucos, Recuay / Recuayes, local saints and named holders with fiscal terms such as tasa, revisita, padrón, tributo and ecclesiastical terms such as doctrina, confesión, visita and baptismal registers.
+- Require an observation or return in 1574–1600 inclusive, recording later transmission separately. Distinguish named fiscal rolls, assessed rates, receipts, parish lists, sacramental acts, reported totals and other references. Separate shelfmarks, inspected texts, catalogue descriptions, references to lost or unlocated items, and inaccessible searches. Never infer destruction from a catalogue gap or archival custody from a printed citation.
+- The useful minimum is one located record, corrected identification or actionable retrieval route. Preserve population, period, exemptions and geography. A comparable test would require an explicit Corongo Recuay population and a common fiscal unit. Distinguish the Pallasca grant from the town and separate the Chaves share. No subdivision by assumption. Copied numbers cannot establish independence.
+- If a compatible return is found, defer extraction for a separately designed test. Otherwise report what survives at each resolution, stop when direct leads run out and specify what would reopen it. Use public sources only. No outgoing correspondence or publication.
