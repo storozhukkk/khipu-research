@@ -734,7 +734,11 @@ async function init() {
     };
     // A second visit to the same chapter produces no hashchange.
     for (const a of document.querySelectorAll('#inkawasi-page a[href^="#inkawasi"]')) {
-      a.onclick = () => { if (a.hash === location.hash) navigate(); };
+      a.onclick = event => {
+        if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+        if (a.hash === "#inkawasi") $("#inkawasi-page h1").focus({preventScroll: true});
+        if (a.hash === location.hash) navigate();
+      };
     }
     bindExplorer();
     $("#search").oninput = $("#topic").onchange = $("#status").onchange = () => filter();

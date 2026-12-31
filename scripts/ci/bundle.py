@@ -17,7 +17,21 @@ REPO = "https://github.com/storozhukkk/khipu-research"
 REQUIRED = {"CITATION.cff", "README.md", "LICENSE", "LICENSE-CONTENT.md", "THIRD_PARTY_NOTICES.md", "catalog/index.html"}
 PUBLIC = {
     *INKAWASI_INPUTS,
-    *("docs/inkawasi/" + topic + "/README.md" for topic in ("structure", "arithmetic", "alignment")),
+    # Report links and replay dependencies beyond the dashboard inputs.
+    *(f"docs/inkawasi/{path}" for path in (
+        "structure/README.md", "structure/differences.json", "structure/method.md",
+        "structure/plan.md", "structure/scope.md", "structure/sources.md", "structure/tables.json",
+        "arithmetic/README.md", "arithmetic/different_sums.csv", "arithmetic/layout.lock.json",
+        "arithmetic/protocol.lock.json", "arithmetic/protocol.md", "arithmetic/rotations.csv",
+        "arithmetic/segments.md", "alignment/README.md", "alignment/fingerprints.json",
+        "summaries/fingerprints.json", "summaries/method.md",
+    )),
+    *(f"scripts/inkawasi/{path}" for path in (
+        "structure/extract.py", "structure/inventory.py", "structure/reconstruct.py",
+        "arithmetic/balance.py", "arithmetic/boundaries.py",
+        "alignment/align.py", "alignment/extract.py", "alignment/replay.py",
+        "summaries/check.py", "summaries/extract.py", "summaries/structure.py",
+    )),
     *REQUIRED, "AGENTS.md", "CONTRIBUTING.md", "DISCOVERY_REVIEWS.md",
     "LOG.md", "SOURCES.md", ".gitignore", ".gitattributes",
     ".agents/skills/autoresearch/SKILL.md", ".github/CODEOWNERS", ".github/pull_request_template.md",

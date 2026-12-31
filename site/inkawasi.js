@@ -163,7 +163,7 @@ function inkawasiPairs(pairs) {
     }));
     $("#ia-note").textContent = t(conservative
       ? "With uncertain readings set aside, the missing amounts have no known upper limit. The bars now show subtotals."
-      : "Each pair has its own scale. The bars show the sums of the recorded values on the main pendants.");
+      : "The bars show the sums of the recorded values on the main pendants.");
   }
   modes.forEach((button, i) => { button.onclick = () => show(i === 1); });
   show(modes[1].getAttribute("aria-pressed") === "true");
