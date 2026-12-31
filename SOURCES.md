@@ -94,6 +94,10 @@ Urton and Chu’s [2015 inventory](https://doi.org/10.7183/1045-6635.26.4.512) a
 - Victor H. Aguiar, [Revealed history in Andean quipus and the design of memory](https://arxiv.org/abs/2612.31802v1), arXiv preprint v1, 19 December 2026. [§II, §VIII and Notes 8–11](https://arxiv.org/html/2612.31802v1) supply the comparison rule and the already known example. The preprint lists the arXiv perpetual non-exclusive license. We cite it and use our own calculations.
 - Universidad del Pacífico, Archivo Radicati, [FTR-002](https://khipus.up.edu.pe/archivo-radicati/ftr-002/) and [FTR-005](https://khipus.up.edu.pe/archivo-radicati/ftr-005/). We relied on Aguiar's description because access to the original sheet timed out. No scan, archival transcription, article text or third-party code is included.
 
+### Santa Valley · Fibre dates and the 1670 levy
+
+- 2026-12-31 · [Source review](docs/santa/chronology/README.md) · FitzPatrick’s object identifiers and Cherkinsky and Urton’s table 1 link four UGAMS determinations to six candidate objects. The 2023 sample annex gives six export authorisations with no verified link to individual results. The calculation reads SHCal20 and IntCal20 locally. The two curves reuse the same observations. See the [source notes](docs/santa/chronology/sources.md) for attribution and limits. The original publications and scans retain their own terms.
+
 ### E17 · Wrong unanimous addresses
 
 2026-12-23 · [E17](experiments/E17.md) reuses [E08](experiments/E08.md)'s one record from the Open Khipu Repository Team and contributors, S01 revision `4039ca5` under the [MIT notice](THIRD_PARTY_NOTICES.md). [Aguiar v1, §II](https://arxiv.org/html/2612.31802v1) supplies the alignment rule. We generated the two edits and checked their consequences on the same catalogue. We distribute derived counts and a synthetic example. No archival reading enters the test.
