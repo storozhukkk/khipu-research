@@ -2,9 +2,12 @@
 from hashlib import sha256
 import json
 from pathlib import Path
+import posixpath
+import re
 import subprocess
 import tempfile
 import unittest
+from urllib.parse import urlsplit
 from zipfile import ZipFile
 
 from scripts import pages
@@ -13,6 +16,7 @@ from scripts.ci.validate import validate
 
 ROOT = Path(__file__).resolve().parents[1]
 STEM = "khipu-research-v0.2.0"
+INKAWASI_TOPICS = ("structure", "arithmetic", "alignment", "summaries")
 
 
 class Bundle(unittest.TestCase):
@@ -33,6 +37,8 @@ class Bundle(unittest.TestCase):
         self.root = Path(temp.name).resolve()
         self.git("init", "-q", "-b", "main")
         names = {"scripts/build.py", "tests/test_project.py", "docs/numbers.md", "reports/inventory.json", *bundle.PUBLIC}
+        names.add("docs/data-use.md")
+        names.update(f"tests/test_inkawasi_{topic}.py" for topic in INKAWASI_TOPICS)
         for direction in pages.roadmap(ROOT)["directions"]:
             names.update(item["path"] for item in direction["evidence"])
         for spec in validate(ROOT):
@@ -45,7 +51,8 @@ class Bundle(unittest.TestCase):
         excluded = {"private/notes.md", "data/raw/records.csv", "data/derived/corpus.sqlite",
                     "scripts/ci/private/extra.py", "catalog/extra.csv", "experiments/unlisted.csv",
                     "dist/previous.zip", "dist/pages/data.json", "site/local.js", "site/i18n/private.json",
-                    "docs/inkawasi/summaries/unlisted.csv"}
+                    "docs/inkawasi/summaries/unlisted.csv", "docs/inkawasi/structure/draft.md",
+                    "docs/inkawasi/arithmetic/unlisted.json", "scripts/inkawasi/alignment/private.py"}
         for name in excluded:
             self.write(name, b"unpublished-sentinel")
         self.git("add", "-f", "--", *sorted(names | excluded))
@@ -58,6 +65,23 @@ class Bundle(unittest.TestCase):
     def check_manifest(self, files):
         expected = sorted(f"{sha256(b).hexdigest()}  {p}" for p, b in files.items() if p != "SHA256SUMS")
         self.assertEqual(sorted(files["SHA256SUMS"].decode().splitlines()), expected)
+
+    def check_inkawasi_reports(self, files):
+        for topic in INKAWASI_TOPICS:
+            self.assertIn(f"docs/inkawasi/{topic}/README.md", files.keys())
+        targets = set()
+        for name, content in files.items():
+            if not name.startswith("docs/inkawasi/") or not name.endswith(".md"):
+                continue
+            for href in re.findall(r"\]\(([^)]+)\)", content.decode()):
+                link = urlsplit(href)
+                if link.path and not (link.scheme or link.netloc):
+                    targets.add(posixpath.normpath(posixpath.join(posixpath.dirname(name), link.path)))
+        missing = sorted(targets.difference(files))
+        self.assertFalse(missing, f"Missing Inkawasi link targets: {missing}")
+        # The linked reconstruction imports both modules from its own directory.
+        for module in ("extract", "inventory"):
+            self.assertIn(f"scripts/inkawasi/structure/{module}.py", files.keys())
 
     def test_pinned_public_bundle_and_both_checksum_files(self):
         self.output.mkdir()
@@ -78,8 +102,7 @@ class Bundle(unittest.TestCase):
         data = json.loads(files["dashboard/data.json"])
         self.assertEqual(data["roadmap"], json.loads(files["research/directions.json"]))
         self.assertEqual(data["inkawasi"]["structure"]["printed"], 606)
-        for topic in ("structure", "arithmetic", "alignment", "summaries"):
-            self.assertIn(f"docs/inkawasi/{topic}/README.md", files)
+        self.check_inkawasi_reports(files)
         for direction in data["roadmap"]["directions"]:
             for item in direction["evidence"]:
                 self.assertIn(item["path"], files)

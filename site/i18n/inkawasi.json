@@ -129,10 +129,10 @@
     "Як часто збігаються суми?",
     "¿Con qué frecuencia cuadran las sumas?"
   ],
-  "In UR267A, 206 minus 15 leaves 191. We checked whether the first number equals the sum of the rest, with the expected deduction in second place. We looked for 15 in UR267A, 10 in UR267B, 47 in UR275 and 208 in UR268.": [
-    "На кипу UR267A из 206 вычитают 15 и получают 191. Мы проверили, равно ли первое число сумме остальных и стоит ли на втором месте ожидаемый вычет. Для UR267A это 15, для UR267B — 10, для UR275 — 47, для UR268 — 208.",
-    "На кіпу UR267A від 206 віднімають 15 і отримують 191. Ми перевірили, чи дорівнює перше число сумі решти і чи стоїть на другому місці очікуване відрахування. Для UR267A це 15, для UR267B — 10, для UR275 — 47, для UR268 — 208.",
-    "En UR267A, al restar 15 de 206 quedan 191. Comprobamos si la primera cantidad es la suma de las demás y si la deducción prevista ocupa el segundo lugar. Buscamos 15 en UR267A, 10 en UR267B, 47 en UR275 y 208 en UR268."
+  "In UR267A, 206 minus 15 leaves 191. We counted each cord once, including branches. We checked whether the first number equals the sum of the rest, with the expected deduction in second place. We looked for 15 in UR267A, 10 in UR267B, 47 in UR275 and 208 in UR268.": [
+    "На кипу UR267A из 206 вычитают 15 и получают 191. Каждый шнур, в том числе дочерний, мы учитывали только один раз. Мы проверили, равно ли первое число сумме остальных и стоит ли на втором месте ожидаемый вычет. Для UR267A это 15, для UR267B — 10, для UR275 — 47, для UR268 — 208.",
+    "На кіпу UR267A від 206 віднімають 15 і отримують 191. Кожен шнур, зокрема й дочірній, ми враховували лише один раз. Ми перевірили, чи дорівнює перше число сумі решти і чи стоїть на другому місці очікуване відрахування. Для UR267A це 15, для UR267B — 10, для UR275 — 47, для UR268 — 208.",
+    "En UR267A, al restar 15 de 206 quedan 191. Contamos cada cuerda una sola vez, incluidas las subsidiarias. Comprobamos si la primera cantidad es la suma de las demás y si la deducción prevista ocupa el segundo lugar. Buscamos 15 en UR267A, 10 en UR267B, 47 en UR275 y 208 en UR268."
   ],
   "{strict} of {scored} groups we could check met both conditions. We set {skipped} aside. The arithmetic alone cannot tell us whether the deduction was a tax or seed for planting.": [
     "Оба условия выполнены в {strict} из {scored} групп, которые удалось проверить. Ещё {skipped} групп мы оставили в стороне. По одним числам нельзя понять, шла ли эта доля на уплату налога или её откладывали на семена.",
@@ -254,10 +254,15 @@
     "Зала",
     "Sala"
   ],
-  "Each pair has its own scale. The bars show the sums of the recorded values on the main pendants.": [
-    "У каждой пары свой масштаб. Полосы показывают суммы чисел, записанных на основных подвесных шнурах.",
-    "Кожна пара має свій масштаб. Смуги показують суми чисел, записаних на основних підвісних шнурах.",
-    "Cada par tiene su propia escala. Las barras muestran las sumas de los valores registrados en las cuerdas colgantes principales."
+  "Each pair has its own scale.": [
+    "У каждой пары свой масштаб.",
+    "Кожна пара має свій масштаб.",
+    "Cada par tiene su propia escala."
+  ],
+  "The bars show the sums of the recorded values on the main pendants.": [
+    "Полосы показывают суммы чисел, записанных на основных подвесных шнурах.",
+    "Смуги показують суми чисел, записаних на основних підвісних шнурах.",
+    "Las barras muestran las sumas de los valores registrados en las cuerdas colgantes principales."
   ],
   "With uncertain readings set aside, the missing amounts have no known upper limit. The bars now show subtotals.": [
     "Мы учли только те положительные числа, которые удалось уверенно прочитать на шнурах, где полностью сохранились концы с узлами. Для остальных значений верхняя граница неизвестна. Теперь полосы показывают частичные суммы.",
