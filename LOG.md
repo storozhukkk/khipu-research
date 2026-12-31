@@ -83,6 +83,8 @@
 
 **2026-12-22** · [E03](experiments/E03.md) extended A12 and OKR issue #7. The 330 absent color IDs and 124 absent knot IDs were disjoint. All rotations scored zero. An independent SQL recount agreed. We left the records and milestones unchanged.
 
+**2026-12-31** · [Inkawasi · Matching groups by physical structure](docs/inkawasi/alignment/README.md) · After masking examples on both sides, UR267A and UR255 allow 4,368 best alignments in catalogue order. No link in either comparison survives the planned changes of representation. Stop before comparing amounts.
+
 **2026-12-23** · [E12](experiments/E12.md) extends E09. A shared assignment permits a tie for two of 28 pairs of extra unknowns and a strict loss for 22 of 56 triples. Both calculations agree on 1,024 margins. No independent archive or inspection.
 
 **2026-12-23** · [E14](experiments/E14.md) addresses [issue #20](https://github.com/storozhukkk/khipu-research/issues/20). With recorded positive contributions retained, both treatments of UR067 p13 keep a minimum lead of two at D = 12 and allow a loss at D = 13. Independent calculations checked 1,148 margins on the same family. No artifact was reinspected.

@@ -33,6 +33,8 @@ KFG offers several ways to investigate these claims.
 
 ## Links between objects · N22–N30
 
+At Inkawasi we asked [whether the shape of the branches can identify matching groups](inkawasi/alignment/README.md) before looking at the amounts. In both proposed pairs, the surviving links depended on the matching rule.
+
 | Published example | What to compare | What remains uncertain |
 | --- | --- | --- |
 | [Urton (2005), parallel accounts](https://dash.harvard.edu/server/api/core/bitstreams/7312037e-6b09-6bd4-e053-0100007fdf3b/content) | AS194 and AS195 agree almost throughout. AS159 P1–7 matches AS173 P2–8. Another pair is AS114 and AS123. UR6, UR9 and UR21 share a passage. | Who made each record, who copied it and whether anyone checked it independently. |
