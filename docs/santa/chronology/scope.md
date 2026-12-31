@@ -1,0 +1,16 @@
+# Santa Valley chronology — decision record
+
+31 December 2026 · Local source audit requested by the maintainer. Baseline `112591e`. Prepared with Codex. Retrospective, with no new independent observations, registration, claim or change to a public record.
+
+## Question and exposure
+
+Can the six objects be treated as a dated reference for the Christmas 1670 levy in San Pedro de Corongo? Which earlier findings would actually depend on that identification? The 2014 laboratory ages, their published intervals, the museum's two ranges, the 2023 permit, conference abstracts, historical match arguments, and E08 and E17 results were known before this note. This is a development check of a published argument.
+
+## Selection and stopping rule
+
+- Use the six Radicati objects KH0323–KH0328. Accept a determination for a specific object only with a traceable link to its identifier. Preserve every disjoint range as printed. Separate sample permits, calibrated summaries without IDs, joint-model descriptions, dates for other collections and communication about work in progress.
+- Read the 1670 document through published transcriptions and their corrections. Distinguish the period assessed, the moment of recording, the construction of the device and the age of the sampled material. Do not treat names, groups, repeated reports or aliquots as independent chronological evidence.
+- For each 2014 determination, check inclusion of 1670 in the printed two-sigma ranges and calculate the minimum gap to 1670 conditional on those ranges. Report the intersection of the four unions only as a feasibility check **if** all four samples had the same calendar year. No common-year assumption in the primary reading. Do not combine the museum summary with the laboratory series.
+- Check whether the single-year result is an artifact of the published calibration. Before looking at any 1670 curve values, specify the following limited diagnostic. Use official atmospheric SHCal20 and IntCal20 curves separately. For each sample and each year, compare its radiocarbon age with the curve mean in BP using the root sum of squared quoted one-sigma errors. Flag absolute differences of at most two combined standard deviations. Use 1950 minus year for the calendar BP index. Examine 1670 and, as a sensitivity check, the nearest earlier compatible point in 1570–1670. Use annual entries only. Stop if curve inputs or annual entries cannot be verified. No pooling, date optimisation, prior, posterior, or choice of a favoured calibration region. This is a pointwise check of the same-year material assumption, not a calibrated date for a knot.
+- Audit the S01 identifier mapping against S04 and published identifiers. Reconcile E08/E17 summaries with their CSVs. Inspect which inputs affect the algorithms. Do not refit them or use a guessed colonial date to select a mapping.
+- Keep conclusions conditional. Even a chronology compatible with the event would not identify a specific account. An age discrepancy challenges contemporaneous material, but storage, reuse and an earlier administrative round remain distinguishable only with additional evidence. Reopen if object-linked measurements, original lab reports, dated modifications or independently linked archival records become available.

@@ -6,6 +6,8 @@ The project licenses cover our [code](LICENSE) and [original research and docume
 
 The [input manifest](data/manifest.json) points to separately downloaded files. For example, Karen M. Thompson’s [Khipu-Biblio Cross-Reference v6](https://doi.org/10.26188/25661322.v6) (S04) is licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/). The source tables and our local search index stay outside the repository and release archive. Consult the source terms before sharing any extract.
 
+The [Santa Valley review](docs/santa/chronology/sources.md) cites the laboratory measurements and calendar ranges in Cherkinsky and Urton (2014), table 1. The publisher marks the article [CC BY-NC 3.0](https://creativecommons.org/licenses/by-nc/3.0/). The project contributes the object links, checks and timeline. The calibration files for SHCal20 (Hogg et al., 2020) and IntCal20 (Reimer et al., 2020) remain with their providers. No scans or annual curve series are included.
+
 [Experiment E01](experiments/E01.md) and its [comparison table](reports/puruchuco.csv) use values from S01–S03. The MIT notices below apply to those sources.
 
 [Experiment E02](experiments/E02.md) uses the same MIT-licensed S01 snapshot credited below. The [report](reports/color_transfer.json) contains derived counts and checksums. The [source ledger](SOURCES.md) credits the work that motivated our test.

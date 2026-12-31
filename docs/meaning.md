@@ -53,6 +53,8 @@ In each case, document what people did with the object. Before studying restrict
 
 ## Why the Santa Valley names cannot yet serve as ground truth
 
+The [Santa Valley chronology review](santa/chronology/README.md) links four objects to published radiocarbon measurements. All four sets of calendar ranges end before 1670. Older fibre could still have been used for a later account.
+
 [Medrano and Urton (2018)](https://doi.org/10.1215/00141801-4260638) compared six khipus with a register of tribute payers from 1670. [Medrano’s 2022 thesis, p. 116, notes 38–39](https://research-repository.st-andrews.ac.uk/bitstream/handle/10023/28761/Thesis-Manuel-Medrano-complete-version.pdf?isAllowed=y&sequence=2#page=127) lays out three reasons for the proposed match.
 
 1. Researchers identified 133 groups on the khipus. The document lists 132 tribute payers.

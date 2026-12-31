@@ -104,6 +104,10 @@ Five same-object primary-cord matches and two knot-cluster count discrepancies d
 
 [E08](experiments/E08.md) finds the four maps and 50 fixed addresses in [Aguiar's preprint](https://arxiv.org/html/2612.31802v1) conditional on the published reconstruction. Adding one branch fixes more rows in 2,831/2,862 synthetic trials under a one-disagreement allowance. Every exact map of the unaltered list still fits. This limits the gain to the ambiguity introduced by that allowance. A new reading of the handwritten counts could overturn the reconstruction. The experiment supplies no independent object or physical identification.
 
+## 2026-12-31 · Santa Valley · Fibre dates and the 1670 levy
+
+[Review](docs/santa/chronology/README.md) · [Scope](docs/santa/chronology/scope.md) · The proposal in M25 and N36 involves both an event and physical objects. The four dated samples challenge the assumption of fresh material in 1670. Neither storage nor later reuse can be excluded. KH0324, the record behind E08 and E17, has no linked measurement in the table. Reopen with documented object-to-sample links or evidence for when the cords were used.
+
 ## 2026-12-23 · E17, Santa Valley No. 1
 
 [E17](experiments/E17.md) confirms both forecasts on E08's familiar object. When we altered two counts but allowed one disagreement, 1,109 of 74,412 lists fixed at least 50 addresses with at least one mistake. Another 73,294 searches returned no maps. Allowing both disagreements kept the generating map throughout. This limits what a high fixed count can tell us when the number of errors is unknown. The raw S01 calculation agreed. The handwritten inventory still requires independent checks.

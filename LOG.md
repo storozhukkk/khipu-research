@@ -75,6 +75,8 @@
 
 **2026-12-23** · [E10](experiments/E10.md) checked [issue #8](https://github.com/storozhukkk/khipu-research/issues/8). All 265 issued predictions matched the recorded object key. Omitting KH0083 reduced coverage to 21/47. Open Quipu Large preserves the same unmatched source keys. No record was reassigned or milestone advanced.
 
+**2026-12-31** · [Santa Valley · Fibre dates and the 1670 levy](docs/santa/chronology/README.md) · Four of six khipus have object-linked measurements in the 2014 table. All four printed ranges end before 1670. Fibre can predate the tying of knots. The historical identification stays contested and the E08 and E17 results concern structure only.
+
 **2026-12-23** · [E08](experiments/E08.md) extended [Aguiar's Santa Valley example](https://arxiv.org/html/2612.31802v1) in [issue #9](https://github.com/storozhukkk/khipu-research/issues/9). Only 17/54 omissions fixed at least 50 addresses for every single added branch. Two calculations agreed on the same record. No new archive or inspection.
 
 **2026-12-23** · [E17](experiments/E17.md) answers [issue #28](https://github.com/storozhukkk/khipu-research/issues/28). In 544 cases multiple maps agreed on a wrong pendant. With two disagreements allowed, 59,081 lists retained at least 50 fixed rows and none had a wrong fixed address.

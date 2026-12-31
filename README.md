@@ -123,6 +123,8 @@ One excluded position matched and one did not. The two remaining discrepancies a
 
 In [our UR006 recount](experiments/E04.md), 23 of 24 pairs matched the forecast. The rule abstained at a marker. Skipping it after scoring gave 729 pendants. The eighth loop needs a physical check.
 
+Could six Santa Valley khipus record a levy from 1670? The [chronology review](docs/santa/chronology/README.md) shows why the ages of the fibres and the date of an account can differ.
+
 In [our Santa Valley test](experiments/E08.md), we omitted one pendant and changed one branch count on a single catalogue record. At least 50 of 53 rows had a unique address in 2,330 of 2,862 synthetic lists. The historical inventory still needs an independent reading.
 
 [E17](experiments/E17.md) changed two counts while the search allowed only one disagreement. Of 74,412 synthetic lists, just 1,118 still had a match. Every one of those matches gave at least one wrong unanimous address. Allowing two disagreements restored the true map in every case.

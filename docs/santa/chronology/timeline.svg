@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 504" role="img" aria-labelledby="title desc" font-family="Arial, sans-serif" fill="#123c40">
+<title id="title">Santa Valley khipus and the Christmas 1670 levy</title>
+<desc id="desc">Four published two-sigma ranges end before 1670. Two khipus have no row in the 2014 table. The dates concern material.</desc>
+<rect width="1080" height="504" rx="12" fill="#faf8f0"/>
+<text x="32" y="38" font-size="14" font-weight="bold" letter-spacing="2">SANTA VALLEY  /  SIX KHIPUS</text>
+<text x="32" y="82" font-size="31" font-family="Georgia, serif">When did the sampled fibres form?</text>
+<text x="32" y="111" font-size="16">Bars show the separate calendar ranges printed at 2σ. They do not date the tying of knots.</text>
+<text x="32" y="153" font-size="14" font-weight="bold">Object  /  Radicati</text>
+<text x="1048" y="153" text-anchor="end" fill="#973c22" font-size="16" font-weight="bold">1670 levy</text>
+<path d="M32 164H1048 M32 428H1048" stroke="#c0cdc6"/>
+<path d="M236.0 164V415" stroke="#d4dbd4"/>
+<text x="236.0" y="153" text-anchor="middle" font-size="14">1450</text>
+<path d="M391.0 164V415" stroke="#d4dbd4"/>
+<text x="391.0" y="153" text-anchor="middle" font-size="14">1500</text>
+<path d="M546.0 164V415" stroke="#d4dbd4"/>
+<text x="546.0" y="153" text-anchor="middle" font-size="14">1550</text>
+<path d="M701.0 164V415" stroke="#d4dbd4"/>
+<text x="701.0" y="153" text-anchor="middle" font-size="14">1600</text>
+<path d="M856.0 164V415" stroke="#d4dbd4"/>
+<text x="856.0" y="153" text-anchor="middle" font-size="14">1650</text>
+<path d="M918.0 143V415" stroke="#973c22" stroke-width="2.5" stroke-dasharray="5 4"/>
+<text x="32" y="193" font-size="16" font-weight="bold">KH0323  /  6</text>
+<rect x="291.8" y="180" width="173.6" height="16" rx="3" fill="#136c6a"><title>1468–1524 CE</title></rect>
+<rect x="570.8" y="180" width="226.3" height="16" rx="3" fill="#136c6a"><title>1558–1631 CE</title></rect>
+<text x="805.1" y="193" font-size="15">1631</text>
+<text x="32" y="234" font-size="16" font-weight="bold">KH0324  /  1</text>
+<text x="256" y="234" fill="#56686b" font-size="15">No linked row in the 2014 table</text>
+<text x="32" y="275" font-size="16" font-weight="bold">KH0325  /  5</text>
+<rect x="434.4" y="262" width="266.6" height="16" rx="3" fill="#136c6a"><title>1514–1600 CE</title></rect>
+<rect x="753.7" y="262" width="80.6" height="16" rx="3" fill="#136c6a"><title>1617–1643 CE</title></rect>
+<text x="842.3" y="275" font-size="15">1643</text>
+<text x="32" y="316" font-size="16" font-weight="bold">KH0326  /  3</text>
+<text x="256" y="316" fill="#56686b" font-size="15">No linked row in the 2014 table</text>
+<text x="32" y="357" font-size="16" font-weight="bold">KH0327  /  2</text>
+<rect x="360.0" y="344" width="347.2" height="16" rx="3" fill="#136c6a"><title>1490–1602 CE</title></rect>
+<rect x="738.2" y="344" width="96.1" height="16" rx="3" fill="#136c6a"><title>1612–1643 CE</title></rect>
+<text x="842.3" y="357" font-size="15">1643</text>
+<text x="32" y="398" font-size="16" font-weight="bold">KH0328  /  4</text>
+<rect x="251.5" y="385" width="207.7" height="16" rx="3" fill="#136c6a"><title>1455–1522 CE</title></rect>
+<rect x="620.4" y="385" width="158.1" height="16" rx="3" fill="#136c6a"><title>1574–1625 CE</title></rect>
+<text x="786.5" y="398" font-size="15">1625</text>
+<text x="32" y="458" font-size="15">Cherkinsky and Urton (2014), table 1, p. 34. Object identifiers follow FitzPatrick (2024), table 1.</text>
+<text x="32" y="482" font-size="14" fill="#56686b">Years CE. The numbers beside the bars mark the last printed endpoint. The two museum ranges have no verified object labels here.</text>
+</svg>
