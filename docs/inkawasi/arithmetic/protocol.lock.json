@@ -1,0 +1,11 @@
+{
+  "created": "2026-12-30T23:53:07.4444633+02:00",
+  "sha256": {
+    "protocol.md": "6ce51470127a56b660f87bfb2949694042f338256e94dc1d8ab4a212ed398038",
+    "../S1045663518000640sup001.docx": "add4e9b8d99128897b494d10ff267f9c88fa041d9552b10298a63aa1d62bc33a",
+    "../structure/rows.csv": "80164a4610ce5d7440153430c89557705e2ee19577c7b4dbcefc0d21b39198fd",
+    "../structure/cords.csv": "4819732573a696ab5f2f632842835f451b43c812a2e9dc01589d693acf2f3c59",
+    "../structure/clusters.csv": "4010fa3064c69a0d862879bda5243be10d08f0214bb74c3227f64ed29fd1d23c",
+    "../structure/blocks.csv": "4ea1513fbb65de9b28a677577a5eecebf7d4c2ac1c300a6d059d2710b1dc5b91"
+  }
+}
