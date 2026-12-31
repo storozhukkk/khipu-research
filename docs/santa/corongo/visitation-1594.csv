@@ -1,0 +1,25 @@
+id,scope,value,unit,benito_page,source_or_limit
+corongo_total,San Pedro de Corongo,411,tributarios,323-324,Local leaders across both encomiendas
+chaves,Corongo under Chaves,167,tributarios,321 and 323,Mori also reports this part within Tauca
+pardaver,Corongo under Pardaver,244,tributarios,323,Associated with Pallasca in Chirinos
+recuay,Recuay subgroup of interest,,tributarios,323-324,No explicit subtotal or roll in this entry
+reserved,San Pedro de Corongo,115,reservados,323,Reported separately
+confession,San Pedro de Corongo,1150,de_confision,323,Confession category
+souls_local,San Pedro de Corongo,1684,animas,323,Account provided by local leaders
+souls_parish,San Pedro de Corongo,1592,animas,324,Rolls signed by Francisco de Sierra
+stipend,Corongo priest,360,pesos_ensayados,324,Clerical stipend plus food
+workshops,Corongo priest,68,pesos,324,Clerical provision from the workshops
+confirmed,San Pedro de Corongo,418,confirmations,324,Sacramental activity
+pallasca_town,San Juan de la Pallasca,339,tributarios,315,Local account
+absent,Pallasca doctrine,85,absent_or_fugitive,316,Fiscal list mentioned in the entry
+with_absent,Pallasca doctrine,424,tributarios,316,Includes the 85
+guandoval,Santo Agustin de Guandoval,97,tributarios,317,Local account
+cabana,Santiago de Cabana,178,tributarios,317,Local account
+assessment,Chaves jurisdiction,760,assessment_count,321,Includes five chiefs
+chiefs,Chaves jurisdiction,5,exempt_chiefs,321,Deducted from assessment
+liable,Chaves jurisdiction,755,tributarios,321,Net assessment
+san_juan,Chaves jurisdiction,746,tributarios,321,Earlier San Juan list including absentees
+tauca,Tauca under Chaves,330,tributarios,321,Part of the 746
+llapo,Llapo under Chaves,216,tributarios,321,Part of the 746
+chaquilpon,Chaquilpon under Chaves,9,tributarios,321,Part of the 746
+caras,Caras under Chaves,24,tributarios,321,Part of the 746

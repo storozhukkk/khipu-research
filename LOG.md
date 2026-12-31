@@ -79,6 +79,8 @@
 
 **2026-12-23** · [E17](experiments/E17.md) answers [issue #28](https://github.com/storozhukkk/khipu-research/issues/28). In 544 cases multiple maps agreed on a wrong pendant. With two disagreements allowed, 59,081 lists retained at least 50 fixed rows and none had a wrong fixed address.
 
+**2026-12-31** · [Santa Valley · Who was counted in Corongo?](docs/santa/corongo/README.md) · The 1543 allocation contains 265 service units. Six entries selected using later names account for 156. In 1594, 411 tributaries were divided into 167 and 244. Neither record identifies a separate Recuay tax roll.
+
 **2026-12-22** · Initial release with a [milestone table](README.md#progress), offline catalogue and reproducible E01 example. The next question is whether independent observations are available for T01. [How to update progress](CONTRIBUTING.md).
 
 **2026-12-22** · [E06](experiments/E06.md) compared the Ica sum in [issue #7](https://github.com/storozhukkk/khipu-research/issues/7) with A17. Of 74,501 group equations, 34 balanced in total and one matched all five positions. A separate calculation confirmed the counts. This adds no new objects to the blind test.

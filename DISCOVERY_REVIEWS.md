@@ -108,6 +108,10 @@ Five same-object primary-cord matches and two knot-cluster count discrepancies d
 
 [E17](experiments/E17.md) confirms both forecasts on E08's familiar object. When we altered two counts but allowed one disagreement, 1,109 of 74,412 lists fixed at least 50 addresses with at least one mistake. Another 73,294 searches returned no maps. Allowing both disagreements kept the generating map throughout. This limits what a high fixed count can tell us when the number of errors is unknown. The raw S01 calculation agreed. The handwritten inventory still requires independent checks.
 
+## 2026-12-31 · Santa Valley · Who was counted in Corongo?
+
+[Review](docs/santa/corongo/README.md) · [Scope](docs/santa/corongo/scope.txt) · The order of six retrospectively selected names reverses the later list in the allocation alone. Two entries change position in the visit. The 1594 totals cannot isolate the same people. Reopen N36 for a local assessment identifying the group, period, unit and exemptions.
+
 ## 2026-12-31 · Inkawasi · Four series of deductions
 
 N33 documents a subtraction example. To measure its coverage, require exact equality and the expected second amount across all four series. Distinguish catalogue groups from marked spans. The check cannot resolve the alternatives in N34 and N35. Reopen with a documented sum convention or revised transcription. See [Inkawasi · Four series of deductions](docs/inkawasi/arithmetic/README.md).
