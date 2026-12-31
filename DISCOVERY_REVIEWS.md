@@ -116,6 +116,10 @@ N33 documents a subtraction example. To measure its coverage, require exact equa
 
 [E26](experiments/E26.md) reproduces Hyland’s group 8 equality on one familiar object, conditional on retaining the damaged pendant’s visible 30 and subtracting an earlier subsidiary reading. Holding that signed contribution fixed, adding the lower quantity misses by 18 and subtracting it matches. The later record alone leaves the contribution unknown. Group 7 changes both the transcription and sign in the published comparison. Its broken top supplies no second exact check. Keep [M35](catalog/meaning.csv) open and [N08](catalog/numbers.csv) limited to documented examples. An independently verified attachment, reading or role could change this assessment.
 
+## 2026-12-31 · Santa Valley · The disputed Conchucos assessment
+
+[Review](docs/santa/toledo/README.md) · [Scope](docs/santa/toledo/scope.txt) · The subtotal fixes the larger entry in the Toledo summary and the royal fifth checks the other return. The 30-peso difference does not establish a change in population. Retain 3,821 as a published reading until the dated line or its source trail can be inspected.
+
 ## 2026-12-24 · E25, Lluta
 
 [E25](experiments/E25.md) challenges a shared column pattern as an explanation for the [N28](catalog/numbers.csv) correspondence. On six selected rows, the matched rule reduced mean total variation by 0.05739 versus the better average. Omitting row 4 retained a gain of 0.05395. The sparse seventh row had disjoint support. The result is exploratory on the published pair. Keep the discrepancies with S02, the knot interpretation and any claim of transfer open. A new test needs another pair whose alignment is independent of the values.
