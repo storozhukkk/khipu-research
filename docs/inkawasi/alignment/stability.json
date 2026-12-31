@@ -1,0 +1,47 @@
+{
+  "1": {
+    "outside_forward": [],
+    "outside_reverse": [],
+    "outside_both": [],
+    "tree_all_masks_forward": [],
+    "tree_all_masks_reverse": [],
+    "tree_all_masks_both": [],
+    "stable_forward": [],
+    "stable_reverse": [],
+    "stable_both": []
+  },
+  "2": {
+    "outside_forward": [
+      [
+        3,
+        12
+      ],
+      [
+        4,
+        13
+      ]
+    ],
+    "outside_reverse": [
+      [
+        15,
+        12
+      ]
+    ],
+    "outside_both": [],
+    "tree_all_masks_forward": [
+      [
+        3,
+        12
+      ],
+      [
+        4,
+        13
+      ]
+    ],
+    "tree_all_masks_reverse": [],
+    "tree_all_masks_both": [],
+    "stable_forward": [],
+    "stable_reverse": [],
+    "stable_both": []
+  }
+}

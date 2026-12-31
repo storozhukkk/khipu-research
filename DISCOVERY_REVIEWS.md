@@ -116,6 +116,10 @@ Five same-object primary-cord matches and two knot-cluster count discrepancies d
 
 [E06](experiments/E06.md) reproduces the AS143 and AS149 equality in the A17 log and Bonilla's [working paper](https://doi.org/10.5281/zenodo.25274105). Treat them as one previously inspected pair. The same 15 values occur in S01 and S02. Across 74,501 candidate equations, order and sorting each retain the same single match. No other equation survives when both records are removed. The physical grouping and the A/C suffix on AS149 need a museum check. Retain the arithmetic as an observation and keep the historical interpretation and transfer open.
 
+## 2026-12-31 · Inkawasi · Matching groups by physical structure
+
+N22 and the earlier E12 alignment work motivate a check on how to choose corresponding groups. Mask the published examples, count tied solutions and vary direction and structural detail. No additional link is stable enough to test numerical discrepancies. Reopen with an independent physical key or a corrected group record. See [Inkawasi · Matching groups by physical structure](docs/inkawasi/alignment/README.md).
+
 ## 2026-12-23 · E12, Puruchuco
 
 [E12](experiments/E12.md) resolves the shared-assignment question in [E09](experiments/E09.md). The worst lead over the four shifts is +7 with 22 free pendants and −11 with 30. Releasing three additional readings suffices for a loss, meeting the forecast. The example changes UR068 p27 from 5 to 125 and ignores the later reading of UR067 p13. Treat this as a counterexample under broad numerical assumptions. New physical readings could rule it out. Retain E09's separate bounds and the exclusion of Puruchuco from blind testing.

@@ -1,0 +1,22 @@
+{
+  "local_record": {
+    "created": "2026-12-31T00:24:08.303525+02:00",
+    "plan_sha256": "a148987e60485c39299597a38ae9803bc3032ccb73ffbaf030f3092ac6b2193d",
+    "question_sha256": "1947512afb0ecd139469077b12169534acc69245b785c544d8cc7e1e1bfcc541",
+    "lock_sha256": "bbd48d358bad1390fbd1f090c57ece1e838ec51e36a05368647a65810250997c",
+    "subsequent_extraction_decisions_sha256": "fe75354656e68e1247363be1ef666489195766ef4de491a203bc6b7f34c3fa38"
+  },
+  "input_sha256": {
+    "khipu.db": "607913034a0f478c5c792025d0c3cab8a9a8f05223ed6bc9c2990122a8c1c4db",
+    "kfg-2024.zip": "fa58f03c7be5b8eb1691f4506e9376e7df0b40e1f1a812a16cdd98e32b4d67e9"
+  },
+  "derived_sha256": {
+    "records.json": "0695a14b21ea5e12dedc33b05a97ebee8540eb31457345659a6660f66311aa64",
+    "groups.csv": "dbf913abf56e8f17254901f03f88eb29fa8fd287cc7841665b5da675cb55a0c2",
+    "paths.csv": "5f817fd1c13b60aae541708eadce307dd34f7c295d55fce60f7525ce7e5863d6",
+    "structure.json": "46d1a1852a59e5fbd3bf95a1e7d841f01b66a18a4eea9dc39a010c04c93dba69",
+    "alignments.csv": "53370fcbe962672efea4ebec21afe656cf44c1a1cc4ae11965c0239ca6ac4cc0",
+    "partners.csv": "5e8084a47eac72f9c26d373b5c4b12cd64ae2b9d4820b000dfcad6632b834c6e",
+    "stability.json": "452fb8a4aa9874ea93ca8469b7dd93d5f3b13a460ca26d099af64221bf401ee1"
+  }
+}
