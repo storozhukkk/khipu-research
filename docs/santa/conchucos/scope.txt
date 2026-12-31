@@ -1,0 +1,14 @@
+# Which Conchucos assessment belongs to which holder?
+
+31 December 2026 · Local source review requested by @storozhukkk · baseline `112591e`. Codex coordinates the examination of the transmission, the named holders and the book's internal usage, with separate readers for cross-checks.
+
+## Prior exposure
+
+The [archive search](../archives/README.md) already reported a possible reversal between tables 3 and 4 of Miguel León Gómez (2018) and the two Conchucos lines in Seville A 330/122. The two values, the possibility that the edition lacks names, the proposed succession and some other Conchucos references are known. This is a verification of attribution, not a blind test.
+
+## Finite checks
+
+1. Inspect the manuscript heading, Conchucos rows, nearby named controls and the source notes, column units and order in the 1866 edition. Trace the actual edition cited. Compare every local row for the same year in table 4 as printed. Distinguish a change of label from a changed amount, missing precision or a different fiscal concept. Interpret money in source units wherever identifiable. Keep annual tribute and the royal fifth separate.
+2. Search the 2018 book for every relevant A/B mapping, named grant, notes, source list and explicit relabelling. Trace directly related alternative versions, corrections and published evidence for the holders. Check adjacent years only as controls on identity, period or definition. Distinguish a grant, settlement, named holder and later succession. Treat earlier data carried into later reports and editions as dependent.
+3. A direct name and figure on the same line can resolve one attribution. An explicit contrary label convention or independent identification would change the interpretation. If the printed amounts match as a pair but not the book's own key, preserve the original and give a conditional mapping under the key. If the source or key is ambiguous keep that part unresolved. Do not extrapolate to other dates or infer editorial intent from numerical resemblance.
+4. Stop after these witnesses, relevant variants and directly linked scholarship. Record unsupported links and what would change the finding. No new khipu comparison, protected material, private correspondence, public changes or outreach. This is documentary work only.

@@ -41,6 +41,8 @@
 
 **2026-12-24** · [M35 / N08 attachment review](docs/top-cord-evidence.md) for [issue #58](https://github.com/storozhukkk/khipu-research/issues/58). We screened 242 catalogue rows. Two masked readers agreed on 54 complete memberships from 71 selected cards. Refer 40 in five provisional families to a separate custodian. Holdout eligibility and numerical function remain unknown.
 
+**2026-12-31** · [Santa Valley · Named grants in the 1591 return](docs/santa/conchucos/README.md) · The Seville return associates Catalina de Mori with 760 tributaries and 2,831 pesos 2 tomines. The name appears under A in one modern table and the amount under B in another. Use source-specific identifiers.
+
 **2026-12-31** · [Inkawasi · Four series of deductions](docs/inkawasi/arithmetic/README.md) · 35 of 105 scorable groups balance with the expected second amount. Nine more are unscored. In 20 marked spans counting repeated lines changes the sum. A working formula could settle the convention.
 
 **2026-12-24** · [M35 source review](docs/m35-review.md) for [issue #57](https://github.com/storozhukkk/khipu-research/issues/57). The KFG example gives 1,411/60,858 cords (2.32%). Rounding alone cannot explain the summary's 3%. Keep the estimates separate pending dated rosters and complete counting rules.
