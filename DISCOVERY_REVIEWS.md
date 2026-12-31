@@ -112,6 +112,10 @@ Five same-object primary-cord matches and two knot-cluster count discrepancies d
 
 N33 documents a subtraction example. To measure its coverage, require exact equality and the expected second amount across all four series. Distinguish catalogue groups from marked spans. The check cannot resolve the alternatives in N34 and N35. Reopen with a documented sum convention or revised transcription. See [Inkawasi · Four series of deductions](docs/inkawasi/arithmetic/README.md).
 
+## 2026-12-31 · Santa Valley · Named grants in the 1591 return
+
+[Review](docs/santa/conchucos/README.md) · [Scope](docs/santa/conchucos/scope.txt) · The 1561 control agrees across the tables. Carrying the labels unchanged into 1591 would attribute the wrong amount to Mori. Leave Estupiñán without an inferred letter. A key to the tables or an explicit grant history could settle the remaining attribution.
+
 ## 2026-12-24 · E26, Huando
 
 [E26](experiments/E26.md) reproduces Hyland’s group 8 equality on one familiar object, conditional on retaining the damaged pendant’s visible 30 and subtracting an earlier subsidiary reading. Holding that signed contribution fixed, adding the lower quantity misses by 18 and subtracting it matches. The later record alone leaves the contribution unknown. Group 7 changes both the transcription and sign in the published comparison. Its broken top supplies no second exact check. Keep [M35](catalog/meaning.csv) open and [N08](catalog/numbers.csv) limited to documented examples. An independently verified attachment, reading or role could change this assessment.
