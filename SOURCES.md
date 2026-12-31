@@ -112,6 +112,10 @@ L. Leland Locke, [Supplementary notes on the quipus in the American Museum of Na
 
 2026-12-24 · [E25](experiments/E25.md) uses Manuel Medrano and Ashok Khosla’s S02 snapshot `167b8df` ([MIT notice](THIRD_PARTY_NOTICES.md)), AS069 and KH0083. Credit Marcia and Robert Ascher and Gary Urton for the underlying observations. Karen M. Thompson, [A Numerical Connection Between Two Khipus](https://doi.org/10.1080/00776297.2024.2411789), *Ñawpa Pacha* 45(1), 83–104 (2025, online 2024), Tables 1, 3–8, supplies the fixed comparison and two readings. The [article](https://www.tandfonline.com/doi/pdf/10.1080/00776297.2024.2411789) carries [CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/). We link the paper and provide our analysis, signed numerical differences from the workbook sums and checksums. The workbooks, article, tables and images stay outside Git. Vladimir Muravev's S05 [prior search](https://github.com/VladimirMoor/khipu-links/blob/7a5e8393cf1f630aff8b1b5484c1f7bb425048f2/docs/project_log_ru.md#L160-L185) used this same pair.
 
+### Santa Valley · The disputed Conchucos assessment
+
+- 2026-12-31 · [Source review](docs/santa/toledo/README.md) · Seville A 330/122 preserves the summary of Toledo’s assessments and the Morales return. The audit checks 37 Guánuco entries, the royal fifths and eight gross rows in Vázquez de Espinosa. Cook and León Gómez report different amounts for 1571. See the [source notes](docs/santa/toledo/sources.md) for attribution and limits. The original publications and scans retain their own terms.
+
 ### Inkawasi · Complete summaries on shorter khipus
 
 [Urton and Chu (2015), Appendix 1](https://doi.org/10.7183/1045-6635.26.4.512), S01 structure and S02 recorded amounts, checked 31 December 2026. The physical joins select two pairs independently of the amounts. Their catalogue editions share provenance. See [Inkawasi · Complete summaries on shorter khipus](docs/inkawasi/summaries/README.md).

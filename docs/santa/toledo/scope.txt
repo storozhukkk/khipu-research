@@ -1,0 +1,13 @@
+# Can the Conchucos figure of 3,821 be traced to a named tax assessment?
+
+31 December 2026 · Local source review requested by @storozhukkk · branch research/santa-chronology at 112591e. Codex coordinates manuscript reading, source tracing and arithmetic checks. Separate readers cover the archival references and editions.
+
+## Exposure and finite search
+
+The [previous assessment](../conchucos/README.md) already found 3,821 and 2,831 in the 1571 cells of León Gómez, a pair with 3,281 and 2,831 plus two tomines each in the return associated with 1591, and inconsistent cross-table labels. Cook links the latter whole numbers to 1571. This review is open, documentary and limited to the two linked leads and their direct source traditions.
+
+1. Trace León Gómez, table 4 and its notes, to the Justicia 444 description, related Conchucos assessment citations and accessible copies. Look for a named act, date, amounts and component definitions. Check citations to Cook and independent printings or transcriptions of the pair.
+2. Follow the Muñoz note about Toledo's 1575 general return through Risco IV, directly associated catalogues and the published general assessment. Search for the actual Guánuco entries. Distinguish a description, a summary and a surviving local schedule. Record the boundaries of any incomplete search.
+3. Compare annual tribute, receipts after charges, conversion, date and geographical unit only where supported. Keep counts separate. Use adjacent entries and the smaller amount as controls. Check arithmetic in original units. Test a transposition, a different base or date, and an unresolved source. Copies do not count as additional observations. Never assign either holder by the letter alone.
+
+A dated, attributable schedule or explicit correction may warrant a proposed change. A summary can establish only its own contents. If evidence cannot connect the disputed cell to such a record, retain both readings, state the confidence and specify the next document needed. Stop after these sources and checks. No scoring, protected material, correspondence, public submission or outreach.
