@@ -88,6 +88,10 @@ Urton and Chu’s [2015 inventory](https://doi.org/10.7183/1045-6635.26.4.512) a
 - Alejo Rojas, Dhavit Prem, Anthony Cueva, Shiara Arauzo, Maria Contreras, Julio Cocha and Rildo Tapia, [Open Quipu](https://doi.org/10.5281/zenodo.25340574), a Cusco hackathon report. [Version 1.0](https://doi.org/10.5281/zenodo.25340576) appeared on 17 December 2026. We read [v1.1](https://doi.org/10.5281/zenodo.25530160), 22 December, which clarifies licensing on pp. 6–7. Report text under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The [Large edition](https://github.com/open-quipu/quipus/tree/3c8745c0cf2ff827ee1140acff843e38a3c84fd2) and [build project](https://github.com/open-quipu/quipus-processing/tree/bf84507c243397f6054c254ea1d0feb49a332087) list MIT and retain the original OKR notice. Large supplies a separate edition check on shared observations.
 - Marcia and Robert Ascher, [AS38, p. 198](https://courses.cit.cornell.edu/quipu/data/as38.pdf), and [Museo Chileno de Arte Precolombino, 0780](https://colecciones.precolombino.cl/vistapieza/?id=0780) were consulted after scoring to identify inventory leads. No scans, paper text, third-party code or source tables are redistributed.
 
+### Santa Valley · Pallasca and Corongo records
+
+- 2026-12-31 · [Source review](docs/santa/archives/README.md) · The 1594 visitation mentions the local schedule and parish rolls. Seville A 330/122 and Maúrtua supply regional context. The source ledger identifies 13 files. Catalogue descriptions overlap, and references to a document cannot establish its survival. See the [source notes](docs/santa/archives/holdings.md) for attribution and limits. The original publications and scans retain their own terms.
+
 ### E08 · Santa Valley inventories
 
 - 2026-12-23 · [E08](experiments/E08.md) uses the Open Khipu Repository Team's S01 revision `4039ca5` ([MIT notice and credits](THIRD_PARTY_NOTICES.md)). KH0324, UR088 and museum no. 1 identify a single record. S04 served only as a bibliographic index.
