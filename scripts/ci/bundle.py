@@ -38,6 +38,8 @@ PUBLIC = {
     "assets/progress.json", "assets/progress.svg", "data/manifest.json", "data/README.md",
     "catalog/README.md", "catalog/ai.csv", "catalog/numbers.csv",
     "catalog/meaning.csv", "experiments/PLAN.md", "experiments/README.md",
+    # Published supplements outside the standard study and plan filenames.
+    "experiments/E05-deviation.md", "experiments/E14-inspection.md", "experiments/E26-map.md",
     "theories/current/README.md", "theories/failed/README.md",
     "site/social-card.html", "research/directions.json", ".github/ISSUE_TEMPLATE/research.yml",
     ".github/ISSUE_TEMPLATE/evidence.yml",

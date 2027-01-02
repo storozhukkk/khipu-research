@@ -50,6 +50,7 @@ class Bundle(unittest.TestCase):
         self.write("CITATION.cff", b'{"version":"0.2.0"}')
         excluded = {"private/notes.md", "data/raw/records.csv", "data/derived/corpus.sqlite",
                     "scripts/ci/private/extra.py", "catalog/extra.csv", "experiments/unlisted.csv",
+                    "experiments/E26-draft.md",
                     "dist/previous.zip", "dist/pages/data.json", "site/local.js", "site/i18n/private.json",
                     "docs/inkawasi/summaries/unlisted.csv", "docs/inkawasi/structure/draft.md",
                     "docs/inkawasi/arithmetic/unlisted.json", "scripts/inkawasi/alignment/private.py"}
@@ -66,19 +67,21 @@ class Bundle(unittest.TestCase):
         expected = sorted(f"{sha256(b).hexdigest()}  {p}" for p, b in files.items() if p != "SHA256SUMS")
         self.assertEqual(sorted(files["SHA256SUMS"].decode().splitlines()), expected)
 
-    def check_inkawasi_reports(self, files):
+    def check_report_links(self, files):
         for topic in INKAWASI_TOPICS:
             self.assertIn(f"docs/inkawasi/{topic}/README.md", files.keys())
         targets = set()
         for name, content in files.items():
-            if not name.startswith("docs/inkawasi/") or not name.endswith(".md"):
+            if not name.endswith(".md"):
                 continue
             for href in re.findall(r"\]\(([^)]+)\)", content.decode()):
                 link = urlsplit(href)
                 if link.path and not (link.scheme or link.netloc):
-                    targets.add(posixpath.normpath(posixpath.join(posixpath.dirname(name), link.path)))
+                    target = posixpath.normpath(posixpath.join(posixpath.dirname(name), link.path))
+                    if name.startswith("docs/inkawasi/") or target.startswith("experiments/"):
+                        targets.add(target)
         missing = sorted(targets.difference(files))
-        self.assertFalse(missing, f"Missing Inkawasi link targets: {missing}")
+        self.assertFalse(missing, f"Missing report link targets: {missing}")
         # The linked reconstruction imports both modules from its own directory.
         for module in ("extract", "inventory"):
             self.assertIn(f"scripts/inkawasi/structure/{module}.py", files.keys())
@@ -94,15 +97,16 @@ class Bundle(unittest.TestCase):
             files = {n.removeprefix(f"{STEM}/"): archive.read(n) for n in archive.namelist()}
         self.check_manifest(files)
         self.assertNotIn(b"unpublished-sentinel", b"".join(files.values()))
+        self.check_report_links(files)
         for path in ("scripts/build.py", "tests/test_project.py", "docs/numbers.md", "CITATION.cff",
                      "reports/ur006.csv", "experiments/E04-forecast.csv",
+                     "experiments/E05-deviation.md", "experiments/E14-inspection.md", "experiments/E26-map.md",
                      "LICENSE", "LICENSE-CONTENT.md", "THIRD_PARTY_NOTICES.md",
                      "data/manifest.json", "catalog/index.html", ".agents/skills/autoresearch/SKILL.md"):
             self.assertEqual(files[path], (self.root / path).read_bytes())
         data = json.loads(files["dashboard/data.json"])
         self.assertEqual(data["roadmap"], json.loads(files["research/directions.json"]))
         self.assertEqual(data["inkawasi"]["structure"]["printed"], 606)
-        self.check_inkawasi_reports(files)
         for direction in data["roadmap"]["directions"]:
             for item in direction["evidence"]:
                 self.assertIn(item["path"], files)
